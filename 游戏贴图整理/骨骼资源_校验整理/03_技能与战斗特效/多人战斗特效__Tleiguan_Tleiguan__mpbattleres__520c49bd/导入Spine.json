@@ -1,0 +1,111 @@
+{
+  "skeleton": {
+    "hash": "s20qrZLnNkkjJp8yBOoOd+7cEGA",
+    "spine": "3.8.75",
+    "x": -36.83,
+    "y": -46.76,
+    "width": 73.67,
+    "height": 93.52,
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root"
+    },
+    {
+      "name": "bone2",
+      "parent": "bone",
+      "length": 139,
+      "rotation": 90.41,
+      "scaleX": 0.5,
+      "scaleY": 0.5
+    }
+  ],
+  "slots": [
+    {
+      "name": "leig",
+      "bone": "bone2",
+      "attachment": "leig"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "leig": {
+          "leig": {
+            "width": 186,
+            "height": 146
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "TleiguanA": {
+      "slots": {
+        "leig": {
+          "attachment": [
+            {
+              "name": "leig"
+            },
+            {
+              "time": 0.2333,
+              "name": "leig"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone2": {
+          "rotate": [
+            {},
+            {
+              "time": 0.2333,
+              "angle": 178.59
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2333
+            }
+          ],
+          "scale": [
+            {
+              "x": 2,
+              "y": 2,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2333,
+              "x": 2,
+              "y": 2
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2333
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.2333
+        }
+      ]
+    }
+  }
+}

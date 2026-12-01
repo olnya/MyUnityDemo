@@ -1,0 +1,181 @@
+{
+  "id": "1e2ea501-8538-4e91-8399-3c6fa2530280",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/1e/1e2ea501-8538-4e91-8399-3c6fa2530280.json",
+  "original_resource_path": "tx/DaoXieetx1/DaoXieetx1",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_DaoXieetx1_DaoXieetx1__singlebattle__1e2ea501",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_DaoXieetx1_DaoXieetx1__singlebattle__1e2ea501/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_DaoXieetx1_DaoXieetx1__singlebattle__1e2ea501/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_DaoXieetx1_DaoXieetx1__singlebattle__1e2ea501/images",
+  "spine_version": "3.8.79",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 6,
+  "images_created": 6,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "texiao/xieedao/xieepugong_00000",
+      "attachment_size": [
+        380,
+        260
+      ],
+      "atlas_original": [
+        304,
+        208
+      ]
+    },
+    {
+      "attachment": "texiao/xieedao/xieepugong_00001",
+      "attachment_size": [
+        380,
+        260
+      ],
+      "atlas_original": [
+        304,
+        208
+      ]
+    },
+    {
+      "attachment": "texiao/xieedao/xieepugong_00003",
+      "attachment_size": [
+        380,
+        260
+      ],
+      "atlas_original": [
+        304,
+        208
+      ]
+    },
+    {
+      "attachment": "texiao/xieedao/xieepugong_00005",
+      "attachment_size": [
+        380,
+        260
+      ],
+      "atlas_original": [
+        304,
+        208
+      ]
+    },
+    {
+      "attachment": "texiao/xieedao/xieepugong_00006",
+      "attachment_size": [
+        380,
+        260
+      ],
+      "atlas_original": [
+        304,
+        208
+      ]
+    },
+    {
+      "attachment": "texiao/xieedao/xieepugong_00012",
+      "attachment_size": [
+        380,
+        260
+      ],
+      "atlas_original": [
+        304,
+        208
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "f8b5b5e8568dd691999909addb6489e99d5e6c452e163f320c259b4f89cf15da",
+  "original_skeleton_sha256": "6242f3382fa341da92d33cb4647bb1b28010b9d59cb53925303919e8adee97ad",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "texiao/xieedao/xieepugong_00000",
+      "size": [
+        304,
+        208
+      ],
+      "rotation": 90,
+      "offset": [
+        4,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xieedao/xieepugong_00001",
+      "size": [
+        304,
+        208
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xieedao/xieepugong_00003",
+      "size": [
+        304,
+        208
+      ],
+      "rotation": 0,
+      "offset": [
+        162,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xieedao/xieepugong_00005",
+      "size": [
+        304,
+        208
+      ],
+      "rotation": 0,
+      "offset": [
+        144,
+        37
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xieedao/xieepugong_00006",
+      "size": [
+        304,
+        208
+      ],
+      "rotation": 90,
+      "offset": [
+        142,
+        61
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xieedao/xieepugong_00012",
+      "size": [
+        304,
+        208
+      ],
+      "rotation": 0,
+      "offset": [
+        122,
+        99
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

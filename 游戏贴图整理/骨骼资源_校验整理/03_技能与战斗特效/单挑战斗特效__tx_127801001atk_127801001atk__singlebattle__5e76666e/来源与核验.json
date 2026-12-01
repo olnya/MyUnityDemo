@@ -1,0 +1,349 @@
+{
+  "id": "5e76666e-fce3-442b-b4cc-a5d5533b1744",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/5e/5e76666e-fce3-442b-b4cc-a5d5533b1744.json",
+  "original_resource_path": "tx/127801001atk/127801001atk",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_127801001atk_127801001atk__singlebattle__5e76666e",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_127801001atk_127801001atk__singlebattle__5e76666e/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_127801001atk_127801001atk__singlebattle__5e76666e/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_127801001atk_127801001atk__singlebattle__5e76666e/images",
+  "spine_version": "3.8.79",
+  "bones": 5,
+  "slots": 3,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 13,
+  "images_created": 13,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "anqijc2_00",
+      "attachment_size": [
+        750,
+        30
+      ],
+      "atlas_original": [
+        375,
+        15
+      ]
+    },
+    {
+      "attachment": "anqijc2_01",
+      "attachment_size": [
+        750,
+        30
+      ],
+      "atlas_original": [
+        375,
+        15
+      ]
+    },
+    {
+      "attachment": "anqijc2_02",
+      "attachment_size": [
+        750,
+        30
+      ],
+      "atlas_original": [
+        375,
+        15
+      ]
+    },
+    {
+      "attachment": "anqijc_00",
+      "attachment_size": [
+        750,
+        70
+      ],
+      "atlas_original": [
+        375,
+        35
+      ]
+    },
+    {
+      "attachment": "anqijc_01",
+      "attachment_size": [
+        750,
+        70
+      ],
+      "atlas_original": [
+        375,
+        35
+      ]
+    },
+    {
+      "attachment": "anqijc_02",
+      "attachment_size": [
+        750,
+        70
+      ],
+      "atlas_original": [
+        375,
+        35
+      ]
+    },
+    {
+      "attachment": "anqijc_03",
+      "attachment_size": [
+        750,
+        70
+      ],
+      "atlas_original": [
+        375,
+        35
+      ]
+    },
+    {
+      "attachment": "jkwqyan_00",
+      "attachment_size": [
+        700,
+        150
+      ],
+      "atlas_original": [
+        350,
+        75
+      ]
+    },
+    {
+      "attachment": "jkwqyan_01",
+      "attachment_size": [
+        700,
+        150
+      ],
+      "atlas_original": [
+        350,
+        75
+      ]
+    },
+    {
+      "attachment": "jkwqyan_02",
+      "attachment_size": [
+        700,
+        150
+      ],
+      "atlas_original": [
+        350,
+        75
+      ]
+    },
+    {
+      "attachment": "jkwqyan_03",
+      "attachment_size": [
+        700,
+        150
+      ],
+      "atlas_original": [
+        350,
+        75
+      ]
+    },
+    {
+      "attachment": "jkwqyan_04",
+      "attachment_size": [
+        700,
+        150
+      ],
+      "atlas_original": [
+        350,
+        75
+      ]
+    },
+    {
+      "attachment": "jkwqyan_05",
+      "attachment_size": [
+        700,
+        150
+      ],
+      "atlas_original": [
+        350,
+        75
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "03f556d928ef8b6f806e9fa8dd67ff744b14707173e2b92dc94fd1b7b1ed4394",
+  "original_skeleton_sha256": "ecb3717e12ed7f4ba772a5a58d8e10c4c1dbdd9dd4756e6de407b096269b4f64",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "anqijc2_00",
+      "size": [
+        375,
+        15
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "anqijc2_01",
+      "size": [
+        375,
+        15
+      ],
+      "rotation": 90,
+      "offset": [
+        28,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "anqijc2_02",
+      "size": [
+        375,
+        15
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "anqijc_00",
+      "size": [
+        375,
+        35
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "anqijc_01",
+      "size": [
+        375,
+        35
+      ],
+      "rotation": 0,
+      "offset": [
+        29,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "anqijc_02",
+      "size": [
+        375,
+        35
+      ],
+      "rotation": 0,
+      "offset": [
+        28,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "anqijc_03",
+      "size": [
+        375,
+        35
+      ],
+      "rotation": 90,
+      "offset": [
+        91,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jkwqyan_00",
+      "size": [
+        350,
+        75
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jkwqyan_01",
+      "size": [
+        350,
+        75
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jkwqyan_02",
+      "size": [
+        350,
+        75
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jkwqyan_03",
+      "size": [
+        350,
+        75
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jkwqyan_04",
+      "size": [
+        350,
+        75
+      ],
+      "rotation": 90,
+      "offset": [
+        51,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jkwqyan_05",
+      "size": [
+        350,
+        75
+      ],
+      "rotation": 90,
+      "offset": [
+        51,
+        4
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

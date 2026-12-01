@@ -1,0 +1,49 @@
+{
+  "id": "07f02bc8-db79-4678-b8db-8115d4adf103",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/07/07f02bc8-db79-4678-b8db-8115d4adf103.json",
+  "original_resource_path": "Tliujishenjian_blue/Tliujishenjian_yellow",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Tliujishenjian_blue_Tliujishenjian_yellow__mpbattleres__07f02bc8",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Tliujishenjian_blue_Tliujishenjian_yellow__mpbattleres__07f02bc8/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Tliujishenjian_blue_Tliujishenjian_yellow__mpbattleres__07f02bc8/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Tliujishenjian_blue_Tliujishenjian_yellow__mpbattleres__07f02bc8/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "Tliujishenjian_yellowA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "ef0014018357c5b6b8b1f89331af8390db17b5200a173a2be0a7537d084c8319",
+  "original_skeleton_sha256": "09741b45fb1bdb9dfb34f791c3de065686c1c8c3eff8d82846ef672a8d3f1caa",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "liumai_zhi_ye_01",
+      "size": [
+        139,
+        469
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

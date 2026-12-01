@@ -1,0 +1,104 @@
+{
+  "id": "0ed705df-11af-425f-805b-204141c860ef",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/0e/0ed705df-11af-425f-805b-204141c860ef.json",
+  "original_resource_path": "S_npc_fenbijishu/S_npc_fenbijishu",
+  "title": "NPC或怪物战斗",
+  "meaning": "具有角色战斗动作的 NPC/怪物骨骼；不是玩家通用换装骨架。",
+  "category": "02_NPC及怪物",
+  "folder": "02_NPC及怪物/NPC或怪物战斗__S_npc_fenbijishu_S_npc_fenbijishu__mpbattleres__0ed705df",
+  "skeleton_file": "02_NPC及怪物/NPC或怪物战斗__S_npc_fenbijishu_S_npc_fenbijishu__mpbattleres__0ed705df/导入Spine.json",
+  "atlas_file": "02_NPC及怪物/NPC或怪物战斗__S_npc_fenbijishu_S_npc_fenbijishu__mpbattleres__0ed705df/图集.atlas",
+  "images_dir": "02_NPC及怪物/NPC或怪物战斗__S_npc_fenbijishu_S_npc_fenbijishu__mpbattleres__0ed705df/images",
+  "spine_version": "3.8.75",
+  "bones": 6,
+  "slots": 3,
+  "animations": [
+    "atk1",
+    "atk2",
+    "hit",
+    "stand"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 5,
+  "images_created": 5,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "d7bc1cc3aff814cdedf5eed68840b7e536f48e4e02499dcca4979f07a4639441",
+  "original_skeleton_sha256": "36ad0ce2da2b804c790462c5f9f26aad120cd7b52b529885041b80b1334ee1a3",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "S_gouyao_01",
+      "size": [
+        118,
+        102
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "S_huihuiA",
+      "size": [
+        216,
+        184
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "S_quxianA",
+      "size": [
+        577,
+        285
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "S_xiaogouA_01",
+      "size": [
+        113,
+        101
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "nangong",
+      "size": [
+        255,
+        255
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

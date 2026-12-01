@@ -1,0 +1,212 @@
+{
+  "skeleton": {
+    "hash": "dfcxbjov0tuvW+GKJz7tKFhx2lE",
+    "spine": "3.8.79",
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.5,
+      "scaleY": 0.5
+    },
+    {
+      "name": "texiao/bian_pugong0101_00017",
+      "parent": "root",
+      "x": 880.65,
+      "y": 23.43
+    }
+  ],
+  "slots": [
+    {
+      "name": "texiao/bian_pugong0101_00017",
+      "bone": "texiao/bian_pugong0101_00017"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "texiao/bian_pugong0101_00017": {
+          "texiao/bian_pugong0101_00017": {
+            "x": -25.68,
+            "y": -18.34,
+            "width": 270,
+            "height": 160
+          },
+          "texiao/bian_pugong0101_00019": {
+            "x": -25.68,
+            "y": -18.34,
+            "width": 270,
+            "height": 160
+          },
+          "texiao/bian_pugong0101_00021": {
+            "x": -25.68,
+            "y": -18.34,
+            "width": 270,
+            "height": 160
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "Q125401001A": {
+      "slots": {
+        "texiao/bian_pugong0101_00017": {
+          "color": [
+            {
+              "time": 0.3667,
+              "color": "ff5858d4"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 0.3667,
+              "name": "texiao/bian_pugong0101_00017"
+            },
+            {
+              "time": 0.4,
+              "name": "texiao/bian_pugong0101_00019"
+            },
+            {
+              "time": 0.4333,
+              "name": "texiao/bian_pugong0101_00021"
+            },
+            {
+              "time": 0.4667,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "root": {
+          "rotate": [
+            {}
+          ],
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {}
+          ],
+          "shear": [
+            {}
+          ]
+        },
+        "texiao/bian_pugong0101_00017": {
+          "rotate": [
+            {
+              "time": 0.3667,
+              "angle": 126.22
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.3667,
+              "x": -1011.06,
+              "y": 123.5
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.3667,
+              "x": -2.916,
+              "y": 9.699
+            }
+          ],
+          "shear": [
+            {
+              "time": 0.3667,
+              "x": -25.39,
+              "y": -18.53
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {}
+      ]
+    },
+    "Q125401001B": {
+      "slots": {
+        "texiao/bian_pugong0101_00017": {
+          "color": [
+            {
+              "time": 0.3667,
+              "color": "ff5858d4"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 0.3667,
+              "name": "texiao/bian_pugong0101_00017"
+            },
+            {
+              "time": 0.4,
+              "name": "texiao/bian_pugong0101_00019"
+            },
+            {
+              "time": 0.4333,
+              "name": "texiao/bian_pugong0101_00021"
+            },
+            {
+              "time": 0.4667,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "root": {
+          "rotate": [
+            {}
+          ],
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {}
+          ],
+          "shear": [
+            {}
+          ]
+        },
+        "texiao/bian_pugong0101_00017": {
+          "rotate": [
+            {
+              "time": 0.3667,
+              "angle": 126.22
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.3667,
+              "x": -701.59,
+              "y": 414.76
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.3667,
+              "x": 2.916,
+              "y": -9.699
+            }
+          ],
+          "shear": [
+            {
+              "time": 0.3667,
+              "x": -25.39,
+              "y": -18.53
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {}
+      ]
+    }
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "skeleton": {
+    "hash": "JN7fTeU41eTm/ZcC5kFXAZ8AU4Q=",
+    "spine": "3.8.75",
+    "x": -87.3,
+    "y": -52.82,
+    "width": 167,
+    "height": 130,
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root",
+      "x": -0.56,
+      "y": 0.85
+    },
+    {
+      "name": "bone2",
+      "parent": "bone",
+      "length": 120.54,
+      "rotation": 90,
+      "y": -0.81
+    }
+  ],
+  "slots": [
+    {
+      "name": "baodu_beiji1",
+      "bone": "bone2",
+      "attachment": "baodu_beiji0016"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "baodu_beiji1": {
+          "baodu_beiji0001": {
+            "x": 12.14,
+            "y": 3.24,
+            "rotation": -90,
+            "width": 167,
+            "height": 130
+          },
+          "baodu_beiji0002": {
+            "x": 12.14,
+            "y": 3.24,
+            "rotation": -90,
+            "width": 167,
+            "height": 130
+          },
+          "baodu_beiji0003": {
+            "x": 12.14,
+            "y": 3.24,
+            "rotation": -90,
+            "width": 167,
+            "height": 130
+          },
+          "baodu_beiji0004": {
+            "x": 12.14,
+            "y": 3.24,
+            "rotation": -90,
+            "width": 167,
+            "height": 130
+          },
+          "baodu_beiji0005": {
+            "x": 12.14,
+            "y": 3.24,
+            "rotation": -90,
+            "width": 167,
+            "height": 130
+          },
+          "baodu_beiji0006": {
+            "x": 12.14,
+            "y": 3.24,
+            "rotation": -90,
+            "width": 167,
+            "height": 130
+          },
+          "baodu_beiji0007": {
+            "x": 12.14,
+            "y": 3.24,
+            "rotation": -90,
+            "width": 167,
+            "height": 130
+          },
+          "baodu_beiji0008": {
+            "x": 12.14,
+            "y": 3.24,
+            "rotation": -90,
+            "width": 167,
+            "height": 130
+          },
+          "baodu_beiji0009": {
+            "x": 12.14,
+            "y": 3.24,
+            "rotation": -90,
+            "width": 167,
+            "height": 130
+          },
+          "baodu_beiji0010": {
+            "x": 12.14,
+            "y": 3.24,
+            "rotation": -90,
+            "width": 167,
+            "height": 130
+          },
+          "baodu_beiji0011": {
+            "x": 12.14,
+            "y": 3.24,
+            "rotation": -90,
+            "width": 167,
+            "height": 130
+          },
+          "baodu_beiji0012": {
+            "x": 12.14,
+            "y": 3.24,
+            "rotation": -90,
+            "width": 167,
+            "height": 130
+          },
+          "baodu_beiji0013": {
+            "x": 12.14,
+            "y": 3.24,
+            "rotation": -90,
+            "width": 167,
+            "height": 130
+          },
+          "baodu_beiji0014": {
+            "x": 12.14,
+            "y": 3.24,
+            "rotation": -90,
+            "width": 167,
+            "height": 130
+          },
+          "baodu_beiji0015": {
+            "x": 12.14,
+            "y": 3.24,
+            "rotation": -90,
+            "width": 167,
+            "height": 130
+          },
+          "baodu_beiji0016": {
+            "x": 12.14,
+            "y": 3.24,
+            "rotation": -90,
+            "width": 167,
+            "height": 130
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "sfx_baodu_wav": {}
+  },
+  "animations": {
+    "SbaoduA": {
+      "slots": {
+        "baodu_beiji1": {
+          "attachment": [
+            {
+              "name": "baodu_beiji0001"
+            },
+            {
+              "time": 0.0333,
+              "name": "baodu_beiji0002"
+            },
+            {
+              "time": 0.0667,
+              "name": "baodu_beiji0003"
+            },
+            {
+              "time": 0.1,
+              "name": "baodu_beiji0004"
+            },
+            {
+              "time": 0.1333,
+              "name": "baodu_beiji0005"
+            },
+            {
+              "time": 0.1667,
+              "name": "baodu_beiji0006"
+            },
+            {
+              "time": 0.2,
+              "name": "baodu_beiji0007"
+            },
+            {
+              "time": 0.2333,
+              "name": "baodu_beiji0008"
+            },
+            {
+              "time": 0.2667,
+              "name": "baodu_beiji0009"
+            },
+            {
+              "time": 0.3,
+              "name": "baodu_beiji0010"
+            },
+            {
+              "time": 0.3333,
+              "name": "baodu_beiji0011"
+            },
+            {
+              "time": 0.3667,
+              "name": "baodu_beiji0012"
+            },
+            {
+              "time": 0.4,
+              "name": "baodu_beiji0013"
+            },
+            {
+              "time": 0.4333,
+              "name": "baodu_beiji0014"
+            },
+            {
+              "time": 0.4667,
+              "name": "baodu_beiji0015"
+            },
+            {
+              "time": 0.5,
+              "name": "baodu_beiji0016"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone2": {
+          "translate": [
+            {
+              "x": 2.19,
+              "y": 149.24
+            }
+          ],
+          "scale": [
+            {
+              "x": 3,
+              "y": 3
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.5
+        }
+      ],
+      "events": [
+        {
+          "name": "sfx_baodu_wav"
+        },
+        {
+          "time": 0.5,
+          "name": "sfx_baodu_wav"
+        }
+      ]
+    }
+  }
+}

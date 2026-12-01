@@ -1,0 +1,218 @@
+{
+  "id": "2ec02c7f-9b48-4810-957d-ccbe9e3ea81c",
+  "bundle": "common",
+  "source": "assets/assets/common/import/2e/2ec02c7f-9b48-4810-957d-ccbe9e3ea81c.json",
+  "original_resource_path": "ui/uiSpine/xiulian/shuangxiu2_cao",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_xiulian_shuangxiu2_cao__common__2ec02c7f",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_xiulian_shuangxiu2_cao__common__2ec02c7f/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_xiulian_shuangxiu2_cao__common__2ec02c7f/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_xiulian_shuangxiu2_cao__common__2ec02c7f/images",
+  "spine_version": "3.8.79",
+  "bones": 38,
+  "slots": 14,
+  "animations": [
+    "shuangxiu2_cao"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 14,
+  "images_created": 14,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "6073c6a0dfcdeb0ca35783544355d81c80f87f2342771e40994bbec291059596",
+  "original_skeleton_sha256": "f71d5910272248c9ac3a0e71ff4c7d21fc7d96bfe2580051733805900182ab2b",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "cao1",
+      "size": [
+        118,
+        121
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "cao2",
+      "size": [
+        413,
+        204
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "cao3",
+      "size": [
+        348,
+        328
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "cao4",
+      "size": [
+        371,
+        195
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "cao5",
+      "size": [
+        394,
+        381
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "cao6",
+      "size": [
+        480,
+        328
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "cao7",
+      "size": [
+        270,
+        307
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "cao8",
+      "size": [
+        882,
+        239
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guang4",
+      "size": [
+        329,
+        329
+      ],
+      "rotation": 0,
+      "offset": [
+        22,
+        61
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "houcao",
+      "size": [
+        1075,
+        412
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hua",
+      "size": [
+        140,
+        270
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "nan",
+      "size": [
+        323,
+        530
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "nv",
+      "size": [
+        368,
+        525
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "qiancao",
+      "size": [
+        1025,
+        126
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

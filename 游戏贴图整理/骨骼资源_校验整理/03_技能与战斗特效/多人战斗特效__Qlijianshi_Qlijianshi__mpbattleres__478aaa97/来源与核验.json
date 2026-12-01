@@ -1,0 +1,61 @@
+{
+  "id": "478aaa97-5c10-4a05-afdb-489016a9463f",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/47/478aaa97-5c10-4a05-afdb-489016a9463f.json",
+  "original_resource_path": "Qlijianshi/Qlijianshi",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qlijianshi_Qlijianshi__mpbattleres__478aaa97",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qlijianshi_Qlijianshi__mpbattleres__478aaa97/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qlijianshi_Qlijianshi__mpbattleres__478aaa97/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qlijianshi_Qlijianshi__mpbattleres__478aaa97/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "QlijianshiA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "images/gudusj_00",
+      "attachment_size": [
+        400,
+        400
+      ],
+      "atlas_original": [
+        124,
+        124
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "2ca7b2db7e7cd965f86a85ef445c031076892cc384428caf9f7f1a45c836f889",
+  "original_skeleton_sha256": "83fa1f6f5ec56695a7f04daa3122d9f3e5de5c3de6234b06ba4db7815ebc7195",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "images/gudusj_00",
+      "size": [
+        124,
+        124
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

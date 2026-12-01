@@ -1,0 +1,175 @@
+{
+  "id": "06e2e404-a28e-4838-bd13-99b5bdf4ad64",
+  "bundle": "skillGrasp",
+  "source": "assets/assets/skillGrasp/import/06/06e2e404-a28e-4838-bd13-99b5bdf4ad64.json",
+  "original_resource_path": "resources/skillKnackLottery/uiSpine/quality_5/quality_5",
+  "title": "武学领悟界面动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/武学领悟界面动画__resources_skillKnackLottery_uiSpine_quality_5_quality_5__skillGrasp__06e2e404",
+  "skeleton_file": "05_界面活动及展示/武学领悟界面动画__resources_skillKnackLottery_uiSpine_quality_5_quality_5__skillGrasp__06e2e404/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/武学领悟界面动画__resources_skillKnackLottery_uiSpine_quality_5_quality_5__skillGrasp__06e2e404/图集.atlas",
+  "images_dir": "05_界面活动及展示/武学领悟界面动画__resources_skillKnackLottery_uiSpine_quality_5_quality_5__skillGrasp__06e2e404/images",
+  "spine_version": "3.8.79",
+  "bones": 10,
+  "slots": 9,
+  "animations": [
+    "idel"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 3,
+  "images_created": 3,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "baoxiang_ty_glow_0000",
+      "attachment_size": [
+        505,
+        505
+      ],
+      "atlas_original": [
+        253,
+        253
+      ]
+    },
+    {
+      "attachment": "baoxiang_ty_glow_0000",
+      "attachment_size": [
+        505,
+        505
+      ],
+      "atlas_original": [
+        253,
+        253
+      ]
+    },
+    {
+      "attachment": "baoxiang_ty_glow_0000",
+      "attachment_size": [
+        505,
+        505
+      ],
+      "atlas_original": [
+        253,
+        253
+      ]
+    },
+    {
+      "attachment": "baoxiang_ty_glow2",
+      "attachment_size": [
+        256,
+        256
+      ],
+      "atlas_original": [
+        128,
+        128
+      ]
+    },
+    {
+      "attachment": "baoxiang_ty_glow2",
+      "attachment_size": [
+        256,
+        256
+      ],
+      "atlas_original": [
+        128,
+        128
+      ]
+    },
+    {
+      "attachment": "baoxiang_ty_glow2",
+      "attachment_size": [
+        256,
+        256
+      ],
+      "atlas_original": [
+        128,
+        128
+      ]
+    },
+    {
+      "attachment": "baoxiang_ty_glow_0000",
+      "attachment_size": [
+        505,
+        505
+      ],
+      "atlas_original": [
+        253,
+        253
+      ]
+    },
+    {
+      "attachment": "baoxiang_ty_glow2",
+      "attachment_size": [
+        256,
+        256
+      ],
+      "atlas_original": [
+        128,
+        128
+      ]
+    },
+    {
+      "attachment": "baoxiang_ty_glowyuan1",
+      "attachment_size": [
+        128,
+        128
+      ],
+      "atlas_original": [
+        64,
+        64
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "e038ab07937624104df2788defb01a9e34dac7d0520529416b728b7622d2e749",
+  "original_skeleton_sha256": "2ce811daf673bc1769dc98d45f477924ea3d300d44baaa3267145f30e9446716",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "baoxiang_ty_glow2",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baoxiang_ty_glow_0000",
+      "size": [
+        253,
+        253
+      ],
+      "rotation": 0,
+      "offset": [
+        17,
+        19
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baoxiang_ty_glowyuan1",
+      "size": [
+        64,
+        64
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        8
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "id": "a9a3d817-a962-4fb4-b73e-86ab08459341",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/a9/a9a3d817-a962-4fb4-b73e-86ab08459341.json",
+  "original_resource_path": "Tlijianshi/Tlijianshi",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Tlijianshi_Tlijianshi__mpbattleres__a9a3d817",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Tlijianshi_Tlijianshi__mpbattleres__a9a3d817/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Tlijianshi_Tlijianshi__mpbattleres__a9a3d817/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Tlijianshi_Tlijianshi__mpbattleres__a9a3d817/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "TlijianshiA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 4,
+  "images_created": 4,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "jiuguxuan_00",
+      "attachment_size": [
+        320,
+        320
+      ],
+      "atlas_original": [
+        99,
+        99
+      ]
+    },
+    {
+      "attachment": "jiuguxuan_01",
+      "attachment_size": [
+        320,
+        320
+      ],
+      "atlas_original": [
+        99,
+        99
+      ]
+    },
+    {
+      "attachment": "jiuguxuan_02",
+      "attachment_size": [
+        320,
+        320
+      ],
+      "atlas_original": [
+        99,
+        99
+      ]
+    },
+    {
+      "attachment": "jiuguxuan_03",
+      "attachment_size": [
+        320,
+        320
+      ],
+      "atlas_original": [
+        99,
+        99
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "ba21e7cb3d46beb980c7de8a8dbf6437c8b7dcb8b783d11ed816c94c70a84087",
+  "original_skeleton_sha256": "a29e2fce3346417304740c36e9e92172509bec39713abc0e18b0cee8cf3bbf16",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "jiuguxuan_00",
+      "size": [
+        99,
+        99
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jiuguxuan_01",
+      "size": [
+        99,
+        99
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jiuguxuan_02",
+      "size": [
+        99,
+        99
+      ],
+      "rotation": 90,
+      "offset": [
+        12,
+        20
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jiuguxuan_03",
+      "size": [
+        99,
+        99
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        4
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

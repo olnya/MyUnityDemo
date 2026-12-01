@@ -1,0 +1,420 @@
+{
+  "skeleton": {
+    "hash": "HEwJFY3ewKc9330mdSTckkZjnco=",
+    "spine": "3.8.75",
+    "x": -301.38,
+    "y": -495.84,
+    "width": 602.76,
+    "height": 991.67,
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root"
+    },
+    {
+      "name": "tx",
+      "parent": "bone",
+      "length": 462.54,
+      "rotation": -0.16
+    }
+  ],
+  "slots": [
+    {
+      "name": "lanngzdq0001",
+      "bone": "tx",
+      "attachment": "lanngzdq0023"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "lanngzdq0001": {
+          "lanngzdq0001": {
+            "rotation": 0.16,
+            "width": 600,
+            "height": 990
+          },
+          "lanngzdq0002": {
+            "width": 600,
+            "height": 990
+          },
+          "lanngzdq0003": {
+            "width": 600,
+            "height": 990
+          },
+          "lanngzdq0004": {
+            "width": 600,
+            "height": 990
+          },
+          "lanngzdq0005": {
+            "width": 600,
+            "height": 990
+          },
+          "lanngzdq0006": {
+            "width": 600,
+            "height": 990
+          },
+          "lanngzdq0007": {
+            "width": 600,
+            "height": 990
+          },
+          "lanngzdq0008": {
+            "width": 600,
+            "height": 990
+          },
+          "lanngzdq0009": {
+            "width": 600,
+            "height": 990
+          },
+          "lanngzdq0010": {
+            "width": 600,
+            "height": 990
+          },
+          "lanngzdq0011": {
+            "width": 600,
+            "height": 990
+          },
+          "lanngzdq0012": {
+            "width": 600,
+            "height": 990
+          },
+          "lanngzdq0013": {
+            "width": 600,
+            "height": 990
+          },
+          "lanngzdq0014": {
+            "width": 600,
+            "height": 990
+          },
+          "lanngzdq0015": {
+            "width": 600,
+            "height": 990
+          },
+          "lanngzdq0016": {
+            "width": 600,
+            "height": 990
+          },
+          "lanngzdq0017": {
+            "width": 600,
+            "height": 990
+          },
+          "lanngzdq0018": {
+            "width": 600,
+            "height": 990
+          },
+          "lanngzdq0019": {
+            "width": 600,
+            "height": 990
+          },
+          "lanngzdq0020": {
+            "width": 600,
+            "height": 990
+          },
+          "lanngzdq0021": {
+            "width": 600,
+            "height": 990
+          },
+          "lanngzdq0022": {
+            "width": 600,
+            "height": 990
+          },
+          "lanngzdq0023": {
+            "width": 600,
+            "height": 990
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "hit": {},
+    "sfx_anqihit_wav": {}
+  },
+  "animations": {
+    "QLzdqA": {
+      "slots": {
+        "lanngzdq0001": {
+          "attachment": [
+            {
+              "name": "lanngzdq0001"
+            },
+            {
+              "time": 0.0333,
+              "name": "lanngzdq0002"
+            },
+            {
+              "time": 0.0667,
+              "name": "lanngzdq0003"
+            },
+            {
+              "time": 0.1,
+              "name": "lanngzdq0004"
+            },
+            {
+              "time": 0.1333,
+              "name": "lanngzdq0005"
+            },
+            {
+              "time": 0.1667,
+              "name": "lanngzdq0006"
+            },
+            {
+              "time": 0.2,
+              "name": "lanngzdq0007"
+            },
+            {
+              "time": 0.2333,
+              "name": "lanngzdq0008"
+            },
+            {
+              "time": 0.2667,
+              "name": "lanngzdq0009"
+            },
+            {
+              "time": 0.3,
+              "name": "lanngzdq0010"
+            },
+            {
+              "time": 0.3333,
+              "name": "lanngzdq0011"
+            },
+            {
+              "time": 0.3667,
+              "name": "lanngzdq0012"
+            },
+            {
+              "time": 0.4,
+              "name": "lanngzdq0013"
+            },
+            {
+              "time": 0.4333,
+              "name": "lanngzdq0014"
+            },
+            {
+              "time": 0.4667,
+              "name": "lanngzdq0015"
+            },
+            {
+              "time": 0.5,
+              "name": "lanngzdq0016"
+            },
+            {
+              "time": 0.5333,
+              "name": "lanngzdq0017"
+            },
+            {
+              "time": 0.5667,
+              "name": "lanngzdq0018"
+            },
+            {
+              "time": 0.6,
+              "name": "lanngzdq0019"
+            },
+            {
+              "time": 0.6333,
+              "name": "lanngzdq0020"
+            },
+            {
+              "time": 0.6667,
+              "name": "lanngzdq0021"
+            },
+            {
+              "time": 0.7,
+              "name": "lanngzdq0022"
+            },
+            {
+              "time": 0.7333,
+              "name": "lanngzdq0023"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "tx": {
+          "rotate": [
+            {
+              "angle": -23.93
+            }
+          ],
+          "translate": [
+            {
+              "x": -427.73,
+              "y": -371.45
+            }
+          ],
+          "scale": [
+            {
+              "x": 3,
+              "y": 3
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.7333
+        }
+      ],
+      "events": [
+        {
+          "name": "sfx_anqihit_wav"
+        },
+        {
+          "time": 0.0333,
+          "name": "hit"
+        },
+        {
+          "time": 0.1,
+          "name": "hit"
+        }
+      ]
+    },
+    "QLzdqB": {
+      "slots": {
+        "lanngzdq0001": {
+          "attachment": [
+            {
+              "name": "lanngzdq0001"
+            },
+            {
+              "time": 0.0333,
+              "name": "lanngzdq0002"
+            },
+            {
+              "time": 0.0667,
+              "name": "lanngzdq0003"
+            },
+            {
+              "time": 0.1,
+              "name": "lanngzdq0004"
+            },
+            {
+              "time": 0.1333,
+              "name": "lanngzdq0005"
+            },
+            {
+              "time": 0.1667,
+              "name": "lanngzdq0006"
+            },
+            {
+              "time": 0.2,
+              "name": "lanngzdq0007"
+            },
+            {
+              "time": 0.2333,
+              "name": "lanngzdq0008"
+            },
+            {
+              "time": 0.2667,
+              "name": "lanngzdq0009"
+            },
+            {
+              "time": 0.3,
+              "name": "lanngzdq0010"
+            },
+            {
+              "time": 0.3333,
+              "name": "lanngzdq0011"
+            },
+            {
+              "time": 0.3667,
+              "name": "lanngzdq0012"
+            },
+            {
+              "time": 0.4,
+              "name": "lanngzdq0013"
+            },
+            {
+              "time": 0.4333,
+              "name": "lanngzdq0014"
+            },
+            {
+              "time": 0.4667,
+              "name": "lanngzdq0015"
+            },
+            {
+              "time": 0.5,
+              "name": "lanngzdq0016"
+            },
+            {
+              "time": 0.5333,
+              "name": "lanngzdq0017"
+            },
+            {
+              "time": 0.5667,
+              "name": "lanngzdq0018"
+            },
+            {
+              "time": 0.6,
+              "name": "lanngzdq0019"
+            },
+            {
+              "time": 0.6333,
+              "name": "lanngzdq0020"
+            },
+            {
+              "time": 0.6667,
+              "name": "lanngzdq0021"
+            },
+            {
+              "time": 0.7,
+              "name": "lanngzdq0022"
+            },
+            {
+              "time": 0.7333,
+              "name": "lanngzdq0023"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "tx": {
+          "rotate": [
+            {
+              "angle": -145.65
+            }
+          ],
+          "translate": [
+            {
+              "x": -478.28,
+              "y": 1038.11
+            }
+          ],
+          "scale": [
+            {
+              "x": 3,
+              "y": 3
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.7333
+        }
+      ],
+      "events": [
+        {
+          "name": "sfx_anqihit_wav"
+        },
+        {
+          "time": 0.0333,
+          "name": "hit"
+        },
+        {
+          "time": 0.1,
+          "name": "hit"
+        }
+      ]
+    }
+  }
+}

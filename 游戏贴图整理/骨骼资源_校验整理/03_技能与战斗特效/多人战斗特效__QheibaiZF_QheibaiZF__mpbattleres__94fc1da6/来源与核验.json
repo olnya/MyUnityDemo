@@ -1,0 +1,86 @@
+{
+  "id": "94fc1da6-ba34-42d0-a9f7-ad36bc74cffe",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/94/94fc1da6-ba34-42d0-a9f7-ad36bc74cffe.json",
+  "original_resource_path": "QheibaiZF/QheibaiZF",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__QheibaiZF_QheibaiZF__mpbattleres__94fc1da6",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__QheibaiZF_QheibaiZF__mpbattleres__94fc1da6/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__QheibaiZF_QheibaiZF__mpbattleres__94fc1da6/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__QheibaiZF_QheibaiZF__mpbattleres__94fc1da6/images",
+  "spine_version": "3.8.75",
+  "bones": 4,
+  "slots": 2,
+  "animations": [
+    "QheibaiZFA",
+    "QheibaiZFB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 2,
+  "images_created": 2,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "heizhangfeng_00",
+      "attachment_size": [
+        300,
+        800
+      ],
+      "atlas_original": [
+        93,
+        248
+      ]
+    },
+    {
+      "attachment": "baizhangfeng",
+      "attachment_size": [
+        300,
+        800
+      ],
+      "atlas_original": [
+        93,
+        248
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "dd0b52d4d0c292121bcf8e3006f4b635c7aaed502b2bf880d8a3faf1307c6721",
+  "original_skeleton_sha256": "dd002270a5048d83687a5be72c8015811e580aa3ccc5c9569b5d710bb1787993",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "baizhangfeng",
+      "size": [
+        93,
+        248
+      ],
+      "rotation": 0,
+      "offset": [
+        24,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "heizhangfeng_00",
+      "size": [
+        93,
+        248
+      ],
+      "rotation": 0,
+      "offset": [
+        24,
+        6
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

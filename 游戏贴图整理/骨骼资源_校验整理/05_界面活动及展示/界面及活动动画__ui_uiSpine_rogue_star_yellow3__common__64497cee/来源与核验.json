@@ -1,0 +1,179 @@
+{
+  "id": "64497cee-6f80-4170-9d97-d81e1402d9bb",
+  "bundle": "common",
+  "source": "assets/assets/common/import/64/64497cee-6f80-4170-9d97-d81e1402d9bb.json",
+  "original_resource_path": "ui/uiSpine/rogue/star_yellow3",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_rogue_star_yellow3__common__64497cee",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_rogue_star_yellow3__common__64497cee/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_rogue_star_yellow3__common__64497cee/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_rogue_star_yellow3__common__64497cee/images",
+  "spine_version": "3.8.79",
+  "bones": 3,
+  "slots": 2,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 11,
+  "images_created": 11,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "e0b96c3e9218280e7593c44bb0386b38487f61324903142628d634c1270318e6",
+  "original_skeleton_sha256": "71d6c62b8d0abc1318a4c92a638635b355ed5e8ee9943f042d2d142305221675",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "pot_a1",
+      "size": [
+        83,
+        83
+      ],
+      "rotation": 90,
+      "offset": [
+        9,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "star_white_light_00",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "star_white_light_02",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 90,
+      "offset": [
+        4,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "star_white_light_04",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "star_white_light_06",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "star_white_light_08",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "star_white_light_10",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "star_white_light_12",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "star_white_light_14",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "star_white_light_16",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "star_white_light_18",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 90,
+      "offset": [
+        4,
+        7
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

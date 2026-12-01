@@ -1,0 +1,229 @@
+{
+  "id": "0958771a-cbd4-48d2-921e-28b668f221c4",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/09/0958771a-cbd4-48d2-921e-28b668f221c4.json",
+  "original_resource_path": "tx/1045atk/1045atk",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_1045atk_1045atk__singlebattle__0958771a",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_1045atk_1045atk__singlebattle__0958771a/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_1045atk_1045atk__singlebattle__0958771a/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_1045atk_1045atk__singlebattle__0958771a/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 8,
+  "images_created": 8,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "texiao/1045/xuanbinghuti_00",
+      "attachment_size": [
+        376,
+        400
+      ],
+      "atlas_original": [
+        226,
+        240
+      ]
+    },
+    {
+      "attachment": "texiao/1045/xuanbinghuti_02",
+      "attachment_size": [
+        376,
+        400
+      ],
+      "atlas_original": [
+        226,
+        240
+      ]
+    },
+    {
+      "attachment": "texiao/1045/xuanbinghuti_04",
+      "attachment_size": [
+        376,
+        400
+      ],
+      "atlas_original": [
+        226,
+        240
+      ]
+    },
+    {
+      "attachment": "texiao/1045/xuanbinghuti_06",
+      "attachment_size": [
+        376,
+        400
+      ],
+      "atlas_original": [
+        226,
+        240
+      ]
+    },
+    {
+      "attachment": "texiao/1045/xuanbinghuti_08",
+      "attachment_size": [
+        376,
+        400
+      ],
+      "atlas_original": [
+        226,
+        240
+      ]
+    },
+    {
+      "attachment": "texiao/1045/xuanbinghuti_10",
+      "attachment_size": [
+        376,
+        400
+      ],
+      "atlas_original": [
+        226,
+        240
+      ]
+    },
+    {
+      "attachment": "texiao/1045/xuanbinghuti_12",
+      "attachment_size": [
+        376,
+        400
+      ],
+      "atlas_original": [
+        226,
+        240
+      ]
+    },
+    {
+      "attachment": "texiao/1045/xuanbinghuti_14",
+      "attachment_size": [
+        376,
+        400
+      ],
+      "atlas_original": [
+        226,
+        240
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "f59465a9b3439c98d841d9ce7e4b6bbe3ed80c4ad75967b308598a8cc2ab2a2b",
+  "original_skeleton_sha256": "9d20d4991d76017cb9f7471afdf701d6763364df7bc793e491c4ba6ef483f5ca",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "texiao/1045/xuanbinghuti_00",
+      "size": [
+        226,
+        240
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1045/xuanbinghuti_02",
+      "size": [
+        226,
+        240
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1045/xuanbinghuti_04",
+      "size": [
+        226,
+        240
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1045/xuanbinghuti_06",
+      "size": [
+        226,
+        240
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1045/xuanbinghuti_08",
+      "size": [
+        226,
+        240
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1045/xuanbinghuti_10",
+      "size": [
+        226,
+        240
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1045/xuanbinghuti_12",
+      "size": [
+        226,
+        240
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1045/xuanbinghuti_14",
+      "size": [
+        226,
+        240
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        5
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "20ab230d-54cb-4bd6-b432-c9a1ff03c333",
+  "bundle": "common",
+  "source": "assets/assets/common/import/20/20ab230d-54cb-4bd6-b432-c9a1ff03c333.json",
+  "original_resource_path": "ui/uiSpine/luckyticket/lotus_open",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_luckyticket_lotus_open__common__20ab230d",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_luckyticket_lotus_open__common__20ab230d/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_luckyticket_lotus_open__common__20ab230d/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_luckyticket_lotus_open__common__20ab230d/images",
+  "spine_version": "3.8.79",
+  "bones": 18,
+  "slots": 17,
+  "animations": [
+    "lotus_open"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 5,
+  "images_created": 5,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "4f4b9e51080e7c129d2e78a76be773dfcedabf6c3d76399584d4c8eb873c144c",
+  "original_skeleton_sha256": "db2dd28a275dfc2957542d535d5225dbe7db226f1ec853cb55be167f71d98099",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "gua",
+      "size": [
+        258,
+        114
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zx1",
+      "size": [
+        15,
+        10
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zx2",
+      "size": [
+        13,
+        12
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zx3",
+      "size": [
+        12,
+        11
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zx4",
+      "size": [
+        13,
+        13
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

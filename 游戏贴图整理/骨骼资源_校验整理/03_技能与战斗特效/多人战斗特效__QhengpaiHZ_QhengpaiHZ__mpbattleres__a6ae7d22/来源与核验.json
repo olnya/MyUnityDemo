@@ -1,0 +1,213 @@
+{
+  "id": "a6ae7d22-9235-4366-8aeb-524ea99e0f30",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/a6/a6ae7d22-9235-4366-8aeb-524ea99e0f30.json",
+  "original_resource_path": "QhengpaiHZ/QhengpaiHZ",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__QhengpaiHZ_QhengpaiHZ__mpbattleres__a6ae7d22",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__QhengpaiHZ_QhengpaiHZ__mpbattleres__a6ae7d22/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__QhengpaiHZ_QhengpaiHZ__mpbattleres__a6ae7d22/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__QhengpaiHZ_QhengpaiHZ__mpbattleres__a6ae7d22/images",
+  "spine_version": "3.8.75",
+  "bones": 3,
+  "slots": 2,
+  "animations": [
+    "QhengpaiHZA",
+    "QhengpaiHZB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 5,
+  "images_created": 5,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "youmingguzhua_00",
+      "attachment_size": [
+        250,
+        350
+      ],
+      "atlas_original": [
+        78,
+        109
+      ]
+    },
+    {
+      "attachment": "youmingguzhua_01",
+      "attachment_size": [
+        250,
+        350
+      ],
+      "atlas_original": [
+        78,
+        109
+      ]
+    },
+    {
+      "attachment": "youmingguzhua_02",
+      "attachment_size": [
+        250,
+        350
+      ],
+      "atlas_original": [
+        78,
+        109
+      ]
+    },
+    {
+      "attachment": "youmingguzhua_03",
+      "attachment_size": [
+        250,
+        350
+      ],
+      "atlas_original": [
+        78,
+        109
+      ]
+    },
+    {
+      "attachment": "youmingguzhua_04",
+      "attachment_size": [
+        250,
+        350
+      ],
+      "atlas_original": [
+        78,
+        109
+      ]
+    },
+    {
+      "attachment": "youmingguzhua_00",
+      "attachment_size": [
+        250,
+        350
+      ],
+      "atlas_original": [
+        78,
+        109
+      ]
+    },
+    {
+      "attachment": "youmingguzhua_01",
+      "attachment_size": [
+        250,
+        350
+      ],
+      "atlas_original": [
+        78,
+        109
+      ]
+    },
+    {
+      "attachment": "youmingguzhua_02",
+      "attachment_size": [
+        250,
+        350
+      ],
+      "atlas_original": [
+        78,
+        109
+      ]
+    },
+    {
+      "attachment": "youmingguzhua_03",
+      "attachment_size": [
+        250,
+        350
+      ],
+      "atlas_original": [
+        78,
+        109
+      ]
+    },
+    {
+      "attachment": "youmingguzhua_04",
+      "attachment_size": [
+        250,
+        350
+      ],
+      "atlas_original": [
+        78,
+        109
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "06ccdd744e9ad611467528128fac000dcadd60e4987b1039592d7e5bf504f761",
+  "original_skeleton_sha256": "e99f70551c37faa574159f0e1d02681962b680e8fc374c20304281ad7d490da5",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "youmingguzhua_00",
+      "size": [
+        78,
+        109
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        56
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "youmingguzhua_01",
+      "size": [
+        78,
+        109
+      ],
+      "rotation": 90,
+      "offset": [
+        10,
+        25
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "youmingguzhua_02",
+      "size": [
+        78,
+        109
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "youmingguzhua_03",
+      "size": [
+        78,
+        109
+      ],
+      "rotation": 90,
+      "offset": [
+        15,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "youmingguzhua_04",
+      "size": [
+        78,
+        109
+      ],
+      "rotation": 90,
+      "offset": [
+        15,
+        7
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

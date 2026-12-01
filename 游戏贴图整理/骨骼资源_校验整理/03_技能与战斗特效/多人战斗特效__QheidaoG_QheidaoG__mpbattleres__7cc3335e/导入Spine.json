@@ -1,0 +1,348 @@
+{
+  "skeleton": {
+    "hash": "U5PNzMKwxs30WRu3u7Z/GGfmUaI",
+    "spine": "3.8.75",
+    "x": -511.35,
+    "y": -387.13,
+    "width": 890.71,
+    "height": 873.7,
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root",
+      "length": 68.54,
+      "x": 36.23,
+      "y": 0.26
+    },
+    {
+      "name": "images/heidao2_01",
+      "parent": "bone",
+      "rotation": 26.49,
+      "x": -268.96,
+      "y": 18.74,
+      "scaleX": -1.8,
+      "scaleY": 2.29
+    }
+  ],
+  "slots": [
+    {
+      "name": "images/heidao2_01",
+      "bone": "images/heidao2_01",
+      "attachment": "images/heidao2_02"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "images/heidao2_01": {
+          "images/heidao2_01": {
+            "x": -90.51,
+            "y": -20.47,
+            "width": 376,
+            "height": 279
+          },
+          "images/heidao2_02": {
+            "x": -90.51,
+            "y": -20.47,
+            "width": 376,
+            "height": 279
+          },
+          "images/heidao2_03": {
+            "x": -90.51,
+            "y": -20.47,
+            "width": 376,
+            "height": 279
+          },
+          "images/heidao2_04": {
+            "x": -90.51,
+            "y": -20.47,
+            "width": 376,
+            "height": 279
+          },
+          "images/heidao2_05": {
+            "x": -90.51,
+            "y": -20.47,
+            "width": 376,
+            "height": 279
+          },
+          "images/heidao2_06": {
+            "x": -90.51,
+            "y": -20.47,
+            "width": 376,
+            "height": 279
+          },
+          "images/heidao2_07": {
+            "x": -90.51,
+            "y": -20.47,
+            "width": 376,
+            "height": 279
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "hit": {},
+    "sfx_wuqi01_wav": {}
+  },
+  "animations": {
+    "QheidaoGA": {
+      "slots": {
+        "images/heidao2_01": {
+          "attachment": [
+            {
+              "name": "images/heidao2_01"
+            },
+            {
+              "time": 0.0333,
+              "name": "images/heidao2_02"
+            },
+            {
+              "time": 0.0667,
+              "name": "images/heidao2_03"
+            },
+            {
+              "time": 0.1,
+              "name": "images/heidao2_04"
+            },
+            {
+              "time": 0.1333,
+              "name": "images/heidao2_05"
+            },
+            {
+              "time": 0.1667,
+              "name": "images/heidao2_06"
+            },
+            {
+              "time": 0.2,
+              "name": "images/heidao2_07"
+            },
+            {
+              "time": 0.2333,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "images/heidao2_01": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2333
+            }
+          ],
+          "translate": [
+            {
+              "x": -11.48,
+              "y": 68.9
+            },
+            {
+              "time": 0.2333,
+              "x": -11.49,
+              "y": 68.9
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2333
+            }
+          ]
+        },
+        "root": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2333
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2333
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2333
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.2333
+        }
+      ],
+      "events": [
+        {
+          "name": "hit"
+        },
+        {
+          "name": "sfx_wuqi01_wav"
+        }
+      ]
+    },
+    "QheidaoGB": {
+      "slots": {
+        "images/heidao2_01": {
+          "attachment": [
+            {
+              "name": "images/heidao2_01"
+            },
+            {
+              "time": 0.0333,
+              "name": "images/heidao2_02"
+            },
+            {
+              "time": 0.0667,
+              "name": "images/heidao2_03"
+            },
+            {
+              "time": 0.1,
+              "name": "images/heidao2_04"
+            },
+            {
+              "time": 0.1333,
+              "name": "images/heidao2_05"
+            },
+            {
+              "time": 0.1667,
+              "name": "images/heidao2_06"
+            },
+            {
+              "time": 0.2,
+              "name": "images/heidao2_07"
+            },
+            {
+              "time": 0.2333,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "images/heidao2_01": {
+          "rotate": [
+            {
+              "angle": -20.46
+            },
+            {
+              "time": 0.2333,
+              "angle": -20.41
+            }
+          ],
+          "translate": [
+            {
+              "x": 103.66,
+              "y": 178.15
+            },
+            {
+              "time": 0.2333,
+              "x": 103.66,
+              "y": 178.16
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2333
+            }
+          ]
+        },
+        "root": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2333
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2333
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2333
+            }
+          ]
+        },
+        "bone": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2333
+            }
+          ],
+          "translate": [
+            {
+              "x": -44.64,
+              "y": 204.32,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2333,
+              "x": -44.64,
+              "y": 204.32
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2333
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.2333
+        }
+      ],
+      "events": [
+        {
+          "name": "hit"
+        },
+        {
+          "name": "sfx_wuqi01_wav"
+        }
+      ]
+    }
+  }
+}

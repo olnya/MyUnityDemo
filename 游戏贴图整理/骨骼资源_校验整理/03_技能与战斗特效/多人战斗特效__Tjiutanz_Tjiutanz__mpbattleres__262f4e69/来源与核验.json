@@ -1,0 +1,61 @@
+{
+  "id": "262f4e69-0853-43b7-944f-37414f18ab5a",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/26/262f4e69-0853-43b7-944f-37414f18ab5a.json",
+  "original_resource_path": "Tjiutanz/Tjiutanz",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Tjiutanz_Tjiutanz__mpbattleres__262f4e69",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Tjiutanz_Tjiutanz__mpbattleres__262f4e69/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Tjiutanz_Tjiutanz__mpbattleres__262f4e69/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Tjiutanz_Tjiutanz__mpbattleres__262f4e69/images",
+  "spine_version": "3.8.75",
+  "bones": 3,
+  "slots": 2,
+  "animations": [
+    "TjiutanzA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "jiutanzi",
+      "attachment_size": [
+        110,
+        127
+      ],
+      "atlas_original": [
+        34,
+        39
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "f16133bf11bfb42022501bd0505256276b7365d4d61834812205dd81bb02fafb",
+  "original_skeleton_sha256": "6a47052b187329a3c599d822c34773657da1fb8beb3baa4a3375a9c7a5e5036b",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "jiutanzi",
+      "size": [
+        34,
+        39
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

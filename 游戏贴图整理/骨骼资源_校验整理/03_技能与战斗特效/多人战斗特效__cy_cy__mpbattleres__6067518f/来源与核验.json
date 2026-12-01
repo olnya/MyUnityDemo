@@ -1,0 +1,61 @@
+{
+  "id": "6067518f-68a8-4860-8fc7-dff97d46cd1b",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/60/6067518f-68a8-4860-8fc7-dff97d46cd1b.json",
+  "original_resource_path": "cy/cy",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__cy_cy__mpbattleres__6067518f",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__cy_cy__mpbattleres__6067518f/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__cy_cy__mpbattleres__6067518f/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__cy_cy__mpbattleres__6067518f/images",
+  "spine_version": "3.8.75",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "cy"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "1",
+      "attachment_size": [
+        100,
+        949
+      ],
+      "atlas_original": [
+        31,
+        294
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "73da34b87681456862a743060e6971b2f834e9f83034b0cbce30075f8830de9b",
+  "original_skeleton_sha256": "76e901bb03c1bd1d7a23ed8029271506a605d95e713c76f02b7830bca6e875a5",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "1",
+      "size": [
+        31,
+        294
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        2
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

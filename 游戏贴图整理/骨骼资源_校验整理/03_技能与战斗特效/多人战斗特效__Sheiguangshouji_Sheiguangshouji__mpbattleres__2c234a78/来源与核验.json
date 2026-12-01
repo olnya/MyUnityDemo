@@ -1,0 +1,301 @@
+{
+  "id": "2c234a78-d23a-4098-87ea-0d45eabe0aba",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/2c/2c234a78-d23a-4098-87ea-0d45eabe0aba.json",
+  "original_resource_path": "Sheiguangshouji/Sheiguangshouji",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Sheiguangshouji_Sheiguangshouji__mpbattleres__2c234a78",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Sheiguangshouji_Sheiguangshouji__mpbattleres__2c234a78/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Sheiguangshouji_Sheiguangshouji__mpbattleres__2c234a78/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Sheiguangshouji_Sheiguangshouji__mpbattleres__2c234a78/images",
+  "spine_version": "3.8.75",
+  "bones": 3,
+  "slots": 2,
+  "animations": [
+    "SheiguangshoujiA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 11,
+  "images_created": 11,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "heiguangA_00",
+      "attachment_size": [
+        250,
+        150
+      ],
+      "atlas_original": [
+        78,
+        47
+      ]
+    },
+    {
+      "attachment": "heiguangA_01",
+      "attachment_size": [
+        250,
+        150
+      ],
+      "atlas_original": [
+        78,
+        47
+      ]
+    },
+    {
+      "attachment": "heiguangA_02",
+      "attachment_size": [
+        250,
+        150
+      ],
+      "atlas_original": [
+        78,
+        47
+      ]
+    },
+    {
+      "attachment": "heiguangA_03",
+      "attachment_size": [
+        250,
+        150
+      ],
+      "atlas_original": [
+        78,
+        47
+      ]
+    },
+    {
+      "attachment": "heiguangA_04",
+      "attachment_size": [
+        250,
+        150
+      ],
+      "atlas_original": [
+        78,
+        47
+      ]
+    },
+    {
+      "attachment": "heiguangA_05",
+      "attachment_size": [
+        250,
+        150
+      ],
+      "atlas_original": [
+        78,
+        47
+      ]
+    },
+    {
+      "attachment": "heiguangA_06",
+      "attachment_size": [
+        250,
+        150
+      ],
+      "atlas_original": [
+        78,
+        47
+      ]
+    },
+    {
+      "attachment": "heiguangshouji_00",
+      "attachment_size": [
+        500,
+        300
+      ],
+      "atlas_original": [
+        155,
+        93
+      ]
+    },
+    {
+      "attachment": "heiguangshouji_01",
+      "attachment_size": [
+        500,
+        300
+      ],
+      "atlas_original": [
+        155,
+        93
+      ]
+    },
+    {
+      "attachment": "heiguangshouji_02",
+      "attachment_size": [
+        500,
+        300
+      ],
+      "atlas_original": [
+        155,
+        93
+      ]
+    },
+    {
+      "attachment": "heiguangshouji_03",
+      "attachment_size": [
+        500,
+        300
+      ],
+      "atlas_original": [
+        155,
+        93
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "b468370018a1753f1b4be7fd10fef0ea949388bbd837d3e3e32c6ccf69e76e6b",
+  "original_skeleton_sha256": "a40c7dc6fd93841c01f2b4ef51434c43e9d5a4e8dd1478528f193589694201c0",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "heiguangA_00",
+      "size": [
+        78,
+        47
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        18
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "heiguangA_01",
+      "size": [
+        78,
+        47
+      ],
+      "rotation": 0,
+      "offset": [
+        16,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "heiguangA_02",
+      "size": [
+        78,
+        47
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "heiguangA_03",
+      "size": [
+        78,
+        47
+      ],
+      "rotation": 0,
+      "offset": [
+        18,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "heiguangA_04",
+      "size": [
+        78,
+        47
+      ],
+      "rotation": 0,
+      "offset": [
+        24,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "heiguangA_05",
+      "size": [
+        78,
+        47
+      ],
+      "rotation": 0,
+      "offset": [
+        29,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "heiguangA_06",
+      "size": [
+        78,
+        47
+      ],
+      "rotation": 0,
+      "offset": [
+        32,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "heiguangshouji_00",
+      "size": [
+        155,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        57,
+        26
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "heiguangshouji_01",
+      "size": [
+        155,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        53,
+        22
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "heiguangshouji_02",
+      "size": [
+        155,
+        93
+      ],
+      "rotation": 90,
+      "offset": [
+        52,
+        20
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "heiguangshouji_03",
+      "size": [
+        155,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        50,
+        26
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "d2c54215-45da-45fe-9426-355c96899408",
+  "bundle": "common",
+  "source": "assets/assets/common/import/d2/d2c54215-45da-45fe-9426-355c96899408.json",
+  "original_resource_path": "ui/uiSpine/mapExplore/color/mapmist_big",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_mapExplore_color_mapmist_big__common__d2c54215",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_mapExplore_color_mapmist_big__common__d2c54215/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_mapExplore_color_mapmist_big__common__d2c54215/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_mapExplore_color_mapmist_big__common__d2c54215/images",
+  "spine_version": "3.8.79",
+  "bones": 13,
+  "slots": 10,
+  "animations": [
+    "birth",
+    "clear",
+    "stand"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 5,
+  "images_created": 5,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "c7d93304d30ab25939b7875b20255103aed19d9737ab9c104ad1c004321c070e",
+  "original_skeleton_sha256": "b18d6a269f14fb2d5f1b9e847eadc55d980406e7b54e939406c9dab639e87fd6",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "yun1",
+      "size": [
+        320,
+        160
+      ],
+      "rotation": 90,
+      "offset": [
+        25,
+        17
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yun2",
+      "size": [
+        320,
+        160
+      ],
+      "rotation": 90,
+      "offset": [
+        12,
+        15
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yun3",
+      "size": [
+        320,
+        160
+      ],
+      "rotation": 90,
+      "offset": [
+        7,
+        24
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yun4",
+      "size": [
+        320,
+        240
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        22
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yun5",
+      "size": [
+        160,
+        80
+      ],
+      "rotation": 90,
+      "offset": [
+        7,
+        10
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

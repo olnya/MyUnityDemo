@@ -1,0 +1,359 @@
+{
+  "skeleton": {
+    "hash": "vfEQ9zcSjo1CyG+Z2Y+b30n9dSY",
+    "spine": "3.8.79",
+    "images": "./images/",
+    "audio": "E:/暴走spine/动画/暴走新动画源文件/单人战斗新增骨骼文件/拳脚/特效/拳脚（普攻）/Quanliandongtx1"
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "nltx1quan",
+      "parent": "root"
+    },
+    {
+      "name": "nltx1atk1",
+      "parent": "root"
+    },
+    {
+      "name": "nltx1hit1",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "bro19_yuan_00",
+      "bone": "nltx1quan"
+    },
+    {
+      "name": "2837atk_bz_00",
+      "bone": "nltx1hit1"
+    },
+    {
+      "name": "bro19_atk1_00",
+      "bone": "nltx1atk1"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "2837atk_bz_00": {
+          "2837atk_bz_00": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 275,
+            "height": 325
+          },
+          "2837atk_bz_01": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 275,
+            "height": 325
+          },
+          "2837atk_bz_02": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 275,
+            "height": 325
+          },
+          "2837atk_bz_03": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 275,
+            "height": 325
+          },
+          "2837atk_bz_04": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 275,
+            "height": 325
+          },
+          "2837atk_bz_05": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 275,
+            "height": 325
+          },
+          "2837atk_bz_06": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 275,
+            "height": 325
+          },
+          "2837atk_bz_07": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 275,
+            "height": 325
+          }
+        },
+        "bro19_atk1_00": {
+          "bro19_atk1_00": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 181,
+            "height": 143
+          },
+          "bro19_atk1_01": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 181,
+            "height": 143
+          },
+          "bro19_atk1_02": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 181,
+            "height": 143
+          },
+          "bro19_atk1_03": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 181,
+            "height": 143
+          },
+          "bro19_atk1_04": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 181,
+            "height": 143
+          },
+          "bro19_atk1_05": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 181,
+            "height": 143
+          },
+          "bro19_atk1_06": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 181,
+            "height": 143
+          }
+        },
+        "bro19_yuan_00": {
+          "bro19_yuan_00": {
+            "width": 128,
+            "height": 128
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "1": {
+      "slots": {
+        "2837atk_bz_00": {
+          "attachment": [
+            {
+              "time": 0.5667,
+              "name": "2837atk_bz_00"
+            },
+            {
+              "time": 0.6,
+              "name": "2837atk_bz_01"
+            },
+            {
+              "time": 0.6333,
+              "name": "2837atk_bz_02"
+            },
+            {
+              "time": 0.6667,
+              "name": "2837atk_bz_03"
+            },
+            {
+              "time": 0.7,
+              "name": "2837atk_bz_04"
+            },
+            {
+              "time": 0.7333,
+              "name": "2837atk_bz_05"
+            },
+            {
+              "time": 0.7667,
+              "name": "2837atk_bz_06"
+            },
+            {
+              "time": 0.8,
+              "name": "2837atk_bz_07"
+            },
+            {
+              "time": 0.8333,
+              "name": null
+            }
+          ]
+        },
+        "bro19_atk1_00": {
+          "attachment": [
+            {
+              "time": 0.5333,
+              "name": "bro19_atk1_00"
+            },
+            {
+              "time": 0.5667,
+              "name": "bro19_atk1_01"
+            },
+            {
+              "time": 0.6,
+              "name": "bro19_atk1_02"
+            },
+            {
+              "time": 0.6333,
+              "name": "bro19_atk1_03"
+            },
+            {
+              "time": 0.6667,
+              "name": "bro19_atk1_04"
+            },
+            {
+              "time": 0.7,
+              "name": "bro19_atk1_05"
+            },
+            {
+              "time": 0.7333,
+              "name": "bro19_atk1_06"
+            },
+            {
+              "time": 0.7667,
+              "name": null
+            }
+          ]
+        },
+        "bro19_yuan_00": {
+          "color": [
+            {
+              "time": 0.0333,
+              "color": "ffffffab"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 0.0333,
+              "name": "bro19_yuan_00"
+            },
+            {
+              "time": 0.5333,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "nltx1quan": {
+          "rotate": [
+            {
+              "time": 0.0333
+            },
+            {
+              "time": 0.1,
+              "angle": -120
+            },
+            {
+              "time": 0.1667,
+              "angle": 120
+            },
+            {
+              "time": 0.2333
+            },
+            {
+              "time": 0.3,
+              "angle": -119.33
+            },
+            {
+              "time": 0.3667,
+              "angle": 120.2
+            },
+            {
+              "time": 0.4333,
+              "angle": 0.36
+            },
+            {
+              "time": 0.5,
+              "angle": -118.75
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.0333,
+              "x": -91.56,
+              "y": 224.98
+            },
+            {
+              "time": 0.5,
+              "x": -118.31,
+              "y": 224.98
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.0333,
+              "x": 3.332,
+              "y": 3.332
+            }
+          ]
+        },
+        "nltx1atk1": {
+          "rotate": [
+            {
+              "time": 0.5333,
+              "angle": -178.39
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.5333,
+              "x": 238.69,
+              "y": 250.4
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.5333,
+              "x": -4.763,
+              "y": 3.95
+            }
+          ],
+          "shear": [
+            {
+              "time": 0.5333,
+              "x": 4.49,
+              "y": -4.96
+            }
+          ]
+        },
+        "nltx1hit1": {
+          "rotate": [
+            {
+              "time": 0.5667,
+              "angle": 159.88
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.5667,
+              "x": 596.12,
+              "y": 76.83
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.5667,
+              "x": 2.071,
+              "y": 2.071
+            }
+          ],
+          "shear": [
+            {
+              "time": 0.5667,
+              "x": -6.11,
+              "y": 21.14
+            }
+          ]
+        }
+      }
+    }
+  }
+}

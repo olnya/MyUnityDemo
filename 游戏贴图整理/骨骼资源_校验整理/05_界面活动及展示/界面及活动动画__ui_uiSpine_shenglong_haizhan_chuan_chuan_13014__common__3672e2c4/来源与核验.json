@@ -1,0 +1,656 @@
+{
+  "id": "3672e2c4-1bed-484a-8b23-4d15fd802ab9",
+  "bundle": "common",
+  "source": "assets/assets/common/import/36/3672e2c4-1bed-484a-8b23-4d15fd802ab9.json",
+  "original_resource_path": "ui/uiSpine/shenglong/haizhan_chuan/chuan_13014",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_shenglong_haizhan_chuan_chuan_13014__common__3672e2c4",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_shenglong_haizhan_chuan_chuan_13014__common__3672e2c4/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_shenglong_haizhan_chuan_chuan_13014__common__3672e2c4/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_shenglong_haizhan_chuan_chuan_13014__common__3672e2c4/images",
+  "spine_version": "3.8.79",
+  "bones": 10,
+  "slots": 10,
+  "animations": [
+    "stand_A",
+    "stand_B",
+    "walk_A",
+    "walk_B"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 22,
+  "images_created": 22,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "chuan_jiang",
+      "attachment_size": [
+        30,
+        42
+      ],
+      "atlas_original": [
+        20,
+        28
+      ]
+    },
+    {
+      "attachment": "chuan_jiang",
+      "attachment_size": [
+        30,
+        42
+      ],
+      "atlas_original": [
+        20,
+        28
+      ]
+    },
+    {
+      "attachment": "chuan_jiang",
+      "attachment_size": [
+        30,
+        42
+      ],
+      "atlas_original": [
+        20,
+        28
+      ]
+    },
+    {
+      "attachment": "hailang1",
+      "attachment_size": [
+        255,
+        255
+      ],
+      "atlas_original": [
+        170,
+        170
+      ]
+    },
+    {
+      "attachment": "hailang2",
+      "attachment_size": [
+        255,
+        255
+      ],
+      "atlas_original": [
+        170,
+        170
+      ]
+    },
+    {
+      "attachment": "hailang3",
+      "attachment_size": [
+        255,
+        255
+      ],
+      "atlas_original": [
+        170,
+        170
+      ]
+    },
+    {
+      "attachment": "hailang4",
+      "attachment_size": [
+        255,
+        255
+      ],
+      "atlas_original": [
+        170,
+        170
+      ]
+    },
+    {
+      "attachment": "hailang5",
+      "attachment_size": [
+        255,
+        255
+      ],
+      "atlas_original": [
+        170,
+        170
+      ]
+    },
+    {
+      "attachment": "hailang6",
+      "attachment_size": [
+        255,
+        255
+      ],
+      "atlas_original": [
+        170,
+        170
+      ]
+    },
+    {
+      "attachment": "hailang7",
+      "attachment_size": [
+        255,
+        255
+      ],
+      "atlas_original": [
+        170,
+        170
+      ]
+    },
+    {
+      "attachment": "hailang8",
+      "attachment_size": [
+        255,
+        255
+      ],
+      "atlas_original": [
+        170,
+        170
+      ]
+    },
+    {
+      "attachment": "hailang1",
+      "attachment_size": [
+        255,
+        255
+      ],
+      "atlas_original": [
+        170,
+        170
+      ]
+    },
+    {
+      "attachment": "hailang2",
+      "attachment_size": [
+        255,
+        255
+      ],
+      "atlas_original": [
+        170,
+        170
+      ]
+    },
+    {
+      "attachment": "hailang3",
+      "attachment_size": [
+        255,
+        255
+      ],
+      "atlas_original": [
+        170,
+        170
+      ]
+    },
+    {
+      "attachment": "hailang4",
+      "attachment_size": [
+        255,
+        255
+      ],
+      "atlas_original": [
+        170,
+        170
+      ]
+    },
+    {
+      "attachment": "hailang5",
+      "attachment_size": [
+        255,
+        255
+      ],
+      "atlas_original": [
+        170,
+        170
+      ]
+    },
+    {
+      "attachment": "hailang6",
+      "attachment_size": [
+        255,
+        255
+      ],
+      "atlas_original": [
+        170,
+        170
+      ]
+    },
+    {
+      "attachment": "hailang7",
+      "attachment_size": [
+        255,
+        255
+      ],
+      "atlas_original": [
+        170,
+        170
+      ]
+    },
+    {
+      "attachment": "hailang8",
+      "attachment_size": [
+        255,
+        255
+      ],
+      "atlas_original": [
+        170,
+        170
+      ]
+    },
+    {
+      "attachment": "shuibo01",
+      "attachment_size": [
+        50,
+        19
+      ],
+      "atlas_original": [
+        33,
+        13
+      ]
+    },
+    {
+      "attachment": "shuibo03",
+      "attachment_size": [
+        87,
+        23
+      ],
+      "atlas_original": [
+        58,
+        15
+      ]
+    },
+    {
+      "attachment": "shuobo02",
+      "attachment_size": [
+        71,
+        23
+      ],
+      "atlas_original": [
+        47,
+        15
+      ]
+    },
+    {
+      "attachment": "shuibo01",
+      "attachment_size": [
+        50,
+        19
+      ],
+      "atlas_original": [
+        33,
+        13
+      ]
+    },
+    {
+      "attachment": "shuibo03",
+      "attachment_size": [
+        87,
+        23
+      ],
+      "atlas_original": [
+        58,
+        15
+      ]
+    },
+    {
+      "attachment": "shuobo02",
+      "attachment_size": [
+        71,
+        23
+      ],
+      "atlas_original": [
+        47,
+        15
+      ]
+    },
+    {
+      "attachment": "shuibo01",
+      "attachment_size": [
+        50,
+        19
+      ],
+      "atlas_original": [
+        33,
+        13
+      ]
+    },
+    {
+      "attachment": "shuibo03",
+      "attachment_size": [
+        87,
+        23
+      ],
+      "atlas_original": [
+        58,
+        15
+      ]
+    },
+    {
+      "attachment": "shuobo02",
+      "attachment_size": [
+        71,
+        23
+      ],
+      "atlas_original": [
+        47,
+        15
+      ]
+    },
+    {
+      "attachment": "zhongpao",
+      "attachment_size": [
+        200,
+        200
+      ],
+      "atlas_original": [
+        133,
+        133
+      ]
+    },
+    {
+      "attachment": "zhongpao_B",
+      "attachment_size": [
+        200,
+        200
+      ],
+      "atlas_original": [
+        133,
+        133
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "ccd9b07538970c86b14711e3a55bfeddc9d5272b0325aa1220db7d8e5178ea36",
+  "original_skeleton_sha256": "77a6a007f94d9b973ad3b0b88a37b7e173b62678bb125584d78bd5ae485b36c8",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "chuan_jiang",
+      "size": [
+        20,
+        28
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang1",
+      "size": [
+        170,
+        170
+      ],
+      "rotation": 0,
+      "offset": [
+        117,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang1_1",
+      "size": [
+        170,
+        170
+      ],
+      "rotation": 90,
+      "offset": [
+        18,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang1_2",
+      "size": [
+        170,
+        170
+      ],
+      "rotation": 90,
+      "offset": [
+        14,
+        17
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang1_3",
+      "size": [
+        170,
+        170
+      ],
+      "rotation": 90,
+      "offset": [
+        20,
+        22
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang1_4",
+      "size": [
+        170,
+        170
+      ],
+      "rotation": 90,
+      "offset": [
+        4,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang1_5",
+      "size": [
+        170,
+        170
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        15
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang1_6",
+      "size": [
+        170,
+        170
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang1_7",
+      "size": [
+        170,
+        170
+      ],
+      "rotation": 90,
+      "offset": [
+        4,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang1_8",
+      "size": [
+        170,
+        170
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang2",
+      "size": [
+        170,
+        170
+      ],
+      "rotation": 0,
+      "offset": [
+        105,
+        18
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang3",
+      "size": [
+        170,
+        170
+      ],
+      "rotation": 90,
+      "offset": [
+        99,
+        22
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang4",
+      "size": [
+        170,
+        170
+      ],
+      "rotation": 0,
+      "offset": [
+        70,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang5",
+      "size": [
+        170,
+        170
+      ],
+      "rotation": 90,
+      "offset": [
+        105,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang6",
+      "size": [
+        170,
+        170
+      ],
+      "rotation": 90,
+      "offset": [
+        106,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang7",
+      "size": [
+        170,
+        170
+      ],
+      "rotation": 0,
+      "offset": [
+        112,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang8",
+      "size": [
+        170,
+        170
+      ],
+      "rotation": 90,
+      "offset": [
+        121,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shuibo01",
+      "size": [
+        33,
+        13
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shuibo03",
+      "size": [
+        58,
+        15
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shuobo02",
+      "size": [
+        47,
+        15
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhongpao",
+      "size": [
+        133,
+        133
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhongpao_B",
+      "size": [
+        133,
+        133
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        4
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

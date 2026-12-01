@@ -1,0 +1,325 @@
+{
+  "id": "f161ee68-8541-41e1-a9ff-18ce65043006",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/f1/f161ee68-8541-41e1-a9ff-18ce65043006.json",
+  "original_resource_path": "tx/DaoSudutx2/DaoSudutx2",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_DaoSudutx2_DaoSudutx2__singlebattle__f161ee68",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_DaoSudutx2_DaoSudutx2__singlebattle__f161ee68/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_DaoSudutx2_DaoSudutx2__singlebattle__f161ee68/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_DaoSudutx2_DaoSudutx2__singlebattle__f161ee68/images",
+  "spine_version": "3.8.79",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 12,
+  "images_created": 12,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "texiao/sududao/sududjineng_2_00049",
+      "attachment_size": [
+        200,
+        136
+      ],
+      "atlas_original": [
+        160,
+        109
+      ]
+    },
+    {
+      "attachment": "texiao/sududao/sududjineng_2_00050",
+      "attachment_size": [
+        200,
+        136
+      ],
+      "atlas_original": [
+        160,
+        109
+      ]
+    },
+    {
+      "attachment": "texiao/sududao/sududjineng_2_00051",
+      "attachment_size": [
+        200,
+        136
+      ],
+      "atlas_original": [
+        160,
+        109
+      ]
+    },
+    {
+      "attachment": "texiao/sududao/sududjineng_2_00052",
+      "attachment_size": [
+        200,
+        136
+      ],
+      "atlas_original": [
+        160,
+        109
+      ]
+    },
+    {
+      "attachment": "texiao/sududao/sududjineng_2_00053",
+      "attachment_size": [
+        200,
+        136
+      ],
+      "atlas_original": [
+        160,
+        109
+      ]
+    },
+    {
+      "attachment": "texiao/sududao/sududjineng_2_00054",
+      "attachment_size": [
+        200,
+        136
+      ],
+      "atlas_original": [
+        160,
+        109
+      ]
+    },
+    {
+      "attachment": "texiao/sududao/sududjineng_2_00055",
+      "attachment_size": [
+        200,
+        136
+      ],
+      "atlas_original": [
+        160,
+        109
+      ]
+    },
+    {
+      "attachment": "texiao/sududao/sududjineng_2_00056",
+      "attachment_size": [
+        200,
+        136
+      ],
+      "atlas_original": [
+        160,
+        109
+      ]
+    },
+    {
+      "attachment": "texiao/sududao/sududjineng_2_00057",
+      "attachment_size": [
+        200,
+        136
+      ],
+      "atlas_original": [
+        160,
+        109
+      ]
+    },
+    {
+      "attachment": "texiao/sududao/sududjineng_2_00058",
+      "attachment_size": [
+        200,
+        136
+      ],
+      "atlas_original": [
+        160,
+        109
+      ]
+    },
+    {
+      "attachment": "texiao/sududao/sududjineng_2_00059",
+      "attachment_size": [
+        200,
+        136
+      ],
+      "atlas_original": [
+        160,
+        109
+      ]
+    },
+    {
+      "attachment": "texiao/sududao/sududjineng_2_00060",
+      "attachment_size": [
+        200,
+        136
+      ],
+      "atlas_original": [
+        160,
+        109
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "bb968b6de5eedb0af692b5b7bc6be871484405cfc446292e6c268c656ab9c7aa",
+  "original_skeleton_sha256": "838d8dee756cfb026d2e0ff51705126d08886fc2a4f824a2c2d30978ec2659be",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "texiao/sududao/sududjineng_2_00049",
+      "size": [
+        160,
+        109
+      ],
+      "rotation": 0,
+      "offset": [
+        15,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/sududao/sududjineng_2_00050",
+      "size": [
+        160,
+        109
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/sududao/sududjineng_2_00051",
+      "size": [
+        160,
+        109
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/sududao/sududjineng_2_00052",
+      "size": [
+        160,
+        109
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/sududao/sududjineng_2_00053",
+      "size": [
+        160,
+        109
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/sududao/sududjineng_2_00054",
+      "size": [
+        160,
+        109
+      ],
+      "rotation": 0,
+      "offset": [
+        11,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/sududao/sududjineng_2_00055",
+      "size": [
+        160,
+        109
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/sududao/sududjineng_2_00056",
+      "size": [
+        160,
+        109
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/sududao/sududjineng_2_00057",
+      "size": [
+        160,
+        109
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/sududao/sududjineng_2_00058",
+      "size": [
+        160,
+        109
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/sududao/sududjineng_2_00059",
+      "size": [
+        160,
+        109
+      ],
+      "rotation": 0,
+      "offset": [
+        27,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/sududao/sududjineng_2_00060",
+      "size": [
+        160,
+        109
+      ],
+      "rotation": 0,
+      "offset": [
+        21,
+        8
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

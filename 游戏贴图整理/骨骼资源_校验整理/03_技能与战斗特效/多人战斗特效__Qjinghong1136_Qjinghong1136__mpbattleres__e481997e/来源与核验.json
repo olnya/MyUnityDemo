@@ -1,0 +1,128 @@
+{
+  "id": "e481997e-2622-4c5f-b209-c689c30a81e5",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/e4/e481997e-2622-4c5f-b209-c689c30a81e5.json",
+  "original_resource_path": "Qjinghong1136/Qjinghong1136",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qjinghong1136_Qjinghong1136__mpbattleres__e481997e",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qjinghong1136_Qjinghong1136__mpbattleres__e481997e/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qjinghong1136_Qjinghong1136__mpbattleres__e481997e/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qjinghong1136_Qjinghong1136__mpbattleres__e481997e/images",
+  "spine_version": "3.8.79",
+  "bones": 8,
+  "slots": 3,
+  "animations": [
+    "Qjinghong1136A",
+    "Qjinghong1136B"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 7,
+  "images_created": 7,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "26e12007918ada6fbb217df28115912895be1e83c60bebc553df7f44b5dec865",
+  "original_skeleton_sha256": "452eb0fc23448ac4b806e82e99a3ff937f6aea8948d5733ed438a036c8753451",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "127301001quanuqan",
+      "size": [
+        182,
+        182
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jinghong_qilang_02",
+      "size": [
+        163,
+        159
+      ],
+      "rotation": 90,
+      "offset": [
+        10,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jinghong_quan2_02",
+      "size": [
+        103,
+        106
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jinghong_quan2_06",
+      "size": [
+        103,
+        106
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jinghong_quan2_10",
+      "size": [
+        103,
+        106
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jinghong_quan2_14",
+      "size": [
+        103,
+        106
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jinghong_quan2_18",
+      "size": [
+        103,
+        106
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        4
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

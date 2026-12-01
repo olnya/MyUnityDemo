@@ -1,0 +1,49 @@
+{
+  "id": "4eb3965e-64ab-42e1-9b80-84f7177a078f",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/4e/4eb3965e-64ab-42e1-9b80-84f7177a078f.json",
+  "original_resource_path": "4833_eff/4833_eff",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__4833_eff_4833_eff__mpbattleres__4eb3965e",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__4833_eff_4833_eff__mpbattleres__4eb3965e/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__4833_eff_4833_eff__mpbattleres__4eb3965e/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__4833_eff_4833_eff__mpbattleres__4eb3965e/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "04d51da39b3dea257eb08af85aa0ecd661be62176beee3cb1f35c453683c50b1",
+  "original_skeleton_sha256": "406bdc9927d16b46a98733d931856459d21055fe6f501ecb7e3661f1f0b193d1",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "quan_00015",
+      "size": [
+        159,
+        159
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

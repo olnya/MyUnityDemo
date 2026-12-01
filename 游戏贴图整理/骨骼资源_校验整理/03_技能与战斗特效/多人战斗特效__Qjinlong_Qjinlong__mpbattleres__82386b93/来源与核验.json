@@ -1,0 +1,890 @@
+{
+  "id": "82386b93-359d-433d-b42e-b52ef74bbccb",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/82/82386b93-359d-433d-b42e-b52ef74bbccb.json",
+  "original_resource_path": "Qjinlong/Qjinlong",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qjinlong_Qjinlong__mpbattleres__82386b93",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qjinlong_Qjinlong__mpbattleres__82386b93/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qjinlong_Qjinlong__mpbattleres__82386b93/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qjinlong_Qjinlong__mpbattleres__82386b93/images",
+  "spine_version": "3.8.75",
+  "bones": 29,
+  "slots": 22,
+  "animations": [
+    "QjinlongA",
+    "QjinlongB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 19,
+  "images_created": 19,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "q",
+      "attachment_size": [
+        400,
+        237
+      ],
+      "atlas_original": [
+        124,
+        73
+      ]
+    },
+    {
+      "attachment": "w",
+      "attachment_size": [
+        403,
+        465
+      ],
+      "atlas_original": [
+        125,
+        144
+      ]
+    },
+    {
+      "attachment": "z1",
+      "attachment_size": [
+        532,
+        127
+      ],
+      "atlas_original": [
+        165,
+        39
+      ]
+    },
+    {
+      "attachment": "baolieC_01",
+      "attachment_size": [
+        200,
+        262
+      ],
+      "atlas_original": [
+        62,
+        81
+      ]
+    },
+    {
+      "attachment": "baolieC_02",
+      "attachment_size": [
+        200,
+        262
+      ],
+      "atlas_original": [
+        62,
+        81
+      ]
+    },
+    {
+      "attachment": "baolieC_03",
+      "attachment_size": [
+        200,
+        262
+      ],
+      "atlas_original": [
+        62,
+        81
+      ]
+    },
+    {
+      "attachment": "baolieC_04",
+      "attachment_size": [
+        200,
+        262
+      ],
+      "atlas_original": [
+        62,
+        81
+      ]
+    },
+    {
+      "attachment": "baolieC_05",
+      "attachment_size": [
+        200,
+        262
+      ],
+      "atlas_original": [
+        62,
+        81
+      ]
+    },
+    {
+      "attachment": "baolieC_06",
+      "attachment_size": [
+        200,
+        262
+      ],
+      "atlas_original": [
+        62,
+        81
+      ]
+    },
+    {
+      "attachment": "heiquanC",
+      "attachment_size": [
+        123,
+        124
+      ],
+      "atlas_original": [
+        38,
+        38
+      ]
+    },
+    {
+      "attachment": "s0001",
+      "attachment_size": [
+        465,
+        306
+      ],
+      "atlas_original": [
+        144,
+        95
+      ]
+    },
+    {
+      "attachment": "s0002",
+      "attachment_size": [
+        465,
+        306
+      ],
+      "atlas_original": [
+        144,
+        95
+      ]
+    },
+    {
+      "attachment": "s0003",
+      "attachment_size": [
+        465,
+        306
+      ],
+      "atlas_original": [
+        144,
+        95
+      ]
+    },
+    {
+      "attachment": "s0004",
+      "attachment_size": [
+        465,
+        306
+      ],
+      "atlas_original": [
+        144,
+        95
+      ]
+    },
+    {
+      "attachment": "d0001",
+      "attachment_size": [
+        430,
+        66
+      ],
+      "atlas_original": [
+        133,
+        20
+      ]
+    },
+    {
+      "attachment": "d0002",
+      "attachment_size": [
+        430,
+        66
+      ],
+      "atlas_original": [
+        133,
+        20
+      ]
+    },
+    {
+      "attachment": "d0003",
+      "attachment_size": [
+        430,
+        66
+      ],
+      "atlas_original": [
+        133,
+        20
+      ]
+    },
+    {
+      "attachment": "d0004",
+      "attachment_size": [
+        430,
+        66
+      ],
+      "atlas_original": [
+        133,
+        20
+      ]
+    },
+    {
+      "attachment": "d0001",
+      "attachment_size": [
+        430,
+        66
+      ],
+      "atlas_original": [
+        133,
+        20
+      ]
+    },
+    {
+      "attachment": "d0002",
+      "attachment_size": [
+        430,
+        66
+      ],
+      "atlas_original": [
+        133,
+        20
+      ]
+    },
+    {
+      "attachment": "d0003",
+      "attachment_size": [
+        430,
+        66
+      ],
+      "atlas_original": [
+        133,
+        20
+      ]
+    },
+    {
+      "attachment": "d0004",
+      "attachment_size": [
+        430,
+        66
+      ],
+      "atlas_original": [
+        133,
+        20
+      ]
+    },
+    {
+      "attachment": "d0001",
+      "attachment_size": [
+        430,
+        66
+      ],
+      "atlas_original": [
+        133,
+        20
+      ]
+    },
+    {
+      "attachment": "d0002",
+      "attachment_size": [
+        430,
+        66
+      ],
+      "atlas_original": [
+        133,
+        20
+      ]
+    },
+    {
+      "attachment": "d0003",
+      "attachment_size": [
+        430,
+        66
+      ],
+      "atlas_original": [
+        133,
+        20
+      ]
+    },
+    {
+      "attachment": "d0004",
+      "attachment_size": [
+        430,
+        66
+      ],
+      "atlas_original": [
+        133,
+        20
+      ]
+    },
+    {
+      "attachment": "z2",
+      "attachment_size": [
+        322,
+        59
+      ],
+      "atlas_original": [
+        100,
+        18
+      ]
+    },
+    {
+      "attachment": "z2",
+      "attachment_size": [
+        322,
+        59
+      ],
+      "atlas_original": [
+        100,
+        18
+      ]
+    },
+    {
+      "attachment": "z2",
+      "attachment_size": [
+        322,
+        59
+      ],
+      "atlas_original": [
+        100,
+        18
+      ]
+    },
+    {
+      "attachment": "z2",
+      "attachment_size": [
+        322,
+        59
+      ],
+      "atlas_original": [
+        100,
+        18
+      ]
+    },
+    {
+      "attachment": "baolieC_01",
+      "attachment_size": [
+        200,
+        262
+      ],
+      "atlas_original": [
+        62,
+        81
+      ]
+    },
+    {
+      "attachment": "baolieC_02",
+      "attachment_size": [
+        200,
+        262
+      ],
+      "atlas_original": [
+        62,
+        81
+      ]
+    },
+    {
+      "attachment": "baolieC_03",
+      "attachment_size": [
+        200,
+        262
+      ],
+      "atlas_original": [
+        62,
+        81
+      ]
+    },
+    {
+      "attachment": "baolieC_04",
+      "attachment_size": [
+        200,
+        262
+      ],
+      "atlas_original": [
+        62,
+        81
+      ]
+    },
+    {
+      "attachment": "baolieC_05",
+      "attachment_size": [
+        200,
+        262
+      ],
+      "atlas_original": [
+        62,
+        81
+      ]
+    },
+    {
+      "attachment": "baolieC_06",
+      "attachment_size": [
+        200,
+        262
+      ],
+      "atlas_original": [
+        62,
+        81
+      ]
+    },
+    {
+      "attachment": "heiquanC",
+      "attachment_size": [
+        123,
+        124
+      ],
+      "atlas_original": [
+        38,
+        38
+      ]
+    },
+    {
+      "attachment": "heiquanC",
+      "attachment_size": [
+        123,
+        124
+      ],
+      "atlas_original": [
+        38,
+        38
+      ]
+    },
+    {
+      "attachment": "heiquanC",
+      "attachment_size": [
+        123,
+        124
+      ],
+      "atlas_original": [
+        38,
+        38
+      ]
+    },
+    {
+      "attachment": "heiquanC",
+      "attachment_size": [
+        123,
+        124
+      ],
+      "atlas_original": [
+        38,
+        38
+      ]
+    },
+    {
+      "attachment": "heiquanC",
+      "attachment_size": [
+        123,
+        124
+      ],
+      "atlas_original": [
+        38,
+        38
+      ]
+    },
+    {
+      "attachment": "heiquanC",
+      "attachment_size": [
+        123,
+        124
+      ],
+      "atlas_original": [
+        38,
+        38
+      ]
+    },
+    {
+      "attachment": "heiquanC",
+      "attachment_size": [
+        123,
+        124
+      ],
+      "atlas_original": [
+        38,
+        38
+      ]
+    },
+    {
+      "attachment": "baolieC_01",
+      "attachment_size": [
+        200,
+        262
+      ],
+      "atlas_original": [
+        62,
+        81
+      ]
+    },
+    {
+      "attachment": "baolieC_02",
+      "attachment_size": [
+        200,
+        262
+      ],
+      "atlas_original": [
+        62,
+        81
+      ]
+    },
+    {
+      "attachment": "baolieC_03",
+      "attachment_size": [
+        200,
+        262
+      ],
+      "atlas_original": [
+        62,
+        81
+      ]
+    },
+    {
+      "attachment": "baolieC_04",
+      "attachment_size": [
+        200,
+        262
+      ],
+      "atlas_original": [
+        62,
+        81
+      ]
+    },
+    {
+      "attachment": "baolieC_05",
+      "attachment_size": [
+        200,
+        262
+      ],
+      "atlas_original": [
+        62,
+        81
+      ]
+    },
+    {
+      "attachment": "baolieC_06",
+      "attachment_size": [
+        200,
+        262
+      ],
+      "atlas_original": [
+        62,
+        81
+      ]
+    },
+    {
+      "attachment": "baolieC_01",
+      "attachment_size": [
+        200,
+        262
+      ],
+      "atlas_original": [
+        62,
+        81
+      ]
+    },
+    {
+      "attachment": "baolieC_02",
+      "attachment_size": [
+        200,
+        262
+      ],
+      "atlas_original": [
+        62,
+        81
+      ]
+    },
+    {
+      "attachment": "baolieC_03",
+      "attachment_size": [
+        200,
+        262
+      ],
+      "atlas_original": [
+        62,
+        81
+      ]
+    },
+    {
+      "attachment": "baolieC_04",
+      "attachment_size": [
+        200,
+        262
+      ],
+      "atlas_original": [
+        62,
+        81
+      ]
+    },
+    {
+      "attachment": "baolieC_05",
+      "attachment_size": [
+        200,
+        262
+      ],
+      "atlas_original": [
+        62,
+        81
+      ]
+    },
+    {
+      "attachment": "baolieC_06",
+      "attachment_size": [
+        200,
+        262
+      ],
+      "atlas_original": [
+        62,
+        81
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "4a22c8dbc3c3beece25f2be8bdaacec4976f969067f8ed68c1a40a1172e2f34f",
+  "original_skeleton_sha256": "03a6e4278b20bd69b4a18948b9252f9fa72b7cfdc634cfde49ee0a0451903ee4",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "baolieC_01",
+      "size": [
+        62,
+        81
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        32
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baolieC_02",
+      "size": [
+        62,
+        81
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        31
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baolieC_03",
+      "size": [
+        62,
+        81
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        21
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baolieC_04",
+      "size": [
+        62,
+        81
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baolieC_05",
+      "size": [
+        62,
+        81
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baolieC_06",
+      "size": [
+        62,
+        81
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "d0001",
+      "size": [
+        133,
+        20
+      ],
+      "rotation": 0,
+      "offset": [
+        21,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "d0002",
+      "size": [
+        133,
+        20
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "d0003",
+      "size": [
+        133,
+        20
+      ],
+      "rotation": 0,
+      "offset": [
+        7,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "d0004",
+      "size": [
+        133,
+        20
+      ],
+      "rotation": 90,
+      "offset": [
+        19,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "heiquanC",
+      "size": [
+        38,
+        38
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "q",
+      "size": [
+        124,
+        73
+      ],
+      "rotation": 90,
+      "offset": [
+        4,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "s0001",
+      "size": [
+        144,
+        95
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "s0002",
+      "size": [
+        144,
+        95
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "s0003",
+      "size": [
+        144,
+        95
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "s0004",
+      "size": [
+        144,
+        95
+      ],
+      "rotation": 0,
+      "offset": [
+        7,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "w",
+      "size": [
+        125,
+        144
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        77
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "z1",
+      "size": [
+        165,
+        39
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "z2",
+      "size": [
+        100,
+        18
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        2
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

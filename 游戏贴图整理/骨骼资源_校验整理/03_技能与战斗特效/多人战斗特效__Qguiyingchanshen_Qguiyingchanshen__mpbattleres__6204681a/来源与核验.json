@@ -1,0 +1,167 @@
+{
+  "id": "6204681a-135d-4a02-b2fc-da56ffa3771e",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/62/6204681a-135d-4a02-b2fc-da56ffa3771e.json",
+  "original_resource_path": "Qguiyingchanshen/Qguiyingchanshen",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qguiyingchanshen_Qguiyingchanshen__mpbattleres__6204681a",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qguiyingchanshen_Qguiyingchanshen__mpbattleres__6204681a/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qguiyingchanshen_Qguiyingchanshen__mpbattleres__6204681a/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qguiyingchanshen_Qguiyingchanshen__mpbattleres__6204681a/images",
+  "spine_version": "3.8.79",
+  "bones": 60,
+  "slots": 4,
+  "animations": [
+    "QguiyingchanshenA",
+    "QguiyingchanshenB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 10,
+  "images_created": 10,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "f3302947629fd9b9d7132330b203606c46f2750361b18ee9dd6f8cc4dce47617",
+  "original_skeleton_sha256": "a34eaf660ab19857fe36f35e78c6b47a3c679b6827f37d91ecbc30e070788afb",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "qg_heiying",
+      "size": [
+        374,
+        496
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tx20001",
+      "size": [
+        136,
+        126
+      ],
+      "rotation": 0,
+      "offset": [
+        22,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tx20002",
+      "size": [
+        136,
+        126
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tx20003",
+      "size": [
+        136,
+        126
+      ],
+      "rotation": 90,
+      "offset": [
+        7,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tx20004",
+      "size": [
+        136,
+        126
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tx20005",
+      "size": [
+        136,
+        126
+      ],
+      "rotation": 90,
+      "offset": [
+        7,
+        18
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tx20006",
+      "size": [
+        136,
+        126
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        18
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tx20007",
+      "size": [
+        136,
+        126
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        19
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tx20008",
+      "size": [
+        136,
+        126
+      ],
+      "rotation": 0,
+      "offset": [
+        14,
+        20
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tx20009",
+      "size": [
+        136,
+        126
+      ],
+      "rotation": 0,
+      "offset": [
+        34,
+        60
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

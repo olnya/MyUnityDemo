@@ -1,0 +1,155 @@
+{
+  "id": "541f747c-c8e8-4d89-bc7b-2c1ab5c040b7",
+  "bundle": "plantTree",
+  "source": "assets/assets/plantTree/import/54/541f747c-c8e8-4d89-bc7b-2c1ab5c040b7.json",
+  "original_resource_path": "res/ani/yangguang/yangguang1",
+  "title": "种植及家园动画",
+  "meaning": "家园、植物、虫害或种植操作的动画，保留原始资源名。",
+  "category": "04_家园种植及宠物",
+  "folder": "04_家园种植及宠物/种植及家园动画__res_ani_yangguang_yangguang1__plantTree__541f747c",
+  "skeleton_file": "04_家园种植及宠物/种植及家园动画__res_ani_yangguang_yangguang1__plantTree__541f747c/导入Spine.json",
+  "atlas_file": "04_家园种植及宠物/种植及家园动画__res_ani_yangguang_yangguang1__plantTree__541f747c/图集.atlas",
+  "images_dir": "04_家园种植及宠物/种植及家园动画__res_ani_yangguang_yangguang1__plantTree__541f747c/images",
+  "spine_version": "3.8.79",
+  "bones": 7,
+  "slots": 4,
+  "animations": [
+    "liqiu",
+    "liqiu1",
+    "liqiu2"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 9,
+  "images_created": 9,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "97de24889926487723c5a52204411c285142b66efe9b2846c519de13a57ea40e",
+  "original_skeleton_sha256": "5351e6890f07f2ef7ec5f35ef7f8f7d106d40501577074958079cca301547eed",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "fire_light_00",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "piaodai",
+      "size": [
+        24,
+        79
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "piaodai_fire_01",
+      "size": [
+        80,
+        80
+      ],
+      "rotation": 90,
+      "offset": [
+        11,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "piaodai_fire_03",
+      "size": [
+        80,
+        80
+      ],
+      "rotation": 90,
+      "offset": [
+        11,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "piaodai_fire_05",
+      "size": [
+        80,
+        80
+      ],
+      "rotation": 90,
+      "offset": [
+        11,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "piaodai_fire_07",
+      "size": [
+        80,
+        80
+      ],
+      "rotation": 0,
+      "offset": [
+        11,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "piaodai_fire_09",
+      "size": [
+        80,
+        80
+      ],
+      "rotation": 90,
+      "offset": [
+        11,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "piaodai_kong1",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "piaodai_kong3",
+      "size": [
+        49,
+        20
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

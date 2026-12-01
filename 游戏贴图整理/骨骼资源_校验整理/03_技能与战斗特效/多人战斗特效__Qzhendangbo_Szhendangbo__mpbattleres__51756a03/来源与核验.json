@@ -1,0 +1,205 @@
+{
+  "id": "51756a03-eed4-4c65-83e6-6b8960183980",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/51/51756a03-eed4-4c65-83e6-6b8960183980.json",
+  "original_resource_path": "Qzhendangbo/Szhendangbo",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qzhendangbo_Szhendangbo__mpbattleres__51756a03",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qzhendangbo_Szhendangbo__mpbattleres__51756a03/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qzhendangbo_Szhendangbo__mpbattleres__51756a03/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qzhendangbo_Szhendangbo__mpbattleres__51756a03/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "SzhendangboA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 7,
+  "images_created": 7,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "zhendangbo_00",
+      "attachment_size": [
+        150,
+        120
+      ],
+      "atlas_original": [
+        47,
+        37
+      ]
+    },
+    {
+      "attachment": "zhendangbo_01",
+      "attachment_size": [
+        150,
+        120
+      ],
+      "atlas_original": [
+        47,
+        37
+      ]
+    },
+    {
+      "attachment": "zhendangbo_02",
+      "attachment_size": [
+        150,
+        120
+      ],
+      "atlas_original": [
+        47,
+        37
+      ]
+    },
+    {
+      "attachment": "zhendangbo_03",
+      "attachment_size": [
+        150,
+        120
+      ],
+      "atlas_original": [
+        47,
+        37
+      ]
+    },
+    {
+      "attachment": "zhendangbo_04",
+      "attachment_size": [
+        150,
+        120
+      ],
+      "atlas_original": [
+        47,
+        37
+      ]
+    },
+    {
+      "attachment": "zhendangbo_05",
+      "attachment_size": [
+        150,
+        120
+      ],
+      "atlas_original": [
+        47,
+        37
+      ]
+    },
+    {
+      "attachment": "zhendangbo_06",
+      "attachment_size": [
+        150,
+        120
+      ],
+      "atlas_original": [
+        47,
+        37
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "2e38d4f350dc0a9995910af15ece96a2956bd2f5a633d39e0c5f70756b8cf0ef",
+  "original_skeleton_sha256": "e05dd46f1834ee3bbe301ed1a882fd5e9e5057d33a4aeba2d603bf4a403dae90",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "zhendangbo_00",
+      "size": [
+        47,
+        37
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhendangbo_01",
+      "size": [
+        47,
+        37
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhendangbo_02",
+      "size": [
+        47,
+        37
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhendangbo_03",
+      "size": [
+        47,
+        37
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhendangbo_04",
+      "size": [
+        47,
+        37
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhendangbo_05",
+      "size": [
+        47,
+        37
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhendangbo_06",
+      "size": [
+        47,
+        37
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        7
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

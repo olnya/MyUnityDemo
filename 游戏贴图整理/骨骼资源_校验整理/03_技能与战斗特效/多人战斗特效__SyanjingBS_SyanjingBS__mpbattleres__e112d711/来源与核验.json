@@ -1,0 +1,325 @@
+{
+  "id": "e112d711-980d-4c61-abcb-23ba61d58915",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/e1/e112d711-980d-4c61-abcb-23ba61d58915.json",
+  "original_resource_path": "SyanjingBS/SyanjingBS",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__SyanjingBS_SyanjingBS__mpbattleres__e112d711",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__SyanjingBS_SyanjingBS__mpbattleres__e112d711/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__SyanjingBS_SyanjingBS__mpbattleres__e112d711/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__SyanjingBS_SyanjingBS__mpbattleres__e112d711/images",
+  "spine_version": "3.8.75",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "SyanjingBSA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 12,
+  "images_created": 12,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "baoshan 1_00",
+      "attachment_size": [
+        230,
+        230
+      ],
+      "atlas_original": [
+        71,
+        71
+      ]
+    },
+    {
+      "attachment": "baoshan 1_01",
+      "attachment_size": [
+        230,
+        230
+      ],
+      "atlas_original": [
+        71,
+        71
+      ]
+    },
+    {
+      "attachment": "baoshan 1_02",
+      "attachment_size": [
+        230,
+        230
+      ],
+      "atlas_original": [
+        71,
+        71
+      ]
+    },
+    {
+      "attachment": "baoshan 1_03",
+      "attachment_size": [
+        230,
+        230
+      ],
+      "atlas_original": [
+        71,
+        71
+      ]
+    },
+    {
+      "attachment": "baoshan 1_04",
+      "attachment_size": [
+        230,
+        230
+      ],
+      "atlas_original": [
+        71,
+        71
+      ]
+    },
+    {
+      "attachment": "baoshan 1_05",
+      "attachment_size": [
+        230,
+        230
+      ],
+      "atlas_original": [
+        71,
+        71
+      ]
+    },
+    {
+      "attachment": "baoshan 1_06",
+      "attachment_size": [
+        230,
+        230
+      ],
+      "atlas_original": [
+        71,
+        71
+      ]
+    },
+    {
+      "attachment": "baoshan 1_07",
+      "attachment_size": [
+        230,
+        230
+      ],
+      "atlas_original": [
+        71,
+        71
+      ]
+    },
+    {
+      "attachment": "baoshan 1_08",
+      "attachment_size": [
+        230,
+        230
+      ],
+      "atlas_original": [
+        71,
+        71
+      ]
+    },
+    {
+      "attachment": "baoshan 1_09",
+      "attachment_size": [
+        230,
+        230
+      ],
+      "atlas_original": [
+        71,
+        71
+      ]
+    },
+    {
+      "attachment": "baoshan 1_10",
+      "attachment_size": [
+        230,
+        230
+      ],
+      "atlas_original": [
+        71,
+        71
+      ]
+    },
+    {
+      "attachment": "baoshan 1_11",
+      "attachment_size": [
+        230,
+        230
+      ],
+      "atlas_original": [
+        71,
+        71
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "89a30195b56e0503ea7f67b13639c0aae5b42da7886d0ba976ad3320595d8060",
+  "original_skeleton_sha256": "cd2e22e2d51179709e337d2b2a0600aab5f4863fad88466a20cffba5d42608ec",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "baoshan 1_00",
+      "size": [
+        71,
+        71
+      ],
+      "rotation": 0,
+      "offset": [
+        23,
+        27
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baoshan 1_01",
+      "size": [
+        71,
+        71
+      ],
+      "rotation": 0,
+      "offset": [
+        23,
+        27
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baoshan 1_02",
+      "size": [
+        71,
+        71
+      ],
+      "rotation": 90,
+      "offset": [
+        23,
+        27
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baoshan 1_03",
+      "size": [
+        71,
+        71
+      ],
+      "rotation": 0,
+      "offset": [
+        7,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baoshan 1_04",
+      "size": [
+        71,
+        71
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baoshan 1_05",
+      "size": [
+        71,
+        71
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baoshan 1_06",
+      "size": [
+        71,
+        71
+      ],
+      "rotation": 0,
+      "offset": [
+        18,
+        15
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baoshan 1_07",
+      "size": [
+        71,
+        71
+      ],
+      "rotation": 0,
+      "offset": [
+        16,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baoshan 1_08",
+      "size": [
+        71,
+        71
+      ],
+      "rotation": 0,
+      "offset": [
+        15,
+        18
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baoshan 1_09",
+      "size": [
+        71,
+        71
+      ],
+      "rotation": 0,
+      "offset": [
+        20,
+        19
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baoshan 1_10",
+      "size": [
+        71,
+        71
+      ],
+      "rotation": 0,
+      "offset": [
+        20,
+        19
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baoshan 1_11",
+      "size": [
+        71,
+        71
+      ],
+      "rotation": 0,
+      "offset": [
+        20,
+        19
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

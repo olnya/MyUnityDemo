@@ -1,0 +1,75 @@
+{
+  "id": "81123ebf-9878-4832-ab43-5ae94af9ef24",
+  "bundle": "plantTree",
+  "source": "assets/assets/plantTree/import/81/81123ebf-9878-4832-ab43-5ae94af9ef24.json",
+  "original_resource_path": "res/ani/yangguang/yangguang",
+  "title": "种植及家园动画",
+  "meaning": "家园、植物、虫害或种植操作的动画，保留原始资源名。",
+  "category": "04_家园种植及宠物",
+  "folder": "04_家园种植及宠物/种植及家园动画__res_ani_yangguang_yangguang__plantTree__81123ebf",
+  "skeleton_file": "04_家园种植及宠物/种植及家园动画__res_ani_yangguang_yangguang__plantTree__81123ebf/导入Spine.json",
+  "atlas_file": "04_家园种植及宠物/种植及家园动画__res_ani_yangguang_yangguang__plantTree__81123ebf/图集.atlas",
+  "images_dir": "04_家园种植及宠物/种植及家园动画__res_ani_yangguang_yangguang__plantTree__81123ebf/images",
+  "spine_version": "3.8.79",
+  "bones": 5,
+  "slots": 3,
+  "animations": [
+    "animation"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 3,
+  "images_created": 3,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "f6b1a7732734863ac0534ae692e585cea0c638088ba659eaf114ace02e4d391d",
+  "original_skeleton_sha256": "38bcfd80af769613b3eb1abb1d89072300fe1d65ca63264e31d68c59f2c46ff4",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "fx/sun/sun",
+      "size": [
+        1509,
+        945
+      ],
+      "rotation": 270,
+      "offset": [
+        190,
+        77
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "fx/sun/sun 2",
+      "size": [
+        644,
+        443
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "fx/sun/sun 3",
+      "size": [
+        769,
+        515
+      ],
+      "rotation": 270,
+      "offset": [
+        0,
+        198
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

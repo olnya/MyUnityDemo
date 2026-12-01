@@ -1,0 +1,349 @@
+{
+  "id": "82662536-49c0-4ad9-a826-ebb140786920",
+  "bundle": "common",
+  "source": "assets/assets/common/import/82/82662536-49c0-4ad9-a826-ebb140786920.json",
+  "original_resource_path": "ui/uiSpine/Dragon/qipao/qipao",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_Dragon_qipao_qipao__common__82662536",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_Dragon_qipao_qipao__common__82662536/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_Dragon_qipao_qipao__common__82662536/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_Dragon_qipao_qipao__common__82662536/images",
+  "spine_version": "3.8.79",
+  "bones": 3,
+  "slots": 2,
+  "animations": [
+    "stand"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 13,
+  "images_created": 13,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "qipao10001",
+      "attachment_size": [
+        76,
+        48
+      ],
+      "atlas_original": [
+        15,
+        10
+      ]
+    },
+    {
+      "attachment": "qipao10003",
+      "attachment_size": [
+        76,
+        48
+      ],
+      "atlas_original": [
+        15,
+        10
+      ]
+    },
+    {
+      "attachment": "qipao10005",
+      "attachment_size": [
+        76,
+        48
+      ],
+      "atlas_original": [
+        15,
+        10
+      ]
+    },
+    {
+      "attachment": "qipao10006",
+      "attachment_size": [
+        76,
+        48
+      ],
+      "atlas_original": [
+        15,
+        10
+      ]
+    },
+    {
+      "attachment": "qipao10007",
+      "attachment_size": [
+        76,
+        48
+      ],
+      "atlas_original": [
+        15,
+        10
+      ]
+    },
+    {
+      "attachment": "qipao20001",
+      "attachment_size": [
+        32,
+        16
+      ],
+      "atlas_original": [
+        6,
+        3
+      ]
+    },
+    {
+      "attachment": "qipao20002",
+      "attachment_size": [
+        32,
+        16
+      ],
+      "atlas_original": [
+        6,
+        3
+      ]
+    },
+    {
+      "attachment": "qipao20003",
+      "attachment_size": [
+        32,
+        16
+      ],
+      "atlas_original": [
+        6,
+        3
+      ]
+    },
+    {
+      "attachment": "qipao20004",
+      "attachment_size": [
+        32,
+        16
+      ],
+      "atlas_original": [
+        6,
+        3
+      ]
+    },
+    {
+      "attachment": "qipao20005",
+      "attachment_size": [
+        32,
+        16
+      ],
+      "atlas_original": [
+        6,
+        3
+      ]
+    },
+    {
+      "attachment": "qipao20006",
+      "attachment_size": [
+        32,
+        16
+      ],
+      "atlas_original": [
+        6,
+        3
+      ]
+    },
+    {
+      "attachment": "qipao20007",
+      "attachment_size": [
+        32,
+        16
+      ],
+      "atlas_original": [
+        6,
+        3
+      ]
+    },
+    {
+      "attachment": "qipao20008",
+      "attachment_size": [
+        32,
+        16
+      ],
+      "atlas_original": [
+        6,
+        3
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "5ea5b34a81fa179c2ba56eab2806ec2c34a1a6b7f97f297311dacee57cb5a3b8",
+  "original_skeleton_sha256": "275a4eae52e607693a9ff39bb1629731c1d3d6bd17a8a22e8f40b1d7f47da0d2",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "qipao10001",
+      "size": [
+        15,
+        10
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "qipao10003",
+      "size": [
+        15,
+        10
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "qipao10005",
+      "size": [
+        15,
+        10
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "qipao10006",
+      "size": [
+        15,
+        10
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "qipao10007",
+      "size": [
+        15,
+        10
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "qipao20001",
+      "size": [
+        6,
+        3
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "qipao20002",
+      "size": [
+        6,
+        3
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "qipao20003",
+      "size": [
+        6,
+        3
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "qipao20004",
+      "size": [
+        6,
+        3
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "qipao20005",
+      "size": [
+        6,
+        3
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "qipao20006",
+      "size": [
+        6,
+        3
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "qipao20007",
+      "size": [
+        6,
+        3
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "qipao20008",
+      "size": [
+        6,
+        3
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

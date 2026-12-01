@@ -1,0 +1,242 @@
+{
+  "skeleton": {
+    "hash": "9NvVq6B/GfAlZ7Bur+2gsT6voFA",
+    "spine": "3.8.79",
+    "images": "./images/",
+    "audio": "E:/暴走spine/动画/暴走新动画源文件/单人战斗新增骨骼文件/鞭/特效/普攻/Fumotx1"
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root",
+      "scaleX": 2,
+      "scaleY": 2
+    },
+    {
+      "name": "hit",
+      "parent": "root"
+    },
+    {
+      "name": "tuci",
+      "parent": "root",
+      "scaleX": 2,
+      "scaleY": 2
+    }
+  ],
+  "slots": [
+    {
+      "name": "1985atk_bying_00",
+      "bone": "bone",
+      "color": "171717c5"
+    },
+    {
+      "name": "longshoujizhua_00",
+      "bone": "hit"
+    },
+    {
+      "name": "1169_cy_00",
+      "bone": "tuci"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "1169_cy_00": {
+          "1169_cy_00": {
+            "x": 0.5,
+            "width": 288,
+            "height": 128
+          },
+          "1169_cy_02": {
+            "x": 0.5,
+            "width": 288,
+            "height": 128
+          },
+          "1169_cy_03": {
+            "x": 0.5,
+            "width": 288,
+            "height": 128
+          }
+        },
+        "1985atk_bying_00": {
+          "1985atk_bying_01": {
+            "width": 135,
+            "height": 80
+          },
+          "1985atk_bying_02": {
+            "width": 135,
+            "height": 80
+          }
+        },
+        "longshoujizhua_00": {
+          "longshoujizhua_00": {
+            "width": 256,
+            "height": 256
+          },
+          "longshoujizhua_02": {
+            "width": 256,
+            "height": 256
+          },
+          "longshoujizhua_04": {
+            "width": 256,
+            "height": 256
+          },
+          "longshoujizhua_06": {
+            "width": 256,
+            "height": 256
+          },
+          "longshoujizhua_08": {
+            "width": 256,
+            "height": 256
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "1": {
+      "slots": {
+        "1169_cy_00": {
+          "attachment": [
+            {
+              "time": 0.4667,
+              "name": "1169_cy_00"
+            },
+            {
+              "time": 0.5333,
+              "name": "1169_cy_02"
+            },
+            {
+              "time": 0.6,
+              "name": "1169_cy_03"
+            },
+            {
+              "time": 0.6667,
+              "name": null
+            }
+          ]
+        },
+        "1985atk_bying_00": {
+          "attachment": [
+            {
+              "time": 0.4667,
+              "name": "1985atk_bying_01"
+            },
+            {
+              "time": 0.5333,
+              "name": "1985atk_bying_02"
+            },
+            {
+              "time": 0.6,
+              "name": null
+            }
+          ]
+        },
+        "longshoujizhua_00": {
+          "color": [
+            {
+              "color": "1a1a1ad7"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 0.4667,
+              "name": "longshoujizhua_00"
+            },
+            {
+              "time": 0.5333,
+              "name": "longshoujizhua_02"
+            },
+            {
+              "time": 0.6,
+              "name": "longshoujizhua_04"
+            },
+            {
+              "time": 0.6667,
+              "name": "longshoujizhua_06"
+            },
+            {
+              "time": 0.7333,
+              "name": "longshoujizhua_08"
+            },
+            {
+              "time": 0.8,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone": {
+          "rotate": [
+            {
+              "time": 0.4667,
+              "angle": -4.74
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.4667,
+              "x": 261.18,
+              "y": 252.36
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.4667,
+              "x": 7.107,
+              "y": -6.047
+            }
+          ],
+          "shear": [
+            {
+              "time": 0.4667,
+              "x": 9.01,
+              "y": 30.04
+            }
+          ]
+        },
+        "hit": {
+          "translate": [
+            {
+              "x": 1075.1,
+              "y": 250.11
+            }
+          ],
+          "scale": [
+            {
+              "x": 3.799,
+              "y": 3.799
+            }
+          ]
+        },
+        "tuci": {
+          "rotate": [
+            {
+              "time": 0.4667,
+              "angle": -179.51
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.4667,
+              "x": 440.86,
+              "y": 263.76
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.4667,
+              "x": 3.214,
+              "y": 1.034
+            }
+          ]
+        }
+      }
+    }
+  }
+}

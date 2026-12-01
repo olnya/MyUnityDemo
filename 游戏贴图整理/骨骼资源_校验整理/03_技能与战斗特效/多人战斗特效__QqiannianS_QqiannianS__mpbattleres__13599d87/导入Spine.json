@@ -1,0 +1,467 @@
+{
+  "skeleton": {
+    "hash": "SeK99mtzY/IA12Y8z1dKTJC63eo",
+    "spine": "3.8.75",
+    "x": -211.8,
+    "y": -97.37,
+    "width": 400,
+    "height": 200,
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root",
+      "x": 7.64,
+      "y": 0.2
+    },
+    {
+      "name": "bone2",
+      "parent": "root",
+      "x": -11.8,
+      "y": 2.63
+    }
+  ],
+  "slots": [
+    {
+      "name": "jianci_00",
+      "bone": "bone2",
+      "attachment": "jianci_08"
+    },
+    {
+      "name": "Axuli_02",
+      "bone": "bone",
+      "attachment": "Axuli_09"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "Axuli_02": {
+          "Axuli_02": {
+            "x": 0.5,
+            "width": 83,
+            "height": 82
+          },
+          "Axuli_03": {
+            "x": 0.5,
+            "width": 83,
+            "height": 82
+          },
+          "Axuli_04": {
+            "x": 0.5,
+            "width": 83,
+            "height": 82
+          },
+          "Axuli_05": {
+            "x": 0.5,
+            "width": 83,
+            "height": 82
+          },
+          "Axuli_06": {
+            "x": 0.5,
+            "width": 83,
+            "height": 82
+          },
+          "Axuli_07": {
+            "x": 0.5,
+            "width": 83,
+            "height": 82
+          },
+          "Axuli_08": {
+            "x": 0.5,
+            "width": 83,
+            "height": 82
+          },
+          "Axuli_09": {
+            "x": 0.5,
+            "width": 83,
+            "height": 82
+          }
+        },
+        "jianci_00": {
+          "jianci_00": {
+            "width": 400,
+            "height": 200
+          },
+          "jianci_01": {
+            "width": 400,
+            "height": 200
+          },
+          "jianci_02": {
+            "width": 400,
+            "height": 200
+          },
+          "jianci_03": {
+            "width": 400,
+            "height": 200
+          },
+          "jianci_04": {
+            "width": 400,
+            "height": 200
+          },
+          "jianci_05": {
+            "width": 400,
+            "height": 200
+          },
+          "jianci_06": {
+            "width": 400,
+            "height": 200
+          },
+          "jianci_07": {
+            "width": 400,
+            "height": 200
+          },
+          "jianci_08": {
+            "width": 400,
+            "height": 200
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "hit": {},
+    "sfx_wuqihit2_wav": {}
+  },
+  "animations": {
+    "QqiannianSA": {
+      "slots": {
+        "jianci_00": {
+          "attachment": [
+            {
+              "name": "jianci_00"
+            },
+            {
+              "time": 0.0333,
+              "name": "jianci_01"
+            },
+            {
+              "time": 0.0667,
+              "name": "jianci_02"
+            },
+            {
+              "time": 0.1,
+              "name": "jianci_03"
+            },
+            {
+              "time": 0.1333,
+              "name": "jianci_04"
+            },
+            {
+              "time": 0.1667,
+              "name": "jianci_05"
+            },
+            {
+              "time": 0.2,
+              "name": "jianci_06"
+            },
+            {
+              "time": 0.2333,
+              "name": "jianci_07"
+            },
+            {
+              "time": 0.2667,
+              "name": "jianci_08"
+            },
+            {
+              "time": 0.3,
+              "name": null
+            }
+          ]
+        },
+        "Axuli_02": {
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 0.0333,
+              "name": "Axuli_02"
+            },
+            {
+              "time": 0.0667,
+              "name": "Axuli_03"
+            },
+            {
+              "time": 0.1,
+              "name": "Axuli_04"
+            },
+            {
+              "time": 0.1333,
+              "name": "Axuli_05"
+            },
+            {
+              "time": 0.1667,
+              "name": "Axuli_06"
+            },
+            {
+              "time": 0.2,
+              "name": "Axuli_07"
+            },
+            {
+              "time": 0.2333,
+              "name": "Axuli_08"
+            },
+            {
+              "time": 0.2667,
+              "name": "Axuli_09"
+            },
+            {
+              "time": 0.3,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3
+            }
+          ],
+          "translate": [
+            {
+              "x": -80.14,
+              "y": 53.42,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3,
+              "x": -80.14,
+              "y": 53.42
+            }
+          ],
+          "scale": [
+            {
+              "x": 2,
+              "y": 2,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3,
+              "x": 2,
+              "y": 2
+            }
+          ]
+        },
+        "bone2": {
+          "rotate": [
+            {
+              "angle": 41.54,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3,
+              "angle": 41.54
+            }
+          ],
+          "translate": [
+            {
+              "x": 38.16,
+              "y": 150.73,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3,
+              "x": 38.16,
+              "y": 150.73
+            }
+          ],
+          "scale": [
+            {
+              "x": 1.5,
+              "y": 1.5
+            },
+            {
+              "time": 0.3
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "name": "hit"
+        },
+        {
+          "name": "sfx_wuqihit2_wav"
+        }
+      ]
+    },
+    "QqiannianSB": {
+      "slots": {
+        "jianci_00": {
+          "attachment": [
+            {
+              "name": "jianci_00"
+            },
+            {
+              "time": 0.0333,
+              "name": "jianci_01"
+            },
+            {
+              "time": 0.0667,
+              "name": "jianci_02"
+            },
+            {
+              "time": 0.1,
+              "name": "jianci_03"
+            },
+            {
+              "time": 0.1333,
+              "name": "jianci_04"
+            },
+            {
+              "time": 0.1667,
+              "name": "jianci_05"
+            },
+            {
+              "time": 0.2,
+              "name": "jianci_06"
+            },
+            {
+              "time": 0.2333,
+              "name": "jianci_07"
+            },
+            {
+              "time": 0.2667,
+              "name": "jianci_08"
+            },
+            {
+              "time": 0.3,
+              "name": null
+            }
+          ]
+        },
+        "Axuli_02": {
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 0.0333,
+              "name": "Axuli_02"
+            },
+            {
+              "time": 0.0667,
+              "name": "Axuli_03"
+            },
+            {
+              "time": 0.1,
+              "name": "Axuli_04"
+            },
+            {
+              "time": 0.1333,
+              "name": "Axuli_05"
+            },
+            {
+              "time": 0.1667,
+              "name": "Axuli_06"
+            },
+            {
+              "time": 0.2,
+              "name": "Axuli_07"
+            },
+            {
+              "time": 0.2333,
+              "name": "Axuli_08"
+            },
+            {
+              "time": 0.2667,
+              "name": "Axuli_09"
+            },
+            {
+              "time": 0.3,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3
+            }
+          ],
+          "translate": [
+            {
+              "x": -127.75,
+              "y": 285.36,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3,
+              "x": -127.75,
+              "y": 285.36
+            }
+          ],
+          "scale": [
+            {
+              "x": 2,
+              "y": 2,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3,
+              "x": 2,
+              "y": 2
+            }
+          ]
+        },
+        "bone2": {
+          "rotate": [
+            {
+              "angle": -69.86,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3,
+              "angle": -69.86
+            }
+          ],
+          "translate": [
+            {
+              "x": -43.25,
+              "y": 141.52,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3,
+              "x": -43.25,
+              "y": 141.52
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "name": "hit"
+        },
+        {
+          "name": "sfx_wuqihit2_wav"
+        }
+      ]
+    }
+  }
+}

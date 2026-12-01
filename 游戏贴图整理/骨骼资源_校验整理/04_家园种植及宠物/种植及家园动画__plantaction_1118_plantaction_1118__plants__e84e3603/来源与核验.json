@@ -1,0 +1,257 @@
+{
+  "id": "e84e3603-264f-484f-8433-39147b46af80",
+  "bundle": "plants",
+  "source": "assets/assets/plants/import/e8/e84e3603-264f-484f-8433-39147b46af80.json",
+  "original_resource_path": "plantaction_1118/plantaction_1118",
+  "title": "种植及家园动画",
+  "meaning": "家园、植物、虫害或种植操作的动画，保留原始资源名。",
+  "category": "04_家园种植及宠物",
+  "folder": "04_家园种植及宠物/种植及家园动画__plantaction_1118_plantaction_1118__plants__e84e3603",
+  "skeleton_file": "04_家园种植及宠物/种植及家园动画__plantaction_1118_plantaction_1118__plants__e84e3603/导入Spine.json",
+  "atlas_file": "04_家园种植及宠物/种植及家园动画__plantaction_1118_plantaction_1118__plants__e84e3603/图集.atlas",
+  "images_dir": "04_家园种植及宠物/种植及家园动画__plantaction_1118_plantaction_1118__plants__e84e3603/images",
+  "spine_version": "3.8.79",
+  "bones": 40,
+  "slots": 21,
+  "animations": [
+    "atk"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 17,
+  "images_created": 17,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "d10a7989f9e4df607fa4859e0cc1ad1f8f8cf3622b03cb9454de212595675f72",
+  "original_skeleton_sha256": "f8bdc7ca62c5a24e09bee429cb8354fd749e8c1f4069eb05d3456b9e8defb6eb",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "HSfeng_01",
+      "size": [
+        1440,
+        424
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        189
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "HSfeng_02",
+      "size": [
+        1440,
+        424
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        77
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "HSfeng_03",
+      "size": [
+        1440,
+        424
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        23
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "HSfeng_04",
+      "size": [
+        1440,
+        424
+      ],
+      "rotation": 0,
+      "offset": [
+        168,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "HSfeng_05",
+      "size": [
+        1440,
+        424
+      ],
+      "rotation": 90,
+      "offset": [
+        491,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "HSfeng_06",
+      "size": [
+        1440,
+        424
+      ],
+      "rotation": 90,
+      "offset": [
+        765,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "HSfeng_07",
+      "size": [
+        1440,
+        424
+      ],
+      "rotation": 0,
+      "offset": [
+        814,
+        23
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "HSfeng_08",
+      "size": [
+        1440,
+        424
+      ],
+      "rotation": 0,
+      "offset": [
+        813,
+        47
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "HSfeng_09",
+      "size": [
+        1440,
+        424
+      ],
+      "rotation": 0,
+      "offset": [
+        808,
+        50
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "HSfeng_10",
+      "size": [
+        1440,
+        424
+      ],
+      "rotation": 90,
+      "offset": [
+        1124,
+        56
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "HSpai_01",
+      "size": [
+        7,
+        48
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "HSpai_02",
+      "size": [
+        11,
+        29
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "HSpai_03",
+      "size": [
+        4,
+        15
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "HSpai_04",
+      "size": [
+        5,
+        16
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "HSpai_05",
+      "size": [
+        4,
+        13
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "HSpai_06",
+      "size": [
+        11,
+        33
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "HSyezi",
+      "size": [
+        82,
+        47
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        1
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,1054 @@
+{
+  "id": "5ef9476e-d9c0-40ca-bff0-4e7a851eb81b",
+  "bundle": "launchscreen",
+  "source": "assets/assets/launchscreen/import/5e/5ef9476e-d9c0-40ca-bff0-4e7a851eb81b.json",
+  "original_resource_path": "res/madboy/madboy",
+  "title": "启动画面角色",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "90_原包异常需确认/启动画面角色__res_madboy_madboy__launchscreen__5ef9476e",
+  "skeleton_file": "90_原包异常需确认/启动画面角色__res_madboy_madboy__launchscreen__5ef9476e/导入Spine.json",
+  "atlas_file": "90_原包异常需确认/启动画面角色__res_madboy_madboy__launchscreen__5ef9476e/图集.atlas",
+  "images_dir": "90_原包异常需确认/启动画面角色__res_madboy_madboy__launchscreen__5ef9476e/images",
+  "spine_version": "3.8.79",
+  "bones": 11,
+  "slots": 11,
+  "animations": [
+    "Animation1",
+    "LD_ready",
+    "loading"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 42,
+  "images_created": 42,
+  "status": "有异常",
+  "warnings": [
+    {
+      "type": "missing_atlas_regions",
+      "names": [
+        "pi013"
+      ]
+    }
+  ],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "cao001",
+      "attachment_size": [
+        323,
+        139
+      ],
+      "atlas_original": [
+        116,
+        50
+      ]
+    },
+    {
+      "attachment": "cao002",
+      "attachment_size": [
+        280,
+        159
+      ],
+      "atlas_original": [
+        101,
+        57
+      ]
+    },
+    {
+      "attachment": "cao003",
+      "attachment_size": [
+        248,
+        185
+      ],
+      "atlas_original": [
+        89,
+        67
+      ]
+    },
+    {
+      "attachment": "cao004",
+      "attachment_size": [
+        275,
+        149
+      ],
+      "atlas_original": [
+        99,
+        54
+      ]
+    },
+    {
+      "attachment": "huo001",
+      "attachment_size": [
+        832,
+        817
+      ],
+      "atlas_original": [
+        300,
+        294
+      ]
+    },
+    {
+      "attachment": "huo002",
+      "attachment_size": [
+        981,
+        996
+      ],
+      "atlas_original": [
+        353,
+        359
+      ]
+    },
+    {
+      "attachment": "huo003",
+      "attachment_size": [
+        844,
+        856
+      ],
+      "atlas_original": [
+        304,
+        308
+      ]
+    },
+    {
+      "attachment": "huo004",
+      "attachment_size": [
+        949,
+        869
+      ],
+      "atlas_original": [
+        342,
+        313
+      ]
+    },
+    {
+      "attachment": "huo005",
+      "attachment_size": [
+        1012,
+        840
+      ],
+      "atlas_original": [
+        364,
+        302
+      ]
+    },
+    {
+      "attachment": "huo006",
+      "attachment_size": [
+        1057,
+        850
+      ],
+      "atlas_original": [
+        381,
+        306
+      ]
+    },
+    {
+      "attachment": "huo007",
+      "attachment_size": [
+        963,
+        863
+      ],
+      "atlas_original": [
+        347,
+        311
+      ]
+    },
+    {
+      "attachment": "pepol_1",
+      "attachment_size": [
+        798,
+        672
+      ],
+      "atlas_original": [
+        287,
+        242
+      ]
+    },
+    {
+      "attachment": "pepol_2",
+      "attachment_size": [
+        1063,
+        353
+      ],
+      "atlas_original": [
+        383,
+        127
+      ]
+    },
+    {
+      "attachment": "pi001",
+      "attachment_size": [
+        618,
+        342
+      ],
+      "atlas_original": [
+        222,
+        123
+      ]
+    },
+    {
+      "attachment": "pi002",
+      "attachment_size": [
+        618,
+        342
+      ],
+      "atlas_original": [
+        222,
+        123
+      ]
+    },
+    {
+      "attachment": "pi003",
+      "attachment_size": [
+        618,
+        342
+      ],
+      "atlas_original": [
+        222,
+        123
+      ]
+    },
+    {
+      "attachment": "pi004",
+      "attachment_size": [
+        618,
+        342
+      ],
+      "atlas_original": [
+        222,
+        123
+      ]
+    },
+    {
+      "attachment": "pi005",
+      "attachment_size": [
+        618,
+        342
+      ],
+      "atlas_original": [
+        222,
+        123
+      ]
+    },
+    {
+      "attachment": "pi006",
+      "attachment_size": [
+        618,
+        342
+      ],
+      "atlas_original": [
+        222,
+        123
+      ]
+    },
+    {
+      "attachment": "pi007",
+      "attachment_size": [
+        618,
+        342
+      ],
+      "atlas_original": [
+        222,
+        123
+      ]
+    },
+    {
+      "attachment": "pi008",
+      "attachment_size": [
+        618,
+        342
+      ],
+      "atlas_original": [
+        222,
+        123
+      ]
+    },
+    {
+      "attachment": "pi009",
+      "attachment_size": [
+        618,
+        342
+      ],
+      "atlas_original": [
+        222,
+        123
+      ]
+    },
+    {
+      "attachment": "pi010",
+      "attachment_size": [
+        618,
+        342
+      ],
+      "atlas_original": [
+        222,
+        123
+      ]
+    },
+    {
+      "attachment": "pi011",
+      "attachment_size": [
+        618,
+        342
+      ],
+      "atlas_original": [
+        222,
+        123
+      ]
+    },
+    {
+      "attachment": "pi012",
+      "attachment_size": [
+        618,
+        342
+      ],
+      "atlas_original": [
+        222,
+        123
+      ]
+    },
+    {
+      "attachment": "zui2006",
+      "attachment_size": [
+        139,
+        88
+      ],
+      "atlas_original": [
+        50,
+        32
+      ]
+    },
+    {
+      "attachment": "zui2007",
+      "attachment_size": [
+        139,
+        88
+      ],
+      "atlas_original": [
+        50,
+        32
+      ]
+    },
+    {
+      "attachment": "zui2008",
+      "attachment_size": [
+        139,
+        88
+      ],
+      "atlas_original": [
+        50,
+        32
+      ]
+    },
+    {
+      "attachment": "zui2009",
+      "attachment_size": [
+        139,
+        88
+      ],
+      "atlas_original": [
+        50,
+        32
+      ]
+    },
+    {
+      "attachment": "zui2010",
+      "attachment_size": [
+        139,
+        88
+      ],
+      "atlas_original": [
+        50,
+        32
+      ]
+    },
+    {
+      "attachment": "zui2011",
+      "attachment_size": [
+        139,
+        88
+      ],
+      "atlas_original": [
+        50,
+        32
+      ]
+    },
+    {
+      "attachment": "zui2012",
+      "attachment_size": [
+        139,
+        88
+      ],
+      "atlas_original": [
+        50,
+        32
+      ]
+    },
+    {
+      "attachment": "zui2013",
+      "attachment_size": [
+        139,
+        88
+      ],
+      "atlas_original": [
+        50,
+        32
+      ]
+    },
+    {
+      "attachment": "zui2014",
+      "attachment_size": [
+        139,
+        88
+      ],
+      "atlas_original": [
+        50,
+        32
+      ]
+    },
+    {
+      "attachment": "zui2015",
+      "attachment_size": [
+        139,
+        88
+      ],
+      "atlas_original": [
+        50,
+        32
+      ]
+    },
+    {
+      "attachment": "zui1001",
+      "attachment_size": [
+        99,
+        58
+      ],
+      "atlas_original": [
+        36,
+        21
+      ]
+    },
+    {
+      "attachment": "zui1002",
+      "attachment_size": [
+        99,
+        58
+      ],
+      "atlas_original": [
+        36,
+        21
+      ]
+    },
+    {
+      "attachment": "zui2001",
+      "attachment_size": [
+        139,
+        88
+      ],
+      "atlas_original": [
+        50,
+        32
+      ]
+    },
+    {
+      "attachment": "zui2002",
+      "attachment_size": [
+        139,
+        88
+      ],
+      "atlas_original": [
+        50,
+        32
+      ]
+    },
+    {
+      "attachment": "zui2003",
+      "attachment_size": [
+        139,
+        88
+      ],
+      "atlas_original": [
+        50,
+        32
+      ]
+    },
+    {
+      "attachment": "zui2004",
+      "attachment_size": [
+        139,
+        88
+      ],
+      "atlas_original": [
+        50,
+        32
+      ]
+    },
+    {
+      "attachment": "zui2005",
+      "attachment_size": [
+        139,
+        88
+      ],
+      "atlas_original": [
+        50,
+        32
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "473ce871aee71f54730c7b9709989c33b069fa1c44569fa165c16e9452177da4",
+  "original_skeleton_sha256": "f1b3b41392c130a1d3c7d4ec60b5d32b74d028f3081a61c6562634e406537fb9",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "cao001",
+      "size": [
+        116,
+        50
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "cao002",
+      "size": [
+        101,
+        57
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "cao003",
+      "size": [
+        89,
+        67
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "cao004",
+      "size": [
+        99,
+        54
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "huo001",
+      "size": [
+        300,
+        294
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "huo002",
+      "size": [
+        353,
+        359
+      ],
+      "rotation": 0,
+      "offset": [
+        61,
+        21
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "huo003",
+      "size": [
+        304,
+        308
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "huo004",
+      "size": [
+        342,
+        313
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "huo005",
+      "size": [
+        364,
+        302
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "huo006",
+      "size": [
+        381,
+        306
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "huo007",
+      "size": [
+        347,
+        311
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pepol_1",
+      "size": [
+        287,
+        242
+      ],
+      "rotation": 90,
+      "offset": [
+        18,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pepol_2",
+      "size": [
+        383,
+        127
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pi001",
+      "size": [
+        222,
+        123
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pi002",
+      "size": [
+        222,
+        123
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pi003",
+      "size": [
+        222,
+        123
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pi004",
+      "size": [
+        222,
+        123
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pi005",
+      "size": [
+        222,
+        123
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pi006",
+      "size": [
+        222,
+        123
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pi007",
+      "size": [
+        222,
+        123
+      ],
+      "rotation": 90,
+      "offset": [
+        119,
+        36
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pi008",
+      "size": [
+        222,
+        123
+      ],
+      "rotation": 90,
+      "offset": [
+        122,
+        37
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pi009",
+      "size": [
+        222,
+        123
+      ],
+      "rotation": 90,
+      "offset": [
+        120,
+        37
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pi010",
+      "size": [
+        222,
+        123
+      ],
+      "rotation": 0,
+      "offset": [
+        121,
+        37
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pi011",
+      "size": [
+        222,
+        123
+      ],
+      "rotation": 0,
+      "offset": [
+        119,
+        31
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pi012",
+      "size": [
+        222,
+        123
+      ],
+      "rotation": 0,
+      "offset": [
+        153,
+        56
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zui1001",
+      "size": [
+        36,
+        21
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zui1002",
+      "size": [
+        36,
+        21
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zui2001",
+      "size": [
+        50,
+        32
+      ],
+      "rotation": 0,
+      "offset": [
+        15,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zui2002",
+      "size": [
+        50,
+        32
+      ],
+      "rotation": 0,
+      "offset": [
+        15,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zui2003",
+      "size": [
+        50,
+        32
+      ],
+      "rotation": 0,
+      "offset": [
+        15,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zui2004",
+      "size": [
+        50,
+        32
+      ],
+      "rotation": 90,
+      "offset": [
+        15,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zui2005",
+      "size": [
+        50,
+        32
+      ],
+      "rotation": 0,
+      "offset": [
+        15,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zui2006",
+      "size": [
+        50,
+        32
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zui2007",
+      "size": [
+        50,
+        32
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zui2008",
+      "size": [
+        50,
+        32
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zui2009",
+      "size": [
+        50,
+        32
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zui2010",
+      "size": [
+        50,
+        32
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zui2011",
+      "size": [
+        50,
+        32
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zui2012",
+      "size": [
+        50,
+        32
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zui2013",
+      "size": [
+        50,
+        32
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zui2014",
+      "size": [
+        50,
+        32
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zui2015",
+      "size": [
+        50,
+        32
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "id": "2cbc6be0-6154-433f-baeb-48cd34b96ca8",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/2c/2cbc6be0-6154-433f-baeb-48cd34b96ca8.json",
+  "original_resource_path": "tx/JianManroutx3/JianManroutx3",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_JianManroutx3_JianManroutx3__singlebattle__2cbc6be0",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_JianManroutx3_JianManroutx3__singlebattle__2cbc6be0/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_JianManroutx3_JianManroutx3__singlebattle__2cbc6be0/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_JianManroutx3_JianManroutx3__singlebattle__2cbc6be0/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 7,
+  "images_created": 7,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "manrouj3_107",
+      "attachment_size": [
+        500,
+        180
+      ],
+      "atlas_original": [
+        150,
+        54
+      ]
+    },
+    {
+      "attachment": "manrouj3_108",
+      "attachment_size": [
+        500,
+        180
+      ],
+      "atlas_original": [
+        150,
+        54
+      ]
+    },
+    {
+      "attachment": "manrouj3_109",
+      "attachment_size": [
+        500,
+        180
+      ],
+      "atlas_original": [
+        150,
+        54
+      ]
+    },
+    {
+      "attachment": "manrouj3_110",
+      "attachment_size": [
+        500,
+        180
+      ],
+      "atlas_original": [
+        150,
+        54
+      ]
+    },
+    {
+      "attachment": "manrouj3_111",
+      "attachment_size": [
+        500,
+        180
+      ],
+      "atlas_original": [
+        150,
+        54
+      ]
+    },
+    {
+      "attachment": "manrouj3_112",
+      "attachment_size": [
+        500,
+        180
+      ],
+      "atlas_original": [
+        150,
+        54
+      ]
+    },
+    {
+      "attachment": "manrouj3_113",
+      "attachment_size": [
+        500,
+        180
+      ],
+      "atlas_original": [
+        150,
+        54
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "a7b94aab4a30b30f9d4a12416948b629d6787affd22d67278e3f15b1bd925075",
+  "original_skeleton_sha256": "a3926b10b3fd58d2f80402f6b9e37f685d2b7e6684ad0cf03a0e6e83eaffa095",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "manrouj3_107",
+      "size": [
+        150,
+        54
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "manrouj3_108",
+      "size": [
+        150,
+        54
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "manrouj3_109",
+      "size": [
+        150,
+        54
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "manrouj3_110",
+      "size": [
+        150,
+        54
+      ],
+      "rotation": 0,
+      "offset": [
+        11,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "manrouj3_111",
+      "size": [
+        150,
+        54
+      ],
+      "rotation": 0,
+      "offset": [
+        11,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "manrouj3_112",
+      "size": [
+        150,
+        54
+      ],
+      "rotation": 90,
+      "offset": [
+        22,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "manrouj3_113",
+      "size": [
+        150,
+        54
+      ],
+      "rotation": 90,
+      "offset": [
+        19,
+        14
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

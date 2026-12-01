@@ -1,0 +1,104 @@
+{
+  "skeleton": {
+    "hash": "m55FsfGukbhRI8hUU1C6Ai6lQF4",
+    "spine": "3.8.75",
+    "images": "",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root",
+      "length": 116,
+      "rotation": 90.45,
+      "y": 1
+    }
+  ],
+  "slots": [
+    {
+      "name": "anqi-hewutouzhi0001",
+      "bone": "bone"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "anqi-hewutouzhi0001": {
+          "anqi-hewutouzhi0001": {
+            "rotation": -90.45,
+            "width": 90,
+            "height": 130
+          },
+          "anqi-hewutouzhi0002": {
+            "rotation": -90.45,
+            "width": 90,
+            "height": 130
+          },
+          "anqi-hewutouzhi0003": {
+            "rotation": -90.45,
+            "width": 90,
+            "height": 130
+          },
+          "anqi-hewutouzhi0004": {
+            "rotation": -90.45,
+            "width": 90,
+            "height": 130
+          },
+          "anqi-hewutouzhi0005": {
+            "rotation": -90.45,
+            "width": 90,
+            "height": 130
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "Theiwdtz": {
+      "slots": {
+        "anqi-hewutouzhi0001": {
+          "attachment": [
+            {
+              "name": "anqi-hewutouzhi0001"
+            },
+            {
+              "time": 0.0667,
+              "name": "anqi-hewutouzhi0002"
+            },
+            {
+              "time": 0.1333,
+              "name": "anqi-hewutouzhi0003"
+            },
+            {
+              "time": 0.2,
+              "name": "anqi-hewutouzhi0004"
+            },
+            {
+              "time": 0.2667,
+              "name": "anqi-hewutouzhi0005"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone": {
+          "rotate": [
+            {
+              "angle": 89.55
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.2667
+        }
+      ]
+    }
+  }
+}

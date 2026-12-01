@@ -1,0 +1,97 @@
+{
+  "id": "2724b43e-b293-45c9-9c9b-ca18bc8f3242",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/27/2724b43e-b293-45c9-9c9b-ca18bc8f3242.json",
+  "original_resource_path": "Qlongzhang/Qlongzhang",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qlongzhang_Qlongzhang__mpbattleres__2724b43e",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qlongzhang_Qlongzhang__mpbattleres__2724b43e/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qlongzhang_Qlongzhang__mpbattleres__2724b43e/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qlongzhang_Qlongzhang__mpbattleres__2724b43e/images",
+  "spine_version": "3.8.75",
+  "bones": 5,
+  "slots": 3,
+  "animations": [
+    "QlongzhangA",
+    "QlongzhangB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 2,
+  "images_created": 2,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "longtoufengS2",
+      "attachment_size": [
+        234,
+        115
+      ],
+      "atlas_original": [
+        73,
+        36
+      ]
+    },
+    {
+      "attachment": "longtoufengS2",
+      "attachment_size": [
+        234,
+        115
+      ],
+      "atlas_original": [
+        73,
+        36
+      ]
+    },
+    {
+      "attachment": "longtoufengS",
+      "attachment_size": [
+        174,
+        137
+      ],
+      "atlas_original": [
+        54,
+        42
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "d089ec50a381b653e583aecaa8745c1cf016eb81399574d04c111ee8ac31ff9b",
+  "original_skeleton_sha256": "0e2dbd95385986d3a098affef9e570efab2c42f6070167d17a6ff38cadcb0bf1",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "longtoufengS",
+      "size": [
+        54,
+        42
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "longtoufengS2",
+      "size": [
+        73,
+        36
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        3
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

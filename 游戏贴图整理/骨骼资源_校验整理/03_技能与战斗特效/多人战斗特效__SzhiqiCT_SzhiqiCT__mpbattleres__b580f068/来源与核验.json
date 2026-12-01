@@ -1,0 +1,182 @@
+{
+  "id": "b580f068-aa55-4477-83f7-be2d5f1d8800",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/b5/b580f068-aa55-4477-83f7-be2d5f1d8800.json",
+  "original_resource_path": "SzhiqiCT/SzhiqiCT",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__SzhiqiCT_SzhiqiCT__mpbattleres__b580f068",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__SzhiqiCT_SzhiqiCT__mpbattleres__b580f068/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__SzhiqiCT_SzhiqiCT__mpbattleres__b580f068/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__SzhiqiCT_SzhiqiCT__mpbattleres__b580f068/images",
+  "spine_version": "3.8.75",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "SzhiqiCTA",
+    "SzhiqiCTB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 6,
+  "images_created": 6,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "Szhiqichuantou_00",
+      "attachment_size": [
+        300,
+        200
+      ],
+      "atlas_original": [
+        93,
+        62
+      ]
+    },
+    {
+      "attachment": "Szhiqichuantou_01",
+      "attachment_size": [
+        300,
+        200
+      ],
+      "atlas_original": [
+        93,
+        62
+      ]
+    },
+    {
+      "attachment": "Szhiqichuantou_02",
+      "attachment_size": [
+        300,
+        200
+      ],
+      "atlas_original": [
+        93,
+        62
+      ]
+    },
+    {
+      "attachment": "Szhiqichuantou_03",
+      "attachment_size": [
+        300,
+        200
+      ],
+      "atlas_original": [
+        93,
+        62
+      ]
+    },
+    {
+      "attachment": "Szhiqichuantou_04",
+      "attachment_size": [
+        300,
+        200
+      ],
+      "atlas_original": [
+        93,
+        62
+      ]
+    },
+    {
+      "attachment": "Szhiqichuantou_05",
+      "attachment_size": [
+        300,
+        200
+      ],
+      "atlas_original": [
+        93,
+        62
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "d6669b0bccbfcca6d7f5da35b2346d479fcb48ae42d6e996ab2f84c91e9ca679",
+  "original_skeleton_sha256": "ca9c1e8b12d7d9df5895ebed157132730ca411dbd16cdbee2e996c322f6a308c",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "Szhiqichuantou_00",
+      "size": [
+        93,
+        62
+      ],
+      "rotation": 90,
+      "offset": [
+        17,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Szhiqichuantou_01",
+      "size": [
+        93,
+        62
+      ],
+      "rotation": 90,
+      "offset": [
+        13,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Szhiqichuantou_02",
+      "size": [
+        93,
+        62
+      ],
+      "rotation": 90,
+      "offset": [
+        13,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Szhiqichuantou_03",
+      "size": [
+        93,
+        62
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Szhiqichuantou_04",
+      "size": [
+        93,
+        62
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Szhiqichuantou_05",
+      "size": [
+        93,
+        62
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

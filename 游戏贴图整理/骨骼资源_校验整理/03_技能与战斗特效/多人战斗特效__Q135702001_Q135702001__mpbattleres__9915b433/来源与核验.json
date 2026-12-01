@@ -1,0 +1,547 @@
+{
+  "id": "9915b433-612e-49d6-bd4a-acdcc7440165",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/99/9915b433-612e-49d6-bd4a-acdcc7440165.json",
+  "original_resource_path": "Q135702001/Q135702001",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Q135702001_Q135702001__mpbattleres__9915b433",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Q135702001_Q135702001__mpbattleres__9915b433/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Q135702001_Q135702001__mpbattleres__9915b433/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Q135702001_Q135702001__mpbattleres__9915b433/images",
+  "spine_version": "3.8.79",
+  "bones": 40,
+  "slots": 16,
+  "animations": [
+    "Q135702001A",
+    "Q135702001B"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 18,
+  "images_created": 18,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "1",
+      "attachment_size": [
+        95,
+        44
+      ],
+      "atlas_original": [
+        48,
+        22
+      ]
+    },
+    {
+      "attachment": "2",
+      "attachment_size": [
+        109,
+        52
+      ],
+      "atlas_original": [
+        55,
+        26
+      ]
+    },
+    {
+      "attachment": "3",
+      "attachment_size": [
+        47,
+        97
+      ],
+      "atlas_original": [
+        24,
+        49
+      ]
+    },
+    {
+      "attachment": "4",
+      "attachment_size": [
+        101,
+        65
+      ],
+      "atlas_original": [
+        51,
+        33
+      ]
+    },
+    {
+      "attachment": "5",
+      "attachment_size": [
+        72,
+        75
+      ],
+      "atlas_original": [
+        36,
+        38
+      ]
+    },
+    {
+      "attachment": "6",
+      "attachment_size": [
+        55,
+        98
+      ],
+      "atlas_original": [
+        28,
+        49
+      ]
+    },
+    {
+      "attachment": "6",
+      "attachment_size": [
+        55,
+        98
+      ],
+      "atlas_original": [
+        28,
+        49
+      ]
+    },
+    {
+      "attachment": "4",
+      "attachment_size": [
+        101,
+        65
+      ],
+      "atlas_original": [
+        51,
+        33
+      ]
+    },
+    {
+      "attachment": "1",
+      "attachment_size": [
+        95,
+        44
+      ],
+      "atlas_original": [
+        48,
+        22
+      ]
+    },
+    {
+      "attachment": "2",
+      "attachment_size": [
+        109,
+        52
+      ],
+      "atlas_original": [
+        55,
+        26
+      ]
+    },
+    {
+      "attachment": "3",
+      "attachment_size": [
+        47,
+        97
+      ],
+      "atlas_original": [
+        24,
+        49
+      ]
+    },
+    {
+      "attachment": "5",
+      "attachment_size": [
+        72,
+        75
+      ],
+      "atlas_original": [
+        36,
+        38
+      ]
+    },
+    {
+      "attachment": "guang",
+      "attachment_size": [
+        144,
+        300
+      ],
+      "atlas_original": [
+        72,
+        150
+      ]
+    },
+    {
+      "attachment": "guang",
+      "attachment_size": [
+        144,
+        300
+      ],
+      "atlas_original": [
+        72,
+        150
+      ]
+    },
+    {
+      "attachment": "xue1",
+      "attachment_size": [
+        234,
+        209
+      ],
+      "atlas_original": [
+        117,
+        105
+      ]
+    },
+    {
+      "attachment": "xue2",
+      "attachment_size": [
+        234,
+        209
+      ],
+      "atlas_original": [
+        117,
+        105
+      ]
+    },
+    {
+      "attachment": "xue3",
+      "attachment_size": [
+        234,
+        209
+      ],
+      "atlas_original": [
+        117,
+        105
+      ]
+    },
+    {
+      "attachment": "xue4",
+      "attachment_size": [
+        234,
+        209
+      ],
+      "atlas_original": [
+        117,
+        105
+      ]
+    },
+    {
+      "attachment": "xue5",
+      "attachment_size": [
+        234,
+        209
+      ],
+      "atlas_original": [
+        117,
+        105
+      ]
+    },
+    {
+      "attachment": "xue6",
+      "attachment_size": [
+        234,
+        209
+      ],
+      "atlas_original": [
+        117,
+        105
+      ]
+    },
+    {
+      "attachment": "za1",
+      "attachment_size": [
+        164,
+        127
+      ],
+      "atlas_original": [
+        82,
+        64
+      ]
+    },
+    {
+      "attachment": "za2",
+      "attachment_size": [
+        164,
+        127
+      ],
+      "atlas_original": [
+        82,
+        64
+      ]
+    },
+    {
+      "attachment": "za3",
+      "attachment_size": [
+        164,
+        127
+      ],
+      "atlas_original": [
+        82,
+        64
+      ]
+    },
+    {
+      "attachment": "za4",
+      "attachment_size": [
+        164,
+        127
+      ],
+      "atlas_original": [
+        82,
+        64
+      ]
+    },
+    {
+      "attachment": "za5",
+      "attachment_size": [
+        164,
+        127
+      ],
+      "atlas_original": [
+        82,
+        64
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "6d3a559b812acde3d7e7617b99d577d7820eca41771b75fcc9c9ade98cef6c4f",
+  "original_skeleton_sha256": "ef55fa41ed7a461a205a197e46413c7e47ca199b90578594d34e73773d05bea9",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "1",
+      "size": [
+        48,
+        22
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2",
+      "size": [
+        55,
+        26
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "3",
+      "size": [
+        24,
+        49
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "4",
+      "size": [
+        51,
+        33
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "5",
+      "size": [
+        36,
+        38
+      ],
+      "rotation": 180,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "6",
+      "size": [
+        28,
+        49
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guang",
+      "size": [
+        72,
+        150
+      ],
+      "rotation": 90,
+      "offset": [
+        7,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xue1",
+      "size": [
+        117,
+        105
+      ],
+      "rotation": 0,
+      "offset": [
+        15,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xue2",
+      "size": [
+        117,
+        105
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xue3",
+      "size": [
+        117,
+        105
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xue4",
+      "size": [
+        117,
+        105
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xue5",
+      "size": [
+        117,
+        105
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xue6",
+      "size": [
+        117,
+        105
+      ],
+      "rotation": 90,
+      "offset": [
+        7,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "za1",
+      "size": [
+        82,
+        64
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "za2",
+      "size": [
+        82,
+        64
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "za3",
+      "size": [
+        82,
+        64
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "za4",
+      "size": [
+        82,
+        64
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "za5",
+      "size": [
+        82,
+        64
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

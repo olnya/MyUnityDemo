@@ -1,0 +1,206 @@
+{
+  "id": "a3da7719-27d7-41f3-8edd-13580324d8f1",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/a3/a3da7719-27d7-41f3-8edd-13580324d8f1.json",
+  "original_resource_path": "Shoubeibaopo/Shoubeibaopo",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Shoubeibaopo_Shoubeibaopo__mpbattleres__a3da7719",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Shoubeibaopo_Shoubeibaopo__mpbattleres__a3da7719/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Shoubeibaopo_Shoubeibaopo__mpbattleres__a3da7719/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Shoubeibaopo_Shoubeibaopo__mpbattleres__a3da7719/images",
+  "spine_version": "3.8.75",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "ShoubeibaopoA",
+    "ShoubeibaopoB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 7,
+  "images_created": 7,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "baopo_00",
+      "attachment_size": [
+        400,
+        400
+      ],
+      "atlas_original": [
+        124,
+        124
+      ]
+    },
+    {
+      "attachment": "baopo_01",
+      "attachment_size": [
+        400,
+        400
+      ],
+      "atlas_original": [
+        124,
+        124
+      ]
+    },
+    {
+      "attachment": "baopo_02",
+      "attachment_size": [
+        400,
+        400
+      ],
+      "atlas_original": [
+        124,
+        124
+      ]
+    },
+    {
+      "attachment": "baopo_03",
+      "attachment_size": [
+        400,
+        400
+      ],
+      "atlas_original": [
+        124,
+        124
+      ]
+    },
+    {
+      "attachment": "baopo_04",
+      "attachment_size": [
+        400,
+        400
+      ],
+      "atlas_original": [
+        124,
+        124
+      ]
+    },
+    {
+      "attachment": "baopo_05",
+      "attachment_size": [
+        400,
+        400
+      ],
+      "atlas_original": [
+        124,
+        124
+      ]
+    },
+    {
+      "attachment": "baopo_06",
+      "attachment_size": [
+        400,
+        400
+      ],
+      "atlas_original": [
+        124,
+        124
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "2dd02babfc0f3343d6fb867591757627cbd413eadc126849e4631387b4354436",
+  "original_skeleton_sha256": "f6589c258cd0febebb1c69213b696cf3a06fb6897737396d028d124d376cb7c3",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "baopo_00",
+      "size": [
+        124,
+        124
+      ],
+      "rotation": 90,
+      "offset": [
+        86,
+        56
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baopo_01",
+      "size": [
+        124,
+        124
+      ],
+      "rotation": 90,
+      "offset": [
+        15,
+        26
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baopo_02",
+      "size": [
+        124,
+        124
+      ],
+      "rotation": 90,
+      "offset": [
+        15,
+        19
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baopo_03",
+      "size": [
+        124,
+        124
+      ],
+      "rotation": 90,
+      "offset": [
+        15,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baopo_04",
+      "size": [
+        124,
+        124
+      ],
+      "rotation": 0,
+      "offset": [
+        11,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baopo_05",
+      "size": [
+        124,
+        124
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        57
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baopo_06",
+      "size": [
+        124,
+        124
+      ],
+      "rotation": 90,
+      "offset": [
+        9,
+        61
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

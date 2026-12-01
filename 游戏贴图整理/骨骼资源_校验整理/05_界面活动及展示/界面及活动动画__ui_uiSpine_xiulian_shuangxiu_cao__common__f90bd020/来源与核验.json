@@ -1,0 +1,397 @@
+{
+  "id": "f90bd020-146c-47b5-9f40-951597ad67ef",
+  "bundle": "common",
+  "source": "assets/assets/common/import/f9/f90bd020-146c-47b5-9f40-951597ad67ef.json",
+  "original_resource_path": "ui/uiSpine/xiulian/shuangxiu_cao",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_xiulian_shuangxiu_cao__common__f90bd020",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_xiulian_shuangxiu_cao__common__f90bd020/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_xiulian_shuangxiu_cao__common__f90bd020/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_xiulian_shuangxiu_cao__common__f90bd020/images",
+  "spine_version": "3.8.79",
+  "bones": 38,
+  "slots": 14,
+  "animations": [
+    "shuangxiu2_cao",
+    "shuangxiu3_cao",
+    "shuangxiu_cao"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 14,
+  "images_created": 14,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "cao1",
+      "attachment_size": [
+        118,
+        121
+      ],
+      "atlas_original": [
+        59,
+        61
+      ]
+    },
+    {
+      "attachment": "cao2",
+      "attachment_size": [
+        413,
+        204
+      ],
+      "atlas_original": [
+        207,
+        102
+      ]
+    },
+    {
+      "attachment": "cao3",
+      "attachment_size": [
+        348,
+        328
+      ],
+      "atlas_original": [
+        174,
+        164
+      ]
+    },
+    {
+      "attachment": "cao4",
+      "attachment_size": [
+        371,
+        195
+      ],
+      "atlas_original": [
+        186,
+        98
+      ]
+    },
+    {
+      "attachment": "cao5",
+      "attachment_size": [
+        394,
+        381
+      ],
+      "atlas_original": [
+        197,
+        191
+      ]
+    },
+    {
+      "attachment": "cao6",
+      "attachment_size": [
+        480,
+        328
+      ],
+      "atlas_original": [
+        240,
+        164
+      ]
+    },
+    {
+      "attachment": "cao7",
+      "attachment_size": [
+        270,
+        307
+      ],
+      "atlas_original": [
+        135,
+        154
+      ]
+    },
+    {
+      "attachment": "cao8",
+      "attachment_size": [
+        882,
+        239
+      ],
+      "atlas_original": [
+        441,
+        120
+      ]
+    },
+    {
+      "attachment": "guang4",
+      "attachment_size": [
+        329,
+        329
+      ],
+      "atlas_original": [
+        165,
+        165
+      ]
+    },
+    {
+      "attachment": "houcao",
+      "attachment_size": [
+        1075,
+        412
+      ],
+      "atlas_original": [
+        538,
+        206
+      ]
+    },
+    {
+      "attachment": "hua",
+      "attachment_size": [
+        140,
+        270
+      ],
+      "atlas_original": [
+        70,
+        135
+      ]
+    },
+    {
+      "attachment": "nan",
+      "attachment_size": [
+        323,
+        530
+      ],
+      "atlas_original": [
+        162,
+        265
+      ]
+    },
+    {
+      "attachment": "nv",
+      "attachment_size": [
+        368,
+        525
+      ],
+      "atlas_original": [
+        184,
+        263
+      ]
+    },
+    {
+      "attachment": "nan",
+      "attachment_size": [
+        323,
+        530
+      ],
+      "atlas_original": [
+        162,
+        265
+      ]
+    },
+    {
+      "attachment": "nv",
+      "attachment_size": [
+        368,
+        525
+      ],
+      "atlas_original": [
+        184,
+        263
+      ]
+    },
+    {
+      "attachment": "qiancao",
+      "attachment_size": [
+        1025,
+        126
+      ],
+      "atlas_original": [
+        513,
+        63
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "a6c72a7d1ea904b35c0feccbcbd70130ac08007b6c325c2e6b26d992ee2d2e0c",
+  "original_skeleton_sha256": "4be9938edab41cce97b1f16ebe9c971b0fcd94df634a7e560df79d58f76187eb",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "cao1",
+      "size": [
+        59,
+        61
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "cao2",
+      "size": [
+        207,
+        102
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "cao3",
+      "size": [
+        174,
+        164
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "cao4",
+      "size": [
+        186,
+        98
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "cao5",
+      "size": [
+        197,
+        191
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "cao6",
+      "size": [
+        240,
+        164
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "cao7",
+      "size": [
+        135,
+        154
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "cao8",
+      "size": [
+        441,
+        120
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guang4",
+      "size": [
+        165,
+        165
+      ],
+      "rotation": 0,
+      "offset": [
+        11,
+        31
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "houcao",
+      "size": [
+        538,
+        206
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hua",
+      "size": [
+        70,
+        135
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "nan",
+      "size": [
+        162,
+        265
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "nv",
+      "size": [
+        184,
+        263
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "qiancao",
+      "size": [
+        513,
+        63
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "id": "6a7b8e0c-8de1-431f-a3b5-d3481182ce88",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/6a/6a7b8e0c-8de1-431f-a3b5-d3481182ce88.json",
+  "original_resource_path": "Qjinshen/Qjinshen",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qjinshen_Qjinshen__mpbattleres__6a7b8e0c",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qjinshen_Qjinshen__mpbattleres__6a7b8e0c/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qjinshen_Qjinshen__mpbattleres__6a7b8e0c/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qjinshen_Qjinshen__mpbattleres__6a7b8e0c/images",
+  "spine_version": "3.8.75",
+  "bones": 6,
+  "slots": 5,
+  "animations": [
+    "QjinshenA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 3,
+  "images_created": 3,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "luohan_00",
+      "attachment_size": [
+        172,
+        320
+      ],
+      "atlas_original": [
+        53,
+        99
+      ]
+    },
+    {
+      "attachment": "luohan_00",
+      "attachment_size": [
+        172,
+        320
+      ],
+      "atlas_original": [
+        53,
+        99
+      ]
+    },
+    {
+      "attachment": "guang_00000",
+      "attachment_size": [
+        700,
+        700
+      ],
+      "atlas_original": [
+        217,
+        217
+      ]
+    },
+    {
+      "attachment": "luohan_01",
+      "attachment_size": [
+        172,
+        320
+      ],
+      "atlas_original": [
+        53,
+        99
+      ]
+    },
+    {
+      "attachment": "luohan_00",
+      "attachment_size": [
+        172,
+        320
+      ],
+      "atlas_original": [
+        53,
+        99
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "241867fefd4136431ffc4d3207cd844a5044ca26947e658de7befd2601226e2e",
+  "original_skeleton_sha256": "2a0bfe88d13d600d783fc30c6f7da7539c521f671d9e294bc5143a57696dd10d",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "guang_00000",
+      "size": [
+        217,
+        217
+      ],
+      "rotation": 90,
+      "offset": [
+        7,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "luohan_00",
+      "size": [
+        53,
+        99
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "luohan_01",
+      "size": [
+        53,
+        99
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        1
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

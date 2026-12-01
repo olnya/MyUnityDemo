@@ -1,0 +1,133 @@
+{
+  "id": "483cdb3b-315b-4845-abf3-deba40b766a3",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/48/483cdb3b-315b-4845-abf3-deba40b766a3.json",
+  "original_resource_path": "tx/2478qg/2478qg",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_2478qg_2478qg__singlebattle__483cdb3b",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_2478qg_2478qg__singlebattle__483cdb3b/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_2478qg_2478qg__singlebattle__483cdb3b/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_2478qg_2478qg__singlebattle__483cdb3b/images",
+  "spine_version": "3.8.79",
+  "bones": 7,
+  "slots": 4,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 4,
+  "images_created": 4,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "douzhuanyan01",
+      "attachment_size": [
+        287,
+        354
+      ],
+      "atlas_original": [
+        258,
+        319
+      ]
+    },
+    {
+      "attachment": "douzhuanyan02",
+      "attachment_size": [
+        423,
+        413
+      ],
+      "atlas_original": [
+        381,
+        372
+      ]
+    },
+    {
+      "attachment": "douzhuanyan03",
+      "attachment_size": [
+        356,
+        395
+      ],
+      "atlas_original": [
+        320,
+        356
+      ]
+    },
+    {
+      "attachment": "douzhuanyan04",
+      "attachment_size": [
+        489,
+        435
+      ],
+      "atlas_original": [
+        440,
+        392
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "98436b3e35fbf95f84fd5ca24d97a72b2d8c3895580747f17d92a64c185d93fb",
+  "original_skeleton_sha256": "598f4e029fd8b826156c162c9c379357f179dec91534dd6fc29f4a8a74a2adb2",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "douzhuanyan01",
+      "size": [
+        258,
+        319
+      ],
+      "rotation": 270,
+      "offset": [
+        6,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "douzhuanyan02",
+      "size": [
+        381,
+        372
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "douzhuanyan03",
+      "size": [
+        320,
+        356
+      ],
+      "rotation": 270,
+      "offset": [
+        5,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "douzhuanyan04",
+      "size": [
+        440,
+        392
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        4
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

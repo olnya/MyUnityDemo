@@ -1,0 +1,308 @@
+{
+  "id": "8a89994a-d9be-431c-bb58-f15c93bf7ade",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/8a/8a89994a-d9be-431c-bb58-f15c93bf7ade.json",
+  "original_resource_path": "QjiaoxiaSB/QjiaoxiaSB",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "90_原包异常需确认/多人战斗特效__QjiaoxiaSB_QjiaoxiaSB__mpbattleres__8a89994a",
+  "skeleton_file": "90_原包异常需确认/多人战斗特效__QjiaoxiaSB_QjiaoxiaSB__mpbattleres__8a89994a/导入Spine.json",
+  "atlas_file": "90_原包异常需确认/多人战斗特效__QjiaoxiaSB_QjiaoxiaSB__mpbattleres__8a89994a/图集.atlas",
+  "images_dir": "90_原包异常需确认/多人战斗特效__QjiaoxiaSB_QjiaoxiaSB__mpbattleres__8a89994a/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "QjiaoxiaSBA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 11,
+  "images_created": 11,
+  "status": "有异常",
+  "warnings": [
+    {
+      "type": "missing_atlas_regions",
+      "names": [
+        "shuishangpiao_11"
+      ]
+    }
+  ],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "shuishangpiao_00",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        150,
+        150
+      ]
+    },
+    {
+      "attachment": "shuishangpiao_01",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        150,
+        150
+      ]
+    },
+    {
+      "attachment": "shuishangpiao_02",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        150,
+        150
+      ]
+    },
+    {
+      "attachment": "shuishangpiao_03",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        150,
+        150
+      ]
+    },
+    {
+      "attachment": "shuishangpiao_04",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        150,
+        150
+      ]
+    },
+    {
+      "attachment": "shuishangpiao_05",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        150,
+        150
+      ]
+    },
+    {
+      "attachment": "shuishangpiao_06",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        150,
+        150
+      ]
+    },
+    {
+      "attachment": "shuishangpiao_07",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        150,
+        150
+      ]
+    },
+    {
+      "attachment": "shuishangpiao_08",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        150,
+        150
+      ]
+    },
+    {
+      "attachment": "shuishangpiao_09",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        150,
+        150
+      ]
+    },
+    {
+      "attachment": "shuishangpiao_10",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        150,
+        150
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "fe0c58fa56597eda67c05be52a34f8f0465784eae66e61bab4bb1c28d5c7881c",
+  "original_skeleton_sha256": "8219b9769b133bcfc2534026a09cdebbc6ea9c1a85ec6c695b8a44a87fe04ac8",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "shuishangpiao_00",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        43,
+        64
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shuishangpiao_01",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 90,
+      "offset": [
+        35,
+        61
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shuishangpiao_02",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        28,
+        55
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shuishangpiao_03",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        26,
+        53
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shuishangpiao_04",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        20,
+        51
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shuishangpiao_05",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 90,
+      "offset": [
+        20,
+        46
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shuishangpiao_06",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 90,
+      "offset": [
+        15,
+        45
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shuishangpiao_07",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 90,
+      "offset": [
+        12,
+        44
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shuishangpiao_08",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        44
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shuishangpiao_09",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        39
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shuishangpiao_10",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        20,
+        53
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

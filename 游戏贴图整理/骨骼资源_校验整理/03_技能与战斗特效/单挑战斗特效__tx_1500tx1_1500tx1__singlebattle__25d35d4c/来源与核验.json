@@ -1,0 +1,229 @@
+{
+  "id": "25d35d4c-1984-4b0c-b864-e88d37d4180c",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/25/25d35d4c-1984-4b0c-b864-e88d37d4180c.json",
+  "original_resource_path": "tx/1500tx1/1500tx1",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_1500tx1_1500tx1__singlebattle__25d35d4c",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_1500tx1_1500tx1__singlebattle__25d35d4c/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_1500tx1_1500tx1__singlebattle__25d35d4c/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_1500tx1_1500tx1__singlebattle__25d35d4c/images",
+  "spine_version": "3.8.79",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 8,
+  "images_created": 8,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "quanTX/70612-11_00006",
+      "attachment_size": [
+        509,
+        211
+      ],
+      "atlas_original": [
+        153,
+        63
+      ]
+    },
+    {
+      "attachment": "quanTX/70612-11_00007",
+      "attachment_size": [
+        509,
+        211
+      ],
+      "atlas_original": [
+        153,
+        63
+      ]
+    },
+    {
+      "attachment": "quanTX/70612-11_00008",
+      "attachment_size": [
+        509,
+        211
+      ],
+      "atlas_original": [
+        153,
+        63
+      ]
+    },
+    {
+      "attachment": "quanTX/70612-11_00009",
+      "attachment_size": [
+        509,
+        211
+      ],
+      "atlas_original": [
+        153,
+        63
+      ]
+    },
+    {
+      "attachment": "quanTX/70612-11_00010",
+      "attachment_size": [
+        509,
+        211
+      ],
+      "atlas_original": [
+        153,
+        63
+      ]
+    },
+    {
+      "attachment": "quanTX/70612-11_00011",
+      "attachment_size": [
+        509,
+        211
+      ],
+      "atlas_original": [
+        153,
+        63
+      ]
+    },
+    {
+      "attachment": "quanTX/70612-11_00012",
+      "attachment_size": [
+        509,
+        211
+      ],
+      "atlas_original": [
+        153,
+        63
+      ]
+    },
+    {
+      "attachment": "quanTX/70612-11_00013",
+      "attachment_size": [
+        509,
+        211
+      ],
+      "atlas_original": [
+        153,
+        63
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "f0d1d5b893e26114d5ae71dd6e2fb662ba30cb1b599822b65b063c055c95a5e0",
+  "original_skeleton_sha256": "e211ca821047a537f7a1c6a7db8eadc5eebbf717d6ba8251aac084239565e70c",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "quanTX/70612-11_00006",
+      "size": [
+        153,
+        63
+      ],
+      "rotation": 0,
+      "offset": [
+        23,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/70612-11_00007",
+      "size": [
+        153,
+        63
+      ],
+      "rotation": 0,
+      "offset": [
+        23,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/70612-11_00008",
+      "size": [
+        153,
+        63
+      ],
+      "rotation": 0,
+      "offset": [
+        23,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/70612-11_00009",
+      "size": [
+        153,
+        63
+      ],
+      "rotation": 0,
+      "offset": [
+        40,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/70612-11_00010",
+      "size": [
+        153,
+        63
+      ],
+      "rotation": 0,
+      "offset": [
+        48,
+        17
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/70612-11_00011",
+      "size": [
+        153,
+        63
+      ],
+      "rotation": 0,
+      "offset": [
+        70,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/70612-11_00012",
+      "size": [
+        153,
+        63
+      ],
+      "rotation": 90,
+      "offset": [
+        67,
+        20
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/70612-11_00013",
+      "size": [
+        153,
+        63
+      ],
+      "rotation": 0,
+      "offset": [
+        70,
+        26
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

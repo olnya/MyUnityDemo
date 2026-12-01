@@ -1,0 +1,72 @@
+{
+  "id": "436d34ac-d899-4a86-aa42-b8a3efb5a7b6",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/43/436d34ac-d899-4a86-aa42-b8a3efb5a7b6.json",
+  "original_resource_path": "tx/HandXieetx3/HandXieetx3",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_HandXieetx3_HandXieetx3__singlebattle__436d34ac",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_HandXieetx3_HandXieetx3__singlebattle__436d34ac/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_HandXieetx3_HandXieetx3__singlebattle__436d34ac/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_HandXieetx3_HandXieetx3__singlebattle__436d34ac/images",
+  "spine_version": "3.8.79",
+  "bones": 4,
+  "slots": 2,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "quanTX/xieezhua_01_00015",
+      "attachment_size": [
+        104,
+        115
+      ],
+      "atlas_original": [
+        31,
+        35
+      ]
+    },
+    {
+      "attachment": "quanTX/xieezhua_01_15",
+      "attachment_size": [
+        104,
+        115
+      ],
+      "atlas_original": [
+        31,
+        35
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "3fb2bcbdb8707d1a315ab0df810e31dd5dafe3415bd8555d11a3560128cf5c48",
+  "original_skeleton_sha256": "8b27bfad0ea4fef2a39f5c680c257b8ee1d496eb018cf70630ec467e1a70813c",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "quanTX/xieezhua_01_00015",
+      "size": [
+        31,
+        35
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

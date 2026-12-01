@@ -1,0 +1,494 @@
+{
+  "id": "a10f20db-3350-453e-816a-a1b5a8f8ea6f",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/a1/a10f20db-3350-453e-816a-a1b5a8f8ea6f.json",
+  "original_resource_path": "Qcunquan/Qcunquan",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qcunquan_Qcunquan__mpbattleres__a10f20db",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qcunquan_Qcunquan__mpbattleres__a10f20db/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qcunquan_Qcunquan__mpbattleres__a10f20db/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qcunquan_Qcunquan__mpbattleres__a10f20db/images",
+  "spine_version": "3.8.79",
+  "bones": 4,
+  "slots": 2,
+  "animations": [
+    "QcunquanA",
+    "QcunquanB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 19,
+  "images_created": 19,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "baiju0001",
+      "attachment_size": [
+        241,
+        212
+      ],
+      "atlas_original": [
+        75,
+        66
+      ]
+    },
+    {
+      "attachment": "baiju0002",
+      "attachment_size": [
+        241,
+        212
+      ],
+      "atlas_original": [
+        75,
+        66
+      ]
+    },
+    {
+      "attachment": "baiju0003",
+      "attachment_size": [
+        241,
+        212
+      ],
+      "atlas_original": [
+        75,
+        66
+      ]
+    },
+    {
+      "attachment": "baiju0004",
+      "attachment_size": [
+        241,
+        212
+      ],
+      "atlas_original": [
+        75,
+        66
+      ]
+    },
+    {
+      "attachment": "baiju0005",
+      "attachment_size": [
+        241,
+        212
+      ],
+      "atlas_original": [
+        75,
+        66
+      ]
+    },
+    {
+      "attachment": "baiju0006",
+      "attachment_size": [
+        241,
+        212
+      ],
+      "atlas_original": [
+        75,
+        66
+      ]
+    },
+    {
+      "attachment": "baiju0007",
+      "attachment_size": [
+        241,
+        212
+      ],
+      "atlas_original": [
+        75,
+        66
+      ]
+    },
+    {
+      "attachment": "baiju0008",
+      "attachment_size": [
+        241,
+        212
+      ],
+      "atlas_original": [
+        75,
+        66
+      ]
+    },
+    {
+      "attachment": "baiju0009",
+      "attachment_size": [
+        241,
+        212
+      ],
+      "atlas_original": [
+        75,
+        66
+      ]
+    },
+    {
+      "attachment": "baiju0010",
+      "attachment_size": [
+        241,
+        212
+      ],
+      "atlas_original": [
+        75,
+        66
+      ]
+    },
+    {
+      "attachment": "baiju0011",
+      "attachment_size": [
+        241,
+        212
+      ],
+      "atlas_original": [
+        75,
+        66
+      ]
+    },
+    {
+      "attachment": "baiju0012",
+      "attachment_size": [
+        241,
+        212
+      ],
+      "atlas_original": [
+        75,
+        66
+      ]
+    },
+    {
+      "attachment": "baiju0013",
+      "attachment_size": [
+        241,
+        212
+      ],
+      "atlas_original": [
+        75,
+        66
+      ]
+    },
+    {
+      "attachment": "baiju0014",
+      "attachment_size": [
+        241,
+        212
+      ],
+      "atlas_original": [
+        75,
+        66
+      ]
+    },
+    {
+      "attachment": "baiju0015",
+      "attachment_size": [
+        241,
+        212
+      ],
+      "atlas_original": [
+        75,
+        66
+      ]
+    },
+    {
+      "attachment": "quantou_00",
+      "attachment_size": [
+        400,
+        400
+      ],
+      "atlas_original": [
+        124,
+        124
+      ]
+    },
+    {
+      "attachment": "quantou_01",
+      "attachment_size": [
+        400,
+        400
+      ],
+      "atlas_original": [
+        124,
+        124
+      ]
+    },
+    {
+      "attachment": "quantou_02",
+      "attachment_size": [
+        400,
+        400
+      ],
+      "atlas_original": [
+        124,
+        124
+      ]
+    },
+    {
+      "attachment": "quantou_03",
+      "attachment_size": [
+        400,
+        400
+      ],
+      "atlas_original": [
+        124,
+        124
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "37c7c6b67dcac27afcb444fb80ecdac41bd8942032c4fd6c300623d24d71b4a3",
+  "original_skeleton_sha256": "35b36fd8645b029d57c66058b55eec305606cd499db63b134a98646cdceb05da",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "baiju0001",
+      "size": [
+        75,
+        66
+      ],
+      "rotation": 0,
+      "offset": [
+        27,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baiju0002",
+      "size": [
+        75,
+        66
+      ],
+      "rotation": 90,
+      "offset": [
+        19,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baiju0003",
+      "size": [
+        75,
+        66
+      ],
+      "rotation": 90,
+      "offset": [
+        20,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baiju0004",
+      "size": [
+        75,
+        66
+      ],
+      "rotation": 0,
+      "offset": [
+        14,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baiju0005",
+      "size": [
+        75,
+        66
+      ],
+      "rotation": 0,
+      "offset": [
+        15,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baiju0006",
+      "size": [
+        75,
+        66
+      ],
+      "rotation": 90,
+      "offset": [
+        17,
+        15
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baiju0007",
+      "size": [
+        75,
+        66
+      ],
+      "rotation": 0,
+      "offset": [
+        19,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baiju0008",
+      "size": [
+        75,
+        66
+      ],
+      "rotation": 90,
+      "offset": [
+        15,
+        18
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baiju0009",
+      "size": [
+        75,
+        66
+      ],
+      "rotation": 0,
+      "offset": [
+        15,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baiju0010",
+      "size": [
+        75,
+        66
+      ],
+      "rotation": 90,
+      "offset": [
+        19,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baiju0011",
+      "size": [
+        75,
+        66
+      ],
+      "rotation": 0,
+      "offset": [
+        15,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baiju0012",
+      "size": [
+        75,
+        66
+      ],
+      "rotation": 0,
+      "offset": [
+        15,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baiju0013",
+      "size": [
+        75,
+        66
+      ],
+      "rotation": 90,
+      "offset": [
+        17,
+        21
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baiju0014",
+      "size": [
+        75,
+        66
+      ],
+      "rotation": 90,
+      "offset": [
+        23,
+        25
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baiju0015",
+      "size": [
+        75,
+        66
+      ],
+      "rotation": 90,
+      "offset": [
+        27,
+        25
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quantou_00",
+      "size": [
+        124,
+        124
+      ],
+      "rotation": 90,
+      "offset": [
+        65,
+        70
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quantou_01",
+      "size": [
+        124,
+        124
+      ],
+      "rotation": 90,
+      "offset": [
+        54,
+        50
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quantou_02",
+      "size": [
+        124,
+        124
+      ],
+      "rotation": 90,
+      "offset": [
+        52,
+        48
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quantou_03",
+      "size": [
+        124,
+        124
+      ],
+      "rotation": 90,
+      "offset": [
+        50,
+        45
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

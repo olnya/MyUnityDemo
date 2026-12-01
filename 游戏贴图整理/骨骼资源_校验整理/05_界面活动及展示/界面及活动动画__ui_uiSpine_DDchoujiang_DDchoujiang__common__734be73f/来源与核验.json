@@ -1,0 +1,103 @@
+{
+  "id": "734be73f-6db4-48cb-859b-3f7d2cae6cb6",
+  "bundle": "common",
+  "source": "assets/assets/common/import/73/734be73f-6db4-48cb-859b-3f7d2cae6cb6.json",
+  "original_resource_path": "ui/uiSpine/DDchoujiang/DDchoujiang",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_DDchoujiang_DDchoujiang__common__734be73f",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_DDchoujiang_DDchoujiang__common__734be73f/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_DDchoujiang_DDchoujiang__common__734be73f/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_DDchoujiang_DDchoujiang__common__734be73f/images",
+  "spine_version": "3.8.79",
+  "bones": 16,
+  "slots": 32,
+  "animations": [
+    "atk01",
+    "atk02",
+    "atk03"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 5,
+  "images_created": 5,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "b4d3dedd8b6cf951dce983a92bf94d95713130244db11bca5d59d916a1ce7a57",
+  "original_skeleton_sha256": "ff5144c897f4b22a0727270f1381ba5c88c48baea0ae80668b710d2f30cdecf1",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "DDdeng01",
+      "size": [
+        99,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "DDdeng02",
+      "size": [
+        99,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        29,
+        31
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "DDtubiao",
+      "size": [
+        64,
+        64
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "DDzhuanpang",
+      "size": [
+        432,
+        456
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "DDzhuanpang2",
+      "size": [
+        396,
+        398
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

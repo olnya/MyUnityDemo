@@ -1,0 +1,88 @@
+{
+  "id": "ec460917-bd59-49e6-9c7a-7e11ce7e91dc",
+  "bundle": "common",
+  "source": "assets/assets/common/import/ec/ec460917-bd59-49e6-9c7a-7e11ce7e91dc.json",
+  "original_resource_path": "ui/uiSpine/liandan/liandan",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_liandan_liandan__common__ec460917",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_liandan_liandan__common__ec460917/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_liandan_liandan__common__ec460917/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_liandan_liandan__common__ec460917/images",
+  "spine_version": "3.8.79",
+  "bones": 4,
+  "slots": 4,
+  "animations": [
+    "liandan"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 4,
+  "images_created": 4,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "69932a3593946bad3e4785f4216cab7da5558d5feb4d668e7838d1e9884313f5",
+  "original_skeleton_sha256": "d8acf651def33f9cd9a6f603560fe9c572a8cb7e1858e52841d284d908f50daf",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "LD_gebo",
+      "size": [
+        147,
+        106
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "LD_shanzi",
+      "size": [
+        94,
+        130
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "LD_shenti",
+      "size": [
+        161,
+        309
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "LD_zhu",
+      "size": [
+        720,
+        770
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

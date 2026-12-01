@@ -1,0 +1,276 @@
+{
+  "skeleton": {
+    "hash": "hDU0HPF7Qapxt/GqIgMIV7aW6g8",
+    "spine": "3.8.79",
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.5,
+      "scaleY": 0.5
+    },
+    {
+      "name": "zhongxin",
+      "parent": "root"
+    },
+    {
+      "name": "jiuyinbaiguzhua_putong4",
+      "parent": "zhongxin",
+      "y": 0.7
+    }
+  ],
+  "slots": [
+    {
+      "name": "jiuyinbaiguzhua_putong4",
+      "bone": "jiuyinbaiguzhua_putong4"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "jiuyinbaiguzhua_putong4": {
+          "quanTX/7061gangmeng_00010": {
+            "y": -0.7,
+            "width": 256,
+            "height": 256
+          },
+          "quanTX/7061gangmeng_00011": {
+            "y": -0.7,
+            "width": 256,
+            "height": 256
+          },
+          "quanTX/7061gangmeng_00012": {
+            "y": -0.7,
+            "width": 256,
+            "height": 256
+          },
+          "quanTX/7061gangmeng_00013": {
+            "y": -0.7,
+            "width": 256,
+            "height": 256
+          },
+          "quanTX/7061gangmeng_00014": {
+            "y": -0.7,
+            "width": 256,
+            "height": 256
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "1": {
+      "slots": {
+        "jiuyinbaiguzhua_putong4": {
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 0.2,
+              "name": "quanTX/7061gangmeng_00010"
+            },
+            {
+              "time": 0.2333,
+              "name": "quanTX/7061gangmeng_00011"
+            },
+            {
+              "time": 0.2667,
+              "name": "quanTX/7061gangmeng_00012"
+            },
+            {
+              "time": 0.3,
+              "name": "quanTX/7061gangmeng_00013"
+            },
+            {
+              "time": 0.3333,
+              "name": "quanTX/7061gangmeng_00014"
+            },
+            {
+              "time": 0.3667,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "root": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667
+            }
+          ]
+        },
+        "jiuyinbaiguzhua_putong4": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3667
+            }
+          ],
+          "translate": [
+            {
+              "x": 195.36,
+              "y": 429.79,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3667,
+              "x": 195.36,
+              "y": 429.79
+            }
+          ],
+          "scale": [
+            {
+              "x": 5,
+              "y": 5,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3667,
+              "x": 5,
+              "y": 5
+            }
+          ]
+        },
+        "zhongxin": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.0333
+        },
+        {
+          "time": 0.1
+        },
+        {
+          "time": 0.2
+        },
+        {
+          "time": 0.5
+        }
+      ]
+    }
+  }
+}

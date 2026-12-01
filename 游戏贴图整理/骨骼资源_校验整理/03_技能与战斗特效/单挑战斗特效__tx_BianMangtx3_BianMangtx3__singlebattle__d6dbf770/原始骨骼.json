@@ -1,0 +1,385 @@
+{
+  "skeleton": {
+    "hash": "RIAr33/Mthu5zpzWdmqsEzH/9dM",
+    "spine": "3.8.79",
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone2",
+      "parent": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root",
+      "length": 445.53,
+      "rotation": 0.36,
+      "x": 0.09,
+      "y": -1.31
+    },
+    {
+      "name": "bone3",
+      "parent": "root"
+    },
+    {
+      "name": "bone4",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "bian_fucheng_hit0001",
+      "bone": "bone2"
+    },
+    {
+      "name": "bian_fuchen_she0001",
+      "bone": "bone"
+    },
+    {
+      "name": "bian_feng0002",
+      "bone": "bone3"
+    },
+    {
+      "name": "bian_feng2",
+      "bone": "bone4"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "bian_feng0002": {
+          "bian_feng0002": {
+            "width": 350,
+            "height": 180
+          },
+          "bian_feng0003": {
+            "width": 350,
+            "height": 180
+          },
+          "bian_feng0004": {
+            "width": 350,
+            "height": 180
+          }
+        },
+        "bian_feng2": {
+          "bian_feng0002": {
+            "width": 350,
+            "height": 180
+          },
+          "bian_feng0003": {
+            "width": 350,
+            "height": 180
+          },
+          "bian_feng0004": {
+            "width": 350,
+            "height": 180
+          }
+        },
+        "bian_fuchen_she0001": {
+          "bian_fuchen_she0001": {
+            "x": 243.49,
+            "y": 10.1,
+            "rotation": -0.36,
+            "width": 528,
+            "height": 412
+          },
+          "bian_fuchen_she0002": {
+            "x": 243.49,
+            "y": 10.1,
+            "rotation": -0.36,
+            "width": 528,
+            "height": 412
+          }
+        },
+        "bian_fucheng_hit0001": {
+          "bian_fucheng_hit0001": {
+            "width": 400,
+            "height": 400
+          },
+          "bian_fucheng_hit0002": {
+            "width": 400,
+            "height": 400
+          },
+          "bian_fucheng_hit0003": {
+            "width": 400,
+            "height": 400
+          },
+          "bian_fucheng_hit0004": {
+            "width": 400,
+            "height": 400
+          },
+          "bian_fucheng_hit0005": {
+            "width": 400,
+            "height": 400
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "1": {
+      "slots": {
+        "bian_feng0002": {
+          "attachment": [
+            {
+              "time": 0.4667,
+              "name": "bian_feng0002"
+            },
+            {
+              "time": 0.5,
+              "name": "bian_feng0003"
+            },
+            {
+              "time": 0.5333,
+              "name": "bian_feng0004"
+            },
+            {
+              "time": 0.5667,
+              "name": null
+            }
+          ]
+        },
+        "bian_feng2": {
+          "attachment": [
+            {
+              "time": 0.4667,
+              "name": "bian_feng0002"
+            },
+            {
+              "time": 0.5,
+              "name": "bian_feng0003"
+            },
+            {
+              "time": 0.5333,
+              "name": "bian_feng0004"
+            },
+            {
+              "time": 0.5667,
+              "name": null
+            }
+          ]
+        },
+        "bian_fuchen_she0001": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.4,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6333,
+              "color": "ffffffff",
+              "curve": 0.523,
+              "c4": 0.8
+            },
+            {
+              "time": 1,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "bian_fuchen_she0001"
+            },
+            {
+              "time": 0.5667,
+              "name": "bian_fuchen_she0002"
+            }
+          ]
+        },
+        "bian_fucheng_hit0001": {
+          "attachment": [
+            {
+              "time": 0.5667,
+              "name": "bian_fucheng_hit0001"
+            },
+            {
+              "time": 0.6,
+              "name": "bian_fucheng_hit0002"
+            },
+            {
+              "time": 0.6333,
+              "name": "bian_fucheng_hit0003"
+            },
+            {
+              "time": 0.6667,
+              "name": "bian_fucheng_hit0004"
+            },
+            {
+              "time": 0.7,
+              "name": "bian_fucheng_hit0005"
+            },
+            {
+              "time": 0.7333,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4
+            }
+          ],
+          "translate": [
+            {
+              "x": -196.99,
+              "y": 241.11,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "x": -196.99,
+              "y": 241.11,
+              "curve": 0.419,
+              "c4": 0.7
+            },
+            {
+              "time": 0.4,
+              "x": -139.5,
+              "y": 241.11
+            },
+            {
+              "time": 0.4667,
+              "x": 637.45,
+              "y": 241.11
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333
+            },
+            {
+              "time": 0.4667,
+              "x": 1.204,
+              "y": 1.543
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4
+            }
+          ]
+        },
+        "bone2": {
+          "rotate": [
+            {
+              "time": 0.5667
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.5667,
+              "x": 1196.82,
+              "y": 207.97
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.5667,
+              "x": 2,
+              "y": 2
+            },
+            {
+              "time": 0.7,
+              "x": 3,
+              "y": 3
+            }
+          ],
+          "shear": [
+            {
+              "time": 0.5667
+            }
+          ]
+        },
+        "bone3": {
+          "rotate": [
+            {
+              "time": 0.4667,
+              "angle": 20.42
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.4667,
+              "x": 305.02,
+              "y": 98.81
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.4667,
+              "x": 6,
+              "y": 6
+            }
+          ],
+          "shear": [
+            {
+              "time": 0.4667,
+              "y": 35.04
+            }
+          ]
+        },
+        "bone4": {
+          "rotate": [
+            {
+              "time": 0.4667,
+              "angle": 20.42
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.4667,
+              "x": 305.02,
+              "y": 98.81
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.4667,
+              "x": 6,
+              "y": 6
+            }
+          ],
+          "shear": [
+            {
+              "time": 0.4667,
+              "y": 35.04
+            }
+          ]
+        }
+      }
+    }
+  }
+}

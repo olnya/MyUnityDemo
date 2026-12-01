@@ -1,0 +1,374 @@
+{
+  "id": "0b73e174-4ef3-46e1-a8f0-072d5188c6fa",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/0b/0b73e174-4ef3-46e1-a8f0-072d5188c6fa.json",
+  "original_resource_path": "Qxisuijing/Qxisuijing",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qxisuijing_Qxisuijing__mpbattleres__0b73e174",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qxisuijing_Qxisuijing__mpbattleres__0b73e174/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qxisuijing_Qxisuijing__mpbattleres__0b73e174/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qxisuijing_Qxisuijing__mpbattleres__0b73e174/images",
+  "spine_version": "3.8.79",
+  "bones": 4,
+  "slots": 3,
+  "animations": [
+    "QxisuijingA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 26,
+  "images_created": 26,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "e81291fa4937cdf79be4f4e1a9f6175e1c6f0125c1343346f1386f172da50495",
+  "original_skeleton_sha256": "83c48bb4aa9e788c004bf2eaebca00a89c57d9de2bccf89c44e1f49ae29473b0",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "1992_lhsf_01",
+      "size": [
+        119,
+        187
+      ],
+      "rotation": 0,
+      "offset": [
+        11,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1992_lhsf_02",
+      "size": [
+        119,
+        187
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1992_lhsf_03",
+      "size": [
+        119,
+        187
+      ],
+      "rotation": 0,
+      "offset": [
+        17,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1992_lhsf_04",
+      "size": [
+        119,
+        187
+      ],
+      "rotation": 0,
+      "offset": [
+        17,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1992_lhsf_05",
+      "size": [
+        119,
+        187
+      ],
+      "rotation": 0,
+      "offset": [
+        17,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1992_lhsf_06",
+      "size": [
+        119,
+        187
+      ],
+      "rotation": 0,
+      "offset": [
+        15,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1992_lhsf_07",
+      "size": [
+        119,
+        187
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1992_lhsf_08",
+      "size": [
+        119,
+        187
+      ],
+      "rotation": 0,
+      "offset": [
+        17,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1992_lhsf_09",
+      "size": [
+        119,
+        187
+      ],
+      "rotation": 0,
+      "offset": [
+        14,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1992_lhsf_10",
+      "size": [
+        119,
+        187
+      ],
+      "rotation": 90,
+      "offset": [
+        11,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1992_lhsf_11",
+      "size": [
+        119,
+        187
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1992_lhsf_12",
+      "size": [
+        119,
+        187
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1992_lianhua_01",
+      "size": [
+        81,
+        58
+      ],
+      "rotation": 0,
+      "offset": [
+        18,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1992_lianhua_02",
+      "size": [
+        81,
+        58
+      ],
+      "rotation": 90,
+      "offset": [
+        13,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1992_lianhua_03",
+      "size": [
+        81,
+        58
+      ],
+      "rotation": 90,
+      "offset": [
+        10,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1992_lianhua_04",
+      "size": [
+        81,
+        58
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1992_lianhua_05",
+      "size": [
+        81,
+        58
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1992_lianhua_06",
+      "size": [
+        81,
+        58
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1992_lianhua_07",
+      "size": [
+        81,
+        58
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1992_lianhua_08",
+      "size": [
+        81,
+        58
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1992_lianhua_09",
+      "size": [
+        81,
+        58
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1992_lianhua_10",
+      "size": [
+        81,
+        58
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1992_lianhua_11",
+      "size": [
+        81,
+        58
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1992_lianhua_12",
+      "size": [
+        81,
+        58
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1992_lianhua_13",
+      "size": [
+        81,
+        58
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1992_lianhua_14",
+      "size": [
+        81,
+        58
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        7
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

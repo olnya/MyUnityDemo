@@ -1,0 +1,61 @@
+{
+  "id": "78d5472f-3a95-40c2-ac6b-c5988b7f445c",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/78/78d5472f-3a95-40c2-ac6b-c5988b7f445c.json",
+  "original_resource_path": "Tdudan/Tdudan",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Tdudan_Tdudan__mpbattleres__78d5472f",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Tdudan_Tdudan__mpbattleres__78d5472f/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Tdudan_Tdudan__mpbattleres__78d5472f/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Tdudan_Tdudan__mpbattleres__78d5472f/images",
+  "spine_version": "3.8.75",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "TdudanA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "dudan",
+      "attachment_size": [
+        135,
+        120
+      ],
+      "atlas_original": [
+        42,
+        37
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "aa50be8130e878fcc1480343d7b3a9201eada7ded0552924875d00312a125adc",
+  "original_skeleton_sha256": "81faac774846d4dd8ba6bbc871ac7d46075f44e8677bb66bc25b9d615bb41188",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "dudan",
+      "size": [
+        42,
+        37
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

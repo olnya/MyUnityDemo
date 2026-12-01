@@ -1,0 +1,142 @@
+{
+  "id": "fb015a84-8692-4f76-9e7b-472904ff47d9",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/fb/fb015a84-8692-4f76-9e7b-472904ff47d9.json",
+  "original_resource_path": "Txhlcx/Txhlcx",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Txhlcx_Txhlcx__mpbattleres__fb015a84",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Txhlcx_Txhlcx__mpbattleres__fb015a84/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Txhlcx_Txhlcx__mpbattleres__fb015a84/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Txhlcx_Txhlcx__mpbattleres__fb015a84/images",
+  "spine_version": "3.8.75",
+  "bones": 7,
+  "slots": 6,
+  "animations": [
+    "TxhlcxA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 3,
+  "images_created": 3,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "xuejian_00",
+      "attachment_size": [
+        80,
+        370
+      ],
+      "atlas_original": [
+        25,
+        115
+      ]
+    },
+    {
+      "attachment": "xue_00",
+      "attachment_size": [
+        350,
+        350
+      ],
+      "atlas_original": [
+        109,
+        109
+      ]
+    },
+    {
+      "attachment": "xue_00",
+      "attachment_size": [
+        350,
+        350
+      ],
+      "atlas_original": [
+        109,
+        109
+      ]
+    },
+    {
+      "attachment": "xue_00",
+      "attachment_size": [
+        350,
+        350
+      ],
+      "atlas_original": [
+        109,
+        109
+      ]
+    },
+    {
+      "attachment": "xue_00",
+      "attachment_size": [
+        350,
+        350
+      ],
+      "atlas_original": [
+        109,
+        109
+      ]
+    },
+    {
+      "attachment": "g2",
+      "attachment_size": [
+        355,
+        75
+      ],
+      "atlas_original": [
+        110,
+        23
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "58dc43a47597de1389d4c5157a6a2b941fb065ee0e4ab4244cb493c2641bc103",
+  "original_skeleton_sha256": "93085d58f0d4349bb06311dd4e3d8a4ff2500854cd7211ae82728868d725bea5",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "g2",
+      "size": [
+        110,
+        23
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xue_00",
+      "size": [
+        109,
+        109
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xuejian_00",
+      "size": [
+        25,
+        115
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

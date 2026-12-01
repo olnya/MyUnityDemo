@@ -1,0 +1,151 @@
+{
+  "skeleton": {
+    "hash": "107d8iTRrgEApTz0WX4wYlCv8xw",
+    "spine": "3.8.75",
+    "x": -112.41,
+    "y": -110.61,
+    "width": 217,
+    "height": 250,
+    "images": "./images/",
+    "audio": "E:/暴走/影遁之术"
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root",
+      "x": -4.41,
+      "y": 7.45
+    }
+  ],
+  "slots": [
+    {
+      "name": "yan01",
+      "bone": "bone",
+      "attachment": "yan07"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "yan01": {
+          "yan01": {
+            "x": 0.5,
+            "width": 217,
+            "height": 218
+          },
+          "yan02": {
+            "x": 0.5,
+            "width": 217,
+            "height": 218
+          },
+          "yan03": {
+            "x": 0.5,
+            "width": 217,
+            "height": 218
+          },
+          "yan04": {
+            "x": 0.5,
+            "width": 217,
+            "height": 218
+          },
+          "yan05": {
+            "x": 0.5,
+            "width": 217,
+            "height": 218
+          },
+          "yan06": {
+            "x": 0.5,
+            "width": 217,
+            "height": 218
+          },
+          "yan07": {
+            "x": 0.5,
+            "width": 217,
+            "height": 218
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "sfx_qinggong_wav": {}
+  },
+  "animations": {
+    "QwuhuaXSA": {
+      "slots": {
+        "yan01": {
+          "color": [
+            {
+              "time": 0.4,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "yan01"
+            },
+            {
+              "time": 0.0667,
+              "name": "yan02"
+            },
+            {
+              "time": 0.1333,
+              "name": "yan03"
+            },
+            {
+              "time": 0.2,
+              "name": "yan04"
+            },
+            {
+              "time": 0.2667,
+              "name": "yan05"
+            },
+            {
+              "time": 0.3333,
+              "name": "yan06"
+            },
+            {
+              "time": 0.4,
+              "name": "yan07"
+            },
+            {
+              "time": 0.6,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone": {
+          "rotate": [
+            {}
+          ],
+          "translate": [
+            {
+              "y": 155.53
+            }
+          ],
+          "scale": [
+            {
+              "x": 3,
+              "y": 3
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "name": "sfx_qinggong_wav"
+        }
+      ]
+    }
+  }
+}

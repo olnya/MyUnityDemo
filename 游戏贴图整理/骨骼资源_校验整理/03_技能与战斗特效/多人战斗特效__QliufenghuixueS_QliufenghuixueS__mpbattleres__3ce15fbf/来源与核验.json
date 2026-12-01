@@ -1,0 +1,102 @@
+{
+  "id": "3ce15fbf-8d9f-4654-9a0d-e0011d20691f",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/3c/3ce15fbf-8d9f-4654-9a0d-e0011d20691f.json",
+  "original_resource_path": "QliufenghuixueS/QliufenghuixueS",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__QliufenghuixueS_QliufenghuixueS__mpbattleres__3ce15fbf",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__QliufenghuixueS_QliufenghuixueS__mpbattleres__3ce15fbf/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__QliufenghuixueS_QliufenghuixueS__mpbattleres__3ce15fbf/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__QliufenghuixueS_QliufenghuixueS__mpbattleres__3ce15fbf/images",
+  "spine_version": "3.8.79",
+  "bones": 23,
+  "slots": 18,
+  "animations": [
+    "QliufenghuixueSA",
+    "QliufenghuixueSB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 5,
+  "images_created": 5,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "a3b82e47931bf7e0a7bfac28c9dd184bbc6e801062df7fabf871f9c05b168223",
+  "original_skeleton_sha256": "b67fa60f3516feb99e876c8ada6cf70193698986a98b178b5379ca76e8b44107",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "baguanei",
+      "size": [
+        138,
+        142
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baguawai",
+      "size": [
+        295,
+        297
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "di1mian",
+      "size": [
+        258,
+        258
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dilieda",
+      "size": [
+        260,
+        260
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        29
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dilieguang",
+      "size": [
+        164,
+        264
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        4
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

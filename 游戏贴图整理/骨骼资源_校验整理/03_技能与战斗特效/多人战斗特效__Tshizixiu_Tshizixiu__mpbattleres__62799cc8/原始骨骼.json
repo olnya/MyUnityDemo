@@ -1,0 +1,77 @@
+{
+  "skeleton": {
+    "hash": "FL6PYyk7XIZxdpTHJLtsjgiDnJg",
+    "spine": "3.8.79",
+    "x": -140,
+    "y": -38.75,
+    "width": 280,
+    "height": 77.5,
+    "images": "./images/",
+    "audio": "D:/暴走/动画/暴走新动画源文件/暗器琴/特效/暗器琴/1799atk/"
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "zhenSSS",
+      "parent": "root",
+      "scaleX": 2.5,
+      "scaleY": 2.5
+    }
+  ],
+  "slots": [
+    {
+      "name": "zhenSSS",
+      "bone": "zhenSSS",
+      "attachment": "zhenSSS"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "zhenSSS": {
+          "zhenSSS": {
+            "width": 112,
+            "height": 31
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "TshizixiuA": {
+      "bones": {
+        "zhenSSS": {
+          "rotate": [
+            {
+              "angle": -122.4,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333,
+              "angle": -122.4
+            }
+          ]
+        }
+      }
+    },
+    "TshizixiuB": {
+      "bones": {
+        "zhenSSS": {
+          "rotate": [
+            {
+              "angle": 122.4,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333,
+              "angle": 122.4
+            }
+          ]
+        }
+      }
+    }
+  }
+}

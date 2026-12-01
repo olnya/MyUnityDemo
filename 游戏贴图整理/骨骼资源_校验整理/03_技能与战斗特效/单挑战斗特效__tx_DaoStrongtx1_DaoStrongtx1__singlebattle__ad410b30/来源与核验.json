@@ -1,0 +1,133 @@
+{
+  "id": "ad410b30-2310-49b1-bb19-df305e3b36b9",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/ad/ad410b30-2310-49b1-bb19-df305e3b36b9.json",
+  "original_resource_path": "tx/DaoStrongtx1/DaoStrongtx1",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_DaoStrongtx1_DaoStrongtx1__singlebattle__ad410b30",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_DaoStrongtx1_DaoStrongtx1__singlebattle__ad410b30/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_DaoStrongtx1_DaoStrongtx1__singlebattle__ad410b30/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_DaoStrongtx1_DaoStrongtx1__singlebattle__ad410b30/images",
+  "spine_version": "3.8.79",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 4,
+  "images_created": 4,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "texiao/gangmeng/hjq_00006",
+      "attachment_size": [
+        285,
+        190
+      ],
+      "atlas_original": [
+        228,
+        152
+      ]
+    },
+    {
+      "attachment": "texiao/gangmeng/hjq_00010",
+      "attachment_size": [
+        285,
+        190
+      ],
+      "atlas_original": [
+        228,
+        152
+      ]
+    },
+    {
+      "attachment": "texiao/gangmeng/hjq_00012",
+      "attachment_size": [
+        285,
+        190
+      ],
+      "atlas_original": [
+        228,
+        152
+      ]
+    },
+    {
+      "attachment": "texiao/gangmeng/hjq_00013",
+      "attachment_size": [
+        285,
+        190
+      ],
+      "atlas_original": [
+        228,
+        152
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "6800feca4757baaa6f2b8b983a4596fd6b516b8b040854af046e17018afae5cb",
+  "original_skeleton_sha256": "292b26cf5211ecdd885059ca9afc35fc9f254cffd3e096bf7e0c6185af04cc8c",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "texiao/gangmeng/hjq_00006",
+      "size": [
+        228,
+        152
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmeng/hjq_00010",
+      "size": [
+        228,
+        152
+      ],
+      "rotation": 0,
+      "offset": [
+        58,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmeng/hjq_00012",
+      "size": [
+        228,
+        152
+      ],
+      "rotation": 90,
+      "offset": [
+        91,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmeng/hjq_00013",
+      "size": [
+        228,
+        152
+      ],
+      "rotation": 90,
+      "offset": [
+        129,
+        2
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

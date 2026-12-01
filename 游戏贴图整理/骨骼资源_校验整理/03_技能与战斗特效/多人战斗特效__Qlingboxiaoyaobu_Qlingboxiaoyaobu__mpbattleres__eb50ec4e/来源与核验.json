@@ -1,0 +1,271 @@
+{
+  "id": "eb50ec4e-35b5-44b6-b349-993310691b5d",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/eb/eb50ec4e-35b5-44b6-b349-993310691b5d.json",
+  "original_resource_path": "Qlingboxiaoyaobu/Qlingboxiaoyaobu",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qlingboxiaoyaobu_Qlingboxiaoyaobu__mpbattleres__eb50ec4e",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qlingboxiaoyaobu_Qlingboxiaoyaobu__mpbattleres__eb50ec4e/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qlingboxiaoyaobu_Qlingboxiaoyaobu__mpbattleres__eb50ec4e/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qlingboxiaoyaobu_Qlingboxiaoyaobu__mpbattleres__eb50ec4e/images",
+  "spine_version": "3.8.79",
+  "bones": 82,
+  "slots": 24,
+  "animations": [
+    "QlingboxiaoyaobuA",
+    "QlingboxiaoyaobuB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 18,
+  "images_created": 18,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "780685d5c354be867aeb44cb392f0b64d3730723b69d1a68227764ba62fc6146",
+  "original_skeleton_sha256": "b909fff0743be43540a7cfe1dd344fd2900ca4a66d586845c731bab276f227a2",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "compose_line30001",
+      "size": [
+        175,
+        8
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "compose_line30002",
+      "size": [
+        175,
+        8
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "compose_line30003",
+      "size": [
+        175,
+        8
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "compose_line30004",
+      "size": [
+        175,
+        8
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "compose_line30005",
+      "size": [
+        175,
+        8
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "compose_line30006",
+      "size": [
+        175,
+        8
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "compose_line30007",
+      "size": [
+        175,
+        8
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "compose_line30008",
+      "size": [
+        175,
+        8
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "compose_line30009",
+      "size": [
+        175,
+        8
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "compose_line30010",
+      "size": [
+        175,
+        8
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "compose_line30011",
+      "size": [
+        175,
+        8
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "compose_line30012",
+      "size": [
+        175,
+        8
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "compose_line30013",
+      "size": [
+        175,
+        8
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "compose_line30014",
+      "size": [
+        175,
+        8
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "di1mian",
+      "size": [
+        256,
+        254
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "qg_lanying",
+      "size": [
+        374,
+        496
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "star",
+      "size": [
+        44,
+        48
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xingxing2",
+      "size": [
+        64,
+        63
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

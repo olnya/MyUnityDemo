@@ -1,0 +1,203 @@
+{
+  "skeleton": {
+    "hash": "Sl0YEUowWUFKPYaeTZ1matCFq3s",
+    "spine": "3.8.75",
+    "x": -120,
+    "y": -120,
+    "width": 240,
+    "height": 240,
+    "images": "",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root"
+    },
+    {
+      "name": "bone2",
+      "parent": "bone",
+      "length": 124.02,
+      "rotation": 90.92
+    }
+  ],
+  "slots": [
+    {
+      "name": "hwsj0001",
+      "bone": "bone2",
+      "attachment": "hwsj0013"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "hwsj0001": {
+          "hwsj0001": {
+            "width": 240,
+            "height": 240
+          },
+          "hwsj0002": {
+            "rotation": -90.92,
+            "width": 240,
+            "height": 240
+          },
+          "hwsj0003": {
+            "rotation": -90.92,
+            "width": 240,
+            "height": 240
+          },
+          "hwsj0004": {
+            "rotation": -90.92,
+            "width": 240,
+            "height": 240
+          },
+          "hwsj0005": {
+            "rotation": -90.92,
+            "width": 240,
+            "height": 240
+          },
+          "hwsj0006": {
+            "rotation": -90.92,
+            "width": 240,
+            "height": 240
+          },
+          "hwsj0007": {
+            "rotation": -90.92,
+            "width": 240,
+            "height": 240
+          },
+          "hwsj0008": {
+            "rotation": -90.92,
+            "width": 240,
+            "height": 240
+          },
+          "hwsj0009": {
+            "rotation": -90.92,
+            "width": 240,
+            "height": 240
+          },
+          "hwsj0010": {
+            "rotation": -90.92,
+            "width": 240,
+            "height": 240
+          },
+          "hwsj0011": {
+            "rotation": -90.92,
+            "width": 240,
+            "height": 240
+          },
+          "hwsj0012": {
+            "rotation": -90.92,
+            "width": 240,
+            "height": 240
+          },
+          "hwsj0013": {
+            "rotation": -90.92,
+            "width": 240,
+            "height": 240
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "sfx_yanwu_wav": {}
+  },
+  "animations": {
+    "SheiwsjA": {
+      "slots": {
+        "hwsj0001": {
+          "attachment": [
+            {
+              "name": "hwsj0001"
+            },
+            {
+              "time": 0.0333,
+              "name": "hwsj0002"
+            },
+            {
+              "time": 0.0667,
+              "name": "hwsj0003"
+            },
+            {
+              "time": 0.1,
+              "name": "hwsj0004"
+            },
+            {
+              "time": 0.1333,
+              "name": "hwsj0005"
+            },
+            {
+              "time": 0.1667,
+              "name": "hwsj0006"
+            },
+            {
+              "time": 0.2,
+              "name": "hwsj0007"
+            },
+            {
+              "time": 0.2333,
+              "name": "hwsj0008"
+            },
+            {
+              "time": 0.2667,
+              "name": "hwsj0009"
+            },
+            {
+              "time": 0.3,
+              "name": "hwsj0010"
+            },
+            {
+              "time": 0.3333,
+              "name": "hwsj0011"
+            },
+            {
+              "time": 0.3667,
+              "name": "hwsj0012"
+            },
+            {
+              "time": 0.4,
+              "name": "hwsj0013"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone2": {
+          "rotate": [
+            {}
+          ],
+          "translate": [
+            {
+              "y": 152.98
+            }
+          ],
+          "scale": [
+            {
+              "x": 1.6,
+              "y": 1.6
+            }
+          ],
+          "shear": [
+            {}
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.4
+        }
+      ],
+      "events": [
+        {
+          "name": "sfx_yanwu_wav"
+        }
+      ]
+    }
+  }
+}

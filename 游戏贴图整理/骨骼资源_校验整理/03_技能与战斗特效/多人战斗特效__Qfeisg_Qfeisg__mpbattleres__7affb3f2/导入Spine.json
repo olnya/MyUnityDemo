@@ -1,0 +1,362 @@
+{
+  "skeleton": {
+    "hash": "Wj5WRsedXO2zCPuMQSq1GhV5kgo",
+    "spine": "3.8.79",
+    "x": -235.94,
+    "y": -125.03,
+    "width": 726.67,
+    "height": 698.72,
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root"
+    },
+    {
+      "name": "QfeisgA",
+      "parent": "bone",
+      "length": 182,
+      "rotation": 90.31,
+      "x": 127.4,
+      "y": 222.94,
+      "scaleX": 2.7949,
+      "scaleY": 2.7949
+    }
+  ],
+  "slots": [
+    {
+      "name": "fsg0001",
+      "bone": "QfeisgA",
+      "attachment": "fsg0014"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "fsg0001": {
+          "fsg0001": {
+            "x": 0.5,
+            "rotation": -90.31,
+            "width": 260,
+            "height": 250
+          },
+          "fsg0002": {
+            "x": 0.5,
+            "rotation": -90.31,
+            "width": 260,
+            "height": 250
+          },
+          "fsg0003": {
+            "x": 0.5,
+            "rotation": -90.31,
+            "width": 260,
+            "height": 250
+          },
+          "fsg0004": {
+            "x": 0.5,
+            "rotation": -90.31,
+            "width": 260,
+            "height": 250
+          },
+          "fsg0005": {
+            "x": 0.5,
+            "rotation": -90.31,
+            "width": 260,
+            "height": 250
+          },
+          "fsg0006": {
+            "x": 0.5,
+            "rotation": -90.31,
+            "width": 260,
+            "height": 250
+          },
+          "fsg0007": {
+            "x": 0.5,
+            "rotation": -90.31,
+            "width": 260,
+            "height": 250
+          },
+          "fsg0008": {
+            "x": 0.5,
+            "rotation": -90.31,
+            "width": 260,
+            "height": 250
+          },
+          "fsg0009": {
+            "x": 0.5,
+            "rotation": -90.31,
+            "width": 260,
+            "height": 250
+          },
+          "fsg0010": {
+            "x": 0.5,
+            "rotation": -90.31,
+            "width": 260,
+            "height": 250
+          },
+          "fsg0011": {
+            "x": 0.5,
+            "rotation": -90.31,
+            "width": 260,
+            "height": 250
+          },
+          "fsg0012": {
+            "x": 0.5,
+            "rotation": -90.31,
+            "width": 260,
+            "height": 250
+          },
+          "fsg0013": {
+            "x": 0.5,
+            "rotation": -90.31,
+            "width": 260,
+            "height": 250
+          },
+          "fsg0014": {
+            "x": 0.5,
+            "rotation": -90.31,
+            "width": 260,
+            "height": 250
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "hit": {}
+  },
+  "animations": {
+    "QfeisgA": {
+      "slots": {
+        "fsg0001": {
+          "attachment": [
+            {
+              "name": "fsg0001"
+            },
+            {
+              "time": 0.0333,
+              "name": "fsg0002"
+            },
+            {
+              "time": 0.0667,
+              "name": "fsg0003"
+            },
+            {
+              "time": 0.1,
+              "name": "fsg0004"
+            },
+            {
+              "time": 0.1333,
+              "name": "fsg0005"
+            },
+            {
+              "time": 0.1667,
+              "name": "fsg0006"
+            },
+            {
+              "time": 0.2,
+              "name": "fsg0007"
+            },
+            {
+              "time": 0.2333,
+              "name": "fsg0008"
+            },
+            {
+              "time": 0.2667,
+              "name": "fsg0009"
+            },
+            {
+              "time": 0.3,
+              "name": "fsg0010"
+            },
+            {
+              "time": 0.3333,
+              "name": "fsg0011"
+            },
+            {
+              "time": 0.3667,
+              "name": "fsg0012"
+            },
+            {
+              "time": 0.4,
+              "name": "fsg0013"
+            },
+            {
+              "time": 0.4333,
+              "name": "fsg0014"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "QfeisgA": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4333
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4333
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4333
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4333
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.4333
+        }
+      ],
+      "events": [
+        {
+          "time": 0.2333,
+          "name": "hit"
+        }
+      ]
+    },
+    "QfeisgB": {
+      "slots": {
+        "fsg0001": {
+          "attachment": [
+            {
+              "name": "fsg0001"
+            },
+            {
+              "time": 0.0333,
+              "name": "fsg0002"
+            },
+            {
+              "time": 0.0667,
+              "name": "fsg0003"
+            },
+            {
+              "time": 0.1,
+              "name": "fsg0004"
+            },
+            {
+              "time": 0.1333,
+              "name": "fsg0005"
+            },
+            {
+              "time": 0.1667,
+              "name": "fsg0006"
+            },
+            {
+              "time": 0.2,
+              "name": "fsg0007"
+            },
+            {
+              "time": 0.2333,
+              "name": "fsg0008"
+            },
+            {
+              "time": 0.2667,
+              "name": "fsg0009"
+            },
+            {
+              "time": 0.3,
+              "name": "fsg0010"
+            },
+            {
+              "time": 0.3333,
+              "name": "fsg0011"
+            },
+            {
+              "time": 0.3667,
+              "name": "fsg0012"
+            },
+            {
+              "time": 0.4,
+              "name": "fsg0013"
+            },
+            {
+              "time": 0.4333,
+              "name": "fsg0014"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "QfeisgA": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4333
+            }
+          ],
+          "translate": [
+            {
+              "x": -292.99,
+              "y": -6.98,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4333,
+              "x": -292.99,
+              "y": -6.98
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4333
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4333
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.4333
+        }
+      ],
+      "events": [
+        {
+          "time": 0.2333,
+          "name": "hit"
+        }
+      ]
+    }
+  }
+}

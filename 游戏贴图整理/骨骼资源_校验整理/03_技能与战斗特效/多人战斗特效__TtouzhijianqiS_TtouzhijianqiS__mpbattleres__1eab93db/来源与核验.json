@@ -1,0 +1,109 @@
+{
+  "id": "1eab93db-3205-4772-b709-50d31fe04100",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/1e/1eab93db-3205-4772-b709-50d31fe04100.json",
+  "original_resource_path": "TtouzhijianqiS/TtouzhijianqiS",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__TtouzhijianqiS_TtouzhijianqiS__mpbattleres__1eab93db",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__TtouzhijianqiS_TtouzhijianqiS__mpbattleres__1eab93db/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__TtouzhijianqiS_TtouzhijianqiS__mpbattleres__1eab93db/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__TtouzhijianqiS_TtouzhijianqiS__mpbattleres__1eab93db/images",
+  "spine_version": "3.8.75",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "TtouzhijianqiSA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 3,
+  "images_created": 3,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "touzhijianqi_02",
+      "attachment_size": [
+        200,
+        200
+      ],
+      "atlas_original": [
+        62,
+        62
+      ]
+    },
+    {
+      "attachment": "touzhijianqi_03",
+      "attachment_size": [
+        200,
+        200
+      ],
+      "atlas_original": [
+        62,
+        62
+      ]
+    },
+    {
+      "attachment": "touzhijianqi_04",
+      "attachment_size": [
+        200,
+        200
+      ],
+      "atlas_original": [
+        62,
+        62
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "4a8e600157778be38202262c5d0ceb2b6015137c9591760c61eb7abab120291e",
+  "original_skeleton_sha256": "e200fd77a3c9394077690e009cbc3a6cac35d5c827830923fe92f2a48e1a0054",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "touzhijianqi_02",
+      "size": [
+        62,
+        62
+      ],
+      "rotation": 0,
+      "offset": [
+        16,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "touzhijianqi_03",
+      "size": [
+        62,
+        62
+      ],
+      "rotation": 90,
+      "offset": [
+        16,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "touzhijianqi_04",
+      "size": [
+        62,
+        62
+      ],
+      "rotation": 90,
+      "offset": [
+        16,
+        10
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

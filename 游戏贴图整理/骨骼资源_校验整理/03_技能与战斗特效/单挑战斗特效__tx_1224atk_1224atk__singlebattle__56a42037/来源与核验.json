@@ -1,0 +1,155 @@
+{
+  "id": "56a42037-6193-4b96-af96-26797f281253",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/56/56a42037-6193-4b96-af96-26797f281253.json",
+  "original_resource_path": "tx/1224atk/1224atk",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_1224atk_1224atk__singlebattle__56a42037",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_1224atk_1224atk__singlebattle__56a42037/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_1224atk_1224atk__singlebattle__56a42037/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_1224atk_1224atk__singlebattle__56a42037/images",
+  "spine_version": "3.8.79",
+  "bones": 9,
+  "slots": 6,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 4,
+  "images_created": 4,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "TX/ty_huan_00",
+      "attachment_size": [
+        40,
+        40
+      ],
+      "atlas_original": [
+        12,
+        12
+      ]
+    },
+    {
+      "attachment": "TX/ty_huan_00",
+      "attachment_size": [
+        40,
+        40
+      ],
+      "atlas_original": [
+        12,
+        12
+      ]
+    },
+    {
+      "attachment": "TX/ty_shuidi_00",
+      "attachment_size": [
+        40,
+        58
+      ],
+      "atlas_original": [
+        12,
+        17
+      ]
+    },
+    {
+      "attachment": "TX/ty_xingguang_00",
+      "attachment_size": [
+        100,
+        100
+      ],
+      "atlas_original": [
+        30,
+        30
+      ]
+    },
+    {
+      "attachment": "TX/ty_xingguang_00",
+      "attachment_size": [
+        100,
+        100
+      ],
+      "atlas_original": [
+        30,
+        30
+      ]
+    },
+    {
+      "attachment": "TX/yanyaoshui",
+      "attachment_size": [
+        512,
+        512
+      ],
+      "atlas_original": [
+        154,
+        154
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "2d0d4067ed1a2d128697369c92caa9b23887951d69c32435d7cd1c562fe5be86",
+  "original_skeleton_sha256": "acb0cd17c14de4700d590055d6f901ef813fe3fa04c8fcd1d148c22a97bce3ea",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "TX/ty_huan_00",
+      "size": [
+        12,
+        12
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "TX/ty_shuidi_00",
+      "size": [
+        12,
+        17
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "TX/ty_xingguang_00",
+      "size": [
+        30,
+        30
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "TX/yanyaoshui",
+      "size": [
+        154,
+        154
+      ],
+      "rotation": 90,
+      "offset": [
+        38,
+        18
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

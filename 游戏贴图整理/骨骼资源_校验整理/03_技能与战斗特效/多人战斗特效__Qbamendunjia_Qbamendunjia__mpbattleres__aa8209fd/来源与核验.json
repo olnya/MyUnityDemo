@@ -1,0 +1,470 @@
+{
+  "id": "aa8209fd-43d8-4842-91b1-11aa161c08b3",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/aa/aa8209fd-43d8-4842-91b1-11aa161c08b3.json",
+  "original_resource_path": "Qbamendunjia/Qbamendunjia",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qbamendunjia_Qbamendunjia__mpbattleres__aa8209fd",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qbamendunjia_Qbamendunjia__mpbattleres__aa8209fd/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qbamendunjia_Qbamendunjia__mpbattleres__aa8209fd/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qbamendunjia_Qbamendunjia__mpbattleres__aa8209fd/images",
+  "spine_version": "3.8.75",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "QbamendunjiaA",
+    "QbamendunjiaB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 18,
+  "images_created": 18,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "bamendunjia_00",
+      "attachment_size": [
+        150,
+        250
+      ],
+      "atlas_original": [
+        51,
+        85
+      ]
+    },
+    {
+      "attachment": "bamendunjia_01",
+      "attachment_size": [
+        150,
+        250
+      ],
+      "atlas_original": [
+        51,
+        85
+      ]
+    },
+    {
+      "attachment": "bamendunjia_02",
+      "attachment_size": [
+        150,
+        250
+      ],
+      "atlas_original": [
+        51,
+        85
+      ]
+    },
+    {
+      "attachment": "bamendunjia_03",
+      "attachment_size": [
+        150,
+        250
+      ],
+      "atlas_original": [
+        51,
+        85
+      ]
+    },
+    {
+      "attachment": "bamendunjia_04",
+      "attachment_size": [
+        150,
+        250
+      ],
+      "atlas_original": [
+        51,
+        85
+      ]
+    },
+    {
+      "attachment": "bamendunjia_05",
+      "attachment_size": [
+        150,
+        250
+      ],
+      "atlas_original": [
+        51,
+        85
+      ]
+    },
+    {
+      "attachment": "bamendunjia_06",
+      "attachment_size": [
+        150,
+        250
+      ],
+      "atlas_original": [
+        51,
+        85
+      ]
+    },
+    {
+      "attachment": "bamendunjia_07",
+      "attachment_size": [
+        150,
+        250
+      ],
+      "atlas_original": [
+        51,
+        85
+      ]
+    },
+    {
+      "attachment": "bamendunjia_08",
+      "attachment_size": [
+        150,
+        250
+      ],
+      "atlas_original": [
+        51,
+        85
+      ]
+    },
+    {
+      "attachment": "bamendunjia_09",
+      "attachment_size": [
+        150,
+        250
+      ],
+      "atlas_original": [
+        51,
+        85
+      ]
+    },
+    {
+      "attachment": "bamendunjia_10",
+      "attachment_size": [
+        150,
+        250
+      ],
+      "atlas_original": [
+        51,
+        85
+      ]
+    },
+    {
+      "attachment": "bamendunjia_11",
+      "attachment_size": [
+        150,
+        250
+      ],
+      "atlas_original": [
+        51,
+        85
+      ]
+    },
+    {
+      "attachment": "bamendunjia_12",
+      "attachment_size": [
+        150,
+        250
+      ],
+      "atlas_original": [
+        51,
+        85
+      ]
+    },
+    {
+      "attachment": "bamendunjia_13",
+      "attachment_size": [
+        150,
+        250
+      ],
+      "atlas_original": [
+        51,
+        85
+      ]
+    },
+    {
+      "attachment": "bamendunjia_14",
+      "attachment_size": [
+        150,
+        250
+      ],
+      "atlas_original": [
+        51,
+        85
+      ]
+    },
+    {
+      "attachment": "bamendunjia_15",
+      "attachment_size": [
+        150,
+        250
+      ],
+      "atlas_original": [
+        51,
+        85
+      ]
+    },
+    {
+      "attachment": "bamendunjia_16",
+      "attachment_size": [
+        150,
+        250
+      ],
+      "atlas_original": [
+        51,
+        85
+      ]
+    },
+    {
+      "attachment": "bamendunjia_17",
+      "attachment_size": [
+        150,
+        250
+      ],
+      "atlas_original": [
+        51,
+        85
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "0fe684c2becdc6aa3dfd3161f364314524d1081300e0ddd1321c68bb2db691e8",
+  "original_skeleton_sha256": "6464626dcdc2a6e807181a6bc06b11908b22a9a901670e33c2b3679f7b08df48",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "bamendunjia_00",
+      "size": [
+        51,
+        85
+      ],
+      "rotation": 90,
+      "offset": [
+        19,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bamendunjia_01",
+      "size": [
+        51,
+        85
+      ],
+      "rotation": 90,
+      "offset": [
+        17,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bamendunjia_02",
+      "size": [
+        51,
+        85
+      ],
+      "rotation": 90,
+      "offset": [
+        9,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bamendunjia_03",
+      "size": [
+        51,
+        85
+      ],
+      "rotation": 90,
+      "offset": [
+        7,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bamendunjia_04",
+      "size": [
+        51,
+        85
+      ],
+      "rotation": 90,
+      "offset": [
+        7,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bamendunjia_05",
+      "size": [
+        51,
+        85
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bamendunjia_06",
+      "size": [
+        51,
+        85
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bamendunjia_07",
+      "size": [
+        51,
+        85
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bamendunjia_08",
+      "size": [
+        51,
+        85
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bamendunjia_09",
+      "size": [
+        51,
+        85
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bamendunjia_10",
+      "size": [
+        51,
+        85
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bamendunjia_11",
+      "size": [
+        51,
+        85
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bamendunjia_12",
+      "size": [
+        51,
+        85
+      ],
+      "rotation": 90,
+      "offset": [
+        7,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bamendunjia_13",
+      "size": [
+        51,
+        85
+      ],
+      "rotation": 90,
+      "offset": [
+        9,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bamendunjia_14",
+      "size": [
+        51,
+        85
+      ],
+      "rotation": 90,
+      "offset": [
+        10,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bamendunjia_15",
+      "size": [
+        51,
+        85
+      ],
+      "rotation": 90,
+      "offset": [
+        10,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bamendunjia_16",
+      "size": [
+        51,
+        85
+      ],
+      "rotation": 90,
+      "offset": [
+        9,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bamendunjia_17",
+      "size": [
+        51,
+        85
+      ],
+      "rotation": 90,
+      "offset": [
+        10,
+        4
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

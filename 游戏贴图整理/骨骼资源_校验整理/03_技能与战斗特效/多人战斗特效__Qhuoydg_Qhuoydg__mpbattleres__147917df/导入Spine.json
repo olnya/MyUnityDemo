@@ -1,0 +1,437 @@
+{
+  "skeleton": {
+    "hash": "WlMbg1o028x7VGi/CZqbv1dHOHw=",
+    "spine": "3.8.75",
+    "x": -90,
+    "y": -115,
+    "width": 180,
+    "height": 231,
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "tx",
+      "parent": "root"
+    },
+    {
+      "name": "bone2",
+      "parent": "tx",
+      "length": 287,
+      "rotation": 0.2
+    }
+  ],
+  "slots": [
+    {
+      "name": "huoydg0001",
+      "bone": "bone2",
+      "attachment": "huoydg0022"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "huoydg0001": {
+          "huoydg0001": {
+            "y": 0.5,
+            "width": 180,
+            "height": 231
+          },
+          "huoydg0002": {
+            "y": 0.5,
+            "rotation": -0.2,
+            "width": 180,
+            "height": 231
+          },
+          "huoydg0003": {
+            "y": 0.5,
+            "rotation": -0.2,
+            "width": 180,
+            "height": 231
+          },
+          "huoydg0004": {
+            "y": 0.5,
+            "rotation": -0.2,
+            "width": 180,
+            "height": 231
+          },
+          "huoydg0005": {
+            "y": 0.5,
+            "rotation": -0.2,
+            "width": 180,
+            "height": 231
+          },
+          "huoydg0006": {
+            "y": 0.5,
+            "rotation": -0.2,
+            "width": 180,
+            "height": 231
+          },
+          "huoydg0007": {
+            "y": 0.5,
+            "rotation": -0.2,
+            "width": 180,
+            "height": 231
+          },
+          "huoydg0008": {
+            "y": 0.5,
+            "rotation": -0.2,
+            "width": 180,
+            "height": 231
+          },
+          "huoydg0009": {
+            "y": 0.5,
+            "rotation": -0.2,
+            "width": 180,
+            "height": 231
+          },
+          "huoydg0010": {
+            "y": 0.5,
+            "rotation": -0.2,
+            "width": 180,
+            "height": 231
+          },
+          "huoydg0011": {
+            "y": 0.5,
+            "rotation": -0.2,
+            "width": 180,
+            "height": 231
+          },
+          "huoydg0012": {
+            "y": 0.5,
+            "rotation": -0.2,
+            "width": 180,
+            "height": 231
+          },
+          "huoydg0013": {
+            "y": 0.5,
+            "rotation": -0.2,
+            "width": 180,
+            "height": 231
+          },
+          "huoydg0014": {
+            "y": 0.5,
+            "rotation": -0.2,
+            "width": 180,
+            "height": 231
+          },
+          "huoydg0015": {
+            "y": 0.5,
+            "rotation": -0.2,
+            "width": 180,
+            "height": 231
+          },
+          "huoydg0016": {
+            "y": 0.5,
+            "rotation": -0.2,
+            "width": 180,
+            "height": 231
+          },
+          "huoydg0017": {
+            "y": 0.5,
+            "rotation": -0.2,
+            "width": 180,
+            "height": 231
+          },
+          "huoydg0018": {
+            "y": 0.5,
+            "rotation": -0.2,
+            "width": 180,
+            "height": 231
+          },
+          "huoydg0019": {
+            "y": 0.5,
+            "rotation": -0.2,
+            "width": 180,
+            "height": 231
+          },
+          "huoydg0020": {
+            "y": 0.5,
+            "rotation": -0.2,
+            "width": 180,
+            "height": 231
+          },
+          "huoydg0021": {
+            "y": 0.5,
+            "rotation": -0.2,
+            "width": 180,
+            "height": 231
+          },
+          "huoydg0022": {
+            "y": 0.5,
+            "rotation": -0.2,
+            "width": 180,
+            "height": 231
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "hit": {},
+    "sfx_blood_wav": {}
+  },
+  "animations": {
+    "QhuoydgA": {
+      "slots": {
+        "huoydg0001": {
+          "attachment": [
+            {
+              "name": "huoydg0001"
+            },
+            {
+              "time": 0.0333,
+              "name": "huoydg0002"
+            },
+            {
+              "time": 0.0667,
+              "name": "huoydg0003"
+            },
+            {
+              "time": 0.1,
+              "name": "huoydg0004"
+            },
+            {
+              "time": 0.1333,
+              "name": "huoydg0005"
+            },
+            {
+              "time": 0.1667,
+              "name": "huoydg0006"
+            },
+            {
+              "time": 0.2,
+              "name": "huoydg0007"
+            },
+            {
+              "time": 0.2333,
+              "name": "huoydg0008"
+            },
+            {
+              "time": 0.2667,
+              "name": "huoydg0009"
+            },
+            {
+              "time": 0.3,
+              "name": "huoydg0010"
+            },
+            {
+              "time": 0.3333,
+              "name": "huoydg0011"
+            },
+            {
+              "time": 0.3667,
+              "name": "huoydg0012"
+            },
+            {
+              "time": 0.4,
+              "name": "huoydg0013"
+            },
+            {
+              "time": 0.4333,
+              "name": "huoydg0014"
+            },
+            {
+              "time": 0.4667,
+              "name": "huoydg0015"
+            },
+            {
+              "time": 0.5,
+              "name": "huoydg0016"
+            },
+            {
+              "time": 0.5333,
+              "name": "huoydg0017"
+            },
+            {
+              "time": 0.5667,
+              "name": "huoydg0018"
+            },
+            {
+              "time": 0.6,
+              "name": "huoydg0019"
+            },
+            {
+              "time": 0.6333,
+              "name": "huoydg0020"
+            },
+            {
+              "time": 0.6667,
+              "name": "huoydg0021"
+            },
+            {
+              "time": 0.7,
+              "name": "huoydg0022"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone2": {
+          "translate": [
+            {
+              "x": -67.37,
+              "y": 42.55
+            }
+          ],
+          "scale": [
+            {
+              "x": 3,
+              "y": 3
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.7
+        }
+      ],
+      "events": [
+        {
+          "name": "sfx_blood_wav"
+        },
+        {
+          "time": 0.1667,
+          "name": "hit"
+        }
+      ]
+    },
+    "QhuoydgB": {
+      "slots": {
+        "huoydg0001": {
+          "attachment": [
+            {
+              "name": "huoydg0001"
+            },
+            {
+              "time": 0.0333,
+              "name": "huoydg0002"
+            },
+            {
+              "time": 0.0667,
+              "name": "huoydg0003"
+            },
+            {
+              "time": 0.1,
+              "name": "huoydg0004"
+            },
+            {
+              "time": 0.1333,
+              "name": "huoydg0005"
+            },
+            {
+              "time": 0.1667,
+              "name": "huoydg0006"
+            },
+            {
+              "time": 0.2,
+              "name": "huoydg0007"
+            },
+            {
+              "time": 0.2333,
+              "name": "huoydg0008"
+            },
+            {
+              "time": 0.2667,
+              "name": "huoydg0009"
+            },
+            {
+              "time": 0.3,
+              "name": "huoydg0010"
+            },
+            {
+              "time": 0.3333,
+              "name": "huoydg0011"
+            },
+            {
+              "time": 0.3667,
+              "name": "huoydg0012"
+            },
+            {
+              "time": 0.4,
+              "name": "huoydg0013"
+            },
+            {
+              "time": 0.4333,
+              "name": "huoydg0014"
+            },
+            {
+              "time": 0.4667,
+              "name": "huoydg0015"
+            },
+            {
+              "time": 0.5,
+              "name": "huoydg0016"
+            },
+            {
+              "time": 0.5333,
+              "name": "huoydg0017"
+            },
+            {
+              "time": 0.5667,
+              "name": "huoydg0018"
+            },
+            {
+              "time": 0.6,
+              "name": "huoydg0019"
+            },
+            {
+              "time": 0.6333,
+              "name": "huoydg0020"
+            },
+            {
+              "time": 0.6667,
+              "name": "huoydg0021"
+            },
+            {
+              "time": 0.7,
+              "name": "huoydg0022"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone2": {
+          "rotate": [
+            {
+              "angle": -102
+            }
+          ],
+          "translate": [
+            {
+              "x": 6.35,
+              "y": 365.01
+            }
+          ],
+          "scale": [
+            {
+              "x": 3,
+              "y": 3
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.7
+        }
+      ],
+      "events": [
+        {
+          "name": "sfx_blood_wav"
+        },
+        {
+          "time": 0.1667,
+          "name": "hit"
+        }
+      ]
+    }
+  }
+}

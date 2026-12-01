@@ -1,0 +1,142 @@
+{
+  "id": "17d95840-9d24-43be-8e5e-1c59196b4ff6",
+  "bundle": "common",
+  "source": "assets/assets/common/import/17/17d95840-9d24-43be-8e5e-1c59196b4ff6.json",
+  "original_resource_path": "ui/uiSpine/weather/thunder/leiyutian",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_weather_thunder_leiyutian__common__17d95840",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_weather_thunder_leiyutian__common__17d95840/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_weather_thunder_leiyutian__common__17d95840/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_weather_thunder_leiyutian__common__17d95840/images",
+  "spine_version": "3.8.79",
+  "bones": 9,
+  "slots": 9,
+  "animations": [
+    "atk01",
+    "atk02",
+    "atk03"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 8,
+  "images_created": 8,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "1520d23f362c60206b14d1fec86662c7d20a30a50ffa38724dcde3dfb7b64f99",
+  "original_skeleton_sha256": "25b0cfce46d7ee40890faea1ee98b9a87fb75b1e7e0ee482e564c9c936401d3f",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "leiyuS-0001",
+      "size": [
+        550,
+        400
+      ],
+      "rotation": 0,
+      "offset": [
+        11,
+        72
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "leiyuS-0002",
+      "size": [
+        550,
+        400
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        109
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "leiyuS-0003",
+      "size": [
+        550,
+        400
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        46
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xiayu10001",
+      "size": [
+        401,
+        524
+      ],
+      "rotation": 90,
+      "offset": [
+        15,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xiayu10002",
+      "size": [
+        401,
+        524
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        86
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xiayu10003",
+      "size": [
+        401,
+        524
+      ],
+      "rotation": 90,
+      "offset": [
+        68,
+        23
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xiayu10004",
+      "size": [
+        401,
+        524
+      ],
+      "rotation": 90,
+      "offset": [
+        15,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yushanpingS",
+      "size": [
+        164,
+        270
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "id": "03ad9875-0aad-4eef-9d05-e34f419bc522",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/03/03ad9875-0aad-4eef-9d05-e34f419bc522.json",
+  "original_resource_path": "yuwang/yuwang",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__yuwang_yuwang__mpbattleres__03ad9875",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__yuwang_yuwang__mpbattleres__03ad9875/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__yuwang_yuwang__mpbattleres__03ad9875/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__yuwang_yuwang__mpbattleres__03ad9875/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "yuwang"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 11,
+  "images_created": 11,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "images/hzyuwang_00",
+      "attachment_size": [
+        200,
+        100
+      ],
+      "atlas_original": [
+        160,
+        80
+      ]
+    },
+    {
+      "attachment": "images/hzyuwang_01",
+      "attachment_size": [
+        200,
+        100
+      ],
+      "atlas_original": [
+        160,
+        80
+      ]
+    },
+    {
+      "attachment": "images/hzyuwang_02",
+      "attachment_size": [
+        200,
+        100
+      ],
+      "atlas_original": [
+        160,
+        80
+      ]
+    },
+    {
+      "attachment": "images/hzyuwang_03",
+      "attachment_size": [
+        200,
+        100
+      ],
+      "atlas_original": [
+        160,
+        80
+      ]
+    },
+    {
+      "attachment": "images/hzyuwang_04",
+      "attachment_size": [
+        200,
+        100
+      ],
+      "atlas_original": [
+        160,
+        80
+      ]
+    },
+    {
+      "attachment": "images/hzyuwang_05",
+      "attachment_size": [
+        200,
+        100
+      ],
+      "atlas_original": [
+        160,
+        80
+      ]
+    },
+    {
+      "attachment": "images/hzyuwang_06",
+      "attachment_size": [
+        200,
+        100
+      ],
+      "atlas_original": [
+        160,
+        80
+      ]
+    },
+    {
+      "attachment": "images/hzyuwang_07",
+      "attachment_size": [
+        200,
+        100
+      ],
+      "atlas_original": [
+        160,
+        80
+      ]
+    },
+    {
+      "attachment": "images/hzyuwang_08",
+      "attachment_size": [
+        200,
+        100
+      ],
+      "atlas_original": [
+        160,
+        80
+      ]
+    },
+    {
+      "attachment": "images/hzyuwang_09",
+      "attachment_size": [
+        200,
+        100
+      ],
+      "atlas_original": [
+        160,
+        80
+      ]
+    },
+    {
+      "attachment": "images/hzyuwang_10",
+      "attachment_size": [
+        200,
+        100
+      ],
+      "atlas_original": [
+        160,
+        80
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "210d5e1efde2754d3f37651016f466435f2367222eaa5edf9880019930bac293",
+  "original_skeleton_sha256": "1954a4edc4b8fd3082511554b955816f48fa7685e2ab7d0694497087d391ade4",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "images/hzyuwang_00",
+      "size": [
+        160,
+        80
+      ],
+      "rotation": 0,
+      "offset": [
+        68,
+        28
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/hzyuwang_01",
+      "size": [
+        160,
+        80
+      ],
+      "rotation": 0,
+      "offset": [
+        56,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/hzyuwang_02",
+      "size": [
+        160,
+        80
+      ],
+      "rotation": 0,
+      "offset": [
+        44,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/hzyuwang_03",
+      "size": [
+        160,
+        80
+      ],
+      "rotation": 0,
+      "offset": [
+        20,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/hzyuwang_04",
+      "size": [
+        160,
+        80
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/hzyuwang_05",
+      "size": [
+        160,
+        80
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/hzyuwang_06",
+      "size": [
+        160,
+        80
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/hzyuwang_07",
+      "size": [
+        160,
+        80
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        17
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/hzyuwang_08",
+      "size": [
+        160,
+        80
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/hzyuwang_09",
+      "size": [
+        160,
+        80
+      ],
+      "rotation": 0,
+      "offset": [
+        14,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/hzyuwang_10",
+      "size": [
+        160,
+        80
+      ],
+      "rotation": 0,
+      "offset": [
+        18,
+        9
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

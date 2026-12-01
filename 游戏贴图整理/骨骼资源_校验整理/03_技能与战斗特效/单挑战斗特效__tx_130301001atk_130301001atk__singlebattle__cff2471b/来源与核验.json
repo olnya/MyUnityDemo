@@ -1,0 +1,301 @@
+{
+  "id": "cff2471b-fa00-4c41-85a9-18c9ce1402bf",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/cf/cff2471b-fa00-4c41-85a9-18c9ce1402bf.json",
+  "original_resource_path": "tx/130301001atk/130301001atk",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_130301001atk_130301001atk__singlebattle__cff2471b",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_130301001atk_130301001atk__singlebattle__cff2471b/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_130301001atk_130301001atk__singlebattle__cff2471b/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_130301001atk_130301001atk__singlebattle__cff2471b/images",
+  "spine_version": "3.8.79",
+  "bones": 5,
+  "slots": 2,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 11,
+  "images_created": 11,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "texiao/1303/1303bao_00",
+      "attachment_size": [
+        700,
+        300
+      ],
+      "atlas_original": [
+        350,
+        150
+      ]
+    },
+    {
+      "attachment": "texiao/1303/1303bao_02",
+      "attachment_size": [
+        700,
+        300
+      ],
+      "atlas_original": [
+        350,
+        150
+      ]
+    },
+    {
+      "attachment": "texiao/1303/1303bao_04",
+      "attachment_size": [
+        700,
+        300
+      ],
+      "atlas_original": [
+        350,
+        150
+      ]
+    },
+    {
+      "attachment": "texiao/1303/1303bao_06",
+      "attachment_size": [
+        700,
+        300
+      ],
+      "atlas_original": [
+        350,
+        150
+      ]
+    },
+    {
+      "attachment": "texiao/1303/1303bao_08",
+      "attachment_size": [
+        700,
+        300
+      ],
+      "atlas_original": [
+        350,
+        150
+      ]
+    },
+    {
+      "attachment": "texiao/1303/1303qiu_00",
+      "attachment_size": [
+        370,
+        370
+      ],
+      "atlas_original": [
+        185,
+        185
+      ]
+    },
+    {
+      "attachment": "texiao/1303/1303qiu_02",
+      "attachment_size": [
+        370,
+        370
+      ],
+      "atlas_original": [
+        185,
+        185
+      ]
+    },
+    {
+      "attachment": "texiao/1303/1303qiu_04",
+      "attachment_size": [
+        370,
+        370
+      ],
+      "atlas_original": [
+        185,
+        185
+      ]
+    },
+    {
+      "attachment": "texiao/1303/1303qiu_06",
+      "attachment_size": [
+        370,
+        370
+      ],
+      "atlas_original": [
+        185,
+        185
+      ]
+    },
+    {
+      "attachment": "texiao/1303/1303qiu_08",
+      "attachment_size": [
+        370,
+        370
+      ],
+      "atlas_original": [
+        185,
+        185
+      ]
+    },
+    {
+      "attachment": "texiao/1303/1303qiu_10",
+      "attachment_size": [
+        370,
+        370
+      ],
+      "atlas_original": [
+        185,
+        185
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "694b8fd9a41b3e7ed3479b78b1d419299aaddafc2a5ea3dda414e064ad9c8cc4",
+  "original_skeleton_sha256": "eb6c2bc1c2098217907a6d0d323d04616483c321cd4a552d55ce7d989401c13c",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "texiao/1303/1303bao_00",
+      "size": [
+        350,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        26,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1303/1303bao_02",
+      "size": [
+        350,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1303/1303bao_04",
+      "size": [
+        350,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1303/1303bao_06",
+      "size": [
+        350,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1303/1303bao_08",
+      "size": [
+        350,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        21,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1303/1303qiu_00",
+      "size": [
+        185,
+        185
+      ],
+      "rotation": 0,
+      "offset": [
+        39,
+        40
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1303/1303qiu_02",
+      "size": [
+        185,
+        185
+      ],
+      "rotation": 0,
+      "offset": [
+        32,
+        31
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1303/1303qiu_04",
+      "size": [
+        185,
+        185
+      ],
+      "rotation": 0,
+      "offset": [
+        24,
+        23
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1303/1303qiu_06",
+      "size": [
+        185,
+        185
+      ],
+      "rotation": 0,
+      "offset": [
+        14,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1303/1303qiu_08",
+      "size": [
+        185,
+        185
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1303/1303qiu_10",
+      "size": [
+        185,
+        185
+      ],
+      "rotation": 90,
+      "offset": [
+        13,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

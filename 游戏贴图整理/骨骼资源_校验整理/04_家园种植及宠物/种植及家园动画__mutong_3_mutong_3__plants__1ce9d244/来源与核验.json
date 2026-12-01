@@ -1,0 +1,205 @@
+{
+  "id": "1ce9d244-0a3b-40f9-a637-bc61726e357f",
+  "bundle": "plants",
+  "source": "assets/assets/plants/import/1c/1ce9d244-0a3b-40f9-a637-bc61726e357f.json",
+  "original_resource_path": "mutong_3/mutong_3",
+  "title": "种植及家园动画",
+  "meaning": "家园、植物、虫害或种植操作的动画，保留原始资源名。",
+  "category": "04_家园种植及宠物",
+  "folder": "04_家园种植及宠物/种植及家园动画__mutong_3_mutong_3__plants__1ce9d244",
+  "skeleton_file": "04_家园种植及宠物/种植及家园动画__mutong_3_mutong_3__plants__1ce9d244/导入Spine.json",
+  "atlas_file": "04_家园种植及宠物/种植及家园动画__mutong_3_mutong_3__plants__1ce9d244/图集.atlas",
+  "images_dir": "04_家园种植及宠物/种植及家园动画__mutong_3_mutong_3__plants__1ce9d244/images",
+  "spine_version": "3.8.79",
+  "bones": 3,
+  "slots": 2,
+  "animations": [
+    "stand_03"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 13,
+  "images_created": 13,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "52ac864faa55ffadb05f000d6adc4c64e80386d76289243c62586a6f0e11ca8f",
+  "original_skeleton_sha256": "8f9f9a42c551a02c57a79495cc1da1350f5f9a3c5f3e4ff3240ea542c045c3f1",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "mutong_1",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        33,
+        34
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "mutong_2",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        17,
+        19
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "mutong_3",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shuiwen_00",
+      "size": [
+        370,
+        120
+      ],
+      "rotation": 90,
+      "offset": [
+        126,
+        49
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shuiwen_02",
+      "size": [
+        370,
+        120
+      ],
+      "rotation": 90,
+      "offset": [
+        121,
+        47
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shuiwen_04",
+      "size": [
+        370,
+        120
+      ],
+      "rotation": 0,
+      "offset": [
+        94,
+        43
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shuiwen_06",
+      "size": [
+        370,
+        120
+      ],
+      "rotation": 0,
+      "offset": [
+        76,
+        18
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shuiwen_08",
+      "size": [
+        370,
+        120
+      ],
+      "rotation": 0,
+      "offset": [
+        52,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shuiwen_10",
+      "size": [
+        370,
+        120
+      ],
+      "rotation": 0,
+      "offset": [
+        33,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shuiwen_12",
+      "size": [
+        370,
+        120
+      ],
+      "rotation": 0,
+      "offset": [
+        22,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shuiwen_14",
+      "size": [
+        370,
+        120
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        32
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shuiwen_16",
+      "size": [
+        370,
+        120
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        28
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shuiwen_18",
+      "size": [
+        370,
+        120
+      ],
+      "rotation": 0,
+      "offset": [
+        72,
+        25
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

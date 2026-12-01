@@ -1,0 +1,349 @@
+{
+  "id": "3ce77322-58d0-408f-a26f-6cf29e5b1e65",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/3c/3ce77322-58d0-408f-a26f-6cf29e5b1e65.json",
+  "original_resource_path": "tx/JianSudutx1/JianSudutx1",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_JianSudutx1_JianSudutx1__singlebattle__3ce77322",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_JianSudutx1_JianSudutx1__singlebattle__3ce77322/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_JianSudutx1_JianSudutx1__singlebattle__3ce77322/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_JianSudutx1_JianSudutx1__singlebattle__3ce77322/images",
+  "spine_version": "3.8.79",
+  "bones": 5,
+  "slots": 4,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 13,
+  "images_created": 13,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "suduj1_00",
+      "attachment_size": [
+        260,
+        100
+      ],
+      "atlas_original": [
+        78,
+        30
+      ]
+    },
+    {
+      "attachment": "suduj2_00",
+      "attachment_size": [
+        75,
+        500
+      ],
+      "atlas_original": [
+        23,
+        150
+      ]
+    },
+    {
+      "attachment": "suduj2_01",
+      "attachment_size": [
+        75,
+        500
+      ],
+      "atlas_original": [
+        23,
+        150
+      ]
+    },
+    {
+      "attachment": "suduj2_02",
+      "attachment_size": [
+        75,
+        500
+      ],
+      "atlas_original": [
+        23,
+        150
+      ]
+    },
+    {
+      "attachment": "suduj2_03",
+      "attachment_size": [
+        75,
+        500
+      ],
+      "atlas_original": [
+        23,
+        150
+      ]
+    },
+    {
+      "attachment": "sudujsj1_00",
+      "attachment_size": [
+        450,
+        128
+      ],
+      "atlas_original": [
+        135,
+        38
+      ]
+    },
+    {
+      "attachment": "sudujsj1_01",
+      "attachment_size": [
+        450,
+        128
+      ],
+      "atlas_original": [
+        135,
+        38
+      ]
+    },
+    {
+      "attachment": "sudujsj1_02",
+      "attachment_size": [
+        450,
+        128
+      ],
+      "atlas_original": [
+        135,
+        38
+      ]
+    },
+    {
+      "attachment": "sudujsj1_03",
+      "attachment_size": [
+        450,
+        128
+      ],
+      "atlas_original": [
+        135,
+        38
+      ]
+    },
+    {
+      "attachment": "suduline1_00",
+      "attachment_size": [
+        500,
+        180
+      ],
+      "atlas_original": [
+        150,
+        54
+      ]
+    },
+    {
+      "attachment": "suduline1_01",
+      "attachment_size": [
+        500,
+        180
+      ],
+      "atlas_original": [
+        150,
+        54
+      ]
+    },
+    {
+      "attachment": "suduline1_02",
+      "attachment_size": [
+        500,
+        180
+      ],
+      "atlas_original": [
+        150,
+        54
+      ]
+    },
+    {
+      "attachment": "suduline1_03",
+      "attachment_size": [
+        500,
+        180
+      ],
+      "atlas_original": [
+        150,
+        54
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "7076e711735d251f2b35a7314c5b3086206932629aa2fffadfa711a4a0e31ee8",
+  "original_skeleton_sha256": "32d3830b036a04aafcc9687726338084d8648eef7717ea158da651d0af2ddf50",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "suduj1_00",
+      "size": [
+        78,
+        30
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "suduj2_00",
+      "size": [
+        23,
+        150
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "suduj2_01",
+      "size": [
+        23,
+        150
+      ],
+      "rotation": 90,
+      "offset": [
+        7,
+        30
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "suduj2_02",
+      "size": [
+        23,
+        150
+      ],
+      "rotation": 90,
+      "offset": [
+        12,
+        52
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "suduj2_03",
+      "size": [
+        23,
+        150
+      ],
+      "rotation": 90,
+      "offset": [
+        16,
+        71
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sudujsj1_00",
+      "size": [
+        135,
+        38
+      ],
+      "rotation": 0,
+      "offset": [
+        23,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sudujsj1_01",
+      "size": [
+        135,
+        38
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sudujsj1_02",
+      "size": [
+        135,
+        38
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sudujsj1_03",
+      "size": [
+        135,
+        38
+      ],
+      "rotation": 0,
+      "offset": [
+        21,
+        18
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "suduline1_00",
+      "size": [
+        150,
+        54
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "suduline1_01",
+      "size": [
+        150,
+        54
+      ],
+      "rotation": 0,
+      "offset": [
+        17,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "suduline1_02",
+      "size": [
+        150,
+        54
+      ],
+      "rotation": 0,
+      "offset": [
+        37,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "suduline1_03",
+      "size": [
+        150,
+        54
+      ],
+      "rotation": 0,
+      "offset": [
+        36,
+        5
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "id": "d9a3f316-bf72-4174-9170-e8bac5b25a76",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/d9/d9a3f316-bf72-4174-9170-e8bac5b25a76.json",
+  "original_resource_path": "tx/DaoSudutx1/DaoSudutx1",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_DaoSudutx1_DaoSudutx1__singlebattle__d9a3f316",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_DaoSudutx1_DaoSudutx1__singlebattle__d9a3f316/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_DaoSudutx1_DaoSudutx1__singlebattle__d9a3f316/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_DaoSudutx1_DaoSudutx1__singlebattle__d9a3f316/images",
+  "spine_version": "3.8.79",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 6,
+  "images_created": 6,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "texiao/sududao/sudupugong_00011",
+      "attachment_size": [
+        335,
+        75
+      ],
+      "atlas_original": [
+        201,
+        45
+      ]
+    },
+    {
+      "attachment": "texiao/sududao/sudupugong_00013",
+      "attachment_size": [
+        335,
+        75
+      ],
+      "atlas_original": [
+        201,
+        45
+      ]
+    },
+    {
+      "attachment": "texiao/sududao/sudupugong_00015",
+      "attachment_size": [
+        335,
+        75
+      ],
+      "atlas_original": [
+        201,
+        45
+      ]
+    },
+    {
+      "attachment": "texiao/sududao/sudupugong_00017",
+      "attachment_size": [
+        335,
+        75
+      ],
+      "atlas_original": [
+        201,
+        45
+      ]
+    },
+    {
+      "attachment": "texiao/sududao/sudupugong_00019",
+      "attachment_size": [
+        335,
+        75
+      ],
+      "atlas_original": [
+        201,
+        45
+      ]
+    },
+    {
+      "attachment": "texiao/sududao/sudupugong_00021",
+      "attachment_size": [
+        335,
+        75
+      ],
+      "atlas_original": [
+        201,
+        45
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "66b461d19633a6a6570b3760a1372f7725bc6611318d63d453715114ab0dc4ea",
+  "original_skeleton_sha256": "7c0b15e24bbd54a53e112882d3effac09fdf4f504e0803698b154a86ed71e778",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "texiao/sududao/sudupugong_00011",
+      "size": [
+        201,
+        45
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/sududao/sudupugong_00013",
+      "size": [
+        201,
+        45
+      ],
+      "rotation": 0,
+      "offset": [
+        26,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/sududao/sudupugong_00015",
+      "size": [
+        201,
+        45
+      ],
+      "rotation": 0,
+      "offset": [
+        46,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/sududao/sudupugong_00017",
+      "size": [
+        201,
+        45
+      ],
+      "rotation": 0,
+      "offset": [
+        50,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/sududao/sudupugong_00019",
+      "size": [
+        201,
+        45
+      ],
+      "rotation": 0,
+      "offset": [
+        99,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/sududao/sudupugong_00021",
+      "size": [
+        201,
+        45
+      ],
+      "rotation": 0,
+      "offset": [
+        94,
+        1
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

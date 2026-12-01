@@ -1,0 +1,77 @@
+{
+  "id": "f452c8dc-6ca5-497d-a8dd-9f5a106c6ee1",
+  "bundle": "common",
+  "source": "assets/assets/common/import/f4/f452c8dc-6ca5-497d-a8dd-9f5a106c6ee1.json",
+  "original_resource_path": "ui/uiSpine/spbattle/wutian",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_spbattle_wutian__common__f452c8dc",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_spbattle_wutian__common__f452c8dc/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_spbattle_wutian__common__f452c8dc/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_spbattle_wutian__common__f452c8dc/images",
+  "spine_version": "3.8.79",
+  "bones": 6,
+  "slots": 5,
+  "animations": [
+    "atk01",
+    "atk02",
+    "atk03"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 3,
+  "images_created": 3,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "89909e532286a5f8a57919d5e5a62ae977c9111b40e52710aef1eefb3ae48a57",
+  "original_skeleton_sha256": "004b7644dd708a823b6e1e05391840ad931bf07ab11ef689dba8193238fdf14a",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "wutian_01",
+      "size": [
+        164,
+        126
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "wutian_02",
+      "size": [
+        249,
+        442
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "wutian_02_h",
+      "size": [
+        205,
+        205
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

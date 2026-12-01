@@ -1,0 +1,49 @@
+{
+  "id": "d4a3e0b3-ca5b-478e-928a-387ce0f0a30e",
+  "bundle": "plants",
+  "source": "assets/assets/plants/import/d4/d4a3e0b3-ca5b-478e-928a-387ce0f0a30e.json",
+  "original_resource_path": "baoku_01/baoku_01",
+  "title": "种植及家园动画",
+  "meaning": "家园、植物、虫害或种植操作的动画，保留原始资源名。",
+  "category": "04_家园种植及宠物",
+  "folder": "04_家园种植及宠物/种植及家园动画__baoku_01_baoku_01__plants__d4a3e0b3",
+  "skeleton_file": "04_家园种植及宠物/种植及家园动画__baoku_01_baoku_01__plants__d4a3e0b3/导入Spine.json",
+  "atlas_file": "04_家园种植及宠物/种植及家园动画__baoku_01_baoku_01__plants__d4a3e0b3/图集.atlas",
+  "images_dir": "04_家园种植及宠物/种植及家园动画__baoku_01_baoku_01__plants__d4a3e0b3/images",
+  "spine_version": "3.8.79",
+  "bones": 1,
+  "slots": 1,
+  "animations": [
+    "atk"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "5f6f9c61e39c13c9da71113303ee48682125b15374ee8b6e9deda861af10a7f2",
+  "original_skeleton_sha256": "0f85912cdcbae4ea16812568ebeeb722c0b176be1c219007ba956937354308cf",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "baoku_01",
+      "size": [
+        160,
+        160
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

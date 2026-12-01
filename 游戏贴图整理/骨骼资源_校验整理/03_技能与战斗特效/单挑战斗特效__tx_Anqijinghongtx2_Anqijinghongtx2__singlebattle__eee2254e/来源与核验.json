@@ -1,0 +1,283 @@
+{
+  "id": "eee2254e-6cc4-41d1-bc14-f79a7397aa9b",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/ee/eee2254e-6cc4-41d1-bc14-f79a7397aa9b.json",
+  "original_resource_path": "tx/Anqijinghongtx2/Anqijinghongtx2",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_Anqijinghongtx2_Anqijinghongtx2__singlebattle__eee2254e",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_Anqijinghongtx2_Anqijinghongtx2__singlebattle__eee2254e/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_Anqijinghongtx2_Anqijinghongtx2__singlebattle__eee2254e/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_Anqijinghongtx2_Anqijinghongtx2__singlebattle__eee2254e/images",
+  "spine_version": "3.8.79",
+  "bones": 12,
+  "slots": 6,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 19,
+  "images_created": 19,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "eb1e62a2cb5c7b88d4c3f7a33b548af9081a0e40b701dd3720f5dfe09eae8285",
+  "original_skeleton_sha256": "ec194881933ae15f50bc5897ea970cf34e2a5b90dcfdb3930b74cb927005387b",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "jinghong_hit_00",
+      "size": [
+        256,
+        258
+      ],
+      "rotation": 90,
+      "offset": [
+        29,
+        59
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jinghong_hit_01",
+      "size": [
+        256,
+        258
+      ],
+      "rotation": 90,
+      "offset": [
+        45,
+        52
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jinghong_hit_02",
+      "size": [
+        256,
+        258
+      ],
+      "rotation": 90,
+      "offset": [
+        40,
+        46
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jinghong_hit_03",
+      "size": [
+        256,
+        258
+      ],
+      "rotation": 0,
+      "offset": [
+        35,
+        43
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jinghong_hit_04",
+      "size": [
+        256,
+        258
+      ],
+      "rotation": 0,
+      "offset": [
+        31,
+        39
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jinghong_hit_05",
+      "size": [
+        256,
+        258
+      ],
+      "rotation": 0,
+      "offset": [
+        31,
+        40
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jinghong_hit_06",
+      "size": [
+        256,
+        258
+      ],
+      "rotation": 90,
+      "offset": [
+        37,
+        37
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jinghong_hit_07",
+      "size": [
+        256,
+        258
+      ],
+      "rotation": 0,
+      "offset": [
+        65,
+        76
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jinghong_hit_08",
+      "size": [
+        256,
+        258
+      ],
+      "rotation": 0,
+      "offset": [
+        64,
+        75
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jinghong_line_00",
+      "size": [
+        373,
+        244
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jinghong_line_01",
+      "size": [
+        373,
+        244
+      ],
+      "rotation": 90,
+      "offset": [
+        9,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jinghong_line_02",
+      "size": [
+        373,
+        244
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jinghong_line_03",
+      "size": [
+        373,
+        244
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jinghong_line_04",
+      "size": [
+        373,
+        244
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jinghong_qs_00",
+      "size": [
+        68,
+        79
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jinghong_qs_01",
+      "size": [
+        68,
+        79
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jinghong_qs_02",
+      "size": [
+        68,
+        79
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jinghong_qs_03",
+      "size": [
+        68,
+        79
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jinghong_qs_04",
+      "size": [
+        68,
+        79
+      ],
+      "rotation": 0,
+      "offset": [
+        14,
+        14
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

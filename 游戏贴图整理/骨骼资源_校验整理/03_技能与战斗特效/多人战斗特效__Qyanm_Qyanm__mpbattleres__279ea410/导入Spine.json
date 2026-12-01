@@ -1,0 +1,306 @@
+{
+  "skeleton": {
+    "hash": "gLCQDpVQwwvCsLJKeKwZI11ksws",
+    "spine": "3.8.75",
+    "x": 30.46,
+    "y": 181.03,
+    "width": 150,
+    "height": 110,
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root"
+    },
+    {
+      "name": "bone2",
+      "parent": "bone",
+      "length": 213,
+      "x": 105.46,
+      "y": 236.03
+    }
+  ],
+  "slots": [
+    {
+      "name": "qis0001",
+      "bone": "bone2",
+      "attachment": "qis0015"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "qis0001": {
+          "qis0001": {
+            "width": 150,
+            "height": 110
+          },
+          "qis0002": {
+            "width": 150,
+            "height": 110
+          },
+          "qis0003": {
+            "width": 150,
+            "height": 110
+          },
+          "qis0004": {
+            "width": 150,
+            "height": 110
+          },
+          "qis0005": {
+            "width": 150,
+            "height": 110
+          },
+          "qis0006": {
+            "width": 150,
+            "height": 110
+          },
+          "qis0007": {
+            "width": 150,
+            "height": 110
+          },
+          "qis0008": {
+            "width": 150,
+            "height": 110
+          },
+          "qis0009": {
+            "width": 150,
+            "height": 110
+          },
+          "qis0010": {
+            "width": 150,
+            "height": 110
+          },
+          "qis0011": {
+            "width": 150,
+            "height": 110
+          },
+          "qis0012": {
+            "width": 150,
+            "height": 110
+          },
+          "qis0013": {
+            "width": 150,
+            "height": 110
+          },
+          "qis0014": {
+            "width": 150,
+            "height": 110
+          },
+          "qis0015": {
+            "width": 150,
+            "height": 110
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "hit": {},
+    "sfx_blood_wav": {}
+  },
+  "animations": {
+    "QyanmA": {
+      "slots": {
+        "qis0001": {
+          "attachment": [
+            {
+              "name": "qis0001"
+            },
+            {
+              "time": 0.0333,
+              "name": "qis0002"
+            },
+            {
+              "time": 0.0667,
+              "name": "qis0003"
+            },
+            {
+              "time": 0.1,
+              "name": "qis0004"
+            },
+            {
+              "time": 0.1333,
+              "name": "qis0005"
+            },
+            {
+              "time": 0.1667,
+              "name": "qis0006"
+            },
+            {
+              "time": 0.2,
+              "name": "qis0007"
+            },
+            {
+              "time": 0.2333,
+              "name": "qis0008"
+            },
+            {
+              "time": 0.2667,
+              "name": "qis0009"
+            },
+            {
+              "time": 0.3,
+              "name": "qis0010"
+            },
+            {
+              "time": 0.3333,
+              "name": "qis0011"
+            },
+            {
+              "time": 0.3667,
+              "name": "qis0012"
+            },
+            {
+              "time": 0.4,
+              "name": "qis0013"
+            },
+            {
+              "time": 0.4333,
+              "name": "qis0014"
+            },
+            {
+              "time": 0.4667,
+              "name": "qis0015"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone2": {
+          "translate": [
+            {
+              "x": 27,
+              "y": -2.25
+            }
+          ],
+          "scale": [
+            {
+              "x": 2.5,
+              "y": 2.5
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.4667
+        }
+      ],
+      "events": [
+        {
+          "name": "sfx_blood_wav"
+        },
+        {
+          "time": 0.3333,
+          "name": "hit"
+        }
+      ]
+    },
+    "QyanmB": {
+      "slots": {
+        "qis0001": {
+          "attachment": [
+            {
+              "name": "qis0001"
+            },
+            {
+              "time": 0.0333,
+              "name": "qis0002"
+            },
+            {
+              "time": 0.0667,
+              "name": "qis0003"
+            },
+            {
+              "time": 0.1,
+              "name": "qis0004"
+            },
+            {
+              "time": 0.1333,
+              "name": "qis0005"
+            },
+            {
+              "time": 0.1667,
+              "name": "qis0006"
+            },
+            {
+              "time": 0.2,
+              "name": "qis0007"
+            },
+            {
+              "time": 0.2333,
+              "name": "qis0008"
+            },
+            {
+              "time": 0.2667,
+              "name": "qis0009"
+            },
+            {
+              "time": 0.3,
+              "name": "qis0010"
+            },
+            {
+              "time": 0.3333,
+              "name": "qis0011"
+            },
+            {
+              "time": 0.3667,
+              "name": "qis0012"
+            },
+            {
+              "time": 0.4,
+              "name": "qis0013"
+            },
+            {
+              "time": 0.4333,
+              "name": "qis0014"
+            },
+            {
+              "time": 0.4667,
+              "name": "qis0015"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone2": {
+          "translate": [
+            {
+              "x": -243.74,
+              "y": -44.26
+            }
+          ],
+          "scale": [
+            {
+              "x": 2.5,
+              "y": 2.5
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.4667
+        }
+      ],
+      "events": [
+        {
+          "name": "sfx_blood_wav"
+        },
+        {
+          "time": 0.3333,
+          "name": "hit"
+        }
+      ]
+    }
+  }
+}

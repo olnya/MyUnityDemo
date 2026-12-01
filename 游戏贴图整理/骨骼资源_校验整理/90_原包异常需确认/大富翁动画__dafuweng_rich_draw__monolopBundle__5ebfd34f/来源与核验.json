@@ -1,0 +1,213 @@
+{
+  "id": "5ebfd34f-56e2-473d-b1af-6f7241c0d95d",
+  "bundle": "monolopBundle",
+  "source": "assets/assets/monolopBundle/import/5e/5ebfd34f-56e2-473d-b1af-6f7241c0d95d.json",
+  "original_resource_path": "dafuweng/rich_draw",
+  "title": "大富翁动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "90_原包异常需确认/大富翁动画__dafuweng_rich_draw__monolopBundle__5ebfd34f",
+  "skeleton_file": "90_原包异常需确认/大富翁动画__dafuweng_rich_draw__monolopBundle__5ebfd34f/导入Spine.json",
+  "atlas_file": "90_原包异常需确认/大富翁动画__dafuweng_rich_draw__monolopBundle__5ebfd34f/图集.atlas",
+  "images_dir": "90_原包异常需确认/大富翁动画__dafuweng_rich_draw__monolopBundle__5ebfd34f/images",
+  "spine_version": "3.8.79",
+  "bones": 9,
+  "slots": 8,
+  "animations": [
+    "rotate",
+    "start"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 5,
+  "images_created": 5,
+  "status": "有异常",
+  "warnings": [
+    {
+      "type": "source_timeline_time_reversal",
+      "animation": "rotate",
+      "timeline": "slots/rich_draw_2/color",
+      "times": [
+        0,
+        0.1667,
+        0.3333,
+        0.2,
+        0.6667,
+        0.8333,
+        1,
+        1.1667,
+        1.3333,
+        1.5,
+        1.6667,
+        1.8333,
+        2
+      ],
+      "note": "源APK已有0.3333→0.2逆序，保留原始timeline，未擅自排序或猜测正确时间。"
+    }
+  ],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "rich_draw_1",
+      "attachment_size": [
+        300,
+        290
+      ],
+      "atlas_original": [
+        150,
+        145
+      ]
+    },
+    {
+      "attachment": "rich_draw_2",
+      "attachment_size": [
+        441,
+        180
+      ],
+      "atlas_original": [
+        221,
+        90
+      ]
+    },
+    {
+      "attachment": "rich_draw_3",
+      "attachment_size": [
+        534,
+        483
+      ],
+      "atlas_original": [
+        267,
+        242
+      ]
+    },
+    {
+      "attachment": "rich_draw_4",
+      "attachment_size": [
+        34,
+        177
+      ],
+      "atlas_original": [
+        17,
+        89
+      ]
+    },
+    {
+      "attachment": "rich_draw_5",
+      "attachment_size": [
+        100,
+        100
+      ],
+      "atlas_original": [
+        50,
+        50
+      ]
+    },
+    {
+      "attachment": "rich_draw_5",
+      "attachment_size": [
+        100,
+        100
+      ],
+      "atlas_original": [
+        50,
+        50
+      ]
+    },
+    {
+      "attachment": "rich_draw_5",
+      "attachment_size": [
+        100,
+        100
+      ],
+      "atlas_original": [
+        50,
+        50
+      ]
+    },
+    {
+      "attachment": "rich_draw_5",
+      "attachment_size": [
+        100,
+        100
+      ],
+      "atlas_original": [
+        50,
+        50
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "894564f8881da6da467481ad00dae4a1393bb6959174915b684c8424d7d16399",
+  "original_skeleton_sha256": "89b496834dd2f321f309245895b5cf19512df2268eec5aad9f3f08ac9278859c",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "rich_draw_1",
+      "size": [
+        150,
+        145
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "rich_draw_2",
+      "size": [
+        221,
+        90
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "rich_draw_3",
+      "size": [
+        267,
+        242
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "rich_draw_4",
+      "size": [
+        17,
+        89
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "rich_draw_5",
+      "size": [
+        50,
+        50
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        6
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

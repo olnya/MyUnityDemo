@@ -1,0 +1,155 @@
+{
+  "skeleton": {
+    "hash": "rA/KRU6zBLdipHJVyQgoTjqQz3k",
+    "spine": "3.8.79",
+    "x": -98.68,
+    "y": -60.3,
+    "width": 200.29,
+    "height": 200.29,
+    "images": "./images/",
+    "audio": "F:/何利萍工作/何利萍工作/暴走/spine/多人战斗/Cboy_男"
+  },
+  "bones": [
+    {
+      "name": "root",
+      "rotation": 0.05
+    },
+    {
+      "name": "zhixuecao_02",
+      "parent": "root",
+      "length": 77.52,
+      "rotation": 91.87,
+      "x": 1.67,
+      "y": -0.5
+    }
+  ],
+  "slots": [
+    {
+      "name": "zhongguanghuan_01",
+      "bone": "zhixuecao_02",
+      "attachment": "daguanghuan_01"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "zhongguanghuan_01": {
+          "daguanghuan_01": {
+            "x": 40.33,
+            "y": -1.14,
+            "rotation": -91.83,
+            "width": 200,
+            "height": 200
+          },
+          "daguanghuan_02": {
+            "x": 42.29,
+            "y": -1.91,
+            "rotation": -91.87,
+            "width": 200,
+            "height": 200
+          },
+          "daguanghuan_03": {
+            "x": 42.29,
+            "y": -1.91,
+            "rotation": -91.87,
+            "width": 200,
+            "height": 200
+          },
+          "daguanghuan_04": {
+            "x": 42.29,
+            "y": -1.91,
+            "rotation": -91.87,
+            "width": 200,
+            "height": 200
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "atk": {
+      "slots": {
+        "zhongguanghuan_01": {
+          "attachment": [
+            {
+              "name": "daguanghuan_01"
+            },
+            {
+              "time": 0.2,
+              "name": "daguanghuan_02"
+            },
+            {
+              "time": 0.4333,
+              "name": "daguanghuan_03"
+            },
+            {
+              "time": 0.6667,
+              "name": "daguanghuan_04"
+            },
+            {
+              "time": 0.9,
+              "name": "daguanghuan_01"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "root": {
+          "rotate": [
+            {}
+          ],
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {}
+          ],
+          "shear": [
+            {}
+          ]
+        },
+        "zhixuecao_02": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.9
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.9
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.9
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.9
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.9
+        }
+      ]
+    }
+  }
+}

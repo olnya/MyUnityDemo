@@ -1,0 +1,446 @@
+{
+  "id": "38c90261-de4a-45e2-9295-3c83fe6c2d83",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/38/38c90261-de4a-45e2-9295-3c83fe6c2d83.json",
+  "original_resource_path": "Qjuqizf/Qjuqizf",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qjuqizf_Qjuqizf__mpbattleres__38c90261",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qjuqizf_Qjuqizf__mpbattleres__38c90261/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qjuqizf_Qjuqizf__mpbattleres__38c90261/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qjuqizf_Qjuqizf__mpbattleres__38c90261/images",
+  "spine_version": "3.8.75",
+  "bones": 5,
+  "slots": 2,
+  "animations": [
+    "QjuqizfA",
+    "QjuqizfB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 17,
+  "images_created": 17,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "tongyongjuqi0001",
+      "attachment_size": [
+        260,
+        250
+      ],
+      "atlas_original": [
+        81,
+        78
+      ]
+    },
+    {
+      "attachment": "tongyongjuqi0002",
+      "attachment_size": [
+        260,
+        250
+      ],
+      "atlas_original": [
+        81,
+        78
+      ]
+    },
+    {
+      "attachment": "tongyongjuqi0003",
+      "attachment_size": [
+        260,
+        250
+      ],
+      "atlas_original": [
+        81,
+        78
+      ]
+    },
+    {
+      "attachment": "tongyongjuqi0004",
+      "attachment_size": [
+        260,
+        250
+      ],
+      "atlas_original": [
+        81,
+        78
+      ]
+    },
+    {
+      "attachment": "tongyongjuqi0005",
+      "attachment_size": [
+        260,
+        250
+      ],
+      "atlas_original": [
+        81,
+        78
+      ]
+    },
+    {
+      "attachment": "tongyongjuqi0006",
+      "attachment_size": [
+        260,
+        250
+      ],
+      "atlas_original": [
+        81,
+        78
+      ]
+    },
+    {
+      "attachment": "tongyongjuqi0007",
+      "attachment_size": [
+        260,
+        250
+      ],
+      "atlas_original": [
+        81,
+        78
+      ]
+    },
+    {
+      "attachment": "tongyongjuqi0008",
+      "attachment_size": [
+        260,
+        250
+      ],
+      "atlas_original": [
+        81,
+        78
+      ]
+    },
+    {
+      "attachment": "tongyongjuqi0009",
+      "attachment_size": [
+        260,
+        250
+      ],
+      "atlas_original": [
+        81,
+        78
+      ]
+    },
+    {
+      "attachment": "tongyongjuqi0010",
+      "attachment_size": [
+        260,
+        250
+      ],
+      "atlas_original": [
+        81,
+        78
+      ]
+    },
+    {
+      "attachment": "tongyongjuqi0011",
+      "attachment_size": [
+        260,
+        250
+      ],
+      "atlas_original": [
+        81,
+        78
+      ]
+    },
+    {
+      "attachment": "tongyongjuqi0012",
+      "attachment_size": [
+        260,
+        250
+      ],
+      "atlas_original": [
+        81,
+        78
+      ]
+    },
+    {
+      "attachment": "tongyongjuqi0013",
+      "attachment_size": [
+        260,
+        250
+      ],
+      "atlas_original": [
+        81,
+        78
+      ]
+    },
+    {
+      "attachment": "tongyongjuqi0014",
+      "attachment_size": [
+        260,
+        250
+      ],
+      "atlas_original": [
+        81,
+        78
+      ]
+    },
+    {
+      "attachment": "tongyongjuqi0015",
+      "attachment_size": [
+        260,
+        250
+      ],
+      "atlas_original": [
+        81,
+        78
+      ]
+    },
+    {
+      "attachment": "tongyongjuqi0016",
+      "attachment_size": [
+        260,
+        250
+      ],
+      "atlas_original": [
+        81,
+        78
+      ]
+    },
+    {
+      "attachment": "juxzf",
+      "attachment_size": [
+        150,
+        220
+      ],
+      "atlas_original": [
+        47,
+        68
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "7f4213c7aba267fcf43f063f3890fdc17322f3a56c7663a32beadb7a6a6373e7",
+  "original_skeleton_sha256": "f0e0e28e0b296b352fe7cba075b20cc507db21c6e98fc00770ea61d7f9566397",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "juxzf",
+      "size": [
+        47,
+        68
+      ],
+      "rotation": 90,
+      "offset": [
+        9,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tongyongjuqi0001",
+      "size": [
+        81,
+        78
+      ],
+      "rotation": 90,
+      "offset": [
+        27,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tongyongjuqi0002",
+      "size": [
+        81,
+        78
+      ],
+      "rotation": 0,
+      "offset": [
+        18,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tongyongjuqi0003",
+      "size": [
+        81,
+        78
+      ],
+      "rotation": 0,
+      "offset": [
+        18,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tongyongjuqi0004",
+      "size": [
+        81,
+        78
+      ],
+      "rotation": 90,
+      "offset": [
+        11,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tongyongjuqi0005",
+      "size": [
+        81,
+        78
+      ],
+      "rotation": 90,
+      "offset": [
+        13,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tongyongjuqi0006",
+      "size": [
+        81,
+        78
+      ],
+      "rotation": 90,
+      "offset": [
+        15,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tongyongjuqi0007",
+      "size": [
+        81,
+        78
+      ],
+      "rotation": 0,
+      "offset": [
+        17,
+        15
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tongyongjuqi0008",
+      "size": [
+        81,
+        78
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        18
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tongyongjuqi0009",
+      "size": [
+        81,
+        78
+      ],
+      "rotation": 90,
+      "offset": [
+        12,
+        15
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tongyongjuqi0010",
+      "size": [
+        81,
+        78
+      ],
+      "rotation": 0,
+      "offset": [
+        17,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tongyongjuqi0011",
+      "size": [
+        81,
+        78
+      ],
+      "rotation": 90,
+      "offset": [
+        13,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tongyongjuqi0012",
+      "size": [
+        81,
+        78
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tongyongjuqi0013",
+      "size": [
+        81,
+        78
+      ],
+      "rotation": 0,
+      "offset": [
+        15,
+        20
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tongyongjuqi0014",
+      "size": [
+        81,
+        78
+      ],
+      "rotation": 0,
+      "offset": [
+        22,
+        26
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tongyongjuqi0015",
+      "size": [
+        81,
+        78
+      ],
+      "rotation": 0,
+      "offset": [
+        26,
+        26
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tongyongjuqi0016",
+      "size": [
+        81,
+        78
+      ],
+      "rotation": 0,
+      "offset": [
+        27,
+        27
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

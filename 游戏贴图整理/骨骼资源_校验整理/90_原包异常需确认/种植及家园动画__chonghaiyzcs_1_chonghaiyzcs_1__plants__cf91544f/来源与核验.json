@@ -1,0 +1,66 @@
+{
+  "id": "cf91544f-e452-4f47-8d6a-88c70ddd1dab",
+  "bundle": "plants",
+  "source": "assets/assets/plants/import/cf/cf91544f-e452-4f47-8d6a-88c70ddd1dab.json",
+  "original_resource_path": "chonghaiyzcs_1/chonghaiyzcs_1",
+  "title": "种植及家园动画",
+  "meaning": "家园、植物、虫害或种植操作的动画，保留原始资源名。",
+  "category": "04_家园种植及宠物",
+  "folder": "90_原包异常需确认/种植及家园动画__chonghaiyzcs_1_chonghaiyzcs_1__plants__cf91544f",
+  "skeleton_file": "90_原包异常需确认/种植及家园动画__chonghaiyzcs_1_chonghaiyzcs_1__plants__cf91544f/导入Spine.json",
+  "atlas_file": "90_原包异常需确认/种植及家园动画__chonghaiyzcs_1_chonghaiyzcs_1__plants__cf91544f/图集.atlas",
+  "images_dir": "90_原包异常需确认/种植及家园动画__chonghaiyzcs_1_chonghaiyzcs_1__plants__cf91544f/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "atk"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 0,
+  "status": "有异常",
+  "warnings": [
+    {
+      "type": "page_size_mismatch",
+      "page": "chonghaiyzcs_1.png",
+      "declared": [
+        140,
+        88
+      ],
+      "actual": [
+        128,
+        256
+      ]
+    },
+    {
+      "type": "crop_out_of_bounds",
+      "regions": [
+        {
+          "region": "CSxiaochong",
+          "rect": [
+            2,
+            2,
+            135,
+            82
+          ],
+          "page_size": [
+            128,
+            256
+          ]
+        }
+      ]
+    }
+  ],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "8f238498424ed1c7666b44a50ea04af6811bd739ee152871e699e60e945acd84",
+  "original_skeleton_sha256": "6e8c5ba1bf204049317a2716698c55fb27ccfca2e4a2b5e9ea08dc4a4473a668",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": []
+}

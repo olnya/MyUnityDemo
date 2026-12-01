@@ -1,0 +1,158 @@
+{
+  "id": "21c3ab3d-8894-41ca-8224-15196e83c555",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/21/21c3ab3d-8894-41ca-8224-15196e83c555.json",
+  "original_resource_path": "QyoumingGZ/QyoumingGZ",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__QyoumingGZ_QyoumingGZ__mpbattleres__21c3ab3d",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__QyoumingGZ_QyoumingGZ__mpbattleres__21c3ab3d/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__QyoumingGZ_QyoumingGZ__mpbattleres__21c3ab3d/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__QyoumingGZ_QyoumingGZ__mpbattleres__21c3ab3d/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "QyoumingGZA",
+    "QyoumingGZB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 5,
+  "images_created": 5,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "youmingguzhua_00",
+      "attachment_size": [
+        250,
+        350
+      ],
+      "atlas_original": [
+        78,
+        109
+      ]
+    },
+    {
+      "attachment": "youmingguzhua_01",
+      "attachment_size": [
+        250,
+        350
+      ],
+      "atlas_original": [
+        78,
+        109
+      ]
+    },
+    {
+      "attachment": "youmingguzhua_02",
+      "attachment_size": [
+        250,
+        350
+      ],
+      "atlas_original": [
+        78,
+        109
+      ]
+    },
+    {
+      "attachment": "youmingguzhua_03",
+      "attachment_size": [
+        250,
+        350
+      ],
+      "atlas_original": [
+        78,
+        109
+      ]
+    },
+    {
+      "attachment": "youmingguzhua_04",
+      "attachment_size": [
+        250,
+        350
+      ],
+      "atlas_original": [
+        78,
+        109
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "4679c5ced354fa709ba68f43b3e6be19c1ec703a07ba7dfa4bef8824dc3931bb",
+  "original_skeleton_sha256": "8f74b1bfb3155698285ead3e5862068d5a059807fc3482b34859960a589aa98d",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "youmingguzhua_00",
+      "size": [
+        78,
+        109
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        56
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "youmingguzhua_01",
+      "size": [
+        78,
+        109
+      ],
+      "rotation": 90,
+      "offset": [
+        10,
+        25
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "youmingguzhua_02",
+      "size": [
+        78,
+        109
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "youmingguzhua_03",
+      "size": [
+        78,
+        109
+      ],
+      "rotation": 90,
+      "offset": [
+        15,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "youmingguzhua_04",
+      "size": [
+        78,
+        109
+      ],
+      "rotation": 90,
+      "offset": [
+        15,
+        7
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

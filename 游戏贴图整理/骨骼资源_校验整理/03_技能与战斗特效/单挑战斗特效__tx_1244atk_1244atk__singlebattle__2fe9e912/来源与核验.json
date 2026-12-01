@@ -1,0 +1,260 @@
+{
+  "id": "2fe9e912-bc76-4d42-b86f-4f60fb55afa7",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/2f/2fe9e912-bc76-4d42-b86f-4f60fb55afa7.json",
+  "original_resource_path": "tx/1244atk/1244atk",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_1244atk_1244atk__singlebattle__2fe9e912",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_1244atk_1244atk__singlebattle__2fe9e912/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_1244atk_1244atk__singlebattle__2fe9e912/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_1244atk_1244atk__singlebattle__2fe9e912/images",
+  "spine_version": "3.8.79",
+  "bones": 5,
+  "slots": 3,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 7,
+  "images_created": 7,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "texiao/wdtg_25_24",
+      "attachment_size": [
+        587,
+        302
+      ],
+      "atlas_original": [
+        176,
+        91
+      ]
+    },
+    {
+      "attachment": "texiao/liumanggun_pugong0112_00013",
+      "attachment_size": [
+        663,
+        373
+      ],
+      "atlas_original": [
+        199,
+        112
+      ]
+    },
+    {
+      "attachment": "texiao/liumanggun_pugong0112_00014",
+      "attachment_size": [
+        663,
+        373
+      ],
+      "atlas_original": [
+        199,
+        112
+      ]
+    },
+    {
+      "attachment": "texiao/liumanggun_pugong0112_00015",
+      "attachment_size": [
+        663,
+        373
+      ],
+      "atlas_original": [
+        199,
+        112
+      ]
+    },
+    {
+      "attachment": "texiao/liumanggun_pugong0112_00016",
+      "attachment_size": [
+        663,
+        373
+      ],
+      "atlas_original": [
+        199,
+        112
+      ]
+    },
+    {
+      "attachment": "texiao/liumanggun_pugong0112_00017",
+      "attachment_size": [
+        663,
+        373
+      ],
+      "atlas_original": [
+        199,
+        112
+      ]
+    },
+    {
+      "attachment": "texiao/dawqwangza_00068_00027",
+      "attachment_size": [
+        352,
+        128
+      ],
+      "atlas_original": [
+        106,
+        38
+      ]
+    },
+    {
+      "attachment": "texiao/liumanggun_pugong0112_13",
+      "attachment_size": [
+        663,
+        373
+      ],
+      "atlas_original": [
+        199,
+        112
+      ]
+    },
+    {
+      "attachment": "texiao/liumanggun_pugong0112_14",
+      "attachment_size": [
+        663,
+        373
+      ],
+      "atlas_original": [
+        199,
+        112
+      ]
+    },
+    {
+      "attachment": "texiao/liumanggun_pugong0112_15",
+      "attachment_size": [
+        663,
+        373
+      ],
+      "atlas_original": [
+        199,
+        112
+      ]
+    },
+    {
+      "attachment": "texiao/liumanggun_pugong0112_16",
+      "attachment_size": [
+        663,
+        373
+      ],
+      "atlas_original": [
+        199,
+        112
+      ]
+    },
+    {
+      "attachment": "texiao/liumanggun_pugong0112_17",
+      "attachment_size": [
+        663,
+        373
+      ],
+      "atlas_original": [
+        199,
+        112
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "892ca17495ae9c711bb997d110e6cd224763050a9a5d0233fd28c63d47b3ce2a",
+  "original_skeleton_sha256": "83bd2e639cbc533a531caeee56d94369525d41daddb260b7cd77c52f5e8f0105",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "texiao/dawqwangza_00068_00027",
+      "size": [
+        106,
+        38
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/liumanggun_pugong0112_00013",
+      "size": [
+        199,
+        112
+      ],
+      "rotation": 90,
+      "offset": [
+        12,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/liumanggun_pugong0112_00014",
+      "size": [
+        199,
+        112
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/liumanggun_pugong0112_00015",
+      "size": [
+        199,
+        112
+      ],
+      "rotation": 0,
+      "offset": [
+        15,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/liumanggun_pugong0112_00016",
+      "size": [
+        199,
+        112
+      ],
+      "rotation": 90,
+      "offset": [
+        18,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/liumanggun_pugong0112_00017",
+      "size": [
+        199,
+        112
+      ],
+      "rotation": 0,
+      "offset": [
+        21,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/wdtg_25_00024",
+      "size": [
+        176,
+        91
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        14
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

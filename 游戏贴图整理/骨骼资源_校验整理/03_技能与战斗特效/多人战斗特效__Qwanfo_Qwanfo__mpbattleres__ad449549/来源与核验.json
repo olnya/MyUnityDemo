@@ -1,0 +1,326 @@
+{
+  "id": "ad449549-cfd2-4f80-a128-40eb659a3d01",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/ad/ad449549-cfd2-4f80-a128-40eb659a3d01.json",
+  "original_resource_path": "Qwanfo/Qwanfo",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qwanfo_Qwanfo__mpbattleres__ad449549",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qwanfo_Qwanfo__mpbattleres__ad449549/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qwanfo_Qwanfo__mpbattleres__ad449549/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qwanfo_Qwanfo__mpbattleres__ad449549/images",
+  "spine_version": "3.8.79",
+  "bones": 13,
+  "slots": 12,
+  "animations": [
+    "QwanfoA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 7,
+  "images_created": 7,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "zhangrulai_00",
+      "attachment_size": [
+        450,
+        550
+      ],
+      "atlas_original": [
+        140,
+        171
+      ]
+    },
+    {
+      "attachment": "Srulaizhang_02",
+      "attachment_size": [
+        234,
+        171
+      ],
+      "atlas_original": [
+        73,
+        53
+      ]
+    },
+    {
+      "attachment": "Srulaizhang_03",
+      "attachment_size": [
+        296,
+        214
+      ],
+      "atlas_original": [
+        92,
+        66
+      ]
+    },
+    {
+      "attachment": "Srulaizhang_04",
+      "attachment_size": [
+        90,
+        68
+      ],
+      "atlas_original": [
+        28,
+        21
+      ]
+    },
+    {
+      "attachment": "Srulaizhang_04",
+      "attachment_size": [
+        90,
+        68
+      ],
+      "atlas_original": [
+        28,
+        21
+      ]
+    },
+    {
+      "attachment": "Szhangyan_01",
+      "attachment_size": [
+        73,
+        213
+      ],
+      "atlas_original": [
+        23,
+        66
+      ]
+    },
+    {
+      "attachment": "Szhangyan_02",
+      "attachment_size": [
+        73,
+        213
+      ],
+      "atlas_original": [
+        23,
+        66
+      ]
+    },
+    {
+      "attachment": "Szhangyan_03",
+      "attachment_size": [
+        203,
+        150
+      ],
+      "atlas_original": [
+        63,
+        47
+      ]
+    },
+    {
+      "attachment": "Szhangyan_01",
+      "attachment_size": [
+        73,
+        213
+      ],
+      "atlas_original": [
+        23,
+        66
+      ]
+    },
+    {
+      "attachment": "Szhangyan_02",
+      "attachment_size": [
+        73,
+        213
+      ],
+      "atlas_original": [
+        23,
+        66
+      ]
+    },
+    {
+      "attachment": "Szhangyan_01",
+      "attachment_size": [
+        73,
+        213
+      ],
+      "atlas_original": [
+        23,
+        66
+      ]
+    },
+    {
+      "attachment": "Szhangyan_02",
+      "attachment_size": [
+        73,
+        213
+      ],
+      "atlas_original": [
+        23,
+        66
+      ]
+    },
+    {
+      "attachment": "Szhangyan_01",
+      "attachment_size": [
+        73,
+        213
+      ],
+      "atlas_original": [
+        23,
+        66
+      ]
+    },
+    {
+      "attachment": "Szhangyan_02",
+      "attachment_size": [
+        73,
+        213
+      ],
+      "atlas_original": [
+        23,
+        66
+      ]
+    },
+    {
+      "attachment": "Szhangyan_01",
+      "attachment_size": [
+        73,
+        213
+      ],
+      "atlas_original": [
+        23,
+        66
+      ]
+    },
+    {
+      "attachment": "Szhangyan_02",
+      "attachment_size": [
+        73,
+        213
+      ],
+      "atlas_original": [
+        23,
+        66
+      ]
+    },
+    {
+      "attachment": "Szhangyan_01",
+      "attachment_size": [
+        73,
+        213
+      ],
+      "atlas_original": [
+        23,
+        66
+      ]
+    },
+    {
+      "attachment": "Szhangyan_02",
+      "attachment_size": [
+        73,
+        213
+      ],
+      "atlas_original": [
+        23,
+        66
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "dc5bcf5aa5b71a9492667d0701b92acdd1986fd604b19b20cedd2ac1af5f8bea",
+  "original_skeleton_sha256": "d450a96c23ac09e68014922c641a8303aad3c7fc62f35f996b306c60bfa81437",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "Srulaizhang_02",
+      "size": [
+        73,
+        53
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Srulaizhang_03",
+      "size": [
+        92,
+        66
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Srulaizhang_04",
+      "size": [
+        28,
+        21
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Szhangyan_01",
+      "size": [
+        23,
+        66
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Szhangyan_02",
+      "size": [
+        23,
+        66
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Szhangyan_03",
+      "size": [
+        63,
+        47
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhangrulai_00",
+      "size": [
+        140,
+        171
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

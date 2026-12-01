@@ -1,0 +1,124 @@
+{
+  "skeleton": {
+    "hash": "8HI2bFgLwPQH6f/uXhIewJjP194",
+    "spine": "3.8.79",
+    "x": -86.3,
+    "y": -10.01,
+    "width": 166.22,
+    "height": 150.24,
+    "images": "./images/",
+    "audio": "F:/何利萍工作/何利萍工作/暴走/spine/多人战斗/Cboy_男"
+  },
+  "bones": [
+    {
+      "name": "root",
+      "rotation": 0.05
+    },
+    {
+      "name": "zhixuecao_02",
+      "parent": "root",
+      "length": 77.52,
+      "rotation": 91.87,
+      "x": 0.21,
+      "y": 1.99
+    }
+  ],
+  "slots": [
+    {
+      "name": "chongzhongzi",
+      "bone": "zhixuecao_02",
+      "attachment": "chongzhongzi"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "chongzhongzi": {
+          "chongzhongzi": {
+            "x": 63.2,
+            "y": 1.29,
+            "rotation": -91.83,
+            "width": 166,
+            "height": 150
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "atk": {
+      "slots": {
+        "chongzhongzi": {
+          "attachment": [
+            {
+              "name": "chongzhongzi"
+            },
+            {
+              "time": 1,
+              "name": "chongzhongzi"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "root": {
+          "rotate": [
+            {}
+          ],
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {}
+          ],
+          "shear": [
+            {}
+          ]
+        },
+        "zhixuecao_02": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1
+            }
+          ],
+          "scale": [
+            {},
+            {
+              "time": 0.5,
+              "x": 0.94
+            },
+            {
+              "time": 1
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 1
+        }
+      ]
+    }
+  }
+}

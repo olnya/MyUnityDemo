@@ -1,0 +1,133 @@
+{
+  "id": "5975ebdc-b522-4087-beca-2d50ea5842c5",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/59/5975ebdc-b522-4087-beca-2d50ea5842c5.json",
+  "original_resource_path": "tx/1500tx2/1500tx2",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_1500tx2_1500tx2__singlebattle__5975ebdc",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_1500tx2_1500tx2__singlebattle__5975ebdc/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_1500tx2_1500tx2__singlebattle__5975ebdc/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_1500tx2_1500tx2__singlebattle__5975ebdc/images",
+  "spine_version": "3.8.79",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 4,
+  "images_created": 4,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "quanTX/t1",
+      "attachment_size": [
+        674,
+        395
+      ],
+      "atlas_original": [
+        202,
+        119
+      ]
+    },
+    {
+      "attachment": "quanTX/t2",
+      "attachment_size": [
+        606,
+        342
+      ],
+      "atlas_original": [
+        182,
+        103
+      ]
+    },
+    {
+      "attachment": "quanTX/t3",
+      "attachment_size": [
+        470,
+        247
+      ],
+      "atlas_original": [
+        141,
+        74
+      ]
+    },
+    {
+      "attachment": "quanTX/t4",
+      "attachment_size": [
+        251,
+        137
+      ],
+      "atlas_original": [
+        75,
+        41
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "e5beae17feaf2865d23bafc4ba9f79e4640f390e4402e8fa2f781b359fa12119",
+  "original_skeleton_sha256": "592856f7088138be8a6d4869d2770cf48c785b2252e7e04aaba61e46070aa286",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "quanTX/t1",
+      "size": [
+        202,
+        119
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/t2",
+      "size": [
+        182,
+        103
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/t3",
+      "size": [
+        141,
+        74
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/t4",
+      "size": [
+        75,
+        41
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

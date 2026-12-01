@@ -1,0 +1,604 @@
+{
+  "skeleton": {
+    "hash": "5vzpZ5eyAgTq3GTBai4LRXxiuxA",
+    "spine": "3.8.79",
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone2",
+      "parent": "root"
+    },
+    {
+      "name": "bone3",
+      "parent": "root"
+    },
+    {
+      "name": "bone4",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "baokaidiyan_223",
+      "bone": "bone3"
+    },
+    {
+      "name": "shanyan_05",
+      "bone": "bone2"
+    },
+    {
+      "name": "jianshanbao_624",
+      "bone": "bone4"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "baokaidiyan_223": {
+          "baokaidiyan_223": {
+            "y": 0.5,
+            "width": 1088,
+            "height": 467
+          },
+          "baokaidiyan_224": {
+            "y": 0.5,
+            "width": 1088,
+            "height": 467
+          },
+          "baokaidiyan_225": {
+            "y": 0.5,
+            "width": 1088,
+            "height": 467
+          },
+          "baokaidiyan_226": {
+            "y": 0.5,
+            "width": 1088,
+            "height": 467
+          },
+          "baokaidiyan_227": {
+            "y": 0.5,
+            "width": 1088,
+            "height": 467
+          },
+          "baokaidiyan_228": {
+            "y": 0.5,
+            "width": 1088,
+            "height": 467
+          },
+          "baokaidiyan_229": {
+            "y": 0.5,
+            "width": 1088,
+            "height": 467
+          }
+        },
+        "jianshanbao_624": {
+          "jianshanbao_624": {
+            "x": 0.5,
+            "width": 647,
+            "height": 224
+          }
+        },
+        "shanyan_05": {
+          "shanyan_05": {
+            "x": 0.5,
+            "width": 1409,
+            "height": 300
+          },
+          "shanyan_06": {
+            "x": 0.5,
+            "width": 1409,
+            "height": 300
+          },
+          "shanyan_07": {
+            "x": 0.5,
+            "width": 1409,
+            "height": 300
+          },
+          "shanyan_08": {
+            "x": 0.5,
+            "width": 1409,
+            "height": 300
+          },
+          "shanyan_09": {
+            "x": 0.5,
+            "width": 1409,
+            "height": 300
+          },
+          "shanyan_10": {
+            "x": 0.5,
+            "width": 1409,
+            "height": 300
+          },
+          "shanyan_11": {
+            "x": 0.5,
+            "width": 1409,
+            "height": 300
+          },
+          "shanyan_12": {
+            "x": 0.5,
+            "width": 1409,
+            "height": 300
+          },
+          "shanyan_13": {
+            "x": 0.5,
+            "width": 1409,
+            "height": 300
+          },
+          "shanyan_14": {
+            "x": 0.5,
+            "width": 1409,
+            "height": 300
+          },
+          "shanyan_15": {
+            "x": 0.5,
+            "width": 1409,
+            "height": 300
+          },
+          "shanyan_16": {
+            "x": 0.5,
+            "width": 1409,
+            "height": 300
+          },
+          "shanyan_17": {
+            "x": 0.5,
+            "width": 1409,
+            "height": 300
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "hit": {}
+  },
+  "animations": {
+    "QpoqishiA": {
+      "slots": {
+        "baokaidiyan_223": {
+          "attachment": [
+            {
+              "time": 0.3,
+              "name": "baokaidiyan_223"
+            },
+            {
+              "time": 0.3667,
+              "name": "baokaidiyan_224"
+            },
+            {
+              "time": 0.4,
+              "name": "baokaidiyan_225"
+            },
+            {
+              "time": 0.4667,
+              "name": "baokaidiyan_226"
+            },
+            {
+              "time": 0.5,
+              "name": "baokaidiyan_227"
+            },
+            {
+              "time": 0.5667,
+              "name": "baokaidiyan_228"
+            },
+            {
+              "time": 0.6,
+              "name": "baokaidiyan_229"
+            },
+            {
+              "time": 0.6667,
+              "name": null
+            }
+          ]
+        },
+        "jianshanbao_624": {
+          "color": [
+            {
+              "time": 0.3333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.4333,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 0.2333,
+              "name": "jianshanbao_624"
+            }
+          ]
+        },
+        "shanyan_05": {
+          "attachment": [
+            {
+              "time": 0.2,
+              "name": "shanyan_05"
+            },
+            {
+              "time": 0.2333,
+              "name": "shanyan_06"
+            },
+            {
+              "time": 0.2667,
+              "name": "shanyan_07"
+            },
+            {
+              "time": 0.3,
+              "name": "shanyan_08"
+            },
+            {
+              "time": 0.3333,
+              "name": "shanyan_09"
+            },
+            {
+              "time": 0.3667,
+              "name": "shanyan_10"
+            },
+            {
+              "time": 0.4,
+              "name": "shanyan_11"
+            },
+            {
+              "time": 0.4333,
+              "name": "shanyan_12"
+            },
+            {
+              "time": 0.4667,
+              "name": "shanyan_13"
+            },
+            {
+              "time": 0.5,
+              "name": "shanyan_14"
+            },
+            {
+              "time": 0.5333,
+              "name": "shanyan_15"
+            },
+            {
+              "time": 0.5667,
+              "name": "shanyan_16"
+            },
+            {
+              "time": 0.6,
+              "name": "shanyan_17"
+            },
+            {
+              "time": 0.6333,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone2": {
+          "rotate": [
+            {
+              "time": 0.2,
+              "angle": 57
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.2,
+              "x": -79.36,
+              "y": 135.37
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.2,
+              "y": 1.519
+            }
+          ],
+          "shear": [
+            {
+              "time": 0.2
+            }
+          ]
+        },
+        "bone3": {
+          "rotate": [
+            {
+              "time": 0.3,
+              "angle": -129.11
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.3,
+              "x": -316.51,
+              "y": -222.31
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.3
+            }
+          ],
+          "shear": [
+            {
+              "time": 0.3
+            }
+          ]
+        },
+        "bone4": {
+          "rotate": [
+            {
+              "time": 0.2333,
+              "angle": -124.1
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.2333,
+              "x": -207.24,
+              "y": -45.22
+            },
+            {
+              "time": 0.3,
+              "x": -314.39,
+              "y": -203.46
+            },
+            {
+              "time": 0.4,
+              "x": -334.93,
+              "y": -233.78
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.2333,
+              "x": 0.414
+            },
+            {
+              "time": 0.3,
+              "x": 0.9
+            },
+            {
+              "time": 0.4,
+              "x": 1.144
+            }
+          ],
+          "shear": [
+            {
+              "time": 0.2333
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "name": "hit"
+        }
+      ]
+    },
+    "QpoqishiB": {
+      "slots": {
+        "baokaidiyan_223": {
+          "attachment": [
+            {
+              "time": 0.3,
+              "name": "baokaidiyan_223"
+            },
+            {
+              "time": 0.3667,
+              "name": "baokaidiyan_224"
+            },
+            {
+              "time": 0.4,
+              "name": "baokaidiyan_225"
+            },
+            {
+              "time": 0.4667,
+              "name": "baokaidiyan_226"
+            },
+            {
+              "time": 0.5,
+              "name": "baokaidiyan_227"
+            },
+            {
+              "time": 0.5667,
+              "name": "baokaidiyan_228"
+            },
+            {
+              "time": 0.6,
+              "name": "baokaidiyan_229"
+            },
+            {
+              "time": 0.6667,
+              "name": null
+            }
+          ]
+        },
+        "jianshanbao_624": {
+          "color": [
+            {
+              "time": 0.3333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.4333,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 0.2333,
+              "name": "jianshanbao_624"
+            }
+          ]
+        },
+        "shanyan_05": {
+          "attachment": [
+            {
+              "time": 0.2,
+              "name": "shanyan_05"
+            },
+            {
+              "time": 0.2333,
+              "name": "shanyan_06"
+            },
+            {
+              "time": 0.2667,
+              "name": "shanyan_07"
+            },
+            {
+              "time": 0.3,
+              "name": "shanyan_08"
+            },
+            {
+              "time": 0.3333,
+              "name": "shanyan_09"
+            },
+            {
+              "time": 0.3667,
+              "name": "shanyan_10"
+            },
+            {
+              "time": 0.4,
+              "name": "shanyan_11"
+            },
+            {
+              "time": 0.4333,
+              "name": "shanyan_12"
+            },
+            {
+              "time": 0.4667,
+              "name": "shanyan_13"
+            },
+            {
+              "time": 0.5,
+              "name": "shanyan_14"
+            },
+            {
+              "time": 0.5333,
+              "name": "shanyan_15"
+            },
+            {
+              "time": 0.5667,
+              "name": "shanyan_16"
+            },
+            {
+              "time": 0.6,
+              "name": "shanyan_17"
+            },
+            {
+              "time": 0.6333,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone2": {
+          "rotate": [
+            {
+              "time": 0.2,
+              "angle": -58.09
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.2,
+              "x": -51.86,
+              "y": 248.11
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.2,
+              "x": 0.8,
+              "y": 1.519
+            }
+          ],
+          "shear": [
+            {
+              "time": 0.2
+            }
+          ]
+        },
+        "bone3": {
+          "rotate": [
+            {
+              "time": 0.3,
+              "angle": -64.07
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.3,
+              "x": -205.8,
+              "y": 647.57
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.3,
+              "x": -0.7,
+              "y": 1.1
+            }
+          ],
+          "shear": [
+            {
+              "time": 0.3
+            }
+          ]
+        },
+        "bone4": {
+          "rotate": [
+            {
+              "time": 0.2333,
+              "angle": 118.55
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.2333,
+              "x": -163.09,
+              "y": 430.73
+            },
+            {
+              "time": 0.3,
+              "x": -215.27,
+              "y": 526.65
+            },
+            {
+              "time": 0.4,
+              "x": -224.62,
+              "y": 543.84
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.2333
+            },
+            {
+              "time": 0.3,
+              "x": 0.91
+            },
+            {
+              "time": 0.4,
+              "x": 1.051
+            }
+          ],
+          "shear": [
+            {
+              "time": 0.2333
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "name": "hit"
+        }
+      ]
+    }
+  }
+}

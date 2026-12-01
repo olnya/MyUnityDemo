@@ -1,0 +1,50 @@
+{
+  "id": "ebd852ef-63cc-4fb5-8438-a145bad75feb",
+  "bundle": "common",
+  "source": "assets/assets/common/import/eb/ebd852ef-63cc-4fb5-8438-a145bad75feb.json",
+  "original_resource_path": "ui/uiSpine/spbattle/red_rectangle",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_spbattle_red_rectangle__common__ebd852ef",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_spbattle_red_rectangle__common__ebd852ef/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_spbattle_red_rectangle__common__ebd852ef/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_spbattle_red_rectangle__common__ebd852ef/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "red_rectangleA",
+    "red_rectangleB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "4a85231f3504a9f20a8f980736efdf7fdd07ab7893b8cc92c69b6b5c2ff27f2d",
+  "original_skeleton_sha256": "1f5da569bc93da7a3dd69b2f706ae30ca8b85e5e89e0607f9b819af2ae8b2010",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "ju_red",
+      "size": [
+        116,
+        262
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

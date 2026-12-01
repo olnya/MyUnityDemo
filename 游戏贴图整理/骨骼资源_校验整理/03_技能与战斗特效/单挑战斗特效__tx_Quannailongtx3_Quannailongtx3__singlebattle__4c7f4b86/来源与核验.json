@@ -1,0 +1,231 @@
+{
+  "id": "4c7f4b86-507a-4665-904a-5ed98b8f6640",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/4c/4c7f4b86-507a-4665-904a-5ed98b8f6640.json",
+  "original_resource_path": "tx/Quannailongtx3/Quannailongtx3",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_Quannailongtx3_Quannailongtx3__singlebattle__4c7f4b86",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_Quannailongtx3_Quannailongtx3__singlebattle__4c7f4b86/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_Quannailongtx3_Quannailongtx3__singlebattle__4c7f4b86/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_Quannailongtx3_Quannailongtx3__singlebattle__4c7f4b86/images",
+  "spine_version": "3.8.79",
+  "bones": 9,
+  "slots": 8,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 15,
+  "images_created": 15,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "60defde5ef3507be4e1d4faeb63bd16fe3583ebdf5535d3053f84f0e93723943",
+  "original_skeleton_sha256": "e5da616086f24a93274a4a66372b4f6915b6ceef13a0976f5f2dd2e07b0b722b",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "2837atk_bz_00",
+      "size": [
+        275,
+        325
+      ],
+      "rotation": 0,
+      "offset": [
+        130,
+        87
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2837atk_bz_01",
+      "size": [
+        275,
+        325
+      ],
+      "rotation": 0,
+      "offset": [
+        47,
+        35
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2837atk_bz_02",
+      "size": [
+        275,
+        325
+      ],
+      "rotation": 0,
+      "offset": [
+        26,
+        23
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2837atk_bz_03",
+      "size": [
+        275,
+        325
+      ],
+      "rotation": 90,
+      "offset": [
+        10,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2837atk_bz_04",
+      "size": [
+        275,
+        325
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2837atk_bz_05",
+      "size": [
+        275,
+        325
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2837atk_bz_06",
+      "size": [
+        275,
+        325
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2837atk_bz_07",
+      "size": [
+        275,
+        325
+      ],
+      "rotation": 0,
+      "offset": [
+        15,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bro19_atk1_00",
+      "size": [
+        181,
+        143
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bro19_atk1_01",
+      "size": [
+        181,
+        143
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bro19_atk1_02",
+      "size": [
+        181,
+        143
+      ],
+      "rotation": 0,
+      "offset": [
+        22,
+        17
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bro19_atk1_03",
+      "size": [
+        181,
+        143
+      ],
+      "rotation": 0,
+      "offset": [
+        33,
+        22
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bro19_atk1_04",
+      "size": [
+        181,
+        143
+      ],
+      "rotation": 0,
+      "offset": [
+        33,
+        31
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bro19_atk1_05",
+      "size": [
+        181,
+        143
+      ],
+      "rotation": 0,
+      "offset": [
+        45,
+        36
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bro19_atk1_06",
+      "size": [
+        181,
+        143
+      ],
+      "rotation": 0,
+      "offset": [
+        45,
+        39
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

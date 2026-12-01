@@ -1,0 +1,50 @@
+{
+  "id": "4ff8bba2-eb91-4c24-8806-319c4a419eac",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/4f/4ff8bba2-eb91-4c24-8806-319c4a419eac.json",
+  "original_resource_path": "cjdan/cjdan",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__cjdan_cjdan__mpbattleres__4ff8bba2",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__cjdan_cjdan__mpbattleres__4ff8bba2/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__cjdan_cjdan__mpbattleres__4ff8bba2/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__cjdan_cjdan__mpbattleres__4ff8bba2/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "cjdanA",
+    "cjdanB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "3f350e578b61d9c80f337dcf3c234465113fd24a55a11d8d1b2dc4df172d5e0d",
+  "original_skeleton_sha256": "cca73c697dfc8852ff3e895293c8d66621fda104d35012ecb3deb2d1479b390d",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "images/cjdan_jc",
+      "size": [
+        200,
+        200
+      ],
+      "rotation": 0,
+      "offset": [
+        14,
+        7
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

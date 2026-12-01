@@ -1,0 +1,421 @@
+{
+  "id": "315e687b-54c9-473d-9d8e-adabb45976d1",
+  "bundle": "common",
+  "source": "assets/assets/common/import/31/315e687b-54c9-473d-9d8e-adabb45976d1.json",
+  "original_resource_path": "ui/uiSpine/ge/pull_list",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_ge_pull_list__common__315e687b",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_ge_pull_list__common__315e687b/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_ge_pull_list__common__315e687b/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_ge_pull_list__common__315e687b/images",
+  "spine_version": "3.8.79",
+  "bones": 117,
+  "slots": 26,
+  "animations": [
+    "pull_list_hold",
+    "pull_list_man",
+    "pull_list_man_hand",
+    "pull_list_woman",
+    "pull_list_woman_hand"
+  ],
+  "skins": [
+    "default",
+    "HuangSe",
+    "HuangSe_en",
+    "LanSe",
+    "LanSe_en"
+  ],
+  "pages": 1,
+  "regions": 29,
+  "images_created": 29,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "77eafec4a711b8fb3da799b9fda90125d13064e889aca9c1b80837ea080f7eab",
+  "original_skeleton_sha256": "b6b32072f6ecfe38c6c9b0684a203b6cea56823c71d5bc5e66d934302c62a499",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "paper_a_en",
+      "size": [
+        315,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "paper_a_z",
+      "size": [
+        315,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "paper_b_en",
+      "size": [
+        315,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "paper_b_z",
+      "size": [
+        315,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pull_list_man_hand1_1",
+      "size": [
+        213,
+        412
+      ],
+      "rotation": 0,
+      "offset": [
+        20,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pull_list_man_hand1_2",
+      "size": [
+        68,
+        155
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pull_list_man_hand1_3",
+      "size": [
+        68,
+        144
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pull_list_man_hand1_4",
+      "size": [
+        57,
+        156
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pull_list_man_hand1_5",
+      "size": [
+        44,
+        119
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pull_list_man_hand2",
+      "size": [
+        437,
+        545
+      ],
+      "rotation": 270,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pull_list_man_hand2_Y",
+      "size": [
+        437,
+        545
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pull_list_paper_1",
+      "size": [
+        501,
+        695
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pull_list_paper_2",
+      "size": [
+        501,
+        695
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pull_list_paper_1_Y",
+      "size": [
+        555,
+        748
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pull_list_paper_2_Y",
+      "size": [
+        501,
+        695
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pull_list_paper_3",
+      "size": [
+        533,
+        730
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pull_list_paper_3_2",
+      "size": [
+        40,
+        77
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pull_list_paper_3_2_Y",
+      "size": [
+        40,
+        77
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pull_list_paper_3_Y",
+      "size": [
+        533,
+        730
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pull_list_paper_zhedang",
+      "size": [
+        66,
+        77
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pull_list_paper_zhedang_Y",
+      "size": [
+        66,
+        77
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pull_list_woman_hand1_1",
+      "size": [
+        147,
+        279
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pull_list_woman_hand1_2",
+      "size": [
+        38,
+        125
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pull_list_woman_hand1_3",
+      "size": [
+        48,
+        124
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pull_list_woman_hand1_4",
+      "size": [
+        50,
+        131
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pull_list_woman_hand1_5",
+      "size": [
+        59,
+        99
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pull_list_woman_hand1_6",
+      "size": [
+        53,
+        131
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pull_list_woman_hand2",
+      "size": [
+        457,
+        478
+      ],
+      "rotation": 90,
+      "offset": [
+        20,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pull_list_woman_hand2_Y",
+      "size": [
+        457,
+        478
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        1
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

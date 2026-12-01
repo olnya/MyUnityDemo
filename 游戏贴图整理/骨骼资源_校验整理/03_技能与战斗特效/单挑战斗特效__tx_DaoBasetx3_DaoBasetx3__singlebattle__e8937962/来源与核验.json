@@ -1,0 +1,212 @@
+{
+  "id": "e8937962-9c5b-411b-9023-fd4b29295af2",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/e8/e8937962-9c5b-411b-9023-fd4b29295af2.json",
+  "original_resource_path": "tx/DaoBasetx3/DaoBasetx3",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_DaoBasetx3_DaoBasetx3__singlebattle__e8937962",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_DaoBasetx3_DaoBasetx3__singlebattle__e8937962/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_DaoBasetx3_DaoBasetx3__singlebattle__e8937962/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_DaoBasetx3_DaoBasetx3__singlebattle__e8937962/images",
+  "spine_version": "3.8.79",
+  "bones": 4,
+  "slots": 2,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 5,
+  "images_created": 5,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "texiao/gangmeng/laolq_00046",
+      "attachment_size": [
+        318,
+        256
+      ],
+      "atlas_original": [
+        254,
+        205
+      ]
+    },
+    {
+      "attachment": "texiao/gangmeng/laolq_00047",
+      "attachment_size": [
+        318,
+        256
+      ],
+      "atlas_original": [
+        254,
+        205
+      ]
+    },
+    {
+      "attachment": "texiao/gangmeng/laolq_00048",
+      "attachment_size": [
+        318,
+        256
+      ],
+      "atlas_original": [
+        254,
+        205
+      ]
+    },
+    {
+      "attachment": "texiao/gangmeng/laolq_00050",
+      "attachment_size": [
+        318,
+        256
+      ],
+      "atlas_original": [
+        254,
+        205
+      ]
+    },
+    {
+      "attachment": "texiao/gangmeng/laolq_00051",
+      "attachment_size": [
+        318,
+        256
+      ],
+      "atlas_original": [
+        254,
+        205
+      ]
+    },
+    {
+      "attachment": "texiao/gangmeng/laolq_00046",
+      "attachment_size": [
+        318,
+        256
+      ],
+      "atlas_original": [
+        254,
+        205
+      ]
+    },
+    {
+      "attachment": "texiao/gangmeng/laolq_00047",
+      "attachment_size": [
+        318,
+        256
+      ],
+      "atlas_original": [
+        254,
+        205
+      ]
+    },
+    {
+      "attachment": "texiao/gangmeng/laolq_00048",
+      "attachment_size": [
+        318,
+        256
+      ],
+      "atlas_original": [
+        254,
+        205
+      ]
+    },
+    {
+      "attachment": "texiao/gangmeng/laolq_00050",
+      "attachment_size": [
+        318,
+        256
+      ],
+      "atlas_original": [
+        254,
+        205
+      ]
+    },
+    {
+      "attachment": "texiao/gangmeng/laolq_00051",
+      "attachment_size": [
+        318,
+        256
+      ],
+      "atlas_original": [
+        254,
+        205
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "1fb31f5d5fe0f4580da2b073411985380d05c6764383b5f512d7d390bb8da695",
+  "original_skeleton_sha256": "4e9a16ddf0ba9f38d49556a0b42a5715a7cd78d4fccba8a3aa25147cdaee716c",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "texiao/gangmeng/laolq_00046",
+      "size": [
+        254,
+        205
+      ],
+      "rotation": 0,
+      "offset": [
+        51,
+        85
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmeng/laolq_00047",
+      "size": [
+        254,
+        205
+      ],
+      "rotation": 0,
+      "offset": [
+        51,
+        85
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmeng/laolq_00048",
+      "size": [
+        254,
+        205
+      ],
+      "rotation": 0,
+      "offset": [
+        53,
+        86
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmeng/laolq_00050",
+      "size": [
+        254,
+        205
+      ],
+      "rotation": 0,
+      "offset": [
+        91,
+        88
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmeng/laolq_00051",
+      "size": [
+        254,
+        205
+      ],
+      "rotation": 0,
+      "offset": [
+        116,
+        89
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "id": "b45771c2-b51e-4321-9f49-0f2a145e48b1",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/b4/b45771c2-b51e-4321-9f49-0f2a145e48b1.json",
+  "original_resource_path": "tx/1024qg/1024qg",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_1024qg_1024qg__singlebattle__b45771c2",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_1024qg_1024qg__singlebattle__b45771c2/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_1024qg_1024qg__singlebattle__b45771c2/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_1024qg_1024qg__singlebattle__b45771c2/images",
+  "spine_version": "3.8.79",
+  "bones": 6,
+  "slots": 3,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 2,
+  "images_created": 2,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "cehudie_0000",
+      "attachment_size": [
+        450,
+        620
+      ],
+      "atlas_original": [
+        270,
+        372
+      ]
+    },
+    {
+      "attachment": "cehudie_0001",
+      "attachment_size": [
+        450,
+        620
+      ],
+      "atlas_original": [
+        270,
+        372
+      ]
+    },
+    {
+      "attachment": "cehudie_0000",
+      "attachment_size": [
+        450,
+        620
+      ],
+      "atlas_original": [
+        270,
+        372
+      ]
+    },
+    {
+      "attachment": "cehudie_0001",
+      "attachment_size": [
+        450,
+        620
+      ],
+      "atlas_original": [
+        270,
+        372
+      ]
+    },
+    {
+      "attachment": "cehudie_0000",
+      "attachment_size": [
+        450,
+        620
+      ],
+      "atlas_original": [
+        270,
+        372
+      ]
+    },
+    {
+      "attachment": "cehudie_0001",
+      "attachment_size": [
+        450,
+        620
+      ],
+      "atlas_original": [
+        270,
+        372
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "33f51b877bb2116c10efcdbf4605ed1e8f34e3afebe85c51181529c83a89f243",
+  "original_skeleton_sha256": "cf3e90045a13343fefb6706a37f72c5cd92547fdc7449cafd88722e25f1e23ba",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "cehudie_0000",
+      "size": [
+        270,
+        372
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        163
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "cehudie_0001",
+      "size": [
+        270,
+        372
+      ],
+      "rotation": 0,
+      "offset": [
+        18,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

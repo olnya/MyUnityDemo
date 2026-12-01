@@ -1,0 +1,223 @@
+{
+  "skeleton": {
+    "hash": "8urE9IcBQy1Hk8mlzPPEYezMWGY=",
+    "spine": "3.8.75",
+    "x": -169,
+    "y": -118.5,
+    "width": 340,
+    "height": 340,
+    "images": "",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root",
+      "length": 197,
+      "rotation": 89.71,
+      "x": 1,
+      "y": 51.5
+    }
+  ],
+  "slots": [
+    {
+      "name": "tjzb0001",
+      "bone": "bone",
+      "attachment": "tjzb0016"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "tjzb0001": {
+          "tjzb0001": {
+            "rotation": -89.71,
+            "width": 340,
+            "height": 340
+          },
+          "tjzb0002": {
+            "rotation": -89.71,
+            "width": 340,
+            "height": 340
+          },
+          "tjzb0003": {
+            "rotation": -89.71,
+            "width": 340,
+            "height": 340
+          },
+          "tjzb0004": {
+            "rotation": -89.71,
+            "width": 340,
+            "height": 340
+          },
+          "tjzb0005": {
+            "rotation": -89.71,
+            "width": 340,
+            "height": 340
+          },
+          "tjzb0006": {
+            "rotation": -89.71,
+            "width": 340,
+            "height": 340
+          },
+          "tjzb0007": {
+            "rotation": -89.71,
+            "width": 340,
+            "height": 340
+          },
+          "tjzb0008": {
+            "rotation": -89.71,
+            "width": 340,
+            "height": 340
+          },
+          "tjzb0009": {
+            "rotation": -89.71,
+            "width": 340,
+            "height": 340
+          },
+          "tjzb0010": {
+            "rotation": -89.71,
+            "width": 340,
+            "height": 340
+          },
+          "tjzb0011": {
+            "rotation": -89.71,
+            "width": 340,
+            "height": 340
+          },
+          "tjzb0012": {
+            "rotation": -89.71,
+            "width": 340,
+            "height": 340
+          },
+          "tjzb0013": {
+            "rotation": -89.71,
+            "width": 340,
+            "height": 340
+          },
+          "tjzb0014": {
+            "rotation": -89.71,
+            "width": 340,
+            "height": 340
+          },
+          "tjzb0015": {
+            "rotation": -89.71,
+            "width": 340,
+            "height": 340
+          },
+          "tjzb0016": {
+            "rotation": -89.71,
+            "width": 340,
+            "height": 340
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "hit": {},
+    "sfx_baozha1_wav": {}
+  },
+  "animations": {
+    "Stjzb": {
+      "slots": {
+        "tjzb0001": {
+          "attachment": [
+            {
+              "name": "tjzb0001"
+            },
+            {
+              "time": 0.0667,
+              "name": "tjzb0002"
+            },
+            {
+              "time": 0.1,
+              "name": "tjzb0003"
+            },
+            {
+              "time": 0.1667,
+              "name": "tjzb0004"
+            },
+            {
+              "time": 0.2,
+              "name": "tjzb0005"
+            },
+            {
+              "time": 0.2667,
+              "name": "tjzb0006"
+            },
+            {
+              "time": 0.3,
+              "name": "tjzb0007"
+            },
+            {
+              "time": 0.3667,
+              "name": "tjzb0008"
+            },
+            {
+              "time": 0.4,
+              "name": "tjzb0009"
+            },
+            {
+              "time": 0.4667,
+              "name": "tjzb0010"
+            },
+            {
+              "time": 0.5,
+              "name": "tjzb0011"
+            },
+            {
+              "time": 0.5667,
+              "name": "tjzb0012"
+            },
+            {
+              "time": 0.6,
+              "name": "tjzb0013"
+            },
+            {
+              "time": 0.6667,
+              "name": "tjzb0014"
+            },
+            {
+              "time": 0.7,
+              "name": "tjzb0015"
+            },
+            {
+              "time": 0.7667,
+              "name": "tjzb0016"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone": {
+          "translate": [
+            {
+              "x": 8.05,
+              "y": 371.77
+            }
+          ],
+          "scale": [
+            {
+              "x": 2.5,
+              "y": 2.5
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "name": "sfx_baozha1_wav"
+        },
+        {
+          "time": 0.5,
+          "name": "hit"
+        }
+      ]
+    }
+  }
+}

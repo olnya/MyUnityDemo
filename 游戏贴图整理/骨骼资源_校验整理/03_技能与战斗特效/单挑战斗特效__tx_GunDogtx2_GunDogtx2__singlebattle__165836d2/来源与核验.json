@@ -1,0 +1,229 @@
+{
+  "id": "165836d2-b73a-41fc-9312-c74454f45629",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/16/165836d2-b73a-41fc-9312-c74454f45629.json",
+  "original_resource_path": "tx/GunDogtx2/GunDogtx2",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_GunDogtx2_GunDogtx2__singlebattle__165836d2",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_GunDogtx2_GunDogtx2__singlebattle__165836d2/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_GunDogtx2_GunDogtx2__singlebattle__165836d2/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_GunDogtx2_GunDogtx2__singlebattle__165836d2/images",
+  "spine_version": "3.8.79",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 8,
+  "images_created": 8,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "texiao/dagougun_jdazhao_1/dagougun_pugong085_00021",
+      "attachment_size": [
+        628,
+        225
+      ],
+      "atlas_original": [
+        377,
+        135
+      ]
+    },
+    {
+      "attachment": "texiao/dagougun_jdazhao_1/dagougun_pugong085_00022",
+      "attachment_size": [
+        628,
+        225
+      ],
+      "atlas_original": [
+        377,
+        135
+      ]
+    },
+    {
+      "attachment": "texiao/dagougun_jdazhao_1/dagougun_pugong085_00023",
+      "attachment_size": [
+        628,
+        225
+      ],
+      "atlas_original": [
+        377,
+        135
+      ]
+    },
+    {
+      "attachment": "texiao/dagougun_jdazhao_1/dagougun_pugong085_00024",
+      "attachment_size": [
+        628,
+        225
+      ],
+      "atlas_original": [
+        377,
+        135
+      ]
+    },
+    {
+      "attachment": "texiao/dagougun_jdazhao_1/dagougun_pugong085_00026",
+      "attachment_size": [
+        628,
+        225
+      ],
+      "atlas_original": [
+        377,
+        135
+      ]
+    },
+    {
+      "attachment": "texiao/dagougun_jdazhao_1/dagougun_pugong085_00027",
+      "attachment_size": [
+        628,
+        225
+      ],
+      "atlas_original": [
+        377,
+        135
+      ]
+    },
+    {
+      "attachment": "texiao/dagougun_jdazhao_1/dagougun_pugong085_00028",
+      "attachment_size": [
+        628,
+        225
+      ],
+      "atlas_original": [
+        377,
+        135
+      ]
+    },
+    {
+      "attachment": "texiao/dagougun_jdazhao_1/dagougun_pugong085_00029",
+      "attachment_size": [
+        628,
+        225
+      ],
+      "atlas_original": [
+        377,
+        135
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "01d58f39a87002f0de13ed228a27345a32bf4a81febe4379d7de3e6f887e8f65",
+  "original_skeleton_sha256": "5b0a73669ed01be93c668c1b1672b13344bc3eb2f9955d49aefcd251842465ab",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "texiao/dagougun_jdazhao_1/dagougun_pugong085_00021",
+      "size": [
+        377,
+        135
+      ],
+      "rotation": 90,
+      "offset": [
+        53,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/dagougun_jdazhao_1/dagougun_pugong085_00022",
+      "size": [
+        377,
+        135
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/dagougun_jdazhao_1/dagougun_pugong085_00023",
+      "size": [
+        377,
+        135
+      ],
+      "rotation": 90,
+      "offset": [
+        36,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/dagougun_jdazhao_1/dagougun_pugong085_00024",
+      "size": [
+        377,
+        135
+      ],
+      "rotation": 0,
+      "offset": [
+        35,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/dagougun_jdazhao_1/dagougun_pugong085_00026",
+      "size": [
+        377,
+        135
+      ],
+      "rotation": 90,
+      "offset": [
+        11,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/dagougun_jdazhao_1/dagougun_pugong085_00027",
+      "size": [
+        377,
+        135
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/dagougun_jdazhao_1/dagougun_pugong085_00028",
+      "size": [
+        377,
+        135
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/dagougun_jdazhao_1/dagougun_pugong085_00029",
+      "size": [
+        377,
+        135
+      ],
+      "rotation": 90,
+      "offset": [
+        28,
+        7
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "skeleton": {
+    "hash": "8grHnsN9/4fFWSZxw19vGSuFN0g",
+    "spine": "3.8.79",
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "247802atk_bz_00",
+      "bone": "bone"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "247802atk_bz_00": {
+          "247802atk_bz_00": {
+            "width": 220,
+            "height": 220
+          },
+          "247802atk_bz_01": {
+            "width": 220,
+            "height": 220
+          },
+          "247802atk_bz_02": {
+            "width": 220,
+            "height": 220
+          },
+          "247802atk_bz_03": {
+            "width": 220,
+            "height": 220
+          },
+          "247802atk_bz_04": {
+            "width": 220,
+            "height": 220
+          },
+          "247802atk_bz_05": {
+            "width": 220,
+            "height": 220
+          },
+          "247802atk_bz_06": {
+            "width": 220,
+            "height": 220
+          },
+          "247802atk_bz_07": {
+            "width": 220,
+            "height": 220
+          },
+          "247802atk_bz_08": {
+            "width": 220,
+            "height": 220
+          },
+          "247802atk_bz_09": {
+            "width": 220,
+            "height": 220
+          },
+          "247802atk_bz_10": {
+            "width": 220,
+            "height": 220
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "SdzxyfjA": {
+      "slots": {
+        "247802atk_bz_00": {
+          "attachment": [
+            {
+              "name": "247802atk_bz_00"
+            },
+            {
+              "time": 0.0667,
+              "name": "247802atk_bz_01"
+            },
+            {
+              "time": 0.1333,
+              "name": "247802atk_bz_02"
+            },
+            {
+              "time": 0.2,
+              "name": "247802atk_bz_03"
+            },
+            {
+              "time": 0.2667,
+              "name": "247802atk_bz_04"
+            },
+            {
+              "time": 0.3333,
+              "name": "247802atk_bz_05"
+            },
+            {
+              "time": 0.4,
+              "name": "247802atk_bz_06"
+            },
+            {
+              "time": 0.4667,
+              "name": "247802atk_bz_07"
+            },
+            {
+              "time": 0.5333,
+              "name": "247802atk_bz_08"
+            },
+            {
+              "time": 0.6,
+              "name": "247802atk_bz_09"
+            },
+            {
+              "time": 0.6667,
+              "name": "247802atk_bz_10"
+            },
+            {
+              "time": 0.7333,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone": {
+          "translate": [
+            {
+              "x": 49.7,
+              "y": 156.96
+            }
+          ],
+          "scale": [
+            {
+              "x": 2,
+              "y": 2
+            }
+          ]
+        }
+      }
+    }
+  }
+}

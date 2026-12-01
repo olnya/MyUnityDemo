@@ -1,0 +1,61 @@
+{
+  "id": "2ca881b7-d76a-4c1e-af1e-2984feaa9f57",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/2c/2ca881b7-d76a-4c1e-af1e-2984feaa9f57.json",
+  "original_resource_path": "tx/21770atk/21770atk",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_21770atk_21770atk__singlebattle__2ca881b7",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_21770atk_21770atk__singlebattle__2ca881b7/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_21770atk_21770atk__singlebattle__2ca881b7/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_21770atk_21770atk__singlebattle__2ca881b7/images",
+  "spine_version": "3.8.79",
+  "bones": 4,
+  "slots": 1,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "1041_taiji_01",
+      "attachment_size": [
+        530,
+        530
+      ],
+      "atlas_original": [
+        477,
+        477
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "a9c89cc39299e8308ea2997ce6f66add46274d21f6078e3fd14cb59d1195f634",
+  "original_skeleton_sha256": "022c8fd2ce08c136eeca8655c9af5a00118a8fd9d221fafe705d58768e804806",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "1041_taiji_01",
+      "size": [
+        477,
+        477
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

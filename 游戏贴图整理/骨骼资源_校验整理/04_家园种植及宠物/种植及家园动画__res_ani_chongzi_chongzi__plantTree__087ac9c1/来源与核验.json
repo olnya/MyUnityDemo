@@ -1,0 +1,75 @@
+{
+  "id": "087ac9c1-ccd9-4f49-bc30-d3407c85ef03",
+  "bundle": "plantTree",
+  "source": "assets/assets/plantTree/import/08/087ac9c1-ccd9-4f49-bc30-d3407c85ef03.json",
+  "original_resource_path": "res/ani/chongzi/chongzi",
+  "title": "种植及家园动画",
+  "meaning": "家园、植物、虫害或种植操作的动画，保留原始资源名。",
+  "category": "04_家园种植及宠物",
+  "folder": "04_家园种植及宠物/种植及家园动画__res_ani_chongzi_chongzi__plantTree__087ac9c1",
+  "skeleton_file": "04_家园种植及宠物/种植及家园动画__res_ani_chongzi_chongzi__plantTree__087ac9c1/导入Spine.json",
+  "atlas_file": "04_家园种植及宠物/种植及家园动画__res_ani_chongzi_chongzi__plantTree__087ac9c1/图集.atlas",
+  "images_dir": "04_家园种植及宠物/种植及家园动画__res_ani_chongzi_chongzi__plantTree__087ac9c1/images",
+  "spine_version": "3.8.79",
+  "bones": 5,
+  "slots": 4,
+  "animations": [
+    "animation"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 3,
+  "images_created": 3,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "281bf0085af3fb0f5d479ae882a2c5cf240f1705fab04fe895f97038381747bf",
+  "original_skeleton_sha256": "7d7192b1fe2fc77460a37bce01362055070fe4b8e2bce6a20460c81950f94296",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "chong 1",
+      "size": [
+        74,
+        58
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "chong2",
+      "size": [
+        33,
+        51
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "chong3",
+      "size": [
+        56,
+        45
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        2
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

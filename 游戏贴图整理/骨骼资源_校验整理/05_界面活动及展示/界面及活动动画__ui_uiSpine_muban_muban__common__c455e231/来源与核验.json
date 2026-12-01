@@ -1,0 +1,76 @@
+{
+  "id": "c455e231-4c0a-4e68-aa70-264d1678c17c",
+  "bundle": "common",
+  "source": "assets/assets/common/import/c4/c455e231-4c0a-4e68-aa70-264d1678c17c.json",
+  "original_resource_path": "ui/uiSpine/muban/muban",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_muban_muban__common__c455e231",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_muban_muban__common__c455e231/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_muban_muban__common__c455e231/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_muban_muban__common__c455e231/images",
+  "spine_version": "3.8.79",
+  "bones": 4,
+  "slots": 3,
+  "animations": [
+    "atk01",
+    "atk02"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 3,
+  "images_created": 3,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "e304dda12775d45241b361f851471042453108f2848ec5bbc5862faafe065e36",
+  "original_skeleton_sha256": "213d4dd8418ac54dd05e16565cb4b0ce75440bf10cd94870263f2f372e6e3c18",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "muban",
+      "size": [
+        660,
+        217
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "mubanyinying",
+      "size": [
+        658,
+        17
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "nanbeiqihuo",
+      "size": [
+        611,
+        207
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

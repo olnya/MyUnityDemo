@@ -1,0 +1,494 @@
+{
+  "id": "d22797b4-85d5-4550-961f-cc4bdd97cb7f",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/d2/d22797b4-85d5-4550-961f-cc4bdd97cb7f.json",
+  "original_resource_path": "Qyingrsdl/Qyingrsdl",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qyingrsdl_Qyingrsdl__mpbattleres__d22797b4",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qyingrsdl_Qyingrsdl__mpbattleres__d22797b4/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qyingrsdl_Qyingrsdl__mpbattleres__d22797b4/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qyingrsdl_Qyingrsdl__mpbattleres__d22797b4/images",
+  "spine_version": "3.8.79",
+  "bones": 3,
+  "slots": 2,
+  "animations": [
+    "QyingrsdlA",
+    "QyingrsdlB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 19,
+  "images_created": 19,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "dao0001",
+      "attachment_size": [
+        500,
+        150
+      ],
+      "atlas_original": [
+        155,
+        47
+      ]
+    },
+    {
+      "attachment": "dao0002",
+      "attachment_size": [
+        500,
+        150
+      ],
+      "atlas_original": [
+        155,
+        47
+      ]
+    },
+    {
+      "attachment": "dao0003",
+      "attachment_size": [
+        500,
+        150
+      ],
+      "atlas_original": [
+        155,
+        47
+      ]
+    },
+    {
+      "attachment": "dao0004",
+      "attachment_size": [
+        500,
+        150
+      ],
+      "atlas_original": [
+        155,
+        47
+      ]
+    },
+    {
+      "attachment": "dao0005",
+      "attachment_size": [
+        500,
+        150
+      ],
+      "atlas_original": [
+        155,
+        47
+      ]
+    },
+    {
+      "attachment": "dao0006",
+      "attachment_size": [
+        500,
+        150
+      ],
+      "atlas_original": [
+        155,
+        47
+      ]
+    },
+    {
+      "attachment": "dao0007",
+      "attachment_size": [
+        500,
+        150
+      ],
+      "atlas_original": [
+        155,
+        47
+      ]
+    },
+    {
+      "attachment": "dao0008",
+      "attachment_size": [
+        500,
+        150
+      ],
+      "atlas_original": [
+        155,
+        47
+      ]
+    },
+    {
+      "attachment": "dao0009",
+      "attachment_size": [
+        500,
+        150
+      ],
+      "atlas_original": [
+        155,
+        47
+      ]
+    },
+    {
+      "attachment": "dao0010",
+      "attachment_size": [
+        500,
+        150
+      ],
+      "atlas_original": [
+        155,
+        47
+      ]
+    },
+    {
+      "attachment": "dao0011",
+      "attachment_size": [
+        500,
+        150
+      ],
+      "atlas_original": [
+        155,
+        47
+      ]
+    },
+    {
+      "attachment": "dao0012",
+      "attachment_size": [
+        500,
+        150
+      ],
+      "atlas_original": [
+        155,
+        47
+      ]
+    },
+    {
+      "attachment": "dao0013",
+      "attachment_size": [
+        500,
+        150
+      ],
+      "atlas_original": [
+        155,
+        47
+      ]
+    },
+    {
+      "attachment": "daoguang_00",
+      "attachment_size": [
+        400,
+        470
+      ],
+      "atlas_original": [
+        124,
+        146
+      ]
+    },
+    {
+      "attachment": "daoguang_01",
+      "attachment_size": [
+        400,
+        470
+      ],
+      "atlas_original": [
+        124,
+        146
+      ]
+    },
+    {
+      "attachment": "daoguang_02",
+      "attachment_size": [
+        400,
+        470
+      ],
+      "atlas_original": [
+        124,
+        146
+      ]
+    },
+    {
+      "attachment": "daoguang_03",
+      "attachment_size": [
+        400,
+        470
+      ],
+      "atlas_original": [
+        124,
+        146
+      ]
+    },
+    {
+      "attachment": "daoguang_04",
+      "attachment_size": [
+        400,
+        470
+      ],
+      "atlas_original": [
+        124,
+        146
+      ]
+    },
+    {
+      "attachment": "daoguang_05",
+      "attachment_size": [
+        400,
+        470
+      ],
+      "atlas_original": [
+        124,
+        146
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "51d2940bf53485615d561ba78da3ae4611414a4f7841b14382b24488937e77e8",
+  "original_skeleton_sha256": "c847472c62afe45efcd6070ea25cb311fb1cea2b2405b2ae42251dfa32f4a039",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "dao0001",
+      "size": [
+        155,
+        47
+      ],
+      "rotation": 90,
+      "offset": [
+        52,
+        21
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dao0002",
+      "size": [
+        155,
+        47
+      ],
+      "rotation": 0,
+      "offset": [
+        44,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dao0003",
+      "size": [
+        155,
+        47
+      ],
+      "rotation": 0,
+      "offset": [
+        29,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dao0004",
+      "size": [
+        155,
+        47
+      ],
+      "rotation": 0,
+      "offset": [
+        20,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dao0005",
+      "size": [
+        155,
+        47
+      ],
+      "rotation": 0,
+      "offset": [
+        20,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dao0006",
+      "size": [
+        155,
+        47
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dao0007",
+      "size": [
+        155,
+        47
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dao0008",
+      "size": [
+        155,
+        47
+      ],
+      "rotation": 0,
+      "offset": [
+        39,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dao0009",
+      "size": [
+        155,
+        47
+      ],
+      "rotation": 0,
+      "offset": [
+        40,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dao0010",
+      "size": [
+        155,
+        47
+      ],
+      "rotation": 0,
+      "offset": [
+        40,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dao0011",
+      "size": [
+        155,
+        47
+      ],
+      "rotation": 90,
+      "offset": [
+        41,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dao0012",
+      "size": [
+        155,
+        47
+      ],
+      "rotation": 90,
+      "offset": [
+        41,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dao0013",
+      "size": [
+        155,
+        47
+      ],
+      "rotation": 90,
+      "offset": [
+        46,
+        22
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "daoguang_00",
+      "size": [
+        124,
+        146
+      ],
+      "rotation": 90,
+      "offset": [
+        16,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "daoguang_01",
+      "size": [
+        124,
+        146
+      ],
+      "rotation": 90,
+      "offset": [
+        14,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "daoguang_02",
+      "size": [
+        124,
+        146
+      ],
+      "rotation": 90,
+      "offset": [
+        14,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "daoguang_03",
+      "size": [
+        124,
+        146
+      ],
+      "rotation": 90,
+      "offset": [
+        15,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "daoguang_04",
+      "size": [
+        124,
+        146
+      ],
+      "rotation": 90,
+      "offset": [
+        11,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "daoguang_05",
+      "size": [
+        124,
+        146
+      ],
+      "rotation": 90,
+      "offset": [
+        13,
+        14
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

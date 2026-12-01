@@ -1,0 +1,325 @@
+{
+  "id": "22e27111-491f-45de-9b43-cf12de6c1a1b",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/22/22e27111-491f-45de-9b43-cf12de6c1a1b.json",
+  "original_resource_path": "tx/1062atk/1062atk",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_1062atk_1062atk__singlebattle__22e27111",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_1062atk_1062atk__singlebattle__22e27111/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_1062atk_1062atk__singlebattle__22e27111/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_1062atk_1062atk__singlebattle__22e27111/images",
+  "spine_version": "3.8.79",
+  "bones": 5,
+  "slots": 2,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 12,
+  "images_created": 12,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "texiao/1062/1062sx2_00",
+      "attachment_size": [
+        480,
+        350
+      ],
+      "atlas_original": [
+        240,
+        175
+      ]
+    },
+    {
+      "attachment": "texiao/1062/1062sx2_01",
+      "attachment_size": [
+        480,
+        350
+      ],
+      "atlas_original": [
+        240,
+        175
+      ]
+    },
+    {
+      "attachment": "texiao/1062/1062sx2_02",
+      "attachment_size": [
+        480,
+        350
+      ],
+      "atlas_original": [
+        240,
+        175
+      ]
+    },
+    {
+      "attachment": "texiao/1062/1062sx2_03",
+      "attachment_size": [
+        480,
+        350
+      ],
+      "atlas_original": [
+        240,
+        175
+      ]
+    },
+    {
+      "attachment": "texiao/1062/1062sx2_04",
+      "attachment_size": [
+        480,
+        350
+      ],
+      "atlas_original": [
+        240,
+        175
+      ]
+    },
+    {
+      "attachment": "texiao/1062/1062sx2_05",
+      "attachment_size": [
+        480,
+        350
+      ],
+      "atlas_original": [
+        240,
+        175
+      ]
+    },
+    {
+      "attachment": "texiao/1062/1062sx_00",
+      "attachment_size": [
+        200,
+        320
+      ],
+      "atlas_original": [
+        100,
+        160
+      ]
+    },
+    {
+      "attachment": "texiao/1062/1062sx_01",
+      "attachment_size": [
+        200,
+        320
+      ],
+      "atlas_original": [
+        100,
+        160
+      ]
+    },
+    {
+      "attachment": "texiao/1062/1062sx_02",
+      "attachment_size": [
+        200,
+        320
+      ],
+      "atlas_original": [
+        100,
+        160
+      ]
+    },
+    {
+      "attachment": "texiao/1062/1062sx_03",
+      "attachment_size": [
+        200,
+        320
+      ],
+      "atlas_original": [
+        100,
+        160
+      ]
+    },
+    {
+      "attachment": "texiao/1062/1062sx_04",
+      "attachment_size": [
+        200,
+        320
+      ],
+      "atlas_original": [
+        100,
+        160
+      ]
+    },
+    {
+      "attachment": "texiao/1062/1062sx_05",
+      "attachment_size": [
+        200,
+        320
+      ],
+      "atlas_original": [
+        100,
+        160
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "f0f52037e72f32cdfe6759a9e2b3592d5e7b26628ce7be4afd1318f744629c25",
+  "original_skeleton_sha256": "8f65b1302e1ef2550a02e65c5ae2ac57192db5c6b825bcb6eee185fe3db27ce9",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "texiao/1062/1062sx2_00",
+      "size": [
+        240,
+        175
+      ],
+      "rotation": 0,
+      "offset": [
+        7,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1062/1062sx2_01",
+      "size": [
+        240,
+        175
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1062/1062sx2_02",
+      "size": [
+        240,
+        175
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1062/1062sx2_03",
+      "size": [
+        240,
+        175
+      ],
+      "rotation": 90,
+      "offset": [
+        9,
+        25
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1062/1062sx2_04",
+      "size": [
+        240,
+        175
+      ],
+      "rotation": 90,
+      "offset": [
+        13,
+        46
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1062/1062sx2_05",
+      "size": [
+        240,
+        175
+      ],
+      "rotation": 90,
+      "offset": [
+        17,
+        53
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1062/1062sx_00",
+      "size": [
+        100,
+        160
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1062/1062sx_01",
+      "size": [
+        100,
+        160
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1062/1062sx_02",
+      "size": [
+        100,
+        160
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1062/1062sx_03",
+      "size": [
+        100,
+        160
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1062/1062sx_04",
+      "size": [
+        100,
+        160
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1062/1062sx_05",
+      "size": [
+        100,
+        160
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        4
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

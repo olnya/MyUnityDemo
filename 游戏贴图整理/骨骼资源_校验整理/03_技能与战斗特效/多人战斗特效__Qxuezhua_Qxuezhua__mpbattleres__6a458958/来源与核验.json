@@ -1,0 +1,158 @@
+{
+  "id": "6a458958-f130-4272-8e50-d97caafeacd4",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/6a/6a458958-f130-4272-8e50-d97caafeacd4.json",
+  "original_resource_path": "Qxuezhua/Qxuezhua",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qxuezhua_Qxuezhua__mpbattleres__6a458958",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qxuezhua_Qxuezhua__mpbattleres__6a458958/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qxuezhua_Qxuezhua__mpbattleres__6a458958/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qxuezhua_Qxuezhua__mpbattleres__6a458958/images",
+  "spine_version": "3.8.75",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "QxuezhuaA",
+    "QxuezhuaB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 5,
+  "images_created": 5,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "xuezhua_00",
+      "attachment_size": [
+        100,
+        100
+      ],
+      "atlas_original": [
+        31,
+        31
+      ]
+    },
+    {
+      "attachment": "xuezhua_01",
+      "attachment_size": [
+        100,
+        100
+      ],
+      "atlas_original": [
+        31,
+        31
+      ]
+    },
+    {
+      "attachment": "xuezhua_02",
+      "attachment_size": [
+        100,
+        100
+      ],
+      "atlas_original": [
+        31,
+        31
+      ]
+    },
+    {
+      "attachment": "xuezhua_03",
+      "attachment_size": [
+        100,
+        100
+      ],
+      "atlas_original": [
+        31,
+        31
+      ]
+    },
+    {
+      "attachment": "xuezhua_04",
+      "attachment_size": [
+        100,
+        100
+      ],
+      "atlas_original": [
+        31,
+        31
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "294efb5b2f8c53fb75801f0de5d5ce3be7612a3a538b8f95c8e28d499f27d037",
+  "original_skeleton_sha256": "19504c7b5e2a9739a617f3a1c149af83c393d8af1c5874a49bfc642eff1d5b31",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "xuezhua_00",
+      "size": [
+        31,
+        31
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        17
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xuezhua_01",
+      "size": [
+        31,
+        31
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xuezhua_02",
+      "size": [
+        31,
+        31
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xuezhua_03",
+      "size": [
+        31,
+        31
+      ],
+      "rotation": 90,
+      "offset": [
+        9,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xuezhua_04",
+      "size": [
+        31,
+        31
+      ],
+      "rotation": 90,
+      "offset": [
+        9,
+        3
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

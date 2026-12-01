@@ -1,0 +1,155 @@
+{
+  "id": "cc2f9a07-b5dc-426a-9317-d42d2f1931ab",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/cc/cc2f9a07-b5dc-426a-9317-d42d2f1931ab.json",
+  "original_resource_path": "tx/25530atk/25530atk",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_25530atk_25530atk__singlebattle__cc2f9a07",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_25530atk_25530atk__singlebattle__cc2f9a07/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_25530atk_25530atk__singlebattle__cc2f9a07/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_25530atk_25530atk__singlebattle__cc2f9a07/images",
+  "spine_version": "3.8.79",
+  "bones": 38,
+  "slots": 6,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 4,
+  "images_created": 4,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "dqd_yingzi1",
+      "attachment_size": [
+        720,
+        793
+      ],
+      "atlas_original": [
+        360,
+        397
+      ]
+    },
+    {
+      "attachment": "dqd_yingzi2",
+      "attachment_size": [
+        1124,
+        661
+      ],
+      "atlas_original": [
+        562,
+        331
+      ]
+    },
+    {
+      "attachment": "dqd_yingzi3",
+      "attachment_size": [
+        885,
+        843
+      ],
+      "atlas_original": [
+        443,
+        422
+      ]
+    },
+    {
+      "attachment": "dqd_yingzi4",
+      "attachment_size": [
+        1238,
+        639
+      ],
+      "atlas_original": [
+        619,
+        320
+      ]
+    },
+    {
+      "attachment": "dqd_yingzi1",
+      "attachment_size": [
+        720,
+        793
+      ],
+      "atlas_original": [
+        360,
+        397
+      ]
+    },
+    {
+      "attachment": "dqd_yingzi1",
+      "attachment_size": [
+        720,
+        793
+      ],
+      "atlas_original": [
+        360,
+        397
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "8f900401c6e609d09e72fbd5b30036edc522582be3fa522d7a08a53efaedae7d",
+  "original_skeleton_sha256": "9d3ff3ec8b251c3fc9fdf6f101d3d7aa809a771fa9c1f085357e529b8374d320",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "dqd_yingzi1",
+      "size": [
+        360,
+        397
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dqd_yingzi2",
+      "size": [
+        562,
+        331
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dqd_yingzi3",
+      "size": [
+        443,
+        422
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dqd_yingzi4",
+      "size": [
+        619,
+        320
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

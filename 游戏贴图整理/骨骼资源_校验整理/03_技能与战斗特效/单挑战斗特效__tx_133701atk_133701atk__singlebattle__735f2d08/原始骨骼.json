@@ -1,0 +1,203 @@
+{
+  "skeleton": {
+    "hash": "kBSjzCdH7khvDTc8MRdyxyw03yM",
+    "spine": "3.8.79",
+    "x": -87,
+    "y": -145,
+    "width": 175,
+    "height": 290,
+    "images": "E:/暴走spine/动画/暴走新动画源文件/剑/特效/剑绝招/images/",
+    "audio": "D:/暴走/暴走新单人/拳/擒龙/2/拳脚(绝招）"
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "texiao/SSzhuan_01",
+      "bone": "bone",
+      "attachment": "texiao/SSzhuan_01"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "texiao/SSzhuan_01": {
+          "texiao/SSzhuan_01": {
+            "x": 0.5,
+            "width": 175,
+            "height": 290
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "1": {
+      "slots": {
+        "texiao/SSzhuan_01": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "root": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.8,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.0667,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.2,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.3333,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.7333,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.7667,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.8,
+              "curve": "stepped"
+            },
+            {
+              "time": 3.1333
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.8,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.0667,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.2,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.3333,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.7333,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.7667,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.8,
+              "curve": "stepped"
+            },
+            {
+              "time": 3.1333
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.8,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.0667,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.2,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.3333,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.7333,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.7667,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.8,
+              "curve": "stepped"
+            },
+            {
+              "time": 3.1333
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.5
+        },
+        {
+          "time": 0.5667
+        },
+        {
+          "time": 0.6
+        },
+        {
+          "time": 0.9
+        },
+        {
+          "time": 1.7667
+        },
+        {
+          "time": 2.3333
+        },
+        {
+          "time": 3.1333
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "skeleton": {
+    "hash": "bk5/R90J4vEH+tTn8pnfjYt7HN4",
+    "spine": "3.8.75",
+    "x": -171.11,
+    "y": -144.03,
+    "width": 358.57,
+    "height": 311.82,
+    "images": "./images/",
+    "audio": "E:/暴走/将进酒"
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "hengpaidaoguangA",
+      "parent": "root",
+      "x": 3.89,
+      "y": 17.79
+    },
+    {
+      "name": "hengpaidaoguangB",
+      "parent": "root",
+      "x": 12.46,
+      "y": 5.97
+    }
+  ],
+  "slots": [
+    {
+      "name": "daoguang",
+      "bone": "hengpaidaoguangA",
+      "attachment": "daoguang2_22"
+    },
+    {
+      "name": "daogaung",
+      "bone": "hengpaidaoguangB",
+      "attachment": "daogaung_22"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "daogaung": {
+          "daogaung_19": {
+            "width": 350,
+            "height": 300
+          },
+          "daogaung_20": {
+            "width": 350,
+            "height": 300
+          },
+          "daogaung_21": {
+            "width": 350,
+            "height": 300
+          },
+          "daogaung_22": {
+            "width": 350,
+            "height": 300
+          }
+        },
+        "daoguang": {
+          "daoguang2_19": {
+            "width": 350,
+            "height": 300
+          },
+          "daoguang2_20": {
+            "width": 350,
+            "height": 300
+          },
+          "daoguang2_21": {
+            "width": 350,
+            "height": 300
+          },
+          "daoguang2_22": {
+            "width": 350,
+            "height": 300
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "hit": {},
+    "sfx_wuqi01_wav": {}
+  },
+  "animations": {
+    "QhengpaiDG2A": {
+      "slots": {
+        "daoguang": {
+          "color": [
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.2667,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "daoguang2_19"
+            },
+            {
+              "time": 0.0667,
+              "name": "daoguang2_20"
+            },
+            {
+              "time": 0.1333,
+              "name": "daoguang2_21"
+            },
+            {
+              "time": 0.2,
+              "name": "daoguang2_22"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "hengpaidaoguangA": {
+          "rotate": [
+            {
+              "angle": 0.13
+            }
+          ],
+          "translate": [
+            {
+              "x": 96.14,
+              "y": 77.17
+            }
+          ],
+          "scale": [
+            {
+              "x": 5,
+              "y": 2
+            }
+          ],
+          "shear": [
+            {}
+          ]
+        }
+      },
+      "events": [
+        {
+          "name": "sfx_wuqi01_wav"
+        },
+        {
+          "time": 0.0667,
+          "name": "hit"
+        }
+      ]
+    },
+    "QhengpaiDG2B": {
+      "slots": {
+        "daogaung": {
+          "color": [
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.2667,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "daogaung_19"
+            },
+            {
+              "time": 0.0667,
+              "name": "daogaung_20"
+            },
+            {
+              "time": 0.1333,
+              "name": "daogaung_21"
+            },
+            {
+              "time": 0.2,
+              "name": "daogaung_22"
+            }
+          ]
+        },
+        "daoguang": {
+          "color": [
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.2667,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 0.0667,
+              "name": null
+            },
+            {
+              "time": 0.1333,
+              "name": null
+            },
+            {
+              "time": 0.2,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "hengpaidaoguangA": {
+          "rotate": [
+            {
+              "angle": 0.13
+            }
+          ],
+          "translate": [
+            {
+              "x": 32.59,
+              "y": 77.17
+            }
+          ],
+          "scale": [
+            {
+              "x": 5,
+              "y": 2
+            }
+          ],
+          "shear": [
+            {}
+          ]
+        },
+        "hengpaidaoguangB": {
+          "rotate": [
+            {
+              "angle": 84.5
+            }
+          ],
+          "translate": [
+            {
+              "x": 110.28,
+              "y": 264.16
+            }
+          ],
+          "scale": [
+            {
+              "x": 2,
+              "y": 5
+            }
+          ],
+          "shear": [
+            {}
+          ]
+        }
+      },
+      "events": [
+        {
+          "name": "sfx_wuqi01_wav"
+        },
+        {
+          "time": 0.0667,
+          "name": "hit"
+        }
+      ]
+    }
+  }
+}

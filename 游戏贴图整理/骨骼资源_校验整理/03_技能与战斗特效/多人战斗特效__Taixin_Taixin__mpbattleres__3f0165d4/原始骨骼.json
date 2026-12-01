@@ -1,0 +1,222 @@
+{
+  "skeleton": {
+    "hash": "ZpV04AXb88CqMhDKvmIN3rYQ9w8",
+    "spine": "3.8.75",
+    "x": -68.6,
+    "y": -38.09,
+    "width": 130.08,
+    "height": 91.14,
+    "images": "",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root"
+    },
+    {
+      "name": "bone2",
+      "parent": "bone",
+      "length": 237.01,
+      "rotation": 90.84
+    }
+  ],
+  "slots": [
+    {
+      "name": "aixin0001",
+      "bone": "bone2",
+      "attachment": "aixin0001"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "aixin0001": {
+          "aixin0001": {
+            "x": 7.53,
+            "y": 3.45,
+            "rotation": -99.98,
+            "width": 120,
+            "height": 73
+          },
+          "aixin0002": {
+            "x": 0.5,
+            "y": -0.01,
+            "rotation": -90.84,
+            "width": 120,
+            "height": 73
+          },
+          "aixin0003": {
+            "x": 0.5,
+            "y": -0.01,
+            "rotation": -90.84,
+            "width": 120,
+            "height": 73
+          },
+          "aixin0004": {
+            "x": 0.5,
+            "y": -0.01,
+            "rotation": -90.84,
+            "width": 120,
+            "height": 73
+          },
+          "aixin0005": {
+            "x": 0.5,
+            "y": -0.01,
+            "rotation": -90.84,
+            "width": 120,
+            "height": 73
+          },
+          "aixin0006": {
+            "x": 0.5,
+            "y": -0.01,
+            "rotation": -90.84,
+            "width": 120,
+            "height": 73
+          },
+          "aixin0007": {
+            "x": 0.5,
+            "y": -0.01,
+            "rotation": -90.84,
+            "width": 120,
+            "height": 73
+          },
+          "aixin0008": {
+            "x": 0.5,
+            "y": -0.01,
+            "rotation": -90.84,
+            "width": 120,
+            "height": 73
+          },
+          "aixin0009": {
+            "x": 0.5,
+            "y": -0.01,
+            "rotation": -90.84,
+            "width": 120,
+            "height": 73
+          },
+          "aixin0010": {
+            "x": 0.5,
+            "y": -0.01,
+            "rotation": -90.84,
+            "width": 120,
+            "height": 73
+          },
+          "aixin0011": {
+            "x": 0.5,
+            "y": -0.01,
+            "rotation": -90.84,
+            "width": 120,
+            "height": 73
+          },
+          "aixin0012": {
+            "x": 0.5,
+            "y": -0.01,
+            "rotation": -90.84,
+            "width": 120,
+            "height": 73
+          },
+          "aixin0013": {
+            "x": 0.5,
+            "y": -0.01,
+            "rotation": -90.84,
+            "width": 120,
+            "height": 73
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "TaixinA": {
+      "slots": {
+        "aixin0001": {
+          "attachment": [
+            {
+              "name": "aixin0013"
+            },
+            {
+              "time": 0.0333,
+              "name": "aixin0002"
+            },
+            {
+              "time": 0.0667,
+              "name": "aixin0003"
+            },
+            {
+              "time": 0.1,
+              "name": "aixin0004"
+            },
+            {
+              "time": 0.1333,
+              "name": "aixin0005"
+            },
+            {
+              "time": 0.1667,
+              "name": "aixin0006"
+            },
+            {
+              "time": 0.2,
+              "name": "aixin0007"
+            },
+            {
+              "time": 0.2333,
+              "name": "aixin0008"
+            },
+            {
+              "time": 0.2667,
+              "name": "aixin0009"
+            },
+            {
+              "time": 0.3,
+              "name": "aixin0010"
+            },
+            {
+              "time": 0.3333,
+              "name": "aixin0011"
+            },
+            {
+              "time": 0.3667,
+              "name": "aixin0012"
+            },
+            {
+              "time": 0.4,
+              "name": "aixin0013"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone2": {
+          "rotate": [
+            {}
+          ],
+          "translate": [
+            {
+              "y": 177
+            }
+          ],
+          "scale": [
+            {
+              "x": 1.5,
+              "y": 1.5
+            }
+          ],
+          "shear": [
+            {}
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.4
+        }
+      ]
+    }
+  }
+}

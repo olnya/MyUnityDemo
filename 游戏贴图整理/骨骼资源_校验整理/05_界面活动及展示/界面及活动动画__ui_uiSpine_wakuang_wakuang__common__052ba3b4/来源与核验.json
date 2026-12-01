@@ -1,0 +1,205 @@
+{
+  "id": "052ba3b4-a8fc-440e-9e30-9e47de81295e",
+  "bundle": "common",
+  "source": "assets/assets/common/import/05/052ba3b4-a8fc-440e-9e30-9e47de81295e.json",
+  "original_resource_path": "ui/uiSpine/wakuang/wakuang",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_wakuang_wakuang__common__052ba3b4",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_wakuang_wakuang__common__052ba3b4/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_wakuang_wakuang__common__052ba3b4/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_wakuang_wakuang__common__052ba3b4/images",
+  "spine_version": "3.8.79",
+  "bones": 21,
+  "slots": 21,
+  "animations": [
+    "Animation"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 13,
+  "images_created": 13,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "5089619f59777201bc2fe1150cb6fd04dfe85ab7c13cbff9f417dd131a0071a3",
+  "original_skeleton_sha256": "fe8179f2bb816af468d755bc75133782ec661455a2bf91907dbbe3f61e1dddac",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "WK_datui1",
+      "size": [
+        18,
+        32
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "WK_datui2",
+      "size": [
+        18,
+        32
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "WK_gaotou",
+      "size": [
+        140,
+        173
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "WK_peng",
+      "size": [
+        118,
+        121
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "WK_shenti",
+      "size": [
+        84,
+        88
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "WK_suishi1",
+      "size": [
+        69,
+        71
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "WK_tou",
+      "size": [
+        155,
+        146
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "WK_youdabi",
+      "size": [
+        44,
+        40
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "WK_youshou",
+      "size": [
+        66,
+        64
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "WK_zuodabi",
+      "size": [
+        55,
+        38
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "WK_zuojiao1",
+      "size": [
+        26,
+        30
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "WK_zuojiao2",
+      "size": [
+        26,
+        30
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "WK_zuoshou",
+      "size": [
+        55,
+        60
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        2
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

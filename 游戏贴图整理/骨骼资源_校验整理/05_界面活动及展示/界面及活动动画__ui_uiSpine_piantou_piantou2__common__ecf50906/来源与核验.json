@@ -1,0 +1,494 @@
+{
+  "id": "ecf50906-5ce5-45b9-880c-9dd1d75c51be",
+  "bundle": "common",
+  "source": "assets/assets/common/import/ec/ecf50906-5ce5-45b9-880c-9dd1d75c51be.json",
+  "original_resource_path": "ui/uiSpine/piantou/piantou2",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_piantou_piantou2__common__ecf50906",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_piantou_piantou2__common__ecf50906/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_piantou_piantou2__common__ecf50906/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_piantou_piantou2__common__ecf50906/images",
+  "spine_version": "3.8.79",
+  "bones": 13,
+  "slots": 19,
+  "animations": [
+    "piantou2",
+    "piantou2_end"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 19,
+  "images_created": 19,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "01",
+      "attachment_size": [
+        72,
+        128
+      ],
+      "atlas_original": [
+        36,
+        64
+      ]
+    },
+    {
+      "attachment": "P02_01_01",
+      "attachment_size": [
+        1440,
+        1414
+      ],
+      "atlas_original": [
+        720,
+        707
+      ]
+    },
+    {
+      "attachment": "P02_01_02",
+      "attachment_size": [
+        1440,
+        1396
+      ],
+      "atlas_original": [
+        720,
+        698
+      ]
+    },
+    {
+      "attachment": "P02_01_03",
+      "attachment_size": [
+        101,
+        124
+      ],
+      "atlas_original": [
+        51,
+        62
+      ]
+    },
+    {
+      "attachment": "P02_01_04",
+      "attachment_size": [
+        120,
+        129
+      ],
+      "atlas_original": [
+        60,
+        65
+      ]
+    },
+    {
+      "attachment": "P02_01_05",
+      "attachment_size": [
+        124,
+        106
+      ],
+      "atlas_original": [
+        62,
+        53
+      ]
+    },
+    {
+      "attachment": "P02_01_06",
+      "attachment_size": [
+        315,
+        136
+      ],
+      "atlas_original": [
+        158,
+        68
+      ]
+    },
+    {
+      "attachment": "P02_01_07",
+      "attachment_size": [
+        501,
+        282
+      ],
+      "atlas_original": [
+        251,
+        141
+      ]
+    },
+    {
+      "attachment": "P02_02_01",
+      "attachment_size": [
+        578,
+        940
+      ],
+      "atlas_original": [
+        289,
+        470
+      ]
+    },
+    {
+      "attachment": "P02_02_02",
+      "attachment_size": [
+        500,
+        279
+      ],
+      "atlas_original": [
+        250,
+        140
+      ]
+    },
+    {
+      "attachment": "P02_02_03",
+      "attachment_size": [
+        562,
+        924
+      ],
+      "atlas_original": [
+        281,
+        462
+      ]
+    },
+    {
+      "attachment": "P02_02_04",
+      "attachment_size": [
+        406,
+        235
+      ],
+      "atlas_original": [
+        203,
+        118
+      ]
+    },
+    {
+      "attachment": "P02_03_01",
+      "attachment_size": [
+        846,
+        831
+      ],
+      "atlas_original": [
+        423,
+        416
+      ]
+    },
+    {
+      "attachment": "P02_03_02",
+      "attachment_size": [
+        835,
+        321
+      ],
+      "atlas_original": [
+        418,
+        161
+      ]
+    },
+    {
+      "attachment": "P02_03_03",
+      "attachment_size": [
+        452,
+        482
+      ],
+      "atlas_original": [
+        226,
+        241
+      ]
+    },
+    {
+      "attachment": "P02_03_04",
+      "attachment_size": [
+        835,
+        811
+      ],
+      "atlas_original": [
+        418,
+        406
+      ]
+    },
+    {
+      "attachment": "P02_03_05",
+      "attachment_size": [
+        228,
+        141
+      ],
+      "atlas_original": [
+        114,
+        71
+      ]
+    },
+    {
+      "attachment": "P02_03_06",
+      "attachment_size": [
+        234,
+        145
+      ],
+      "atlas_original": [
+        117,
+        73
+      ]
+    },
+    {
+      "attachment": "Pheidi",
+      "attachment_size": [
+        144,
+        100
+      ],
+      "atlas_original": [
+        72,
+        50
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "db72eaac42a81d0df9db0d89d308628c4b10ac0406afa0e8da2a2e84da0000bc",
+  "original_skeleton_sha256": "9576a024431f1cb49bbca67861f8e2e31faac11d76d741e8b0e3e95d0bfed97c",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "01",
+      "size": [
+        36,
+        64
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P02_01_01",
+      "size": [
+        720,
+        707
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P02_01_02",
+      "size": [
+        720,
+        698
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P02_01_03",
+      "size": [
+        51,
+        62
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P02_01_04",
+      "size": [
+        60,
+        65
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P02_01_05",
+      "size": [
+        62,
+        53
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P02_01_06",
+      "size": [
+        158,
+        68
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P02_01_07",
+      "size": [
+        251,
+        141
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P02_02_01",
+      "size": [
+        289,
+        470
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P02_02_02",
+      "size": [
+        250,
+        140
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P02_02_03",
+      "size": [
+        281,
+        462
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P02_02_04",
+      "size": [
+        203,
+        118
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P02_03_01",
+      "size": [
+        423,
+        416
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P02_03_02",
+      "size": [
+        418,
+        161
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P02_03_03",
+      "size": [
+        226,
+        241
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P02_03_04",
+      "size": [
+        418,
+        406
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P02_03_05",
+      "size": [
+        114,
+        71
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P02_03_06",
+      "size": [
+        117,
+        73
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Pheidi",
+      "size": [
+        72,
+        50
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

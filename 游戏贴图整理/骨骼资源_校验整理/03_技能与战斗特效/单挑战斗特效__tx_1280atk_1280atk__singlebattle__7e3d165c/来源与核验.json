@@ -1,0 +1,382 @@
+{
+  "id": "7e3d165c-837e-48fe-bd12-897274913045",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/7e/7e3d165c-837e-48fe-bd12-897274913045.json",
+  "original_resource_path": "tx/1280atk/1280atk",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_1280atk_1280atk__singlebattle__7e3d165c",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_1280atk_1280atk__singlebattle__7e3d165c/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_1280atk_1280atk__singlebattle__7e3d165c/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_1280atk_1280atk__singlebattle__7e3d165c/images",
+  "spine_version": "3.8.79",
+  "bones": 12,
+  "slots": 10,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 13,
+  "images_created": 13,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "1280_duzi",
+      "attachment_size": [
+        277,
+        202
+      ],
+      "atlas_original": [
+        139,
+        101
+      ]
+    },
+    {
+      "attachment": "1280_sh",
+      "attachment_size": [
+        54,
+        56
+      ],
+      "atlas_original": [
+        27,
+        28
+      ]
+    },
+    {
+      "attachment": "1280_sh",
+      "attachment_size": [
+        54,
+        56
+      ],
+      "atlas_original": [
+        27,
+        28
+      ]
+    },
+    {
+      "attachment": "1280_shoubi",
+      "attachment_size": [
+        86,
+        116
+      ],
+      "atlas_original": [
+        43,
+        58
+      ]
+    },
+    {
+      "attachment": "1280_shoubi",
+      "attachment_size": [
+        86,
+        116
+      ],
+      "atlas_original": [
+        43,
+        58
+      ]
+    },
+    {
+      "attachment": "1280_tou",
+      "attachment_size": [
+        204,
+        131
+      ],
+      "atlas_original": [
+        102,
+        66
+      ]
+    },
+    {
+      "attachment": "1280_tui",
+      "attachment_size": [
+        104,
+        118
+      ],
+      "atlas_original": [
+        52,
+        59
+      ]
+    },
+    {
+      "attachment": "1280_tui",
+      "attachment_size": [
+        104,
+        118
+      ],
+      "atlas_original": [
+        52,
+        59
+      ]
+    },
+    {
+      "attachment": "yanwuzadi_00",
+      "attachment_size": [
+        450,
+        200
+      ],
+      "atlas_original": [
+        225,
+        100
+      ]
+    },
+    {
+      "attachment": "yanwuzadi_02",
+      "attachment_size": [
+        450,
+        200
+      ],
+      "atlas_original": [
+        225,
+        100
+      ]
+    },
+    {
+      "attachment": "yanwuzadi_04",
+      "attachment_size": [
+        450,
+        200
+      ],
+      "atlas_original": [
+        225,
+        100
+      ]
+    },
+    {
+      "attachment": "yanwuzadi_06",
+      "attachment_size": [
+        450,
+        200
+      ],
+      "atlas_original": [
+        225,
+        100
+      ]
+    },
+    {
+      "attachment": "yanwuzadi_08",
+      "attachment_size": [
+        450,
+        200
+      ],
+      "atlas_original": [
+        225,
+        100
+      ]
+    },
+    {
+      "attachment": "yanwuzadi_10",
+      "attachment_size": [
+        450,
+        200
+      ],
+      "atlas_original": [
+        225,
+        100
+      ]
+    },
+    {
+      "attachment": "yanwuzadi_12",
+      "attachment_size": [
+        450,
+        200
+      ],
+      "atlas_original": [
+        225,
+        100
+      ]
+    },
+    {
+      "attachment": "zhenmang_00",
+      "attachment_size": [
+        200,
+        200
+      ],
+      "atlas_original": [
+        100,
+        100
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "13326e26888695d3ca814c7d31f821a79497e93896e819df61b329af80c94784",
+  "original_skeleton_sha256": "d90cafcb2cdd7c7f6d3b4db759cc6fac4406b7157583d633bd11f7cd083563ca",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "1280_duzi",
+      "size": [
+        139,
+        101
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1280_sh",
+      "size": [
+        27,
+        28
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1280_shoubi",
+      "size": [
+        43,
+        58
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1280_tou",
+      "size": [
+        102,
+        66
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1280_tui",
+      "size": [
+        52,
+        59
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yanwuzadi_00",
+      "size": [
+        225,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        48,
+        15
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yanwuzadi_02",
+      "size": [
+        225,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        17,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yanwuzadi_04",
+      "size": [
+        225,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yanwuzadi_06",
+      "size": [
+        225,
+        100
+      ],
+      "rotation": 90,
+      "offset": [
+        4,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yanwuzadi_08",
+      "size": [
+        225,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yanwuzadi_10",
+      "size": [
+        225,
+        100
+      ],
+      "rotation": 90,
+      "offset": [
+        7,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yanwuzadi_12",
+      "size": [
+        225,
+        100
+      ],
+      "rotation": 90,
+      "offset": [
+        15,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhenmang_00",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        3
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

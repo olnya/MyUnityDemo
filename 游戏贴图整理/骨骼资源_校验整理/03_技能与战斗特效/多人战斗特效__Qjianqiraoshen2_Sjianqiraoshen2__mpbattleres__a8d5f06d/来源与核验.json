@@ -1,0 +1,105 @@
+{
+  "id": "a8d5f06d-b675-40db-b824-4041d0fd0998",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/a8/a8d5f06d-b675-40db-b824-4041d0fd0998.json",
+  "original_resource_path": "Qjianqiraoshen2/Sjianqiraoshen2",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qjianqiraoshen2_Sjianqiraoshen2__mpbattleres__a8d5f06d",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qjianqiraoshen2_Sjianqiraoshen2__mpbattleres__a8d5f06d/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qjianqiraoshen2_Sjianqiraoshen2__mpbattleres__a8d5f06d/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qjianqiraoshen2_Sjianqiraoshen2__mpbattleres__a8d5f06d/images",
+  "spine_version": "3.8.79",
+  "bones": 7,
+  "slots": 5,
+  "animations": [
+    "Sjianqiraoshen2A"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "chanzijue_01",
+      "attachment_size": [
+        260,
+        110
+      ],
+      "atlas_original": [
+        81,
+        34
+      ]
+    },
+    {
+      "attachment": "chanzijue_01",
+      "attachment_size": [
+        260,
+        110
+      ],
+      "atlas_original": [
+        81,
+        34
+      ]
+    },
+    {
+      "attachment": "chanzijue_01",
+      "attachment_size": [
+        260,
+        110
+      ],
+      "atlas_original": [
+        81,
+        34
+      ]
+    },
+    {
+      "attachment": "chanzijue_01",
+      "attachment_size": [
+        260,
+        110
+      ],
+      "atlas_original": [
+        81,
+        34
+      ]
+    },
+    {
+      "attachment": "chanzijue_01",
+      "attachment_size": [
+        260,
+        110
+      ],
+      "atlas_original": [
+        81,
+        34
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "16754d4cde00f3da00dc1bccef1c6a2242588da79281df881b648f8e414c645d",
+  "original_skeleton_sha256": "440be063b0818a71e84f196e140a0b984ab691501617e305253081f75bfb30be",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "chanzijue_01",
+      "size": [
+        81,
+        34
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        1
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "fda4f660-3dfd-4fff-ba33-00b2fbe76123",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/fd/fda4f660-3dfd-4fff-ba33-00b2fbe76123.json",
+  "original_resource_path": "tx/sahuaban/sahuaban",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_sahuaban_sahuaban__singlebattle__fda4f660",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_sahuaban_sahuaban__singlebattle__fda4f660/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_sahuaban_sahuaban__singlebattle__fda4f660/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_sahuaban_sahuaban__singlebattle__fda4f660/images",
+  "spine_version": "3.8.79",
+  "bones": 23,
+  "slots": 21,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 4,
+  "images_created": 4,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "39bc2e58c1a2cef38451ddc172c66e56d46e4e328fc441027420f334a39228db",
+  "original_skeleton_sha256": "ac5182ce1b23a3ea5e55af7fec77fbc06d31c1e0f1fdd82b12276ec464b32b37",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "pinmu_flower_00",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pinmu_hua2_00",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 90,
+      "offset": [
+        24,
+        25
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pinmu_hua3_00",
+      "size": [
+        100,
+        64
+      ],
+      "rotation": 90,
+      "offset": [
+        9,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "pinmu_hua4_00",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 90,
+      "offset": [
+        23,
+        36
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

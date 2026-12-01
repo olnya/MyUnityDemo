@@ -1,0 +1,49 @@
+{
+  "id": "364f913d-48df-402c-8bb6-282d5b0574c3",
+  "bundle": "common",
+  "source": "assets/assets/common/import/36/364f913d-48df-402c-8bb6-282d5b0574c3.json",
+  "original_resource_path": "ui/uiSpine/spbattle/y_sectorB",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_spbattle_y_sectorB__common__364f913d",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_spbattle_y_sectorB__common__364f913d/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_spbattle_y_sectorB__common__364f913d/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_spbattle_y_sectorB__common__364f913d/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "y_sectorB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "8d7ba3810106e5075614e0d7e46fbaa152daf2bc7d96394e8d93a5a369b81d06",
+  "original_skeleton_sha256": "46cce65e461d042ec34fac8f5156a4e8d9f6e54d91baca050acfd3d0a258b051",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "shan_yl",
+      "size": [
+        299,
+        151
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

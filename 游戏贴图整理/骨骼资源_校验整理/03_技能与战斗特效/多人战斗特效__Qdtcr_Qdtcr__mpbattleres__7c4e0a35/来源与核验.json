@@ -1,0 +1,49 @@
+{
+  "id": "7c4e0a35-dafe-44b5-ac3c-2ee7d5ac8b7b",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/7c/7c4e0a35-dafe-44b5-ac3c-2ee7d5ac8b7b.json",
+  "original_resource_path": "Qdtcr/Qdtcr",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qdtcr_Qdtcr__mpbattleres__7c4e0a35",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qdtcr_Qdtcr__mpbattleres__7c4e0a35/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qdtcr_Qdtcr__mpbattleres__7c4e0a35/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qdtcr_Qdtcr__mpbattleres__7c4e0a35/images",
+  "spine_version": "3.8.79",
+  "bones": 51,
+  "slots": 5,
+  "animations": [
+    "QdtcrA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "fbcb5abaf39feabc9285d5c102ac463672c3a71a5fc1b282904848954ae4e9d2",
+  "original_skeleton_sha256": "6e91dbaea386474c94bb7043b6469fa9b98e0e8c5da44f51ef07ab4baade2bb6",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "images/jumanzhongjizhi01",
+      "size": [
+        1124,
+        89
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

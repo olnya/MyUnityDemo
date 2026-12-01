@@ -1,0 +1,463 @@
+{
+  "skeleton": {
+    "hash": "7P1VvJVdHCpDk5kb4dvnc1JSneY=",
+    "spine": "3.8.75",
+    "x": -100,
+    "y": -110,
+    "width": 200,
+    "height": 220,
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root"
+    },
+    {
+      "name": "tx",
+      "parent": "bone",
+      "length": 255.02,
+      "rotation": -0.67
+    }
+  ],
+  "slots": [
+    {
+      "name": "jinsyss0001",
+      "bone": "tx",
+      "attachment": "jinsyss0026"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "jinsyss0001": {
+          "jinsyss0001": {
+            "rotation": 0.67,
+            "width": 200,
+            "height": 220
+          },
+          "jinsyss0002": {
+            "rotation": 0.67,
+            "width": 200,
+            "height": 220
+          },
+          "jinsyss0003": {
+            "rotation": 0.67,
+            "width": 200,
+            "height": 220
+          },
+          "jinsyss0004": {
+            "rotation": 0.67,
+            "width": 200,
+            "height": 220
+          },
+          "jinsyss0005": {
+            "rotation": 0.67,
+            "width": 200,
+            "height": 220
+          },
+          "jinsyss0006": {
+            "rotation": 0.67,
+            "width": 200,
+            "height": 220
+          },
+          "jinsyss0007": {
+            "rotation": 0.67,
+            "width": 200,
+            "height": 220
+          },
+          "jinsyss0008": {
+            "rotation": 0.67,
+            "width": 200,
+            "height": 220
+          },
+          "jinsyss0009": {
+            "rotation": 0.67,
+            "width": 200,
+            "height": 220
+          },
+          "jinsyss0010": {
+            "rotation": 0.67,
+            "width": 200,
+            "height": 220
+          },
+          "jinsyss0011": {
+            "rotation": 0.67,
+            "width": 200,
+            "height": 220
+          },
+          "jinsyss0012": {
+            "rotation": 0.67,
+            "width": 200,
+            "height": 220
+          },
+          "jinsyss0013": {
+            "rotation": 0.67,
+            "width": 200,
+            "height": 220
+          },
+          "jinsyss0014": {
+            "rotation": 0.67,
+            "width": 200,
+            "height": 220
+          },
+          "jinsyss0015": {
+            "rotation": 0.67,
+            "width": 200,
+            "height": 220
+          },
+          "jinsyss0016": {
+            "rotation": 0.67,
+            "width": 200,
+            "height": 220
+          },
+          "jinsyss0017": {
+            "rotation": 0.67,
+            "width": 200,
+            "height": 220
+          },
+          "jinsyss0018": {
+            "rotation": 0.67,
+            "width": 200,
+            "height": 220
+          },
+          "jinsyss0019": {
+            "rotation": 0.67,
+            "width": 200,
+            "height": 220
+          },
+          "jinsyss0020": {
+            "rotation": 0.67,
+            "width": 200,
+            "height": 220
+          },
+          "jinsyss0021": {
+            "rotation": 0.67,
+            "width": 200,
+            "height": 220
+          },
+          "jinsyss0022": {
+            "rotation": 0.67,
+            "width": 200,
+            "height": 220
+          },
+          "jinsyss0023": {
+            "rotation": 0.67,
+            "width": 200,
+            "height": 220
+          },
+          "jinsyss0024": {
+            "rotation": 0.67,
+            "width": 200,
+            "height": 220
+          },
+          "jinsyss0025": {
+            "rotation": 0.67,
+            "width": 200,
+            "height": 220
+          },
+          "jinsyss0026": {
+            "rotation": 0.67,
+            "width": 200,
+            "height": 220
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "hit": {},
+    "sfx_buff_wav": {}
+  },
+  "animations": {
+    "QjinscssA": {
+      "slots": {
+        "jinsyss0001": {
+          "attachment": [
+            {
+              "name": "jinsyss0001"
+            },
+            {
+              "time": 0.0333,
+              "name": "jinsyss0002"
+            },
+            {
+              "time": 0.0667,
+              "name": "jinsyss0003"
+            },
+            {
+              "time": 0.1,
+              "name": "jinsyss0004"
+            },
+            {
+              "time": 0.1333,
+              "name": "jinsyss0005"
+            },
+            {
+              "time": 0.1667,
+              "name": "jinsyss0006"
+            },
+            {
+              "time": 0.2,
+              "name": "jinsyss0007"
+            },
+            {
+              "time": 0.2333,
+              "name": "jinsyss0008"
+            },
+            {
+              "time": 0.2667,
+              "name": "jinsyss0009"
+            },
+            {
+              "time": 0.3,
+              "name": "jinsyss0010"
+            },
+            {
+              "time": 0.3333,
+              "name": "jinsyss0011"
+            },
+            {
+              "time": 0.3667,
+              "name": "jinsyss0012"
+            },
+            {
+              "time": 0.4,
+              "name": "jinsyss0013"
+            },
+            {
+              "time": 0.4333,
+              "name": "jinsyss0014"
+            },
+            {
+              "time": 0.4667,
+              "name": "jinsyss0015"
+            },
+            {
+              "time": 0.5,
+              "name": "jinsyss0016"
+            },
+            {
+              "time": 0.5333,
+              "name": "jinsyss0017"
+            },
+            {
+              "time": 0.5667,
+              "name": "jinsyss0018"
+            },
+            {
+              "time": 0.6,
+              "name": "jinsyss0019"
+            },
+            {
+              "time": 0.6333,
+              "name": "jinsyss0020"
+            },
+            {
+              "time": 0.6667,
+              "name": "jinsyss0021"
+            },
+            {
+              "time": 0.7,
+              "name": "jinsyss0022"
+            },
+            {
+              "time": 0.7333,
+              "name": "jinsyss0023"
+            },
+            {
+              "time": 0.7667,
+              "name": "jinsyss0024"
+            },
+            {
+              "time": 0.8,
+              "name": "jinsyss0025"
+            },
+            {
+              "time": 0.8333,
+              "name": "jinsyss0026"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "tx": {
+          "translate": [
+            {
+              "x": -72.07,
+              "y": 67.96
+            }
+          ],
+          "scale": [
+            {
+              "x": 2.5,
+              "y": 2.5
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.8333
+        }
+      ],
+      "events": [
+        {
+          "name": "sfx_buff_wav"
+        },
+        {
+          "time": 0.4,
+          "name": "hit"
+        }
+      ]
+    },
+    "QjinscssB": {
+      "slots": {
+        "jinsyss0001": {
+          "attachment": [
+            {
+              "name": "jinsyss0001"
+            },
+            {
+              "time": 0.0333,
+              "name": "jinsyss0002"
+            },
+            {
+              "time": 0.0667,
+              "name": "jinsyss0003"
+            },
+            {
+              "time": 0.1,
+              "name": "jinsyss0004"
+            },
+            {
+              "time": 0.1333,
+              "name": "jinsyss0005"
+            },
+            {
+              "time": 0.1667,
+              "name": "jinsyss0006"
+            },
+            {
+              "time": 0.2,
+              "name": "jinsyss0007"
+            },
+            {
+              "time": 0.2333,
+              "name": "jinsyss0008"
+            },
+            {
+              "time": 0.2667,
+              "name": "jinsyss0009"
+            },
+            {
+              "time": 0.3,
+              "name": "jinsyss0010"
+            },
+            {
+              "time": 0.3333,
+              "name": "jinsyss0011"
+            },
+            {
+              "time": 0.3667,
+              "name": "jinsyss0012"
+            },
+            {
+              "time": 0.4,
+              "name": "jinsyss0013"
+            },
+            {
+              "time": 0.4333,
+              "name": "jinsyss0014"
+            },
+            {
+              "time": 0.4667,
+              "name": "jinsyss0015"
+            },
+            {
+              "time": 0.5,
+              "name": "jinsyss0016"
+            },
+            {
+              "time": 0.5333,
+              "name": "jinsyss0017"
+            },
+            {
+              "time": 0.5667,
+              "name": "jinsyss0018"
+            },
+            {
+              "time": 0.6,
+              "name": "jinsyss0019"
+            },
+            {
+              "time": 0.6333,
+              "name": "jinsyss0020"
+            },
+            {
+              "time": 0.6667,
+              "name": "jinsyss0021"
+            },
+            {
+              "time": 0.7,
+              "name": "jinsyss0022"
+            },
+            {
+              "time": 0.7333,
+              "name": "jinsyss0023"
+            },
+            {
+              "time": 0.7667,
+              "name": "jinsyss0024"
+            },
+            {
+              "time": 0.8,
+              "name": "jinsyss0025"
+            },
+            {
+              "time": 0.8333,
+              "name": "jinsyss0026"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "tx": {
+          "translate": [
+            {
+              "x": -43.12,
+              "y": 303.09
+            }
+          ],
+          "scale": [
+            {
+              "x": 2.5,
+              "y": 2.5
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.8333
+        }
+      ],
+      "events": [
+        {
+          "name": "sfx_buff_wav"
+        },
+        {
+          "time": 0.4,
+          "name": "hit"
+        }
+      ]
+    }
+  }
+}

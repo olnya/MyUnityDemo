@@ -1,0 +1,184 @@
+[
+  {
+    "skeleton": "02_单人战斗_可导入Spine的默认男女示例\\01_通用动作_待机胜负吃药\\男角色\\角色骨架.json",
+    "draw_order_issues": [],
+    "undefined_events": []
+  },
+  {
+    "skeleton": "02_单人战斗_可导入Spine的默认男女示例\\01_通用动作_待机胜负吃药\\女角色\\角色骨架.json",
+    "draw_order_issues": [],
+    "undefined_events": []
+  },
+  {
+    "skeleton": "02_单人战斗_可导入Spine的默认男女示例\\02_受击动作\\男角色\\角色骨架.json",
+    "draw_order_issues": [],
+    "undefined_events": []
+  },
+  {
+    "skeleton": "02_单人战斗_可导入Spine的默认男女示例\\02_受击动作\\女角色\\角色骨架.json",
+    "draw_order_issues": [],
+    "undefined_events": []
+  },
+  {
+    "skeleton": "02_单人战斗_可导入Spine的默认男女示例\\03_拳掌战斗\\男角色\\角色骨架.json",
+    "draw_order_issues": [
+      {
+        "animation": "Liumai_atk01",
+        "frame": 1,
+        "time": 0.0333,
+        "type": "draw_order_collision",
+        "destination": 48,
+        "slots": [
+          "yousx",
+          "xiaobi1_1"
+        ]
+      },
+      {
+        "animation": "Liumai_atk03",
+        "frame": 1,
+        "time": 0.0333,
+        "type": "draw_order_collision",
+        "destination": 46,
+        "slots": [
+          "yousx",
+          "xiaobi1_1"
+        ]
+      },
+      {
+        "animation": "Liumai_atk05",
+        "frame": 0,
+        "time": 0,
+        "type": "draw_order_collision",
+        "destination": 37,
+        "slots": [
+          "lm_xiaobi1_2",
+          "wuqi/wuqi_1"
+        ]
+      }
+    ],
+    "undefined_events": []
+  },
+  {
+    "skeleton": "02_单人战斗_可导入Spine的默认男女示例\\03_拳掌战斗\\女角色\\角色骨架.json",
+    "draw_order_issues": [
+      {
+        "animation": "Liumai_atk01",
+        "frame": 1,
+        "time": 0.0333,
+        "type": "draw_order_collision",
+        "destination": 48,
+        "slots": [
+          "yousx",
+          "xiaobi1_1"
+        ]
+      },
+      {
+        "animation": "Liumai_atk03",
+        "frame": 1,
+        "time": 0.0333,
+        "type": "draw_order_collision",
+        "destination": 46,
+        "slots": [
+          "yousx",
+          "xiaobi1_1"
+        ]
+      },
+      {
+        "animation": "Liumai_atk05",
+        "frame": 0,
+        "time": 0,
+        "type": "draw_order_collision",
+        "destination": 37,
+        "slots": [
+          "lm_xiaobi1_2",
+          "wuqi/wuqi_1"
+        ]
+      }
+    ],
+    "undefined_events": []
+  },
+  {
+    "skeleton": "02_单人战斗_可导入Spine的默认男女示例\\04_剑法战斗\\男角色\\角色骨架.json",
+    "draw_order_issues": [],
+    "undefined_events": []
+  },
+  {
+    "skeleton": "02_单人战斗_可导入Spine的默认男女示例\\04_剑法战斗\\女角色\\角色骨架.json",
+    "draw_order_issues": [],
+    "undefined_events": []
+  },
+  {
+    "skeleton": "02_单人战斗_可导入Spine的默认男女示例\\05_刀法战斗\\男角色\\角色骨架.json",
+    "draw_order_issues": [],
+    "undefined_events": [
+      "effect_Qbadaolw_zhongxin_q"
+    ]
+  },
+  {
+    "skeleton": "02_单人战斗_可导入Spine的默认男女示例\\05_刀法战斗\\女角色\\角色骨架.json",
+    "draw_order_issues": [],
+    "undefined_events": [
+      "effect_Qbadaolw_zhongxin_q"
+    ]
+  },
+  {
+    "skeleton": "02_单人战斗_可导入Spine的默认男女示例\\06_棍法战斗\\男角色\\角色骨架.json",
+    "draw_order_issues": [],
+    "undefined_events": []
+  },
+  {
+    "skeleton": "02_单人战斗_可导入Spine的默认男女示例\\06_棍法战斗\\女角色\\角色骨架.json",
+    "draw_order_issues": [],
+    "undefined_events": []
+  },
+  {
+    "skeleton": "02_单人战斗_可导入Spine的默认男女示例\\07_鞭法战斗\\男角色\\角色骨架.json",
+    "draw_order_issues": [],
+    "undefined_events": []
+  },
+  {
+    "skeleton": "02_单人战斗_可导入Spine的默认男女示例\\07_鞭法战斗\\女角色\\角色骨架.json",
+    "draw_order_issues": [],
+    "undefined_events": []
+  },
+  {
+    "skeleton": "02_单人战斗_可导入Spine的默认男女示例\\08_暗器战斗\\男角色\\角色骨架.json",
+    "draw_order_issues": [],
+    "undefined_events": []
+  },
+  {
+    "skeleton": "02_单人战斗_可导入Spine的默认男女示例\\08_暗器战斗\\女角色\\角色骨架.json",
+    "draw_order_issues": [],
+    "undefined_events": []
+  },
+  {
+    "skeleton": "02_单人战斗_可导入Spine的默认男女示例\\09_内功战斗\\男角色\\角色骨架.json",
+    "draw_order_issues": [],
+    "undefined_events": []
+  },
+  {
+    "skeleton": "02_单人战斗_可导入Spine的默认男女示例\\09_内功战斗\\女角色\\角色骨架.json",
+    "draw_order_issues": [],
+    "undefined_events": []
+  },
+  {
+    "skeleton": "02_单人战斗_可导入Spine的默认男女示例\\10_轻功战斗\\男角色\\角色骨架.json",
+    "draw_order_issues": [],
+    "undefined_events": []
+  },
+  {
+    "skeleton": "02_单人战斗_可导入Spine的默认男女示例\\10_轻功战斗\\女角色\\角色骨架.json",
+    "draw_order_issues": [],
+    "undefined_events": []
+  },
+  {
+    "skeleton": "03_多人战斗_骨架动作_包内缺外观纹理\\男玩家_Cboy_atk\\多人玩家骨架与动作_缺纹理.json",
+    "draw_order_issues": [],
+    "undefined_events": []
+  },
+  {
+    "skeleton": "03_多人战斗_骨架动作_包内缺外观纹理\\女玩家_Cgirl_atk\\多人玩家骨架与动作_缺纹理.json",
+    "draw_order_issues": [],
+    "undefined_events": []
+  }
+]

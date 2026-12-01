@@ -1,0 +1,405 @@
+{
+  "id": "19895474-a846-4454-ac5b-370fa13da248",
+  "bundle": "plants",
+  "source": "assets/assets/plants/import/19/19895474-a846-4454-ac5b-370fa13da248.json",
+  "original_resource_path": "11193_dogaction/11193_dogaction",
+  "title": "家园宠物狗",
+  "meaning": "家园宠物动作资源。",
+  "category": "04_家园种植及宠物",
+  "folder": "04_家园种植及宠物/家园宠物狗__11193_dogaction_11193_dogaction__plants__19895474",
+  "skeleton_file": "04_家园种植及宠物/家园宠物狗__11193_dogaction_11193_dogaction__plants__19895474/导入Spine.json",
+  "atlas_file": "04_家园种植及宠物/家园宠物狗__11193_dogaction_11193_dogaction__plants__19895474/图集.atlas",
+  "images_dir": "04_家园种植及宠物/家园宠物狗__11193_dogaction_11193_dogaction__plants__19895474/images",
+  "spine_version": "3.8.79",
+  "bones": 27,
+  "slots": 23,
+  "animations": [
+    "Happy",
+    "Injured",
+    "Standby",
+    "niaoniao",
+    "roar",
+    "walk"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 28,
+  "images_created": 28,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "e75f4d7fc4c8750fc006c5de961933ee1667ae17f2c16b4151a1869f2bee9e93",
+  "original_skeleton_sha256": "8ce814b75de5cf7838a038392a791c0f6f7e5a2bd66670df1fa66fe55891df88",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "gouhan_01",
+      "size": [
+        148,
+        82
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "gouhan_02",
+      "size": [
+        148,
+        82
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "gouniao_01",
+      "size": [
+        114,
+        90
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "gouniao_02",
+      "size": [
+        13,
+        17
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "gouniao_03",
+      "size": [
+        25,
+        18
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "gouniao_04",
+      "size": [
+        25,
+        18
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "gouniao_05",
+      "size": [
+        29,
+        14
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "goupaoshen",
+      "size": [
+        76,
+        44
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "goupaotou",
+      "size": [
+        86,
+        77
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "goupaotui1",
+      "size": [
+        22,
+        27
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "goupaotui2",
+      "size": [
+        28,
+        18
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "goupaotui3",
+      "size": [
+        23,
+        25
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "goupaotui4",
+      "size": [
+        16,
+        22
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "goupaowei",
+      "size": [
+        15,
+        16
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "gouqiA",
+      "size": [
+        86,
+        78
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "gouqiB",
+      "size": [
+        86,
+        54
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "goushenA_01",
+      "size": [
+        94,
+        61
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "goutang_01",
+      "size": [
+        92,
+        47
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "goutang_02",
+      "size": [
+        82,
+        69
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "goutang_03",
+      "size": [
+        90,
+        54
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "goutang_04",
+      "size": [
+        85,
+        70
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "goutouA_01",
+      "size": [
+        79,
+        64
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "goutuxue_01",
+      "size": [
+        117,
+        79
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "goutuxue_02",
+      "size": [
+        119,
+        75
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "gouyanA",
+      "size": [
+        69,
+        43
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "gouyaowei_01",
+      "size": [
+        124,
+        85
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "gouyaowei_02",
+      "size": [
+        121,
+        83
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xdxue",
+      "size": [
+        84,
+        28
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        3
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

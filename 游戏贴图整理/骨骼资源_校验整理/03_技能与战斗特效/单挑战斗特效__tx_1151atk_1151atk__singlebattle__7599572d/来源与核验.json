@@ -1,0 +1,517 @@
+{
+  "id": "7599572d-2e47-4901-8c07-bd2ec5d20ae7",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/75/7599572d-2e47-4901-8c07-bd2ec5d20ae7.json",
+  "original_resource_path": "tx/1151atk/1151atk",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_1151atk_1151atk__singlebattle__7599572d",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_1151atk_1151atk__singlebattle__7599572d/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_1151atk_1151atk__singlebattle__7599572d/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_1151atk_1151atk__singlebattle__7599572d/images",
+  "spine_version": "3.8.79",
+  "bones": 4,
+  "slots": 2,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 20,
+  "images_created": 20,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "texiao/sududao/shapin_00011",
+      "attachment_size": [
+        256,
+        256
+      ],
+      "atlas_original": [
+        154,
+        154
+      ]
+    },
+    {
+      "attachment": "texiao/sududao/shapin_00012",
+      "attachment_size": [
+        185,
+        120
+      ],
+      "atlas_original": [
+        111,
+        72
+      ]
+    },
+    {
+      "attachment": "texiao/sududao/shapin_00013",
+      "attachment_size": [
+        185,
+        120
+      ],
+      "atlas_original": [
+        111,
+        72
+      ]
+    },
+    {
+      "attachment": "texiao/sududao/shapin_00014",
+      "attachment_size": [
+        185,
+        120
+      ],
+      "atlas_original": [
+        111,
+        72
+      ]
+    },
+    {
+      "attachment": "texiao/sududao/shapin_00015",
+      "attachment_size": [
+        185,
+        120
+      ],
+      "atlas_original": [
+        111,
+        72
+      ]
+    },
+    {
+      "attachment": "texiao/sududao/shapin_00016",
+      "attachment_size": [
+        185,
+        120
+      ],
+      "atlas_original": [
+        111,
+        72
+      ]
+    },
+    {
+      "attachment": "texiao/sududao/shapin_00018",
+      "attachment_size": [
+        185,
+        55
+      ],
+      "atlas_original": [
+        111,
+        33
+      ]
+    },
+    {
+      "attachment": "texiao/sududao/shapin_00019",
+      "attachment_size": [
+        185,
+        55
+      ],
+      "atlas_original": [
+        111,
+        33
+      ]
+    },
+    {
+      "attachment": "texiao/sududao/shapin_00020",
+      "attachment_size": [
+        185,
+        55
+      ],
+      "atlas_original": [
+        111,
+        33
+      ]
+    },
+    {
+      "attachment": "texiao/sududao/shapin_00021",
+      "attachment_size": [
+        185,
+        55
+      ],
+      "atlas_original": [
+        111,
+        33
+      ]
+    },
+    {
+      "attachment": "texiao/sududao/shapin_00022",
+      "attachment_size": [
+        185,
+        55
+      ],
+      "atlas_original": [
+        111,
+        33
+      ]
+    },
+    {
+      "attachment": "texiao/sududao/shapin_00023",
+      "attachment_size": [
+        185,
+        55
+      ],
+      "atlas_original": [
+        111,
+        33
+      ]
+    },
+    {
+      "attachment": "texiao/sududao/shapin_00024",
+      "attachment_size": [
+        185,
+        55
+      ],
+      "atlas_original": [
+        111,
+        33
+      ]
+    },
+    {
+      "attachment": "texiao/xieedao/qixuedao_00026",
+      "attachment_size": [
+        150,
+        180
+      ],
+      "atlas_original": [
+        90,
+        108
+      ]
+    },
+    {
+      "attachment": "texiao/xieedao/qixuedao_00028",
+      "attachment_size": [
+        150,
+        180
+      ],
+      "atlas_original": [
+        90,
+        108
+      ]
+    },
+    {
+      "attachment": "texiao/xieedao/qixuedao_00030",
+      "attachment_size": [
+        150,
+        180
+      ],
+      "atlas_original": [
+        90,
+        108
+      ]
+    },
+    {
+      "attachment": "texiao/xieedao/qixuedao_00032",
+      "attachment_size": [
+        150,
+        180
+      ],
+      "atlas_original": [
+        90,
+        108
+      ]
+    },
+    {
+      "attachment": "texiao/xieedao/qixuedao_00034",
+      "attachment_size": [
+        150,
+        180
+      ],
+      "atlas_original": [
+        90,
+        108
+      ]
+    },
+    {
+      "attachment": "texiao/xieedao/qixuedao_00036",
+      "attachment_size": [
+        150,
+        180
+      ],
+      "atlas_original": [
+        90,
+        108
+      ]
+    },
+    {
+      "attachment": "texiao/xieedao/qixuedao_00038",
+      "attachment_size": [
+        150,
+        180
+      ],
+      "atlas_original": [
+        90,
+        108
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "a73de5153756828569793f3e64e28643862af358fe9d93bf81777ce625ba305f",
+  "original_skeleton_sha256": "3ffc64a9e2292b03acbe58c94fcf1f5eceab72f6b502866c24360da1173dd0f8",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "texiao/sududao/shapin_00011",
+      "size": [
+        154,
+        154
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        54
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/sududao/shapin_00012",
+      "size": [
+        111,
+        72
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/sududao/shapin_00013",
+      "size": [
+        111,
+        72
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/sududao/shapin_00014",
+      "size": [
+        111,
+        72
+      ],
+      "rotation": 0,
+      "offset": [
+        47,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/sududao/shapin_00015",
+      "size": [
+        111,
+        72
+      ],
+      "rotation": 0,
+      "offset": [
+        69,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/sududao/shapin_00016",
+      "size": [
+        111,
+        72
+      ],
+      "rotation": 0,
+      "offset": [
+        79,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/sududao/shapin_00018",
+      "size": [
+        111,
+        33
+      ],
+      "rotation": 0,
+      "offset": [
+        16,
+        20
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/sududao/shapin_00019",
+      "size": [
+        111,
+        33
+      ],
+      "rotation": 0,
+      "offset": [
+        16,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/sududao/shapin_00020",
+      "size": [
+        111,
+        33
+      ],
+      "rotation": 0,
+      "offset": [
+        16,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/sududao/shapin_00021",
+      "size": [
+        111,
+        33
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/sududao/shapin_00022",
+      "size": [
+        111,
+        33
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/sududao/shapin_00023",
+      "size": [
+        111,
+        33
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/sududao/shapin_00024",
+      "size": [
+        111,
+        33
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xieedao/qixuedao_00026",
+      "size": [
+        90,
+        108
+      ],
+      "rotation": 90,
+      "offset": [
+        18,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xieedao/qixuedao_00028",
+      "size": [
+        90,
+        108
+      ],
+      "rotation": 0,
+      "offset": [
+        14,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xieedao/qixuedao_00030",
+      "size": [
+        90,
+        108
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xieedao/qixuedao_00032",
+      "size": [
+        90,
+        108
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xieedao/qixuedao_00034",
+      "size": [
+        90,
+        108
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xieedao/qixuedao_00036",
+      "size": [
+        90,
+        108
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xieedao/qixuedao_00038",
+      "size": [
+        90,
+        108
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        9
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

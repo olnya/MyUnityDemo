@@ -1,0 +1,514 @@
+{
+  "skeleton": {
+    "hash": "nqWLrlL1hl9ccLW3TYhn7Wn8Hqw",
+    "spine": "3.8.79",
+    "x": -159.05,
+    "y": -38.64,
+    "width": 331.8,
+    "height": 616.82,
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.5,
+      "scaleY": 0.5
+    },
+    {
+      "name": "TX",
+      "parent": "root"
+    },
+    {
+      "name": "sj1",
+      "parent": "TX"
+    },
+    {
+      "name": "gunz",
+      "parent": "TX"
+    },
+    {
+      "name": "gung",
+      "parent": "gunz"
+    },
+    {
+      "name": "gung1",
+      "parent": "gung",
+      "rotation": 0.1
+    },
+    {
+      "name": "sj6",
+      "parent": "TX"
+    }
+  ],
+  "slots": [
+    {
+      "name": "texiao/dagougun_jdazhao_1/zhakai_00001",
+      "bone": "sj6"
+    },
+    {
+      "name": "texiao/quangedang_sj_00",
+      "bone": "sj1"
+    },
+    {
+      "name": "texiao/jianbasejg2_00",
+      "bone": "gung1"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "texiao/dagougun_jdazhao_1/zhakai_00001": {
+          "texiao/dagougun_jdazhao_1/zhakai_00001": {
+            "width": 240,
+            "height": 150
+          },
+          "texiao/dagougun_jdazhao_1/zhakai_00003": {
+            "width": 240,
+            "height": 150
+          },
+          "texiao/dagougun_jdazhao_1/zhakai_00005": {
+            "width": 240,
+            "height": 150
+          },
+          "texiao/dagougun_jdazhao_1/zhakai_00007": {
+            "width": 240,
+            "height": 150
+          },
+          "texiao/dagougun_jdazhao_1/zhakai_00009": {
+            "width": 240,
+            "height": 150
+          },
+          "texiao/dagougun_jdazhao_1/zhakai_00011": {
+            "width": 240,
+            "height": 150
+          },
+          "texiao/dagougun_jdazhao_1/zhakai_00013": {
+            "width": 240,
+            "height": 150
+          },
+          "texiao/dagougun_jdazhao_1/zhakai_00015": {
+            "width": 240,
+            "height": 150
+          }
+        },
+        "texiao/jianbasejg2_00": {
+          "texiao/jianbasejg2_00": {
+            "width": 386,
+            "height": 386
+          },
+          "texiao/jianbasejg2_01": {
+            "width": 386,
+            "height": 386
+          },
+          "texiao/jianbasejg2_02": {
+            "width": 386,
+            "height": 386
+          },
+          "texiao/jianbasejg2_03": {
+            "width": 386,
+            "height": 386
+          }
+        },
+        "texiao/quangedang_sj_00": {
+          "texiao/quangedang_sj_00": {
+            "width": 400,
+            "height": 350
+          },
+          "texiao/quangedang_sj_01": {
+            "width": 400,
+            "height": 350
+          },
+          "texiao/quangedang_sj_02": {
+            "width": 400,
+            "height": 350
+          },
+          "texiao/quangedang_sj_03": {
+            "width": 400,
+            "height": 350
+          },
+          "texiao/quangedang_sj_04": {
+            "width": 400,
+            "height": 350
+          },
+          "texiao/quangedang_sj_05": {
+            "width": 400,
+            "height": 350
+          },
+          "texiao/quangedang_sj_06": {
+            "width": 400,
+            "height": 350
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "1": {
+      "slots": {
+        "texiao/dagougun_jdazhao_1/zhakai_00001": {
+          "attachment": [
+            {
+              "time": 0.5333,
+              "name": "texiao/dagougun_jdazhao_1/zhakai_00001"
+            },
+            {
+              "time": 0.5667,
+              "name": "texiao/dagougun_jdazhao_1/zhakai_00003"
+            },
+            {
+              "time": 0.6,
+              "name": "texiao/dagougun_jdazhao_1/zhakai_00005"
+            },
+            {
+              "time": 0.6333,
+              "name": "texiao/dagougun_jdazhao_1/zhakai_00007"
+            },
+            {
+              "time": 0.6667,
+              "name": "texiao/dagougun_jdazhao_1/zhakai_00009"
+            },
+            {
+              "time": 0.7,
+              "name": "texiao/dagougun_jdazhao_1/zhakai_00011"
+            },
+            {
+              "time": 0.7333,
+              "name": "texiao/dagougun_jdazhao_1/zhakai_00013"
+            },
+            {
+              "time": 0.7667,
+              "name": "texiao/dagougun_jdazhao_1/zhakai_00015"
+            },
+            {
+              "time": 0.8,
+              "name": null
+            }
+          ]
+        },
+        "texiao/jianbasejg2_00": {
+          "attachment": [
+            {
+              "time": 0.2,
+              "name": "texiao/jianbasejg2_00"
+            },
+            {
+              "time": 0.2333,
+              "name": "texiao/jianbasejg2_01"
+            },
+            {
+              "time": 0.2667,
+              "name": "texiao/jianbasejg2_02"
+            },
+            {
+              "time": 0.3,
+              "name": "texiao/jianbasejg2_03"
+            },
+            {
+              "time": 0.3333,
+              "name": null
+            },
+            {
+              "time": 0.4667,
+              "name": "texiao/jianbasejg2_00"
+            },
+            {
+              "time": 0.5,
+              "name": "texiao/jianbasejg2_01"
+            },
+            {
+              "time": 0.5333,
+              "name": "texiao/jianbasejg2_02"
+            },
+            {
+              "time": 0.5667,
+              "name": "texiao/jianbasejg2_03"
+            },
+            {
+              "time": 0.6,
+              "name": null
+            }
+          ]
+        },
+        "texiao/quangedang_sj_00": {
+          "attachment": [
+            {
+              "time": 0.2,
+              "name": "texiao/quangedang_sj_01"
+            },
+            {
+              "time": 0.2333,
+              "name": "texiao/quangedang_sj_02"
+            },
+            {
+              "time": 0.2667,
+              "name": "texiao/quangedang_sj_03"
+            },
+            {
+              "time": 0.3,
+              "name": "texiao/quangedang_sj_04"
+            },
+            {
+              "time": 0.3333,
+              "name": "texiao/quangedang_sj_05"
+            },
+            {
+              "time": 0.3667,
+              "name": "texiao/quangedang_sj_06"
+            },
+            {
+              "time": 0.4,
+              "name": null
+            },
+            {
+              "time": 0.5333,
+              "name": "texiao/quangedang_sj_00"
+            },
+            {
+              "time": 0.5667,
+              "name": "texiao/quangedang_sj_01"
+            },
+            {
+              "time": 0.6,
+              "name": "texiao/quangedang_sj_02"
+            },
+            {
+              "time": 0.6333,
+              "name": "texiao/quangedang_sj_03"
+            },
+            {
+              "time": 0.6667,
+              "name": "texiao/quangedang_sj_04"
+            },
+            {
+              "time": 0.7,
+              "name": "texiao/quangedang_sj_05"
+            },
+            {
+              "time": 0.7333,
+              "name": "texiao/quangedang_sj_06"
+            },
+            {
+              "time": 0.7667,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "root": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.2667
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.2667
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.2667
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.2667
+            }
+          ]
+        },
+        "sj6": {
+          "rotate": [
+            {
+              "time": 0.5333
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.5333,
+              "x": 1419.53,
+              "y": 169.8
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.5333,
+              "x": 6,
+              "y": 6
+            }
+          ],
+          "shear": [
+            {
+              "time": 0.5333
+            }
+          ]
+        },
+        "gung1": {
+          "rotate": [
+            {
+              "time": 0.2,
+              "angle": -12.2
+            },
+            {
+              "time": 0.2333,
+              "angle": 30.8
+            },
+            {
+              "time": 0.3,
+              "angle": 43.46,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4667,
+              "angle": -8.32
+            },
+            {
+              "time": 0.5,
+              "angle": -63.81
+            },
+            {
+              "time": 0.5667,
+              "angle": -85.3
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.2,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4667,
+              "x": -609.87,
+              "y": -471.13
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.2,
+              "x": 7,
+              "y": 7,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4667,
+              "x": -7,
+              "y": 7
+            }
+          ],
+          "shear": [
+            {
+              "time": 0.2
+            }
+          ]
+        },
+        "gung": {
+          "rotate": [
+            {
+              "time": 0.2
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.2,
+              "x": 777.89,
+              "y": 1061.71
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.2
+            }
+          ],
+          "shear": [
+            {
+              "time": 0.2,
+              "y": 9.16
+            }
+          ]
+        },
+        "sj1": {
+          "rotate": [
+            {
+              "time": 0.2,
+              "angle": -89.59,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333,
+              "angle": -71.72
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.2,
+              "x": 1747.08,
+              "y": 513.36,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333,
+              "x": 1695.17,
+              "y": 170.85
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.2,
+              "x": 4,
+              "y": 6,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333,
+              "x": 4,
+              "y": 6
+            }
+          ],
+          "shear": [
+            {
+              "time": 0.2,
+              "y": -13.14,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333,
+              "x": 54.62,
+              "y": -0.93
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {
+          "time": 0.2
+        },
+        {
+          "time": 0.4667
+        },
+        {
+          "time": 0.5
+        },
+        {
+          "time": 1
+        },
+        {
+          "time": 1.2667
+        }
+      ]
+    }
+  }
+}

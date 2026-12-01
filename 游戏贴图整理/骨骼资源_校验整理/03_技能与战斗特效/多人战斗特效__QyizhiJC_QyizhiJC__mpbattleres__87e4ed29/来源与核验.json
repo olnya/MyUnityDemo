@@ -1,0 +1,278 @@
+{
+  "id": "87e4ed29-a466-4777-979b-f64522723932",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/87/87e4ed29-a466-4777-979b-f64522723932.json",
+  "original_resource_path": "QyizhiJC/QyizhiJC",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__QyizhiJC_QyizhiJC__mpbattleres__87e4ed29",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__QyizhiJC_QyizhiJC__mpbattleres__87e4ed29/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__QyizhiJC_QyizhiJC__mpbattleres__87e4ed29/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__QyizhiJC_QyizhiJC__mpbattleres__87e4ed29/images",
+  "spine_version": "3.8.75",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "QyizhiJCA",
+    "QyizhiJCB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 10,
+  "images_created": 10,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "yizhijichu_07",
+      "attachment_size": [
+        500,
+        500
+      ],
+      "atlas_original": [
+        155,
+        155
+      ]
+    },
+    {
+      "attachment": "yizhijichu_08",
+      "attachment_size": [
+        500,
+        500
+      ],
+      "atlas_original": [
+        155,
+        155
+      ]
+    },
+    {
+      "attachment": "yizhijichu_09",
+      "attachment_size": [
+        500,
+        500
+      ],
+      "atlas_original": [
+        155,
+        155
+      ]
+    },
+    {
+      "attachment": "yizhijichu_10",
+      "attachment_size": [
+        500,
+        500
+      ],
+      "atlas_original": [
+        155,
+        155
+      ]
+    },
+    {
+      "attachment": "yizhijichu_11",
+      "attachment_size": [
+        500,
+        500
+      ],
+      "atlas_original": [
+        155,
+        155
+      ]
+    },
+    {
+      "attachment": "yizhijichu_12",
+      "attachment_size": [
+        500,
+        500
+      ],
+      "atlas_original": [
+        155,
+        155
+      ]
+    },
+    {
+      "attachment": "yizhijichu_13",
+      "attachment_size": [
+        500,
+        500
+      ],
+      "atlas_original": [
+        155,
+        155
+      ]
+    },
+    {
+      "attachment": "yizhijichu_14",
+      "attachment_size": [
+        500,
+        500
+      ],
+      "atlas_original": [
+        155,
+        155
+      ]
+    },
+    {
+      "attachment": "yizhijichu_15",
+      "attachment_size": [
+        500,
+        500
+      ],
+      "atlas_original": [
+        155,
+        155
+      ]
+    },
+    {
+      "attachment": "yizhijichu_16",
+      "attachment_size": [
+        500,
+        500
+      ],
+      "atlas_original": [
+        155,
+        155
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "ce08c9dce5b20ff65f693c316358029e4835ecc097b813a07ad702e42d9fe7bb",
+  "original_skeleton_sha256": "284618695088d2a2299fe4b2df93cd4805471ca51b8c0057976b40d2ba8e67c7",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "yizhijichu_07",
+      "size": [
+        155,
+        155
+      ],
+      "rotation": 0,
+      "offset": [
+        63,
+        83
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yizhijichu_08",
+      "size": [
+        155,
+        155
+      ],
+      "rotation": 90,
+      "offset": [
+        58,
+        77
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yizhijichu_09",
+      "size": [
+        155,
+        155
+      ],
+      "rotation": 0,
+      "offset": [
+        56,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yizhijichu_10",
+      "size": [
+        155,
+        155
+      ],
+      "rotation": 0,
+      "offset": [
+        39,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yizhijichu_11",
+      "size": [
+        155,
+        155
+      ],
+      "rotation": 90,
+      "offset": [
+        28,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yizhijichu_12",
+      "size": [
+        155,
+        155
+      ],
+      "rotation": 0,
+      "offset": [
+        46,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yizhijichu_13",
+      "size": [
+        155,
+        155
+      ],
+      "rotation": 0,
+      "offset": [
+        46,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yizhijichu_14",
+      "size": [
+        155,
+        155
+      ],
+      "rotation": 0,
+      "offset": [
+        47,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yizhijichu_15",
+      "size": [
+        155,
+        155
+      ],
+      "rotation": 90,
+      "offset": [
+        50,
+        44
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yizhijichu_16",
+      "size": [
+        155,
+        155
+      ],
+      "rotation": 0,
+      "offset": [
+        51,
+        64
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

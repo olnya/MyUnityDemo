@@ -1,0 +1,605 @@
+{
+  "id": "c586b3ec-b0be-40e3-9475-d4d36dc11f90",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/c5/c586b3ec-b0be-40e3-9475-d4d36dc11f90.json",
+  "original_resource_path": "tx/1327atk/1327atk",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_1327atk_1327atk__singlebattle__c586b3ec",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_1327atk_1327atk__singlebattle__c586b3ec/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_1327atk_1327atk__singlebattle__c586b3ec/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_1327atk_1327atk__singlebattle__c586b3ec/images",
+  "spine_version": "3.8.79",
+  "bones": 8,
+  "slots": 6,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 20,
+  "images_created": 20,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "texiao/anqi_jiantou",
+      "attachment_size": [
+        500,
+        100
+      ],
+      "atlas_original": [
+        250,
+        50
+      ]
+    },
+    {
+      "attachment": "texiao/anqi_jiantou",
+      "attachment_size": [
+        500,
+        100
+      ],
+      "atlas_original": [
+        250,
+        50
+      ]
+    },
+    {
+      "attachment": "texiao/anqi_feibiao",
+      "attachment_size": [
+        195,
+        212
+      ],
+      "atlas_original": [
+        98,
+        106
+      ]
+    },
+    {
+      "attachment": "texiao/anqi_feibiao2",
+      "attachment_size": [
+        195,
+        212
+      ],
+      "atlas_original": [
+        98,
+        106
+      ]
+    },
+    {
+      "attachment": "texiao/anqi_pai01",
+      "attachment_size": [
+        209,
+        68
+      ],
+      "atlas_original": [
+        105,
+        34
+      ]
+    },
+    {
+      "attachment": "texiao/anqi_pai02",
+      "attachment_size": [
+        209,
+        68
+      ],
+      "atlas_original": [
+        105,
+        34
+      ]
+    },
+    {
+      "attachment": "texiao/anqi_shitou",
+      "attachment_size": [
+        123,
+        56
+      ],
+      "atlas_original": [
+        62,
+        28
+      ]
+    },
+    {
+      "attachment": "texiao/anqi_xiaoli",
+      "attachment_size": [
+        520,
+        72
+      ],
+      "atlas_original": [
+        260,
+        36
+      ]
+    },
+    {
+      "attachment": "texiao/anqi_xiuhua",
+      "attachment_size": [
+        245,
+        47
+      ],
+      "atlas_original": [
+        123,
+        24
+      ]
+    },
+    {
+      "attachment": "texiao/anqi_feibiao",
+      "attachment_size": [
+        195,
+        212
+      ],
+      "atlas_original": [
+        98,
+        106
+      ]
+    },
+    {
+      "attachment": "texiao/anqi_feibiao2",
+      "attachment_size": [
+        195,
+        212
+      ],
+      "atlas_original": [
+        98,
+        106
+      ]
+    },
+    {
+      "attachment": "texiao/anqi_pai01",
+      "attachment_size": [
+        209,
+        68
+      ],
+      "atlas_original": [
+        105,
+        34
+      ]
+    },
+    {
+      "attachment": "texiao/anqi_pai02",
+      "attachment_size": [
+        209,
+        68
+      ],
+      "atlas_original": [
+        105,
+        34
+      ]
+    },
+    {
+      "attachment": "texiao/anqi_shitou",
+      "attachment_size": [
+        123,
+        56
+      ],
+      "atlas_original": [
+        62,
+        28
+      ]
+    },
+    {
+      "attachment": "texiao/anqi_xiaoli",
+      "attachment_size": [
+        520,
+        72
+      ],
+      "atlas_original": [
+        260,
+        36
+      ]
+    },
+    {
+      "attachment": "texiao/anqi_xiuhua",
+      "attachment_size": [
+        245,
+        47
+      ],
+      "atlas_original": [
+        123,
+        24
+      ]
+    },
+    {
+      "attachment": "texiao/xiuhuazhen_beiji0001",
+      "attachment_size": [
+        350,
+        350
+      ],
+      "atlas_original": [
+        175,
+        175
+      ]
+    },
+    {
+      "attachment": "texiao/xiuhuazhen_beiji0002",
+      "attachment_size": [
+        350,
+        350
+      ],
+      "atlas_original": [
+        175,
+        175
+      ]
+    },
+    {
+      "attachment": "texiao/xiuhuazhen_beiji0003",
+      "attachment_size": [
+        350,
+        350
+      ],
+      "atlas_original": [
+        175,
+        175
+      ]
+    },
+    {
+      "attachment": "texiao/xiuhuazhen_beiji0004",
+      "attachment_size": [
+        350,
+        350
+      ],
+      "atlas_original": [
+        175,
+        175
+      ]
+    },
+    {
+      "attachment": "zhen_00",
+      "attachment_size": [
+        256,
+        350
+      ],
+      "atlas_original": [
+        128,
+        175
+      ]
+    },
+    {
+      "attachment": "zhen_01",
+      "attachment_size": [
+        256,
+        350
+      ],
+      "atlas_original": [
+        128,
+        175
+      ]
+    },
+    {
+      "attachment": "zhen_02",
+      "attachment_size": [
+        256,
+        350
+      ],
+      "atlas_original": [
+        128,
+        175
+      ]
+    },
+    {
+      "attachment": "zhen_03",
+      "attachment_size": [
+        256,
+        350
+      ],
+      "atlas_original": [
+        128,
+        175
+      ]
+    },
+    {
+      "attachment": "zhen_04",
+      "attachment_size": [
+        256,
+        350
+      ],
+      "atlas_original": [
+        128,
+        175
+      ]
+    },
+    {
+      "attachment": "zhen_05",
+      "attachment_size": [
+        256,
+        350
+      ],
+      "atlas_original": [
+        128,
+        175
+      ]
+    },
+    {
+      "attachment": "zhen_06",
+      "attachment_size": [
+        256,
+        350
+      ],
+      "atlas_original": [
+        128,
+        175
+      ]
+    },
+    {
+      "attachment": "zhen_07",
+      "attachment_size": [
+        256,
+        350
+      ],
+      "atlas_original": [
+        128,
+        175
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "5c8ee7ff2995db433cd2e6cfccc94d77981e687dc6089dd3fc395ce47cc31bdf",
+  "original_skeleton_sha256": "8d13158839d2193497772bec2f9e36341068c51eec36d83a858c48caa06585e7",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "texiao/anqi_feibiao",
+      "size": [
+        98,
+        106
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/anqi_feibiao2",
+      "size": [
+        98,
+        106
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/anqi_jiantou",
+      "size": [
+        250,
+        50
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        17
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/anqi_pai01",
+      "size": [
+        105,
+        34
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/anqi_pai02",
+      "size": [
+        105,
+        34
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/anqi_shitou",
+      "size": [
+        62,
+        28
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/anqi_xiaoli",
+      "size": [
+        260,
+        36
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/anqi_xiuhua",
+      "size": [
+        123,
+        24
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xiuhuazhen_beiji0001",
+      "size": [
+        175,
+        175
+      ],
+      "rotation": 0,
+      "offset": [
+        31,
+        35
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xiuhuazhen_beiji0002",
+      "size": [
+        175,
+        175
+      ],
+      "rotation": 0,
+      "offset": [
+        19,
+        22
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xiuhuazhen_beiji0003",
+      "size": [
+        175,
+        175
+      ],
+      "rotation": 0,
+      "offset": [
+        7,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xiuhuazhen_beiji0004",
+      "size": [
+        175,
+        175
+      ],
+      "rotation": 0,
+      "offset": [
+        7,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhen_00",
+      "size": [
+        128,
+        175
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhen_01",
+      "size": [
+        128,
+        175
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhen_02",
+      "size": [
+        128,
+        175
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhen_03",
+      "size": [
+        128,
+        175
+      ],
+      "rotation": 0,
+      "offset": [
+        7,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhen_04",
+      "size": [
+        128,
+        175
+      ],
+      "rotation": 90,
+      "offset": [
+        11,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhen_05",
+      "size": [
+        128,
+        175
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        34
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhen_06",
+      "size": [
+        128,
+        175
+      ],
+      "rotation": 0,
+      "offset": [
+        14,
+        34
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhen_07",
+      "size": [
+        128,
+        175
+      ],
+      "rotation": 90,
+      "offset": [
+        29,
+        43
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

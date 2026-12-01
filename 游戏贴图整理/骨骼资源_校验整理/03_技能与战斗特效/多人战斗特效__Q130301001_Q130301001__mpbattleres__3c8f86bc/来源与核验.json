@@ -1,0 +1,470 @@
+{
+  "id": "3c8f86bc-26bc-445a-a72d-556157279a76",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/3c/3c8f86bc-26bc-445a-a72d-556157279a76.json",
+  "original_resource_path": "Q130301001/Q130301001",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Q130301001_Q130301001__mpbattleres__3c8f86bc",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Q130301001_Q130301001__mpbattleres__3c8f86bc/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Q130301001_Q130301001__mpbattleres__3c8f86bc/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Q130301001_Q130301001__mpbattleres__3c8f86bc/images",
+  "spine_version": "3.8.79",
+  "bones": 3,
+  "slots": 2,
+  "animations": [
+    "Q130301001A",
+    "Q130301001B"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 18,
+  "images_created": 18,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "tongyongjuqi_00",
+      "attachment_size": [
+        260,
+        250
+      ],
+      "atlas_original": [
+        81,
+        78
+      ]
+    },
+    {
+      "attachment": "tongyongjuqi_02",
+      "attachment_size": [
+        260,
+        250
+      ],
+      "atlas_original": [
+        81,
+        78
+      ]
+    },
+    {
+      "attachment": "tongyongjuqi_04",
+      "attachment_size": [
+        260,
+        250
+      ],
+      "atlas_original": [
+        81,
+        78
+      ]
+    },
+    {
+      "attachment": "tongyongjuqi_06",
+      "attachment_size": [
+        260,
+        250
+      ],
+      "atlas_original": [
+        81,
+        78
+      ]
+    },
+    {
+      "attachment": "tongyongjuqi_08",
+      "attachment_size": [
+        260,
+        250
+      ],
+      "atlas_original": [
+        81,
+        78
+      ]
+    },
+    {
+      "attachment": "tongyongjuqi_10",
+      "attachment_size": [
+        260,
+        250
+      ],
+      "atlas_original": [
+        81,
+        78
+      ]
+    },
+    {
+      "attachment": "tongyongjuqi_12",
+      "attachment_size": [
+        260,
+        250
+      ],
+      "atlas_original": [
+        81,
+        78
+      ]
+    },
+    {
+      "attachment": "tongyongjuqi_14",
+      "attachment_size": [
+        260,
+        250
+      ],
+      "atlas_original": [
+        81,
+        78
+      ]
+    },
+    {
+      "attachment": "yizhijichu_07",
+      "attachment_size": [
+        500,
+        500
+      ],
+      "atlas_original": [
+        155,
+        155
+      ]
+    },
+    {
+      "attachment": "yizhijichu_08",
+      "attachment_size": [
+        500,
+        500
+      ],
+      "atlas_original": [
+        155,
+        155
+      ]
+    },
+    {
+      "attachment": "yizhijichu_09",
+      "attachment_size": [
+        500,
+        500
+      ],
+      "atlas_original": [
+        155,
+        155
+      ]
+    },
+    {
+      "attachment": "yizhijichu_10",
+      "attachment_size": [
+        500,
+        500
+      ],
+      "atlas_original": [
+        155,
+        155
+      ]
+    },
+    {
+      "attachment": "yizhijichu_11",
+      "attachment_size": [
+        500,
+        500
+      ],
+      "atlas_original": [
+        155,
+        155
+      ]
+    },
+    {
+      "attachment": "yizhijichu_12",
+      "attachment_size": [
+        500,
+        500
+      ],
+      "atlas_original": [
+        155,
+        155
+      ]
+    },
+    {
+      "attachment": "yizhijichu_13",
+      "attachment_size": [
+        500,
+        500
+      ],
+      "atlas_original": [
+        155,
+        155
+      ]
+    },
+    {
+      "attachment": "yizhijichu_14",
+      "attachment_size": [
+        500,
+        500
+      ],
+      "atlas_original": [
+        155,
+        155
+      ]
+    },
+    {
+      "attachment": "yizhijichu_15",
+      "attachment_size": [
+        500,
+        500
+      ],
+      "atlas_original": [
+        155,
+        155
+      ]
+    },
+    {
+      "attachment": "yizhijichu_16",
+      "attachment_size": [
+        500,
+        500
+      ],
+      "atlas_original": [
+        155,
+        155
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "a98adf1296b6a4b11a842b8204cb81a2414b94173a95608c01ba22bf47d19d12",
+  "original_skeleton_sha256": "683b6ebf5fc98e064960dd5837431ac7371f5ee82a84d953e7613a19ab7006e0",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "tongyongjuqi_00",
+      "size": [
+        81,
+        78
+      ],
+      "rotation": 90,
+      "offset": [
+        24,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tongyongjuqi_02",
+      "size": [
+        81,
+        78
+      ],
+      "rotation": 0,
+      "offset": [
+        17,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tongyongjuqi_04",
+      "size": [
+        81,
+        78
+      ],
+      "rotation": 0,
+      "offset": [
+        11,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tongyongjuqi_06",
+      "size": [
+        81,
+        78
+      ],
+      "rotation": 0,
+      "offset": [
+        15,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tongyongjuqi_08",
+      "size": [
+        81,
+        78
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tongyongjuqi_10",
+      "size": [
+        81,
+        78
+      ],
+      "rotation": 90,
+      "offset": [
+        10,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tongyongjuqi_12",
+      "size": [
+        81,
+        78
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        20
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tongyongjuqi_14",
+      "size": [
+        81,
+        78
+      ],
+      "rotation": 0,
+      "offset": [
+        25,
+        24
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yizhijichu_07",
+      "size": [
+        155,
+        155
+      ],
+      "rotation": 0,
+      "offset": [
+        63,
+        83
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yizhijichu_08",
+      "size": [
+        155,
+        155
+      ],
+      "rotation": 0,
+      "offset": [
+        58,
+        77
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yizhijichu_09",
+      "size": [
+        155,
+        155
+      ],
+      "rotation": 0,
+      "offset": [
+        56,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yizhijichu_10",
+      "size": [
+        155,
+        155
+      ],
+      "rotation": 90,
+      "offset": [
+        39,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yizhijichu_11",
+      "size": [
+        155,
+        155
+      ],
+      "rotation": 0,
+      "offset": [
+        28,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yizhijichu_12",
+      "size": [
+        155,
+        155
+      ],
+      "rotation": 90,
+      "offset": [
+        46,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yizhijichu_13",
+      "size": [
+        155,
+        155
+      ],
+      "rotation": 90,
+      "offset": [
+        46,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yizhijichu_14",
+      "size": [
+        155,
+        155
+      ],
+      "rotation": 0,
+      "offset": [
+        47,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yizhijichu_15",
+      "size": [
+        155,
+        155
+      ],
+      "rotation": 0,
+      "offset": [
+        50,
+        44
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yizhijichu_16",
+      "size": [
+        155,
+        155
+      ],
+      "rotation": 0,
+      "offset": [
+        51,
+        64
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

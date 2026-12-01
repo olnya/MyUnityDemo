@@ -1,0 +1,171 @@
+{
+  "id": "1de1631d-7974-4e78-bf8f-695b23336679",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/1d/1de1631d-7974-4e78-bf8f-695b23336679.json",
+  "original_resource_path": "Qzhuaying/Qzhuaying",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qzhuaying_Qzhuaying__mpbattleres__1de1631d",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qzhuaying_Qzhuaying__mpbattleres__1de1631d/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qzhuaying_Qzhuaying__mpbattleres__1de1631d/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qzhuaying_Qzhuaying__mpbattleres__1de1631d/images",
+  "spine_version": "3.8.75",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "QzhuayingA",
+    "QzhuayingB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 6,
+  "images_created": 6,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "zhuazi_01",
+      "attachment_size": [
+        333,
+        333
+      ],
+      "atlas_original": [
+        103,
+        103
+      ]
+    },
+    {
+      "attachment": "zhuazi_02",
+      "attachment_size": [
+        333,
+        333
+      ],
+      "atlas_original": [
+        103,
+        103
+      ]
+    },
+    {
+      "attachment": "zhuazi_03",
+      "attachment_size": [
+        333,
+        333
+      ],
+      "atlas_original": [
+        103,
+        103
+      ]
+    },
+    {
+      "attachment": "zhuazi_04",
+      "attachment_size": [
+        333,
+        333
+      ],
+      "atlas_original": [
+        103,
+        103
+      ]
+    },
+    {
+      "attachment": "zhuazi_05",
+      "attachment_size": [
+        333,
+        333
+      ],
+      "atlas_original": [
+        103,
+        103
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "ae523f88ca695f500498fb14c9c2b95bef4366f0a3dae9018f25aab6cf624ffd",
+  "original_skeleton_sha256": "ed726a6a2059b6ef95a2728a3b8f6564050e96bfbb47b619e09db3a37e1755a2",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "zhuazi_00",
+      "size": [
+        103,
+        103
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhuazi_01",
+      "size": [
+        103,
+        103
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhuazi_02",
+      "size": [
+        103,
+        103
+      ],
+      "rotation": 90,
+      "offset": [
+        4,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhuazi_03",
+      "size": [
+        103,
+        103
+      ],
+      "rotation": 90,
+      "offset": [
+        4,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhuazi_04",
+      "size": [
+        103,
+        103
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhuazi_05",
+      "size": [
+        103,
+        103
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        22
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

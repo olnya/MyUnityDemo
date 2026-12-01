@@ -1,0 +1,56 @@
+{
+  "skeleton": {
+    "hash": "t29s1Wd+KTu3cE5zLjkXFk7rWw8",
+    "spine": "3.8.79",
+    "x": -192,
+    "y": -192,
+    "width": 384,
+    "height": 384,
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root",
+      "scaleX": 1.5,
+      "scaleY": 1.5
+    }
+  ],
+  "slots": [
+    {
+      "name": "247802atk_glowball_00",
+      "bone": "bone",
+      "attachment": "247802atk_glowball_00"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "247802atk_glowball_00": {
+          "247802atk_glowball_00": {
+            "width": 256,
+            "height": 256
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "TdzxyfjA": {
+      "bones": {
+        "bone": {
+          "shear": [
+            {
+              "time": 0.6667
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "id": "1a8e2bee-1dc4-4645-8f24-d3aaccfbdf90",
+  "bundle": "skillGrasp",
+  "source": "assets/assets/skillGrasp/import/1a/1a8e2bee-1dc4-4645-8f24-d3aaccfbdf90.json",
+  "original_resource_path": "resources/skillKnackLottery/uiSpine/ol/xiangzi_ol",
+  "title": "武学领悟界面动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/武学领悟界面动画__resources_skillKnackLottery_uiSpine_ol_xiangzi_ol__skillGrasp__1a8e2bee",
+  "skeleton_file": "05_界面活动及展示/武学领悟界面动画__resources_skillKnackLottery_uiSpine_ol_xiangzi_ol__skillGrasp__1a8e2bee/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/武学领悟界面动画__resources_skillKnackLottery_uiSpine_ol_xiangzi_ol__skillGrasp__1a8e2bee/图集.atlas",
+  "images_dir": "05_界面活动及展示/武学领悟界面动画__resources_skillKnackLottery_uiSpine_ol_xiangzi_ol__skillGrasp__1a8e2bee/images",
+  "spine_version": "3.8.79",
+  "bones": 81,
+  "slots": 39,
+  "animations": [
+    "xiangzi_ol_dan_chou_first",
+    "xiangzi_ol_dan_chou_last",
+    "xiangzi_ol_shi_lian_chou_first",
+    "xiangzi_ol_shi_lian_chou_last"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 13,
+  "images_created": 13,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "300f3bac2199a127311969b4bd7a04316ebc7e79d720995f3382de35a1a3f1dd",
+  "original_skeleton_sha256": "354938c9931753af8902a2860fd40df354b794c9ad91e41ac28ba897e4c81859",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "image/icon_anqi",
+      "size": [
+        160,
+        160
+      ],
+      "rotation": 90,
+      "offset": [
+        28,
+        21
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/icon_bian",
+      "size": [
+        160,
+        160
+      ],
+      "rotation": 90,
+      "offset": [
+        18,
+        18
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/icon_dao",
+      "size": [
+        160,
+        160
+      ],
+      "rotation": 90,
+      "offset": [
+        27,
+        19
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/icon_gun",
+      "size": [
+        160,
+        160
+      ],
+      "rotation": 90,
+      "offset": [
+        30,
+        24
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/icon_jian",
+      "size": [
+        160,
+        160
+      ],
+      "rotation": 90,
+      "offset": [
+        38,
+        15
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/icon_neigong",
+      "size": [
+        160,
+        160
+      ],
+      "rotation": 90,
+      "offset": [
+        24,
+        31
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/icon_qingong",
+      "size": [
+        160,
+        160
+      ],
+      "rotation": 0,
+      "offset": [
+        27,
+        17
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/icon_quan",
+      "size": [
+        160,
+        160
+      ],
+      "rotation": 0,
+      "offset": [
+        20,
+        31
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/open_fx_1",
+      "size": [
+        150,
+        120
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/open_fx_2",
+      "size": [
+        150,
+        134
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/open_fx_3",
+      "size": [
+        150,
+        121
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/open_sui_lie",
+      "size": [
+        502,
+        386
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/xiangzi_yuan_2",
+      "size": [
+        187,
+        187
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "a2888fe7-e2a2-420c-afc7-51a1cc8b8445",
+  "bundle": "common",
+  "source": "assets/assets/common/import/a2/a2888fe7-e2a2-420c-afc7-51a1cc8b8445.json",
+  "original_resource_path": "ui/uiSpine/SZdianji/SZdianji",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_SZdianji_SZdianji__common__a2888fe7",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_SZdianji_SZdianji__common__a2888fe7/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_SZdianji_SZdianji__common__a2888fe7/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_SZdianji_SZdianji__common__a2888fe7/images",
+  "spine_version": "3.8.79",
+  "bones": 4,
+  "slots": 3,
+  "animations": [
+    "Animation1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 3,
+  "images_created": 3,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "5bc053ea3b70b10eb9d59477b7de76e4a6c3c7302fb5a2f1fa959f01442306ff",
+  "original_skeleton_sha256": "26caa958bf6e85074ad29e5605111a1bc12c799fe3fe014f4daa964cdfa54aeb",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "dianjiSZ",
+      "size": [
+        38,
+        58
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guangquanDJ1",
+      "size": [
+        114,
+        114
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guangquanDJ2",
+      "size": [
+        70,
+        70
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

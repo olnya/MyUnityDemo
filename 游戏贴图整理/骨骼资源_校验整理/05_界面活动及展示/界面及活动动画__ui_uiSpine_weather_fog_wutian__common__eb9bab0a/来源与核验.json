@@ -1,0 +1,64 @@
+{
+  "id": "eb9bab0a-d1d2-491c-b5ae-f96da3fcef12",
+  "bundle": "common",
+  "source": "assets/assets/common/import/eb/eb9bab0a-d1d2-491c-b5ae-f96da3fcef12.json",
+  "original_resource_path": "ui/uiSpine/weather/fog/wutian",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_weather_fog_wutian__common__eb9bab0a",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_weather_fog_wutian__common__eb9bab0a/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_weather_fog_wutian__common__eb9bab0a/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_weather_fog_wutian__common__eb9bab0a/images",
+  "spine_version": "3.8.79",
+  "bones": 6,
+  "slots": 4,
+  "animations": [
+    "atk01",
+    "atk02",
+    "atk03"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 2,
+  "images_created": 2,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "f6d9c2b33c06f8bf1813895c10bac19338c3547c8d4fa434dbd42f4a0892fbdb",
+  "original_skeleton_sha256": "1c796b9e1ff8f63a813f269d410e557e54c50e22443e5cc572d9d066f25999f5",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "wutian_01",
+      "size": [
+        164,
+        126
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "wutian_02",
+      "size": [
+        249,
+        442
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "id": "2c3249a8-2cf9-4649-b4ee-9b6e79fe3c9c",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/2c/2c3249a8-2cf9-4649-b4ee-9b6e79fe3c9c.json",
+  "original_resource_path": "tx/JianBasetx1/JianBasetx1",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_JianBasetx1_JianBasetx1__singlebattle__2c3249a8",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_JianBasetx1_JianBasetx1__singlebattle__2c3249a8/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_JianBasetx1_JianBasetx1__singlebattle__2c3249a8/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_JianBasetx1_JianBasetx1__singlebattle__2c3249a8/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 7,
+  "images_created": 7,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "jianbaseci1_00",
+      "attachment_size": [
+        380,
+        80
+      ],
+      "atlas_original": [
+        114,
+        24
+      ]
+    },
+    {
+      "attachment": "jianbaseci1_01",
+      "attachment_size": [
+        380,
+        80
+      ],
+      "atlas_original": [
+        114,
+        24
+      ]
+    },
+    {
+      "attachment": "jianbaseci1_02",
+      "attachment_size": [
+        380,
+        80
+      ],
+      "atlas_original": [
+        114,
+        24
+      ]
+    },
+    {
+      "attachment": "jianbaseci1_03",
+      "attachment_size": [
+        380,
+        80
+      ],
+      "atlas_original": [
+        114,
+        24
+      ]
+    },
+    {
+      "attachment": "jianbaseci1_04",
+      "attachment_size": [
+        380,
+        80
+      ],
+      "atlas_original": [
+        114,
+        24
+      ]
+    },
+    {
+      "attachment": "jianbaseci1_05",
+      "attachment_size": [
+        380,
+        80
+      ],
+      "atlas_original": [
+        114,
+        24
+      ]
+    },
+    {
+      "attachment": "jianbaseci1_06",
+      "attachment_size": [
+        380,
+        80
+      ],
+      "atlas_original": [
+        114,
+        24
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "bfefe036738d9aac175824ce3565a77c41e1efcfa90b341e832f04182fac25a4",
+  "original_skeleton_sha256": "e3f428bb9972aa523374dc7b8d6ea001d0af6b893747fbeb46ed89c3d5941e80",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "jianbaseci1_00",
+      "size": [
+        114,
+        24
+      ],
+      "rotation": 0,
+      "offset": [
+        28,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jianbaseci1_01",
+      "size": [
+        114,
+        24
+      ],
+      "rotation": 0,
+      "offset": [
+        18,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jianbaseci1_02",
+      "size": [
+        114,
+        24
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jianbaseci1_03",
+      "size": [
+        114,
+        24
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jianbaseci1_04",
+      "size": [
+        114,
+        24
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jianbaseci1_05",
+      "size": [
+        114,
+        24
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jianbaseci1_06",
+      "size": [
+        114,
+        24
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

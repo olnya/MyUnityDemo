@@ -1,0 +1,325 @@
+{
+  "id": "3af9d726-5cdb-47a0-9e8b-1cc9e0099a3a",
+  "bundle": "common",
+  "source": "assets/assets/common/import/3a/3af9d726-5cdb-47a0-9e8b-1cc9e0099a3a.json",
+  "original_resource_path": "ui/uiSpine/shenglong/haizhan_chuan/chuan_13015",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_shenglong_haizhan_chuan_chuan_13015__common__3af9d726",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_shenglong_haizhan_chuan_chuan_13015__common__3af9d726/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_shenglong_haizhan_chuan_chuan_13015__common__3af9d726/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_shenglong_haizhan_chuan_chuan_13015__common__3af9d726/images",
+  "spine_version": "3.8.79",
+  "bones": 8,
+  "slots": 8,
+  "animations": [
+    "stand_A",
+    "stand_B",
+    "walk_A",
+    "walk_B"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 22,
+  "images_created": 22,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "fe8d44af69ce61ff9b86f214e0e8a46d97da101091726f2f789ec2dc473f9193",
+  "original_skeleton_sha256": "681e185ad1255763c66fe1dccaf1e4cc5f6a2a17c957fa90c4e875f5bde7be31",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "chuan_jiang",
+      "size": [
+        30,
+        42
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang1",
+      "size": [
+        255,
+        255
+      ],
+      "rotation": 90,
+      "offset": [
+        176,
+        17
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang1_1",
+      "size": [
+        255,
+        255
+      ],
+      "rotation": 0,
+      "offset": [
+        28,
+        17
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang1_2",
+      "size": [
+        255,
+        255
+      ],
+      "rotation": 0,
+      "offset": [
+        21,
+        26
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang1_3",
+      "size": [
+        255,
+        255
+      ],
+      "rotation": 90,
+      "offset": [
+        30,
+        33
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang1_4",
+      "size": [
+        255,
+        255
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        19
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang1_5",
+      "size": [
+        255,
+        255
+      ],
+      "rotation": 90,
+      "offset": [
+        4,
+        22
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang1_6",
+      "size": [
+        255,
+        255
+      ],
+      "rotation": 0,
+      "offset": [
+        7,
+        18
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang1_7",
+      "size": [
+        255,
+        255
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang1_8",
+      "size": [
+        255,
+        255
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang2",
+      "size": [
+        255,
+        255
+      ],
+      "rotation": 90,
+      "offset": [
+        157,
+        28
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang3",
+      "size": [
+        255,
+        255
+      ],
+      "rotation": 90,
+      "offset": [
+        149,
+        33
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang4",
+      "size": [
+        255,
+        255
+      ],
+      "rotation": 90,
+      "offset": [
+        106,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang5",
+      "size": [
+        255,
+        255
+      ],
+      "rotation": 0,
+      "offset": [
+        158,
+        23
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang6",
+      "size": [
+        255,
+        255
+      ],
+      "rotation": 0,
+      "offset": [
+        159,
+        20
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang7",
+      "size": [
+        255,
+        255
+      ],
+      "rotation": 0,
+      "offset": [
+        168,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang8",
+      "size": [
+        255,
+        255
+      ],
+      "rotation": 0,
+      "offset": [
+        181,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shuibo01",
+      "size": [
+        50,
+        19
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shuibo03",
+      "size": [
+        87,
+        23
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shuobo02",
+      "size": [
+        71,
+        23
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "weixiu_1",
+      "size": [
+        200,
+        200
+      ],
+      "rotation": 90,
+      "offset": [
+        11,
+        20
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "weixiu_B",
+      "size": [
+        200,
+        200
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        15
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

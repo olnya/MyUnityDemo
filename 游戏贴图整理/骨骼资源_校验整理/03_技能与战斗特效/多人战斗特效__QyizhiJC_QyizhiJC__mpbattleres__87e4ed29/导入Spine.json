@@ -1,0 +1,265 @@
+{
+  "skeleton": {
+    "hash": "++x86XwlNTY4BnTUFHLzF4j/SAQ",
+    "spine": "3.8.75",
+    "x": -31.7,
+    "y": -227.61,
+    "width": 500,
+    "height": 500,
+    "images": "./images/",
+    "audio": "E:/暴走/无相劫指"
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "yizhiJCB",
+      "parent": "root",
+      "x": 77.86,
+      "y": 10.44
+    },
+    {
+      "name": "yizhiJCA",
+      "parent": "yizhiJCB",
+      "x": 140.44,
+      "y": 11.95
+    }
+  ],
+  "slots": [
+    {
+      "name": "yizhiJCA",
+      "bone": "yizhiJCA",
+      "attachment": "yizhijichu_16"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "yizhiJCA": {
+          "yizhijichu_07": {
+            "width": 500,
+            "height": 500
+          },
+          "yizhijichu_08": {
+            "width": 500,
+            "height": 500
+          },
+          "yizhijichu_09": {
+            "width": 500,
+            "height": 500
+          },
+          "yizhijichu_10": {
+            "width": 500,
+            "height": 500
+          },
+          "yizhijichu_11": {
+            "width": 500,
+            "height": 500
+          },
+          "yizhijichu_12": {
+            "width": 500,
+            "height": 500
+          },
+          "yizhijichu_13": {
+            "width": 500,
+            "height": 500
+          },
+          "yizhijichu_14": {
+            "width": 500,
+            "height": 500
+          },
+          "yizhijichu_15": {
+            "width": 500,
+            "height": 500
+          },
+          "yizhijichu_16": {
+            "width": 500,
+            "height": 500
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "hit": {},
+    "sfx_jian1_wav": {}
+  },
+  "animations": {
+    "QyizhiJCA": {
+      "slots": {
+        "yizhiJCA": {
+          "color": [
+            {
+              "time": 0.3,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "yizhijichu_07"
+            },
+            {
+              "time": 0.0333,
+              "name": "yizhijichu_08"
+            },
+            {
+              "time": 0.0667,
+              "name": "yizhijichu_09"
+            },
+            {
+              "time": 0.1,
+              "name": "yizhijichu_10"
+            },
+            {
+              "time": 0.1333,
+              "name": "yizhijichu_11"
+            },
+            {
+              "time": 0.1667,
+              "name": "yizhijichu_12"
+            },
+            {
+              "time": 0.2,
+              "name": "yizhijichu_13"
+            },
+            {
+              "time": 0.2333,
+              "name": "yizhijichu_14"
+            },
+            {
+              "time": 0.2667,
+              "name": "yizhijichu_15"
+            },
+            {
+              "time": 0.3,
+              "name": "yizhijichu_16"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "yizhiJCA": {
+          "rotate": [
+            {
+              "angle": 111.68
+            }
+          ],
+          "translate": [
+            {
+              "x": -270.8,
+              "y": -20.92
+            }
+          ],
+          "scale": [
+            {}
+          ],
+          "shear": [
+            {}
+          ]
+        }
+      },
+      "events": [
+        {
+          "name": "sfx_jian1_wav"
+        },
+        {
+          "time": 0.1,
+          "name": "hit"
+        }
+      ]
+    },
+    "QyizhiJCB": {
+      "slots": {
+        "yizhiJCA": {
+          "color": [
+            {
+              "time": 0.3,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "yizhijichu_07"
+            },
+            {
+              "time": 0.0333,
+              "name": "yizhijichu_08"
+            },
+            {
+              "time": 0.0667,
+              "name": "yizhijichu_09"
+            },
+            {
+              "time": 0.1,
+              "name": "yizhijichu_10"
+            },
+            {
+              "time": 0.1333,
+              "name": "yizhijichu_11"
+            },
+            {
+              "time": 0.1667,
+              "name": "yizhijichu_12"
+            },
+            {
+              "time": 0.2,
+              "name": "yizhijichu_13"
+            },
+            {
+              "time": 0.2333,
+              "name": "yizhijichu_14"
+            },
+            {
+              "time": 0.2667,
+              "name": "yizhijichu_15"
+            },
+            {
+              "time": 0.3,
+              "name": "yizhijichu_16"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "yizhiJCA": {
+          "rotate": [
+            {
+              "angle": -8.6
+            }
+          ],
+          "translate": [
+            {
+              "x": -367.44,
+              "y": 347.57
+            }
+          ],
+          "scale": [
+            {}
+          ],
+          "shear": [
+            {}
+          ]
+        }
+      },
+      "events": [
+        {
+          "name": "sfx_jian1_wav"
+        },
+        {
+          "time": 0.1,
+          "name": "hit"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "id": "2360f77c-7be9-46f4-a12a-1bcd5721afad",
+  "bundle": "common",
+  "source": "assets/assets/common/import/23/2360f77c-7be9-46f4-a12a-1bcd5721afad.json",
+  "original_resource_path": "ui/uiSpine/mapExplore/color/leaves3_break",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_mapExplore_color_leaves3_break__common__2360f77c",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_mapExplore_color_leaves3_break__common__2360f77c/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_mapExplore_color_leaves3_break__common__2360f77c/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_mapExplore_color_leaves3_break__common__2360f77c/images",
+  "spine_version": "3.8.79",
+  "bones": 9,
+  "slots": 8,
+  "animations": [
+    "broken",
+    "stand"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 12,
+  "images_created": 12,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "9f7bb67b8f0c0a76bf1162ed741abba812a7d2ca64fc9b4490fc1caa6916b901",
+  "original_skeleton_sha256": "32b0d485440d5a7ff918f220178ea2a55765104a09feca4d33598dd657fc2bd0",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "leaves1_break",
+      "size": [
+        120,
+        120
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "leaves2_break",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 90,
+      "offset": [
+        9,
+        24
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "leaves3_break",
+      "size": [
+        80,
+        80
+      ],
+      "rotation": 90,
+      "offset": [
+        9,
+        22
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yezi1",
+      "size": [
+        34,
+        32
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yezi1hb",
+      "size": [
+        80,
+        80
+      ],
+      "rotation": 0,
+      "offset": [
+        24,
+        20
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yezi2",
+      "size": [
+        16,
+        23
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yezi2hb",
+      "size": [
+        80,
+        80
+      ],
+      "rotation": 90,
+      "offset": [
+        32,
+        26
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yezi3",
+      "size": [
+        46,
+        44
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yezi3hb",
+      "size": [
+        80,
+        80
+      ],
+      "rotation": 0,
+      "offset": [
+        18,
+        15
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "大落叶堆1",
+      "size": [
+        120,
+        120
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "小落叶堆1",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 90,
+      "offset": [
+        10,
+        24
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "落叶1",
+      "size": [
+        80,
+        80
+      ],
+      "rotation": 90,
+      "offset": [
+        9,
+        22
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

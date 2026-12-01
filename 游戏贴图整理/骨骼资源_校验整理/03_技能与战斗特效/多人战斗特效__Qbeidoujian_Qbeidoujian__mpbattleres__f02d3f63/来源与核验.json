@@ -1,0 +1,494 @@
+{
+  "id": "f02d3f63-5952-4c1b-b28c-744c01ddf22a",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/f0/f02d3f63-5952-4c1b-b28c-744c01ddf22a.json",
+  "original_resource_path": "Qbeidoujian/Qbeidoujian",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qbeidoujian_Qbeidoujian__mpbattleres__f02d3f63",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qbeidoujian_Qbeidoujian__mpbattleres__f02d3f63/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qbeidoujian_Qbeidoujian__mpbattleres__f02d3f63/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qbeidoujian_Qbeidoujian__mpbattleres__f02d3f63/images",
+  "spine_version": "3.8.75",
+  "bones": 12,
+  "slots": 10,
+  "animations": [
+    "QbeidoujianA",
+    "QbeidoujianB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 19,
+  "images_created": 19,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "renying_05",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        93,
+        93
+      ]
+    },
+    {
+      "attachment": "renying_06",
+      "attachment_size": [
+        280,
+        260
+      ],
+      "atlas_original": [
+        87,
+        81
+      ]
+    },
+    {
+      "attachment": "renying_07",
+      "attachment_size": [
+        290,
+        355
+      ],
+      "atlas_original": [
+        90,
+        110
+      ]
+    },
+    {
+      "attachment": "00000",
+      "attachment_size": [
+        800,
+        800
+      ],
+      "atlas_original": [
+        248,
+        248
+      ]
+    },
+    {
+      "attachment": "00001",
+      "attachment_size": [
+        800,
+        800
+      ],
+      "atlas_original": [
+        248,
+        248
+      ]
+    },
+    {
+      "attachment": "00002",
+      "attachment_size": [
+        800,
+        800
+      ],
+      "atlas_original": [
+        248,
+        248
+      ]
+    },
+    {
+      "attachment": "00003",
+      "attachment_size": [
+        800,
+        800
+      ],
+      "atlas_original": [
+        248,
+        248
+      ]
+    },
+    {
+      "attachment": "00004",
+      "attachment_size": [
+        800,
+        800
+      ],
+      "atlas_original": [
+        248,
+        248
+      ]
+    },
+    {
+      "attachment": "jianqi_00",
+      "attachment_size": [
+        530,
+        100
+      ],
+      "atlas_original": [
+        164,
+        31
+      ]
+    },
+    {
+      "attachment": "jianqi_01",
+      "attachment_size": [
+        530,
+        100
+      ],
+      "atlas_original": [
+        164,
+        31
+      ]
+    },
+    {
+      "attachment": "jianqi_02",
+      "attachment_size": [
+        530,
+        100
+      ],
+      "atlas_original": [
+        164,
+        31
+      ]
+    },
+    {
+      "attachment": "jianqi_03",
+      "attachment_size": [
+        530,
+        100
+      ],
+      "atlas_original": [
+        164,
+        31
+      ]
+    },
+    {
+      "attachment": "a1",
+      "attachment_size": [
+        87,
+        221
+      ],
+      "atlas_original": [
+        27,
+        69
+      ]
+    },
+    {
+      "attachment": "a2",
+      "attachment_size": [
+        61,
+        113
+      ],
+      "atlas_original": [
+        19,
+        35
+      ]
+    },
+    {
+      "attachment": "a3",
+      "attachment_size": [
+        50,
+        103
+      ],
+      "atlas_original": [
+        16,
+        32
+      ]
+    },
+    {
+      "attachment": "renying_01",
+      "attachment_size": [
+        300,
+        400
+      ],
+      "atlas_original": [
+        93,
+        124
+      ]
+    },
+    {
+      "attachment": "renying_02",
+      "attachment_size": [
+        200,
+        300
+      ],
+      "atlas_original": [
+        62,
+        93
+      ]
+    },
+    {
+      "attachment": "renying_03",
+      "attachment_size": [
+        350,
+        320
+      ],
+      "atlas_original": [
+        109,
+        99
+      ]
+    },
+    {
+      "attachment": "renying_04",
+      "attachment_size": [
+        250,
+        300
+      ],
+      "atlas_original": [
+        78,
+        93
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "1d84afe97702fb0bb014a4770d6fe5122992be46b0f3a19e04bc7aa9a2e2a5b8",
+  "original_skeleton_sha256": "de1eef94266bc8488b67c8214b4f79f7148efd5f1df2b0b64f95b9e30c5f9c92",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "00000",
+      "size": [
+        248,
+        248
+      ],
+      "rotation": 0,
+      "offset": [
+        59,
+        65
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "00001",
+      "size": [
+        248,
+        248
+      ],
+      "rotation": 90,
+      "offset": [
+        52,
+        56
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "00002",
+      "size": [
+        248,
+        248
+      ],
+      "rotation": 90,
+      "offset": [
+        29,
+        66
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "00003",
+      "size": [
+        248,
+        248
+      ],
+      "rotation": 90,
+      "offset": [
+        14,
+        76
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "00004",
+      "size": [
+        248,
+        248
+      ],
+      "rotation": 90,
+      "offset": [
+        21,
+        91
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "a1",
+      "size": [
+        27,
+        69
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "a2",
+      "size": [
+        19,
+        35
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "a3",
+      "size": [
+        16,
+        32
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jianqi_00",
+      "size": [
+        164,
+        31
+      ],
+      "rotation": 90,
+      "offset": [
+        9,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jianqi_01",
+      "size": [
+        164,
+        31
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jianqi_02",
+      "size": [
+        164,
+        31
+      ],
+      "rotation": 0,
+      "offset": [
+        29,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jianqi_03",
+      "size": [
+        164,
+        31
+      ],
+      "rotation": 0,
+      "offset": [
+        39,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "renying_01",
+      "size": [
+        93,
+        124
+      ],
+      "rotation": 90,
+      "offset": [
+        15,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "renying_02",
+      "size": [
+        62,
+        93
+      ],
+      "rotation": 90,
+      "offset": [
+        7,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "renying_03",
+      "size": [
+        109,
+        99
+      ],
+      "rotation": 90,
+      "offset": [
+        4,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "renying_04",
+      "size": [
+        78,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "renying_05",
+      "size": [
+        93,
+        93
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "renying_06",
+      "size": [
+        87,
+        81
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "renying_07",
+      "size": [
+        90,
+        110
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

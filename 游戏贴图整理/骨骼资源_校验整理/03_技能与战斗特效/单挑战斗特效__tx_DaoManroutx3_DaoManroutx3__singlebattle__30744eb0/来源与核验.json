@@ -1,0 +1,253 @@
+{
+  "id": "30744eb0-a7b2-4522-a304-b6e25ce19ce6",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/30/30744eb0-a7b2-4522-a304-b6e25ce19ce6.json",
+  "original_resource_path": "tx/DaoManroutx3/DaoManroutx3",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_DaoManroutx3_DaoManroutx3__singlebattle__30744eb0",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_DaoManroutx3_DaoManroutx3__singlebattle__30744eb0/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_DaoManroutx3_DaoManroutx3__singlebattle__30744eb0/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_DaoManroutx3_DaoManroutx3__singlebattle__30744eb0/images",
+  "spine_version": "3.8.79",
+  "bones": 4,
+  "slots": 2,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 9,
+  "images_created": 9,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "texiao/gangmeng/laolq_00046",
+      "attachment_size": [
+        318,
+        256
+      ],
+      "atlas_original": [
+        159,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/gangmeng/laolq_00047",
+      "attachment_size": [
+        318,
+        256
+      ],
+      "atlas_original": [
+        159,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/gangmeng/laolq_00048",
+      "attachment_size": [
+        318,
+        256
+      ],
+      "atlas_original": [
+        159,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/gangmeng/laolq_00050",
+      "attachment_size": [
+        318,
+        256
+      ],
+      "atlas_original": [
+        159,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/gangmeng/laolq_00051",
+      "attachment_size": [
+        318,
+        256
+      ],
+      "atlas_original": [
+        159,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/manroudao/agq_00097",
+      "attachment_size": [
+        256,
+        256
+      ],
+      "atlas_original": [
+        128,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/manroudao/agq_00098",
+      "attachment_size": [
+        256,
+        256
+      ],
+      "atlas_original": [
+        128,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/manroudao/agq_00100",
+      "attachment_size": [
+        256,
+        256
+      ],
+      "atlas_original": [
+        128,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/manroudao/agq_00101",
+      "attachment_size": [
+        256,
+        256
+      ],
+      "atlas_original": [
+        128,
+        128
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "1d9516a9bd86f954de39c42d3df4c96a3ed126c06ffff0c2b2c68d6c8409273e",
+  "original_skeleton_sha256": "3cdd6e482f7763d38dd65c0e325b2bd0b2c3e13310ec486ea5ea0b6e03bc98a3",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "texiao/gangmeng/laolq_00046",
+      "size": [
+        159,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        32,
+        53
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmeng/laolq_00047",
+      "size": [
+        159,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        32,
+        53
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmeng/laolq_00048",
+      "size": [
+        159,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        33,
+        54
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmeng/laolq_00050",
+      "size": [
+        159,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        57,
+        55
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmeng/laolq_00051",
+      "size": [
+        159,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        72,
+        55
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/manroudao/agq_00097",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        7,
+        20
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/manroudao/agq_00098",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        18,
+        20
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/manroudao/agq_00100",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 90,
+      "offset": [
+        64,
+        20
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/manroudao/agq_00101",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 90,
+      "offset": [
+        69,
+        20
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

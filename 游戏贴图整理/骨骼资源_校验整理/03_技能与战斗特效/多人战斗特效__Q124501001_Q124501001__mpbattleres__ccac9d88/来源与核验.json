@@ -1,0 +1,182 @@
+{
+  "id": "ccac9d88-e450-4e7e-be8b-ea745e7b48a1",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/cc/ccac9d88-e450-4e7e-be8b-ea745e7b48a1.json",
+  "original_resource_path": "Q124501001/Q124501001",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Q124501001_Q124501001__mpbattleres__ccac9d88",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Q124501001_Q124501001__mpbattleres__ccac9d88/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Q124501001_Q124501001__mpbattleres__ccac9d88/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Q124501001_Q124501001__mpbattleres__ccac9d88/images",
+  "spine_version": "3.8.79",
+  "bones": 5,
+  "slots": 1,
+  "animations": [
+    "Q124501001A",
+    "Q124501001B"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 6,
+  "images_created": 6,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "daoguang0001",
+      "attachment_size": [
+        333,
+        333
+      ],
+      "atlas_original": [
+        167,
+        167
+      ]
+    },
+    {
+      "attachment": "daoguang0002",
+      "attachment_size": [
+        333,
+        333
+      ],
+      "atlas_original": [
+        167,
+        167
+      ]
+    },
+    {
+      "attachment": "daoguang0003",
+      "attachment_size": [
+        333,
+        333
+      ],
+      "atlas_original": [
+        167,
+        167
+      ]
+    },
+    {
+      "attachment": "daoguang0004",
+      "attachment_size": [
+        333,
+        333
+      ],
+      "atlas_original": [
+        167,
+        167
+      ]
+    },
+    {
+      "attachment": "daoguang0005",
+      "attachment_size": [
+        333,
+        333
+      ],
+      "atlas_original": [
+        167,
+        167
+      ]
+    },
+    {
+      "attachment": "daoguang0006",
+      "attachment_size": [
+        333,
+        333
+      ],
+      "atlas_original": [
+        167,
+        167
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "dc7cde036ad441778a08f4606d5bf6ce1bd16d65097742fa0c6ca16ed9055d92",
+  "original_skeleton_sha256": "3e6366a0ee3d3f82f9ce51d1c28701d46c093d8fd40dae70b0cdb164e13c7f2c",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "daoguang0001",
+      "size": [
+        167,
+        167
+      ],
+      "rotation": 90,
+      "offset": [
+        16,
+        127
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "daoguang0002",
+      "size": [
+        167,
+        167
+      ],
+      "rotation": 90,
+      "offset": [
+        47,
+        20
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "daoguang0003",
+      "size": [
+        167,
+        167
+      ],
+      "rotation": 0,
+      "offset": [
+        30,
+        15
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "daoguang0004",
+      "size": [
+        167,
+        167
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "daoguang0005",
+      "size": [
+        167,
+        167
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        15
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "daoguang0006",
+      "size": [
+        167,
+        167
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        16
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

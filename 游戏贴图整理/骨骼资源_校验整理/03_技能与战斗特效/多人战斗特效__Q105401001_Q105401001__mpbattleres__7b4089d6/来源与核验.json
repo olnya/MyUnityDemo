@@ -1,0 +1,277 @@
+{
+  "id": "7b4089d6-2513-4741-9ace-584a40e19a5c",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/7b/7b4089d6-2513-4741-9ace-584a40e19a5c.json",
+  "original_resource_path": "Q105401001/Q105401001",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Q105401001_Q105401001__mpbattleres__7b4089d6",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Q105401001_Q105401001__mpbattleres__7b4089d6/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Q105401001_Q105401001__mpbattleres__7b4089d6/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Q105401001_Q105401001__mpbattleres__7b4089d6/images",
+  "spine_version": "3.8.79",
+  "bones": 3,
+  "slots": 2,
+  "animations": [
+    "Q105401001A"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 10,
+  "images_created": 10,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "lianhua_03",
+      "attachment_size": [
+        110,
+        80
+      ],
+      "atlas_original": [
+        34,
+        25
+      ]
+    },
+    {
+      "attachment": "sanhua_06",
+      "attachment_size": [
+        250,
+        250
+      ],
+      "atlas_original": [
+        78,
+        78
+      ]
+    },
+    {
+      "attachment": "sanhua_07",
+      "attachment_size": [
+        250,
+        250
+      ],
+      "atlas_original": [
+        78,
+        78
+      ]
+    },
+    {
+      "attachment": "sanhua_08",
+      "attachment_size": [
+        250,
+        250
+      ],
+      "atlas_original": [
+        78,
+        78
+      ]
+    },
+    {
+      "attachment": "sanhua_09",
+      "attachment_size": [
+        250,
+        250
+      ],
+      "atlas_original": [
+        78,
+        78
+      ]
+    },
+    {
+      "attachment": "sanhua_10",
+      "attachment_size": [
+        250,
+        250
+      ],
+      "atlas_original": [
+        78,
+        78
+      ]
+    },
+    {
+      "attachment": "sanhua_11",
+      "attachment_size": [
+        250,
+        250
+      ],
+      "atlas_original": [
+        78,
+        78
+      ]
+    },
+    {
+      "attachment": "sanhua_12",
+      "attachment_size": [
+        250,
+        250
+      ],
+      "atlas_original": [
+        78,
+        78
+      ]
+    },
+    {
+      "attachment": "sanhua_13",
+      "attachment_size": [
+        250,
+        250
+      ],
+      "atlas_original": [
+        78,
+        78
+      ]
+    },
+    {
+      "attachment": "sanhua_14",
+      "attachment_size": [
+        250,
+        250
+      ],
+      "atlas_original": [
+        78,
+        78
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "97502574b8b8e8c6dd672da0eaa834e85ba30e92f46e66c1e766a761a0bd214a",
+  "original_skeleton_sha256": "af2a33cf7c864896ea17745870480475242c137ce019f8670acdf1f49ea8f949",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "lianhua_03",
+      "size": [
+        34,
+        25
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sanhua_06",
+      "size": [
+        78,
+        78
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sanhua_07",
+      "size": [
+        78,
+        78
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sanhua_08",
+      "size": [
+        78,
+        78
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sanhua_09",
+      "size": [
+        78,
+        78
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sanhua_10",
+      "size": [
+        78,
+        78
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sanhua_11",
+      "size": [
+        78,
+        78
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sanhua_12",
+      "size": [
+        78,
+        78
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sanhua_13",
+      "size": [
+        78,
+        78
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sanhua_14",
+      "size": [
+        78,
+        78
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        2
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

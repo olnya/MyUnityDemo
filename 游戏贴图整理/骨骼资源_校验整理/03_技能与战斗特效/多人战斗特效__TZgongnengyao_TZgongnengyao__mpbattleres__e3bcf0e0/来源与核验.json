@@ -1,0 +1,397 @@
+{
+  "id": "e3bcf0e0-9b73-42f6-822c-4a64c5c05d60",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/e3/e3bcf0e0-9b73-42f6-822c-4a64c5c05d60.json",
+  "original_resource_path": "TZgongnengyao/TZgongnengyao",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__TZgongnengyao_TZgongnengyao__mpbattleres__e3bcf0e0",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__TZgongnengyao_TZgongnengyao__mpbattleres__e3bcf0e0/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__TZgongnengyao_TZgongnengyao__mpbattleres__e3bcf0e0/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__TZgongnengyao_TZgongnengyao__mpbattleres__e3bcf0e0/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "TZgongnengyaoA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 15,
+  "images_created": 15,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "jindan_00",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        93,
+        93
+      ]
+    },
+    {
+      "attachment": "jindan_01",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        93,
+        93
+      ]
+    },
+    {
+      "attachment": "jindan_02",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        93,
+        93
+      ]
+    },
+    {
+      "attachment": "jindan_03",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        93,
+        93
+      ]
+    },
+    {
+      "attachment": "jindan_04",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        93,
+        93
+      ]
+    },
+    {
+      "attachment": "jindan_05",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        93,
+        93
+      ]
+    },
+    {
+      "attachment": "jindan_06",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        93,
+        93
+      ]
+    },
+    {
+      "attachment": "jindan_07",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        93,
+        93
+      ]
+    },
+    {
+      "attachment": "jindan_08",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        93,
+        93
+      ]
+    },
+    {
+      "attachment": "jindan_09",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        93,
+        93
+      ]
+    },
+    {
+      "attachment": "jindan_10",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        93,
+        93
+      ]
+    },
+    {
+      "attachment": "jindan_11",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        93,
+        93
+      ]
+    },
+    {
+      "attachment": "jindan_12",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        93,
+        93
+      ]
+    },
+    {
+      "attachment": "jindan_13",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        93,
+        93
+      ]
+    },
+    {
+      "attachment": "jindan_14",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        93,
+        93
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "0d8107d27235877d5ce3e4dbb8e082bf27ce157ccb73f2738de105504e93a74e",
+  "original_skeleton_sha256": "5a441e2a6fa37540bbfb3e5093a3d1b9c673e4a6285f9ca545b45656fb36a239",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "jindan_00",
+      "size": [
+        93,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jindan_01",
+      "size": [
+        93,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jindan_02",
+      "size": [
+        93,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jindan_03",
+      "size": [
+        93,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jindan_04",
+      "size": [
+        93,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jindan_05",
+      "size": [
+        93,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jindan_06",
+      "size": [
+        93,
+        93
+      ],
+      "rotation": 90,
+      "offset": [
+        9,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jindan_07",
+      "size": [
+        93,
+        93
+      ],
+      "rotation": 90,
+      "offset": [
+        9,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jindan_08",
+      "size": [
+        93,
+        93
+      ],
+      "rotation": 90,
+      "offset": [
+        10,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jindan_09",
+      "size": [
+        93,
+        93
+      ],
+      "rotation": 90,
+      "offset": [
+        9,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jindan_10",
+      "size": [
+        93,
+        93
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jindan_11",
+      "size": [
+        93,
+        93
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jindan_12",
+      "size": [
+        93,
+        93
+      ],
+      "rotation": 90,
+      "offset": [
+        9,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jindan_13",
+      "size": [
+        93,
+        93
+      ],
+      "rotation": 90,
+      "offset": [
+        9,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jindan_14",
+      "size": [
+        93,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        12
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

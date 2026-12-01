@@ -1,0 +1,598 @@
+{
+  "skeleton": {
+    "hash": "VJKfzfJ415e9UXV5isaE45xSeug=",
+    "spine": "3.8.75",
+    "x": -123.14,
+    "y": 7.11,
+    "width": 256,
+    "height": 256,
+    "images": "./起手/images/",
+    "audio": "E:/暴走/缠字诀"
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone6",
+      "parent": "root",
+      "x": -0.87,
+      "y": 43.34
+    },
+    {
+      "name": "bone",
+      "parent": "bone6",
+      "x": 5.73,
+      "y": 91.78
+    },
+    {
+      "name": "bone5",
+      "parent": "bone6",
+      "x": -16.97,
+      "y": 78.78
+    },
+    {
+      "name": "bone2",
+      "parent": "bone5",
+      "x": -0.04,
+      "y": 6.5
+    },
+    {
+      "name": "bone3",
+      "parent": "bone6",
+      "x": 5.73,
+      "y": 91.78
+    },
+    {
+      "name": "bone4",
+      "parent": "bone6",
+      "x": 5.73,
+      "y": 91.78
+    }
+  ],
+  "slots": [
+    {
+      "name": "sanbo1",
+      "bone": "bone",
+      "attachment": "sanbo1_00"
+    },
+    {
+      "name": "sanbo2",
+      "bone": "bone3",
+      "attachment": "sanbo1_00"
+    },
+    {
+      "name": "sanbo3",
+      "bone": "bone4",
+      "attachment": "sanbo1_00"
+    },
+    {
+      "name": "shuiwen2",
+      "bone": "bone2",
+      "attachment": "shuiwen2"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "sanbo1": {
+          "sanbo1_00": {
+            "width": 256,
+            "height": 256
+          }
+        },
+        "sanbo2": {
+          "sanbo1_00": {
+            "width": 256,
+            "height": 256
+          }
+        },
+        "sanbo3": {
+          "sanbo1_00": {
+            "width": 256,
+            "height": 256
+          }
+        },
+        "shuiwen2": {
+          "shuiwen2": {
+            "width": 128,
+            "height": 128
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "hit": {},
+    "sfx_buff_wav": {}
+  },
+  "animations": {
+    "QchanzijueA": {
+      "slots": {
+        "sanbo3": {
+          "color": [
+            {
+              "time": 0.8,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 0.4667,
+              "name": "sanbo1_00"
+            }
+          ]
+        },
+        "sanbo2": {
+          "color": [
+            {
+              "time": 0.5667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.7667,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 0.2333,
+              "name": "sanbo1_00"
+            }
+          ]
+        },
+        "shuiwen2": {
+          "color": [
+            {
+              "time": 0.6667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.8333,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "sanbo1": {
+          "color": [
+            {
+              "time": 0.3333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.5333,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "sanbo1_00"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone": {
+          "rotate": [
+            {
+              "angle": -117.55,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5,
+              "angle": -117.55
+            }
+          ],
+          "translate": [
+            {
+              "x": -136.46,
+              "y": 58.48
+            },
+            {
+              "time": 0.5,
+              "x": -61.73,
+              "y": 172.2
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.5,
+              "y": 0.5
+            },
+            {
+              "time": 0.5,
+              "x": 1.5,
+              "y": 1.5
+            }
+          ]
+        },
+        "bone3": {
+          "rotate": [
+            {
+              "time": 0.2333,
+              "angle": -117.55,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.7333,
+              "angle": -117.55
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.2333,
+              "x": -136.46,
+              "y": 58.48
+            },
+            {
+              "time": 0.7333,
+              "x": -61.73,
+              "y": 172.2
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.2333,
+              "x": 0.5,
+              "y": 0.5
+            },
+            {
+              "time": 0.7333,
+              "x": 1.5,
+              "y": 1.5
+            }
+          ]
+        },
+        "bone4": {
+          "rotate": [
+            {
+              "time": 0.4667,
+              "angle": -117.55,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.9667,
+              "angle": -117.55
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.4667,
+              "x": -136.46,
+              "y": 58.48
+            },
+            {
+              "time": 0.9667,
+              "x": -61.73,
+              "y": 172.2
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.4667,
+              "x": 0.5,
+              "y": 0.5
+            },
+            {
+              "time": 0.9667,
+              "x": 1.5,
+              "y": 1.5
+            }
+          ]
+        },
+        "bone2": {
+          "rotate": [
+            {},
+            {
+              "time": 0.4333,
+              "angle": 180
+            },
+            {
+              "time": 0.8333
+            }
+          ],
+          "translate": [
+            {
+              "x": -155.95,
+              "y": 19.49
+            }
+          ],
+          "scale": [
+            {
+              "x": 2,
+              "y": 2
+            }
+          ]
+        },
+        "bone5": {
+          "rotate": [
+            {
+              "angle": -20.29
+            }
+          ],
+          "translate": [
+            {
+              "y": -58.48
+            }
+          ],
+          "scale": [
+            {
+              "y": 0.5
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "name": "sfx_buff_wav"
+        },
+        {
+          "time": 0.6667,
+          "name": "hit"
+        }
+      ]
+    },
+    "QchanzijueB": {
+      "slots": {
+        "sanbo3": {
+          "color": [
+            {
+              "time": 0.8,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 0.4667,
+              "name": "sanbo1_00"
+            }
+          ]
+        },
+        "sanbo2": {
+          "color": [
+            {
+              "time": 0.5667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.7667,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 0.2333,
+              "name": "sanbo1_00"
+            }
+          ]
+        },
+        "shuiwen2": {
+          "color": [
+            {
+              "time": 0.6667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.8333,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "sanbo1": {
+          "color": [
+            {
+              "time": 0.3333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.5333,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "sanbo1_00"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone": {
+          "rotate": [
+            {
+              "angle": -117.55,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5,
+              "angle": -117.55
+            }
+          ],
+          "translate": [
+            {
+              "x": -136.46,
+              "y": 58.48
+            },
+            {
+              "time": 0.5,
+              "x": -61.73,
+              "y": 172.2
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.5,
+              "y": 0.5
+            },
+            {
+              "time": 0.5,
+              "x": 1.5,
+              "y": 1.5
+            }
+          ]
+        },
+        "bone3": {
+          "rotate": [
+            {
+              "time": 0.2333,
+              "angle": -117.55,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.7333,
+              "angle": -117.55
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.2333,
+              "x": -136.46,
+              "y": 58.48
+            },
+            {
+              "time": 0.7333,
+              "x": -61.73,
+              "y": 172.2
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.2333,
+              "x": 0.5,
+              "y": 0.5
+            },
+            {
+              "time": 0.7333,
+              "x": 1.5,
+              "y": 1.5
+            }
+          ]
+        },
+        "bone4": {
+          "rotate": [
+            {
+              "time": 0.4667,
+              "angle": -117.55,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.9667,
+              "angle": -117.55
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.4667,
+              "x": -136.46,
+              "y": 58.48
+            },
+            {
+              "time": 0.9667,
+              "x": -61.73,
+              "y": 172.2
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.4667,
+              "x": 0.5,
+              "y": 0.5
+            },
+            {
+              "time": 0.9667,
+              "x": 1.5,
+              "y": 1.5
+            }
+          ]
+        },
+        "bone2": {
+          "rotate": [
+            {},
+            {
+              "time": 0.4333,
+              "angle": 180
+            },
+            {
+              "time": 0.8333
+            }
+          ],
+          "translate": [
+            {
+              "x": -155.95,
+              "y": 19.49
+            }
+          ],
+          "scale": [
+            {
+              "x": 2,
+              "y": 2
+            }
+          ]
+        },
+        "bone5": {
+          "rotate": [
+            {
+              "angle": -20.29
+            }
+          ],
+          "translate": [
+            {
+              "y": -58.48
+            }
+          ],
+          "scale": [
+            {
+              "y": 0.5
+            }
+          ]
+        },
+        "bone6": {
+          "rotate": [
+            {
+              "angle": -128.99
+            }
+          ],
+          "translate": [
+            {
+              "x": -313.59,
+              "y": 681.85
+            }
+          ],
+          "scale": [
+            {}
+          ]
+        }
+      },
+      "events": [
+        {
+          "name": "sfx_buff_wav"
+        },
+        {
+          "time": 0.6667,
+          "name": "hit"
+        }
+      ]
+    }
+  }
+}

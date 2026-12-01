@@ -1,0 +1,75 @@
+{
+  "id": "c54d885a-777f-4653-83a7-7b61160b4396",
+  "bundle": "common",
+  "source": "assets/assets/common/import/c5/c54d885a-777f-4653-83a7-7b61160b4396.json",
+  "original_resource_path": "ui/uiSpine/sim/yongcan",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_sim_yongcan__common__c54d885a",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_sim_yongcan__common__c54d885a/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_sim_yongcan__common__c54d885a/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_sim_yongcan__common__c54d885a/images",
+  "spine_version": "3.8.79",
+  "bones": 4,
+  "slots": 3,
+  "animations": [
+    "yongcan"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 3,
+  "images_created": 3,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "b0b63c0c661e366f4dcb938d59275850833d1cc1eba04cc1055a07d7407b6a06",
+  "original_skeleton_sha256": "3f330424f6cd09c1fe03308a006689de492ad78c041a9cfa95e71d12e7b423d1",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "fan",
+      "size": [
+        83,
+        65
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "kuaizi1",
+      "size": [
+        88,
+        21
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "kuaizi2",
+      "size": [
+        86,
+        27
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

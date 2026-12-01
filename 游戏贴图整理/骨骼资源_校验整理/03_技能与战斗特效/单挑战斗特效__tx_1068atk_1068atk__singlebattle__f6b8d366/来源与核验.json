@@ -1,0 +1,397 @@
+{
+  "id": "f6b8d366-e34b-4362-bbc8-ee20bb75862a",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/f6/f6b8d366-e34b-4362-bbc8-ee20bb75862a.json",
+  "original_resource_path": "tx/1068atk/1068atk",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_1068atk_1068atk__singlebattle__f6b8d366",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_1068atk_1068atk__singlebattle__f6b8d366/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_1068atk_1068atk__singlebattle__f6b8d366/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_1068atk_1068atk__singlebattle__f6b8d366/images",
+  "spine_version": "3.8.79",
+  "bones": 7,
+  "slots": 5,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 15,
+  "images_created": 15,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "texiao/gangmenggun/gangmengdilie03_00066",
+      "attachment_size": [
+        128,
+        493
+      ],
+      "atlas_original": [
+        64,
+        247
+      ]
+    },
+    {
+      "attachment": "texiao/gangmenggun/gangmengdilie02_00067",
+      "attachment_size": [
+        256,
+        256
+      ],
+      "atlas_original": [
+        128,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/gangmenggun/gangmengdilie02_00053",
+      "attachment_size": [
+        607,
+        439
+      ],
+      "atlas_original": [
+        304,
+        220
+      ]
+    },
+    {
+      "attachment": "texiao/gangmenggun/gangmengdilie02_00055",
+      "attachment_size": [
+        607,
+        439
+      ],
+      "atlas_original": [
+        304,
+        220
+      ]
+    },
+    {
+      "attachment": "texiao/gangmenggun/gangmengdilie02_00057",
+      "attachment_size": [
+        607,
+        439
+      ],
+      "atlas_original": [
+        304,
+        220
+      ]
+    },
+    {
+      "attachment": "texiao/gangmenggun/gangmengdilie02_00059",
+      "attachment_size": [
+        607,
+        439
+      ],
+      "atlas_original": [
+        304,
+        220
+      ]
+    },
+    {
+      "attachment": "texiao/gangmenggun/gangmengdilie02_00061",
+      "attachment_size": [
+        607,
+        439
+      ],
+      "atlas_original": [
+        304,
+        220
+      ]
+    },
+    {
+      "attachment": "texiao/gangmenggun/gangmengdilie02_00063",
+      "attachment_size": [
+        607,
+        439
+      ],
+      "atlas_original": [
+        304,
+        220
+      ]
+    },
+    {
+      "attachment": "texiao/gangmenggun/gangmengdilie",
+      "attachment_size": [
+        256,
+        256
+      ],
+      "atlas_original": [
+        128,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/gangmenggun/gangmengdilie004_00000",
+      "attachment_size": [
+        650,
+        450
+      ],
+      "atlas_original": [
+        325,
+        225
+      ]
+    },
+    {
+      "attachment": "texiao/gangmenggun/gangmengdilie004_00001",
+      "attachment_size": [
+        650,
+        450
+      ],
+      "atlas_original": [
+        325,
+        225
+      ]
+    },
+    {
+      "attachment": "texiao/gangmenggun/gangmengdilie004_00002",
+      "attachment_size": [
+        650,
+        450
+      ],
+      "atlas_original": [
+        325,
+        225
+      ]
+    },
+    {
+      "attachment": "texiao/gangmenggun/gangmengdilie004_00003",
+      "attachment_size": [
+        650,
+        450
+      ],
+      "atlas_original": [
+        325,
+        225
+      ]
+    },
+    {
+      "attachment": "texiao/gangmenggun/gangmengdilie004_00004",
+      "attachment_size": [
+        650,
+        450
+      ],
+      "atlas_original": [
+        325,
+        225
+      ]
+    },
+    {
+      "attachment": "texiao/gangmenggun/gangmengdilie004_00005",
+      "attachment_size": [
+        650,
+        450
+      ],
+      "atlas_original": [
+        325,
+        225
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "843448ee0a13c1d7b9e7f6e8b768225a6986b5634e0c10321874aed7116dd520",
+  "original_skeleton_sha256": "bf477d7b0f700f06e1cc1dcfec7cef5c4b6f73746738904054743146f7060838",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "texiao/gangmenggun/gangmengdilie",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmenggun/gangmengdilie004_00000",
+      "size": [
+        325,
+        225
+      ],
+      "rotation": 90,
+      "offset": [
+        60,
+        30
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmenggun/gangmengdilie004_00001",
+      "size": [
+        325,
+        225
+      ],
+      "rotation": 0,
+      "offset": [
+        31,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmenggun/gangmengdilie004_00002",
+      "size": [
+        325,
+        225
+      ],
+      "rotation": 0,
+      "offset": [
+        18,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmenggun/gangmengdilie004_00003",
+      "size": [
+        325,
+        225
+      ],
+      "rotation": 0,
+      "offset": [
+        14,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmenggun/gangmengdilie004_00004",
+      "size": [
+        325,
+        225
+      ],
+      "rotation": 0,
+      "offset": [
+        17,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmenggun/gangmengdilie004_00005",
+      "size": [
+        325,
+        225
+      ],
+      "rotation": 90,
+      "offset": [
+        187,
+        66
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmenggun/gangmengdilie02_00053",
+      "size": [
+        304,
+        220
+      ],
+      "rotation": 90,
+      "offset": [
+        119,
+        49
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmenggun/gangmengdilie02_00055",
+      "size": [
+        304,
+        220
+      ],
+      "rotation": 0,
+      "offset": [
+        113,
+        50
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmenggun/gangmengdilie02_00057",
+      "size": [
+        304,
+        220
+      ],
+      "rotation": 0,
+      "offset": [
+        97,
+        50
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmenggun/gangmengdilie02_00059",
+      "size": [
+        304,
+        220
+      ],
+      "rotation": 90,
+      "offset": [
+        70,
+        49
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmenggun/gangmengdilie02_00061",
+      "size": [
+        304,
+        220
+      ],
+      "rotation": 0,
+      "offset": [
+        46,
+        52
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmenggun/gangmengdilie02_00063",
+      "size": [
+        304,
+        220
+      ],
+      "rotation": 0,
+      "offset": [
+        24,
+        31
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmenggun/gangmengdilie02_00067",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 90,
+      "offset": [
+        12,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmenggun/gangmengdilie03_00066",
+      "size": [
+        64,
+        247
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        9
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,862 @@
+{
+  "id": "d49826a6-bade-40c0-aa3f-865ed27a2a9c",
+  "bundle": "common",
+  "source": "assets/assets/common/import/d4/d49826a6-bade-40c0-aa3f-865ed27a2a9c.json",
+  "original_resource_path": "ui/uiSpine/xizao/xizao",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_xizao_xizao__common__d49826a6",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_xizao_xizao__common__d49826a6/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_xizao_xizao__common__d49826a6/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_xizao_xizao__common__d49826a6/images",
+  "spine_version": "3.8.79",
+  "bones": 14,
+  "slots": 16,
+  "animations": [
+    "Animation"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 2,
+  "regions": 33,
+  "images_created": 33,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "XZ_dabi",
+      "attachment_size": [
+        133,
+        271
+      ],
+      "atlas_original": [
+        67,
+        136
+      ]
+    },
+    {
+      "attachment": "XZ_dang",
+      "attachment_size": [
+        313,
+        126
+      ],
+      "atlas_original": [
+        157,
+        63
+      ]
+    },
+    {
+      "attachment": "XZ_gang",
+      "attachment_size": [
+        720,
+        315
+      ],
+      "atlas_original": [
+        360,
+        158
+      ]
+    },
+    {
+      "attachment": "XZ_jiao",
+      "attachment_size": [
+        248,
+        149
+      ],
+      "atlas_original": [
+        124,
+        75
+      ]
+    },
+    {
+      "attachment": "XZ_longxia",
+      "attachment_size": [
+        248,
+        149
+      ],
+      "atlas_original": [
+        124,
+        75
+      ]
+    },
+    {
+      "attachment": "XZ_luobo",
+      "attachment_size": [
+        248,
+        149
+      ],
+      "atlas_original": [
+        124,
+        75
+      ]
+    },
+    {
+      "attachment": "XZ_lian1",
+      "attachment_size": [
+        193,
+        128
+      ],
+      "atlas_original": [
+        97,
+        64
+      ]
+    },
+    {
+      "attachment": "XZ_lian2",
+      "attachment_size": [
+        193,
+        128
+      ],
+      "atlas_original": [
+        97,
+        64
+      ]
+    },
+    {
+      "attachment": "XZ_lian3",
+      "attachment_size": [
+        193,
+        128
+      ],
+      "atlas_original": [
+        97,
+        64
+      ]
+    },
+    {
+      "attachment": "XZ_lian4",
+      "attachment_size": [
+        181,
+        115
+      ],
+      "atlas_original": [
+        91,
+        58
+      ]
+    },
+    {
+      "attachment": "XZ_lian5",
+      "attachment_size": [
+        182,
+        104
+      ],
+      "atlas_original": [
+        91,
+        52
+      ]
+    },
+    {
+      "attachment": "XZ_pao1",
+      "attachment_size": [
+        56,
+        39
+      ],
+      "atlas_original": [
+        28,
+        20
+      ]
+    },
+    {
+      "attachment": "XZ_pao2",
+      "attachment_size": [
+        56,
+        39
+      ],
+      "atlas_original": [
+        28,
+        20
+      ]
+    },
+    {
+      "attachment": "XZ_pao3",
+      "attachment_size": [
+        56,
+        39
+      ],
+      "atlas_original": [
+        28,
+        20
+      ]
+    },
+    {
+      "attachment": "XZ_pao4",
+      "attachment_size": [
+        74,
+        53
+      ],
+      "atlas_original": [
+        37,
+        27
+      ]
+    },
+    {
+      "attachment": "XZ_pao1",
+      "attachment_size": [
+        56,
+        39
+      ],
+      "atlas_original": [
+        28,
+        20
+      ]
+    },
+    {
+      "attachment": "XZ_pao2",
+      "attachment_size": [
+        56,
+        39
+      ],
+      "atlas_original": [
+        28,
+        20
+      ]
+    },
+    {
+      "attachment": "XZ_pao3",
+      "attachment_size": [
+        56,
+        39
+      ],
+      "atlas_original": [
+        28,
+        20
+      ]
+    },
+    {
+      "attachment": "XZ_pao4",
+      "attachment_size": [
+        74,
+        53
+      ],
+      "atlas_original": [
+        37,
+        27
+      ]
+    },
+    {
+      "attachment": "XZ_pao1",
+      "attachment_size": [
+        56,
+        39
+      ],
+      "atlas_original": [
+        28,
+        20
+      ]
+    },
+    {
+      "attachment": "XZ_pao2",
+      "attachment_size": [
+        56,
+        39
+      ],
+      "atlas_original": [
+        28,
+        20
+      ]
+    },
+    {
+      "attachment": "XZ_pao3",
+      "attachment_size": [
+        56,
+        39
+      ],
+      "atlas_original": [
+        28,
+        20
+      ]
+    },
+    {
+      "attachment": "XZ_pao4",
+      "attachment_size": [
+        74,
+        53
+      ],
+      "atlas_original": [
+        37,
+        27
+      ]
+    },
+    {
+      "attachment": "XZ_qiang",
+      "attachment_size": [
+        72,
+        48
+      ],
+      "atlas_original": [
+        36,
+        24
+      ]
+    },
+    {
+      "attachment": "XZ_qugan",
+      "attachment_size": [
+        371,
+        313
+      ],
+      "atlas_original": [
+        186,
+        157
+      ]
+    },
+    {
+      "attachment": "XZ_shenti",
+      "attachment_size": [
+        292,
+        79
+      ],
+      "atlas_original": [
+        146,
+        40
+      ]
+    },
+    {
+      "attachment": "XZ_shou1",
+      "attachment_size": [
+        87,
+        144
+      ],
+      "atlas_original": [
+        44,
+        72
+      ]
+    },
+    {
+      "attachment": "XZ_shou2",
+      "attachment_size": [
+        87,
+        144
+      ],
+      "atlas_original": [
+        44,
+        72
+      ]
+    },
+    {
+      "attachment": "XZ_watou",
+      "attachment_size": [
+        324,
+        277
+      ],
+      "atlas_original": [
+        162,
+        139
+      ]
+    },
+    {
+      "attachment": "XZ_xiaobi",
+      "attachment_size": [
+        94,
+        179
+      ],
+      "atlas_original": [
+        47,
+        90
+      ]
+    },
+    {
+      "attachment": "XZ_zhuo",
+      "attachment_size": [
+        411,
+        257
+      ],
+      "atlas_original": [
+        206,
+        129
+      ]
+    },
+    {
+      "attachment": "XZ_zui01",
+      "attachment_size": [
+        102,
+        103
+      ],
+      "atlas_original": [
+        51,
+        52
+      ]
+    },
+    {
+      "attachment": "XZ_zui02",
+      "attachment_size": [
+        102,
+        103
+      ],
+      "atlas_original": [
+        51,
+        52
+      ]
+    },
+    {
+      "attachment": "XZ_zui03",
+      "attachment_size": [
+        102,
+        103
+      ],
+      "atlas_original": [
+        51,
+        52
+      ]
+    },
+    {
+      "attachment": "XZ_zui04",
+      "attachment_size": [
+        102,
+        103
+      ],
+      "atlas_original": [
+        51,
+        52
+      ]
+    },
+    {
+      "attachment": "XZ_zui05",
+      "attachment_size": [
+        102,
+        103
+      ],
+      "atlas_original": [
+        51,
+        52
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "2e8d5fb3c04cd613b21989d3d450a12c5b9cf851e710e441d6be69c483acf660",
+  "original_skeleton_sha256": "09c0fefa5a9e2e29a5579f1572c6fd27ea502f4ebaf3c96883707af8739223f9",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "XZ_dabi",
+      "size": [
+        67,
+        136
+      ],
+      "rotation": 90,
+      "offset": [
+        7,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "XZ_dang",
+      "size": [
+        157,
+        63
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "XZ_gang",
+      "size": [
+        360,
+        158
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "XZ_jiao",
+      "size": [
+        124,
+        75
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        28
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "XZ_lian1",
+      "size": [
+        97,
+        64
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "XZ_lian2",
+      "size": [
+        97,
+        64
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "XZ_lian3",
+      "size": [
+        97,
+        64
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "XZ_lian4",
+      "size": [
+        91,
+        58
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "XZ_lian5",
+      "size": [
+        91,
+        52
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "XZ_longxia",
+      "size": [
+        124,
+        75
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "XZ_luobo",
+      "size": [
+        124,
+        75
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "XZ_pao1",
+      "size": [
+        28,
+        20
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "XZ_pao2",
+      "size": [
+        28,
+        20
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "XZ_pao3",
+      "size": [
+        28,
+        20
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "XZ_pao4",
+      "size": [
+        37,
+        27
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "XZ_qiang",
+      "size": [
+        36,
+        24
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "XZ_qugan",
+      "size": [
+        186,
+        157
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "XZ_shenti",
+      "size": [
+        146,
+        40
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "XZ_shou1",
+      "size": [
+        44,
+        72
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        17
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "XZ_shou2",
+      "size": [
+        44,
+        72
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "XZ_watou",
+      "size": [
+        162,
+        139
+      ],
+      "rotation": 90,
+      "offset": [
+        13,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "XZ_xiaobi",
+      "size": [
+        47,
+        90
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "XZ_zhuo",
+      "size": [
+        206,
+        129
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "XZ_zui01",
+      "size": [
+        51,
+        52
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "XZ_zui02",
+      "size": [
+        51,
+        52
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "XZ_zui03",
+      "size": [
+        51,
+        52
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        30
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "XZ_zui04",
+      "size": [
+        51,
+        52
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        30
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "XZ_zui05",
+      "size": [
+        51,
+        52
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        27
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "丢沙包(1)/dsb_f2",
+      "size": [
+        65,
+        45
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "丢沙包(1)/dsb_f3",
+      "size": [
+        65,
+        45
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "丢沙包(1)/dsb_f4",
+      "size": [
+        65,
+        45
+      ],
+      "rotation": 0,
+      "offset": [
+        7,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "丢沙包(1)/dsb_tou",
+      "size": [
+        109,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "丢沙包(1)/dsb_zui",
+      "size": [
+        65,
+        45
+      ],
+      "rotation": 90,
+      "offset": [
+        10,
+        2
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

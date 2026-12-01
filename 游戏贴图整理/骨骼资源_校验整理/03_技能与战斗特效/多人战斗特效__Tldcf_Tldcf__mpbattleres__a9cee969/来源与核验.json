@@ -1,0 +1,181 @@
+{
+  "id": "a9cee969-1280-4100-8ad7-d659191e6738",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/a9/a9cee969-1280-4100-8ad7-d659191e6738.json",
+  "original_resource_path": "Tldcf/Tldcf",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Tldcf_Tldcf__mpbattleres__a9cee969",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Tldcf_Tldcf__mpbattleres__a9cee969/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Tldcf_Tldcf__mpbattleres__a9cee969/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Tldcf_Tldcf__mpbattleres__a9cee969/images",
+  "spine_version": "3.8.79",
+  "bones": 7,
+  "slots": 6,
+  "animations": [
+    "Tldcf"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 6,
+  "images_created": 6,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "anni_02",
+      "attachment_size": [
+        130,
+        120
+      ],
+      "atlas_original": [
+        40,
+        37
+      ]
+    },
+    {
+      "attachment": "anni_01",
+      "attachment_size": [
+        130,
+        120
+      ],
+      "atlas_original": [
+        40,
+        37
+      ]
+    },
+    {
+      "attachment": "fanzi_02",
+      "attachment_size": [
+        130,
+        120
+      ],
+      "atlas_original": [
+        40,
+        37
+      ]
+    },
+    {
+      "attachment": "fanzi_03",
+      "attachment_size": [
+        130,
+        120
+      ],
+      "atlas_original": [
+        40,
+        37
+      ]
+    },
+    {
+      "attachment": "fozi_00_00",
+      "attachment_size": [
+        160,
+        160
+      ],
+      "atlas_original": [
+        50,
+        50
+      ]
+    },
+    {
+      "attachment": "wan_00_00",
+      "attachment_size": [
+        150,
+        150
+      ],
+      "atlas_original": [
+        47,
+        47
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "e1e2355a1c085734c0a71eb0294509c0794d108752724a2bb5967cba5f4b70f5",
+  "original_skeleton_sha256": "c7496fa1474c35140d0acaa4601feccbf70ced2ec32d81ff82bc0b62c804b869",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "anni_01",
+      "size": [
+        40,
+        37
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "anni_02",
+      "size": [
+        40,
+        37
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "fanzi_02",
+      "size": [
+        40,
+        37
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "fanzi_03",
+      "size": [
+        40,
+        37
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "fozi_00_00",
+      "size": [
+        50,
+        50
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "wan_00_00",
+      "size": [
+        47,
+        47
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        1
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

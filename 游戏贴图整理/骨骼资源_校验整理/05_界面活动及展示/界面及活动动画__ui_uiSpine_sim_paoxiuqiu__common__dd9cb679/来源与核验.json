@@ -1,0 +1,145 @@
+{
+  "id": "dd9cb679-ca82-4d72-b84b-b5c9088091c3",
+  "bundle": "common",
+  "source": "assets/assets/common/import/dd/dd9cb679-ca82-4d72-b84b-b5c9088091c3.json",
+  "original_resource_path": "ui/uiSpine/sim/paoxiuqiu",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_sim_paoxiuqiu__common__dd9cb679",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_sim_paoxiuqiu__common__dd9cb679/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_sim_paoxiuqiu__common__dd9cb679/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_sim_paoxiuqiu__common__dd9cb679/images",
+  "spine_version": "3.8.79",
+  "bones": 14,
+  "slots": 5,
+  "animations": [
+    "liqiu",
+    "liqiu1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 4,
+  "images_created": 4,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "shou1_42",
+      "attachment_size": [
+        155,
+        130
+      ],
+      "atlas_original": [
+        48,
+        40
+      ]
+    },
+    {
+      "attachment": "liqiu_1",
+      "attachment_size": [
+        95,
+        92
+      ],
+      "atlas_original": [
+        29,
+        29
+      ]
+    },
+    {
+      "attachment": "liqiu_2",
+      "attachment_size": [
+        11,
+        55
+      ],
+      "atlas_original": [
+        3,
+        17
+      ]
+    },
+    {
+      "attachment": "liqiu_3",
+      "attachment_size": [
+        9,
+        55
+      ],
+      "atlas_original": [
+        3,
+        17
+      ]
+    },
+    {
+      "attachment": "liqiu_2",
+      "attachment_size": [
+        11,
+        55
+      ],
+      "atlas_original": [
+        3,
+        17
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "e6390584ffde5fe9c0f7150fba9273fa5417eb36b46c49e49026080542ed173b",
+  "original_skeleton_sha256": "8810c4a72656087beeee133924b61aea40488b2942689addd5ae2e5fc0d9fe31",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "liqiu_1",
+      "size": [
+        29,
+        29
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "liqiu_2",
+      "size": [
+        3,
+        17
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "liqiu_3",
+      "size": [
+        3,
+        17
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shou1_42",
+      "size": [
+        48,
+        40
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "id": "464c6e25-3617-4111-9916-faab6b5fd511",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/46/464c6e25-3617-4111-9916-faab6b5fd511.json",
+  "original_resource_path": "Ttonghuas/Ttonghuas",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Ttonghuas_Ttonghuas__mpbattleres__464c6e25",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Ttonghuas_Ttonghuas__mpbattleres__464c6e25/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Ttonghuas_Ttonghuas__mpbattleres__464c6e25/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Ttonghuas_Ttonghuas__mpbattleres__464c6e25/images",
+  "spine_version": "3.8.75",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "TtonghuasA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 10,
+  "images_created": 10,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "tonhhs0001",
+      "attachment_size": [
+        123,
+        80
+      ],
+      "atlas_original": [
+        38,
+        25
+      ]
+    },
+    {
+      "attachment": "tonhhs0002",
+      "attachment_size": [
+        123,
+        80
+      ],
+      "atlas_original": [
+        38,
+        25
+      ]
+    },
+    {
+      "attachment": "tonhhs0003",
+      "attachment_size": [
+        123,
+        80
+      ],
+      "atlas_original": [
+        38,
+        25
+      ]
+    },
+    {
+      "attachment": "tonhhs0004",
+      "attachment_size": [
+        123,
+        80
+      ],
+      "atlas_original": [
+        38,
+        25
+      ]
+    },
+    {
+      "attachment": "tonhhs0005",
+      "attachment_size": [
+        123,
+        80
+      ],
+      "atlas_original": [
+        38,
+        25
+      ]
+    },
+    {
+      "attachment": "tonhhs0006",
+      "attachment_size": [
+        123,
+        80
+      ],
+      "atlas_original": [
+        38,
+        25
+      ]
+    },
+    {
+      "attachment": "tonhhs0007",
+      "attachment_size": [
+        123,
+        80
+      ],
+      "atlas_original": [
+        38,
+        25
+      ]
+    },
+    {
+      "attachment": "tonhhs0008",
+      "attachment_size": [
+        123,
+        80
+      ],
+      "atlas_original": [
+        38,
+        25
+      ]
+    },
+    {
+      "attachment": "tonhhs0009",
+      "attachment_size": [
+        123,
+        80
+      ],
+      "atlas_original": [
+        38,
+        25
+      ]
+    },
+    {
+      "attachment": "tonhhs0010",
+      "attachment_size": [
+        123,
+        80
+      ],
+      "atlas_original": [
+        38,
+        25
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "db6a3d2a7dc0adc9d9a06dd29076d9d9ffec4c46c6fc7b61cb34e17a879dfa55",
+  "original_skeleton_sha256": "46b17fd23418bb5e17411d9d1b8e5c3af79c8d77b3ca1a7f755873a3a2c8ba67",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "tonhhs0001",
+      "size": [
+        38,
+        25
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tonhhs0002",
+      "size": [
+        38,
+        25
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tonhhs0003",
+      "size": [
+        38,
+        25
+      ],
+      "rotation": 0,
+      "offset": [
+        11,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tonhhs0004",
+      "size": [
+        38,
+        25
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tonhhs0005",
+      "size": [
+        38,
+        25
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tonhhs0006",
+      "size": [
+        38,
+        25
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tonhhs0007",
+      "size": [
+        38,
+        25
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tonhhs0008",
+      "size": [
+        38,
+        25
+      ],
+      "rotation": 0,
+      "offset": [
+        11,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tonhhs0009",
+      "size": [
+        38,
+        25
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tonhhs0010",
+      "size": [
+        38,
+        25
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        8
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

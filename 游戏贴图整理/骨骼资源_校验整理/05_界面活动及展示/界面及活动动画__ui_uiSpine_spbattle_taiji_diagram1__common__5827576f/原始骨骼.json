@@ -1,0 +1,72 @@
+{
+  "skeleton": {
+    "hash": "cNV/sLGlTUpEABB9KQ2HFxxyvlE",
+    "spine": "3.8.79",
+    "x": -640,
+    "y": -425.04,
+    "width": 1280,
+    "height": 850.08,
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "taijiz",
+      "parent": "root",
+      "scaleX": 2.5,
+      "scaleY": 1.6603
+    },
+    {
+      "name": "tj1",
+      "parent": "taijiz"
+    }
+  ],
+  "slots": [
+    {
+      "name": "taiji_diagram_taiji_00",
+      "bone": "tj1",
+      "attachment": "taiji_diagram_taiji_00"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "taiji_diagram_taiji_00": {
+          "taiji_diagram_taiji_00": {
+            "width": 512,
+            "height": 512
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "taiji_diagram1A": {
+      "slots": {
+        "taiji_diagram_taiji_00": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 1.3333,
+              "color": "ffffffab",
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 2.6667,
+              "color": "ffffffff"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

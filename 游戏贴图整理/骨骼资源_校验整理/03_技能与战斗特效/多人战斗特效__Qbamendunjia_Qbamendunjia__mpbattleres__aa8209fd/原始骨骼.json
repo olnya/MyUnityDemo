@@ -1,0 +1,363 @@
+{
+  "skeleton": {
+    "hash": "uwil4uY+Vgwo3v9n/lrjK20Fi3g",
+    "spine": "3.8.75",
+    "x": -69.71,
+    "y": 160.44,
+    "width": 150,
+    "height": 250,
+    "images": "./images/",
+    "audio": "E:/暴走/八门遁甲"
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "Qbamendunjia",
+      "parent": "root",
+      "x": 5.29,
+      "y": 285.44
+    }
+  ],
+  "slots": [
+    {
+      "name": "Qbamendunjia",
+      "bone": "Qbamendunjia",
+      "attachment": "bamendunjia_17"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "Qbamendunjia": {
+          "bamendunjia_00": {
+            "width": 150,
+            "height": 250
+          },
+          "bamendunjia_01": {
+            "width": 150,
+            "height": 250
+          },
+          "bamendunjia_02": {
+            "width": 150,
+            "height": 250
+          },
+          "bamendunjia_03": {
+            "width": 150,
+            "height": 250
+          },
+          "bamendunjia_04": {
+            "width": 150,
+            "height": 250
+          },
+          "bamendunjia_05": {
+            "width": 150,
+            "height": 250
+          },
+          "bamendunjia_06": {
+            "width": 150,
+            "height": 250
+          },
+          "bamendunjia_07": {
+            "width": 150,
+            "height": 250
+          },
+          "bamendunjia_08": {
+            "width": 150,
+            "height": 250
+          },
+          "bamendunjia_09": {
+            "width": 150,
+            "height": 250
+          },
+          "bamendunjia_10": {
+            "width": 150,
+            "height": 250
+          },
+          "bamendunjia_11": {
+            "width": 150,
+            "height": 250
+          },
+          "bamendunjia_12": {
+            "width": 150,
+            "height": 250
+          },
+          "bamendunjia_13": {
+            "width": 150,
+            "height": 250
+          },
+          "bamendunjia_14": {
+            "width": 150,
+            "height": 250
+          },
+          "bamendunjia_15": {
+            "width": 150,
+            "height": 250
+          },
+          "bamendunjia_16": {
+            "width": 150,
+            "height": 250
+          },
+          "bamendunjia_17": {
+            "width": 150,
+            "height": 250
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "QbamendunjiaA": {
+      "slots": {
+        "Qbamendunjia": {
+          "color": [
+            {
+              "time": 0.6667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.7333,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 0.0667,
+              "name": null
+            },
+            {
+              "time": 0.1,
+              "name": "bamendunjia_00"
+            },
+            {
+              "time": 0.1333,
+              "name": "bamendunjia_01"
+            },
+            {
+              "time": 0.1667,
+              "name": "bamendunjia_02"
+            },
+            {
+              "time": 0.2,
+              "name": "bamendunjia_03"
+            },
+            {
+              "time": 0.2333,
+              "name": "bamendunjia_04"
+            },
+            {
+              "time": 0.2667,
+              "name": "bamendunjia_05"
+            },
+            {
+              "time": 0.3,
+              "name": "bamendunjia_06"
+            },
+            {
+              "time": 0.3333,
+              "name": "bamendunjia_07"
+            },
+            {
+              "time": 0.3667,
+              "name": "bamendunjia_08"
+            },
+            {
+              "time": 0.4,
+              "name": "bamendunjia_09"
+            },
+            {
+              "time": 0.4333,
+              "name": "bamendunjia_10"
+            },
+            {
+              "time": 0.4667,
+              "name": "bamendunjia_11"
+            },
+            {
+              "time": 0.5,
+              "name": "bamendunjia_12"
+            },
+            {
+              "time": 0.5333,
+              "name": "bamendunjia_13"
+            },
+            {
+              "time": 0.5667,
+              "name": "bamendunjia_14"
+            },
+            {
+              "time": 0.6,
+              "name": "bamendunjia_15"
+            },
+            {
+              "time": 0.6333,
+              "name": "bamendunjia_16"
+            },
+            {
+              "time": 0.6667,
+              "name": "bamendunjia_17"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "Qbamendunjia": {
+          "rotate": [
+            {
+              "time": 0.1
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.1,
+              "x": -0.96,
+              "y": -48.96
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.1,
+              "x": 2.2,
+              "y": 2.2
+            }
+          ],
+          "shear": [
+            {
+              "time": 0.1
+            }
+          ]
+        }
+      }
+    },
+    "QbamendunjiaB": {
+      "slots": {
+        "Qbamendunjia": {
+          "color": [
+            {
+              "time": 0.6667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.7333,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 0.0667,
+              "name": null
+            },
+            {
+              "time": 0.1,
+              "name": "bamendunjia_00"
+            },
+            {
+              "time": 0.1333,
+              "name": "bamendunjia_01"
+            },
+            {
+              "time": 0.1667,
+              "name": "bamendunjia_02"
+            },
+            {
+              "time": 0.2,
+              "name": "bamendunjia_03"
+            },
+            {
+              "time": 0.2333,
+              "name": "bamendunjia_04"
+            },
+            {
+              "time": 0.2667,
+              "name": "bamendunjia_05"
+            },
+            {
+              "time": 0.3,
+              "name": "bamendunjia_06"
+            },
+            {
+              "time": 0.3333,
+              "name": "bamendunjia_07"
+            },
+            {
+              "time": 0.3667,
+              "name": "bamendunjia_08"
+            },
+            {
+              "time": 0.4,
+              "name": "bamendunjia_09"
+            },
+            {
+              "time": 0.4333,
+              "name": "bamendunjia_10"
+            },
+            {
+              "time": 0.4667,
+              "name": "bamendunjia_11"
+            },
+            {
+              "time": 0.5,
+              "name": "bamendunjia_12"
+            },
+            {
+              "time": 0.5333,
+              "name": "bamendunjia_13"
+            },
+            {
+              "time": 0.5667,
+              "name": "bamendunjia_14"
+            },
+            {
+              "time": 0.6,
+              "name": "bamendunjia_15"
+            },
+            {
+              "time": 0.6333,
+              "name": "bamendunjia_16"
+            },
+            {
+              "time": 0.6667,
+              "name": "bamendunjia_17"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "Qbamendunjia": {
+          "rotate": [
+            {
+              "time": 0.1
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.1,
+              "x": -0.96,
+              "y": -48.96
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.1,
+              "x": 2.2,
+              "y": 2.2
+            }
+          ],
+          "shear": [
+            {
+              "time": 0.1
+            }
+          ]
+        }
+      }
+    }
+  }
+}

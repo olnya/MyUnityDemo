@@ -1,0 +1,270 @@
+{
+  "id": "f98f8774-467d-40c2-8eff-19cdf60443e5",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/f9/f98f8774-467d-40c2-8eff-19cdf60443e5.json",
+  "original_resource_path": "tx/QuanShangshentx1/QuanShangshentx1",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_QuanShangshentx1_QuanShangshentx1__singlebattle__f98f8774",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_QuanShangshentx1_QuanShangshentx1__singlebattle__f98f8774/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_QuanShangshentx1_QuanShangshentx1__singlebattle__f98f8774/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_QuanShangshentx1_QuanShangshentx1__singlebattle__f98f8774/images",
+  "spine_version": "3.8.79",
+  "bones": 7,
+  "slots": 6,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 18,
+  "images_created": 18,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "2fc5224547595f92d215cbf53d6bae00386c572df6041d47b857dc9d9c8b600a",
+  "original_skeleton_sha256": "156e39428f1b26183e6587a9d6a0a2f712791da683ac06cce8afff025d2a01e2",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "1140xueye_00",
+      "size": [
+        150,
+        140
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1140xueye_01",
+      "size": [
+        150,
+        140
+      ],
+      "rotation": 0,
+      "offset": [
+        27,
+        15
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1140xueye_02",
+      "size": [
+        150,
+        140
+      ],
+      "rotation": 0,
+      "offset": [
+        38,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1140xueye_03",
+      "size": [
+        150,
+        140
+      ],
+      "rotation": 90,
+      "offset": [
+        44,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1140xueye_04",
+      "size": [
+        150,
+        140
+      ],
+      "rotation": 90,
+      "offset": [
+        48,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1140xueye_05",
+      "size": [
+        150,
+        140
+      ],
+      "rotation": 90,
+      "offset": [
+        52,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1140xueye_06",
+      "size": [
+        150,
+        140
+      ],
+      "rotation": 90,
+      "offset": [
+        55,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "changspg_c1_00",
+      "size": [
+        280,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        21,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "changspg_c1_01",
+      "size": [
+        280,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "changspg_c1_02",
+      "size": [
+        280,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        7,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "changspg_c1_03",
+      "size": [
+        280,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        7,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "changspg_c1_04",
+      "size": [
+        280,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jiugu_zj_00",
+      "size": [
+        243,
+        225
+      ],
+      "rotation": 0,
+      "offset": [
+        39,
+        33
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jiugu_zj_01",
+      "size": [
+        243,
+        225
+      ],
+      "rotation": 0,
+      "offset": [
+        25,
+        26
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jiugu_zj_02",
+      "size": [
+        243,
+        225
+      ],
+      "rotation": 0,
+      "offset": [
+        20,
+        25
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jiugu_zj_03",
+      "size": [
+        243,
+        225
+      ],
+      "rotation": 90,
+      "offset": [
+        19,
+        31
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jiugu_zj_04",
+      "size": [
+        243,
+        225
+      ],
+      "rotation": 90,
+      "offset": [
+        24,
+        34
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jiugu_zj_05",
+      "size": [
+        243,
+        225
+      ],
+      "rotation": 90,
+      "offset": [
+        20,
+        38
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

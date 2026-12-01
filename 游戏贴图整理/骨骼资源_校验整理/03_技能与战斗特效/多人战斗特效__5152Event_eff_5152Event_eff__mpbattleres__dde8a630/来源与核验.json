@@ -1,0 +1,127 @@
+{
+  "id": "dde8a630-21e7-4177-b86b-e7672086ee95",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/dd/dde8a630-21e7-4177-b86b-e7672086ee95.json",
+  "original_resource_path": "5152Event_eff/5152Event_eff",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__5152Event_eff_5152Event_eff__mpbattleres__dde8a630",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__5152Event_eff_5152Event_eff__mpbattleres__dde8a630/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__5152Event_eff_5152Event_eff__mpbattleres__dde8a630/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__5152Event_eff_5152Event_eff__mpbattleres__dde8a630/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 7,
+  "images_created": 7,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "2185ffbf9626013e174d9445f78b79228c12ec1161f9db9caba492ed0ba0c98a",
+  "original_skeleton_sha256": "65345f63c9bc5b28a1651c77a9bacc7ab8ddc2cf612a1cecd1c6149a6883843c",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "5152_baolie_00",
+      "size": [
+        284,
+        300
+      ],
+      "rotation": 0,
+      "offset": [
+        63,
+        59
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "5152_baolie_01",
+      "size": [
+        284,
+        300
+      ],
+      "rotation": 0,
+      "offset": [
+        47,
+        34
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "5152_baolie_02",
+      "size": [
+        284,
+        300
+      ],
+      "rotation": 90,
+      "offset": [
+        22,
+        19
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "5152_baolie_03",
+      "size": [
+        284,
+        300
+      ],
+      "rotation": 90,
+      "offset": [
+        15,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "5152_baolie_04",
+      "size": [
+        284,
+        300
+      ],
+      "rotation": 0,
+      "offset": [
+        16,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "5152_baolie_05",
+      "size": [
+        284,
+        300
+      ],
+      "rotation": 0,
+      "offset": [
+        15,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "5152_baolie_06",
+      "size": [
+        284,
+        300
+      ],
+      "rotation": 0,
+      "offset": [
+        15,
+        6
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

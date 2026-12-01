@@ -1,0 +1,231 @@
+{
+  "skeleton": {
+    "hash": "5eaIIbf6Ar2IShI7LIPnh/SnIYY",
+    "spine": "3.8.79",
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root"
+    },
+    {
+      "name": "bone2",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "shuisp_00",
+      "bone": "bone"
+    },
+    {
+      "name": "shuishangpiao_00",
+      "bone": "bone2"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "shuishangpiao_00": {
+          "shuishangpiao_00": {
+            "width": 300,
+            "height": 300
+          },
+          "shuishangpiao_01": {
+            "width": 300,
+            "height": 300
+          },
+          "shuishangpiao_02": {
+            "width": 300,
+            "height": 300
+          },
+          "shuishangpiao_03": {
+            "width": 300,
+            "height": 300
+          },
+          "shuishangpiao_04": {
+            "width": 300,
+            "height": 300
+          },
+          "shuishangpiao_05": {
+            "width": 300,
+            "height": 300
+          },
+          "shuishangpiao_06": {
+            "width": 300,
+            "height": 300
+          },
+          "shuishangpiao_07": {
+            "width": 300,
+            "height": 300
+          },
+          "shuishangpiao_08": {
+            "width": 300,
+            "height": 300
+          },
+          "shuishangpiao_09": {
+            "width": 300,
+            "height": 300
+          },
+          "shuishangpiao_10": {
+            "width": 300,
+            "height": 300
+          }
+        },
+        "shuisp_00": {
+          "shuisp_00": {
+            "width": 170,
+            "height": 130
+          },
+          "shuisp_02": {
+            "width": 170,
+            "height": 130
+          },
+          "shuisp_04": {
+            "width": 170,
+            "height": 130
+          },
+          "shuisp_06": {
+            "width": 170,
+            "height": 130
+          },
+          "shuisp_08": {
+            "width": 170,
+            "height": 130
+          },
+          "shuisp_10": {
+            "width": 170,
+            "height": 130
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "1": {
+      "slots": {
+        "shuishangpiao_00": {
+          "attachment": [
+            {
+              "time": 0.6,
+              "name": "shuishangpiao_00"
+            },
+            {
+              "time": 0.6333,
+              "name": "shuishangpiao_01"
+            },
+            {
+              "time": 0.6667,
+              "name": "shuishangpiao_02"
+            },
+            {
+              "time": 0.7,
+              "name": "shuishangpiao_03"
+            },
+            {
+              "time": 0.7333,
+              "name": "shuishangpiao_04"
+            },
+            {
+              "time": 0.7667,
+              "name": "shuishangpiao_05"
+            },
+            {
+              "time": 0.8,
+              "name": "shuishangpiao_06"
+            },
+            {
+              "time": 0.8333,
+              "name": "shuishangpiao_07"
+            },
+            {
+              "time": 0.8667,
+              "name": "shuishangpiao_08"
+            },
+            {
+              "time": 0.9,
+              "name": "shuishangpiao_09"
+            },
+            {
+              "time": 0.9333,
+              "name": "shuishangpiao_10"
+            },
+            {
+              "time": 0.9667,
+              "name": null
+            }
+          ]
+        },
+        "shuisp_00": {
+          "attachment": [
+            {
+              "name": "shuisp_00"
+            },
+            {
+              "time": 0.0333,
+              "name": "shuisp_02"
+            },
+            {
+              "time": 0.0667,
+              "name": "shuisp_04"
+            },
+            {
+              "time": 0.1,
+              "name": "shuisp_06"
+            },
+            {
+              "time": 0.1333,
+              "name": "shuisp_08"
+            },
+            {
+              "time": 0.1667,
+              "name": "shuisp_10"
+            },
+            {
+              "time": 0.2,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone": {
+          "translate": [
+            {
+              "x": 14.01,
+              "y": 114.88
+            }
+          ],
+          "scale": [
+            {
+              "x": 3,
+              "y": 3
+            }
+          ]
+        },
+        "bone2": {
+          "translate": [
+            {
+              "time": 0.6,
+              "x": -560.4,
+              "y": -28.02
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.6,
+              "x": 3.047,
+              "y": 1.254
+            }
+          ]
+        }
+      }
+    }
+  }
+}

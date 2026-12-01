@@ -1,0 +1,277 @@
+{
+  "id": "b1cbb23d-42ca-4f55-8129-bd6f20a8f097",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/b1/b1cbb23d-42ca-4f55-8129-bd6f20a8f097.json",
+  "original_resource_path": "tx/JianManrou2tx3/JianManrou2tx3",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_JianManrou2tx3_JianManrou2tx3__singlebattle__b1cbb23d",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_JianManrou2tx3_JianManrou2tx3__singlebattle__b1cbb23d/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_JianManrou2tx3_JianManrou2tx3__singlebattle__b1cbb23d/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_JianManrou2tx3_JianManrou2tx3__singlebattle__b1cbb23d/images",
+  "spine_version": "3.8.79",
+  "bones": 3,
+  "slots": 2,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 10,
+  "images_created": 10,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "1052cha_00",
+      "attachment_size": [
+        396,
+        385
+      ],
+      "atlas_original": [
+        119,
+        116
+      ]
+    },
+    {
+      "attachment": "1052cha_01",
+      "attachment_size": [
+        396,
+        385
+      ],
+      "atlas_original": [
+        119,
+        116
+      ]
+    },
+    {
+      "attachment": "1052cha_02",
+      "attachment_size": [
+        396,
+        385
+      ],
+      "atlas_original": [
+        119,
+        116
+      ]
+    },
+    {
+      "attachment": "1052cha_03",
+      "attachment_size": [
+        396,
+        385
+      ],
+      "atlas_original": [
+        119,
+        116
+      ]
+    },
+    {
+      "attachment": "manrou2sd1_00",
+      "attachment_size": [
+        270,
+        320
+      ],
+      "atlas_original": [
+        81,
+        96
+      ]
+    },
+    {
+      "attachment": "manrou2sd1_01",
+      "attachment_size": [
+        270,
+        320
+      ],
+      "atlas_original": [
+        81,
+        96
+      ]
+    },
+    {
+      "attachment": "manrou2sd1_02",
+      "attachment_size": [
+        270,
+        320
+      ],
+      "atlas_original": [
+        81,
+        96
+      ]
+    },
+    {
+      "attachment": "manrou2sd1_03",
+      "attachment_size": [
+        270,
+        320
+      ],
+      "atlas_original": [
+        81,
+        96
+      ]
+    },
+    {
+      "attachment": "manrou2sd1_04",
+      "attachment_size": [
+        270,
+        320
+      ],
+      "atlas_original": [
+        81,
+        96
+      ]
+    },
+    {
+      "attachment": "manrou2sd1_05",
+      "attachment_size": [
+        270,
+        320
+      ],
+      "atlas_original": [
+        81,
+        96
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "0a17bc28da57190811bd0c8595aa0704ba7b6e677a998c4ee7992cb1b42ababb",
+  "original_skeleton_sha256": "fdb405743fb609377accf830d865f071e977a5498c31582374db60dae7b5a919",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "1052cha_00",
+      "size": [
+        119,
+        116
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1052cha_01",
+      "size": [
+        119,
+        116
+      ],
+      "rotation": 0,
+      "offset": [
+        7,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1052cha_02",
+      "size": [
+        119,
+        116
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1052cha_03",
+      "size": [
+        119,
+        116
+      ],
+      "rotation": 90,
+      "offset": [
+        25,
+        30
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "manrou2sd1_00",
+      "size": [
+        81,
+        96
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "manrou2sd1_01",
+      "size": [
+        81,
+        96
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "manrou2sd1_02",
+      "size": [
+        81,
+        96
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "manrou2sd1_03",
+      "size": [
+        81,
+        96
+      ],
+      "rotation": 90,
+      "offset": [
+        4,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "manrou2sd1_04",
+      "size": [
+        81,
+        96
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "manrou2sd1_05",
+      "size": [
+        81,
+        96
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        6
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

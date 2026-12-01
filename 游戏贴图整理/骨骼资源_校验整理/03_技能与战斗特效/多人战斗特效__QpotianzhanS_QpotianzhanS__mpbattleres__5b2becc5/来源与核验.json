@@ -1,0 +1,349 @@
+{
+  "id": "5b2becc5-bdd0-4222-930e-dd1815fbae9b",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/5b/5b2becc5-bdd0-4222-930e-dd1815fbae9b.json",
+  "original_resource_path": "QpotianzhanS/QpotianzhanS",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__QpotianzhanS_QpotianzhanS__mpbattleres__5b2becc5",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__QpotianzhanS_QpotianzhanS__mpbattleres__5b2becc5/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__QpotianzhanS_QpotianzhanS__mpbattleres__5b2becc5/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__QpotianzhanS_QpotianzhanS__mpbattleres__5b2becc5/images",
+  "spine_version": "3.8.79",
+  "bones": 7,
+  "slots": 3,
+  "animations": [
+    "QpotianzhanSA",
+    "QpotianzhanSB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 24,
+  "images_created": 24,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "7950af54ab773f69979910513d6b9a338d2b8dace661c58615d44452d76a74e2",
+  "original_skeleton_sha256": "c3a41c775d503085af398cc4cc55f417ca5be5b11a886b3ecd2801aad62724ec",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "1_00033",
+      "size": [
+        288,
+        218
+      ],
+      "rotation": 0,
+      "offset": [
+        60,
+        40
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1_00034",
+      "size": [
+        288,
+        218
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1_00036",
+      "size": [
+        288,
+        218
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        28
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1_00038",
+      "size": [
+        288,
+        218
+      ],
+      "rotation": 0,
+      "offset": [
+        87,
+        34
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1_00039",
+      "size": [
+        288,
+        218
+      ],
+      "rotation": 0,
+      "offset": [
+        92,
+        35
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "acg_00050",
+      "size": [
+        512,
+        512
+      ],
+      "rotation": 90,
+      "offset": [
+        101,
+        98
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "acg_00051",
+      "size": [
+        512,
+        512
+      ],
+      "rotation": 0,
+      "offset": [
+        51,
+        42
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "acg_00052",
+      "size": [
+        512,
+        512
+      ],
+      "rotation": 0,
+      "offset": [
+        28,
+        33
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "acg_00053",
+      "size": [
+        512,
+        512
+      ],
+      "rotation": 0,
+      "offset": [
+        46,
+        33
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "acg_00054",
+      "size": [
+        512,
+        512
+      ],
+      "rotation": 90,
+      "offset": [
+        54,
+        45
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "acg_00055",
+      "size": [
+        512,
+        512
+      ],
+      "rotation": 0,
+      "offset": [
+        87,
+        60
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "acg_00056",
+      "size": [
+        512,
+        512
+      ],
+      "rotation": 0,
+      "offset": [
+        86,
+        35
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "potianz_dg2_01",
+      "size": [
+        512,
+        350
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "potianz_dg2_03",
+      "size": [
+        512,
+        350
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "potianz_dg2_05",
+      "size": [
+        512,
+        350
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "potianz_dg2_07",
+      "size": [
+        512,
+        350
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "potianz_dg2_09",
+      "size": [
+        512,
+        350
+      ],
+      "rotation": 0,
+      "offset": [
+        17,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "potianz_dg2_11",
+      "size": [
+        512,
+        350
+      ],
+      "rotation": 0,
+      "offset": [
+        21,
+        21
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "potianz_dg2_13",
+      "size": [
+        512,
+        350
+      ],
+      "rotation": 0,
+      "offset": [
+        21,
+        21
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "potianz_dg2_15",
+      "size": [
+        512,
+        350
+      ],
+      "rotation": 0,
+      "offset": [
+        20,
+        23
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "potianz_dg2_17",
+      "size": [
+        512,
+        350
+      ],
+      "rotation": 0,
+      "offset": [
+        19,
+        25
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "potianz_dg2_19",
+      "size": [
+        512,
+        350
+      ],
+      "rotation": 0,
+      "offset": [
+        24,
+        25
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "potianz_dg2_21",
+      "size": [
+        512,
+        350
+      ],
+      "rotation": 0,
+      "offset": [
+        39,
+        25
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "potianz_dg2_23",
+      "size": [
+        512,
+        350
+      ],
+      "rotation": 0,
+      "offset": [
+        39,
+        25
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "5c68153b-fe9f-4760-ba5b-5e6df87a8a08",
+  "bundle": "plants",
+  "source": "assets/assets/plants/import/5c/5c68153b-fe9f-4760-ba5b-5e6df87a8a08.json",
+  "original_resource_path": "shengzhang_3921/shengzhang_3921",
+  "title": "种植及家园动画",
+  "meaning": "家园、植物、虫害或种植操作的动画，保留原始资源名。",
+  "category": "04_家园种植及宠物",
+  "folder": "04_家园种植及宠物/种植及家园动画__shengzhang_3921_shengzhang_3921__plants__5c68153b",
+  "skeleton_file": "04_家园种植及宠物/种植及家园动画__shengzhang_3921_shengzhang_3921__plants__5c68153b/导入Spine.json",
+  "atlas_file": "04_家园种植及宠物/种植及家园动画__shengzhang_3921_shengzhang_3921__plants__5c68153b/图集.atlas",
+  "images_dir": "04_家园种植及宠物/种植及家园动画__shengzhang_3921_shengzhang_3921__plants__5c68153b/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "atk"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "b3fa1a10e144a4aa6160e15dc3ed86a7146d285e5aabf82ebcd00058cc11b6c4",
+  "original_skeleton_sha256": "da0187aea4ab31c53cf18c92a258a22ec549b18cddfa6325e17eeae61a1bfb06",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "mantuoluo_01",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        45,
+        3
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

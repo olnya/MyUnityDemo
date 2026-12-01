@@ -1,0 +1,143 @@
+{
+  "skeleton": {
+    "hash": "ESY88fkWpOZxVf3RKD2krdP6Ewo",
+    "spine": "3.8.79",
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.5,
+      "scaleY": 0.5
+    },
+    {
+      "name": "zhongxin",
+      "parent": "root"
+    },
+    {
+      "name": "qinggongtx",
+      "parent": "zhongxin"
+    },
+    {
+      "name": "1026",
+      "parent": "qinggongtx"
+    },
+    {
+      "name": "yingdun",
+      "parent": "1026"
+    }
+  ],
+  "slots": [
+    {
+      "name": "texiao/1026/yingdun_00",
+      "bone": "yingdun"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "texiao/1026/yingdun_00": {
+          "texiao/1026/yingdun_00": {
+            "width": 350,
+            "height": 300
+          },
+          "texiao/1026/yingdun_01": {
+            "width": 350,
+            "height": 300
+          },
+          "texiao/1026/yingdun_02": {
+            "width": 350,
+            "height": 300
+          },
+          "texiao/1026/yingdun_03": {
+            "width": 350,
+            "height": 300
+          },
+          "texiao/1026/yingdun_04": {
+            "width": 350,
+            "height": 300
+          },
+          "texiao/1026/yingdun_05": {
+            "width": 350,
+            "height": 300
+          },
+          "texiao/1026/yingdun_06": {
+            "width": 350,
+            "height": 300
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "1": {
+      "slots": {
+        "texiao/1026/yingdun_00": {
+          "attachment": [
+            {
+              "time": 0.6333,
+              "name": "texiao/1026/yingdun_00"
+            },
+            {
+              "time": 0.6667,
+              "name": "texiao/1026/yingdun_01"
+            },
+            {
+              "time": 0.7,
+              "name": "texiao/1026/yingdun_02"
+            },
+            {
+              "time": 0.7333,
+              "name": "texiao/1026/yingdun_03"
+            },
+            {
+              "time": 0.7667,
+              "name": "texiao/1026/yingdun_04"
+            },
+            {
+              "time": 0.8,
+              "name": "texiao/1026/yingdun_05"
+            },
+            {
+              "time": 0.8333,
+              "name": "texiao/1026/yingdun_06"
+            },
+            {
+              "time": 0.8667,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "1026": {
+          "scale": [
+            {
+              "time": 1
+            }
+          ]
+        },
+        "yingdun": {
+          "translate": [
+            {},
+            {
+              "time": 0.6333,
+              "x": 791.34,
+              "y": 26.16
+            }
+          ],
+          "scale": [
+            {},
+            {
+              "time": 0.6333,
+              "x": 4,
+              "y": 4
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "7827614a-5cd0-40a7-8ea3-1b1f79cc7601",
+  "bundle": "plants",
+  "source": "assets/assets/plants/import/78/7827614a-5cd0-40a7-8ea3-1b1f79cc7601.json",
+  "original_resource_path": "chonghaimgym/chonghaimgym",
+  "title": "种植及家园动画",
+  "meaning": "家园、植物、虫害或种植操作的动画，保留原始资源名。",
+  "category": "04_家园种植及宠物",
+  "folder": "04_家园种植及宠物/种植及家园动画__chonghaimgym_chonghaimgym__plants__7827614a",
+  "skeleton_file": "04_家园种植及宠物/种植及家园动画__chonghaimgym_chonghaimgym__plants__7827614a/导入Spine.json",
+  "atlas_file": "04_家园种植及宠物/种植及家园动画__chonghaimgym_chonghaimgym__plants__7827614a/图集.atlas",
+  "images_dir": "04_家园种植及宠物/种植及家园动画__chonghaimgym_chonghaimgym__plants__7827614a/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "atk"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 2,
+  "images_created": 2,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "2a265d90d20c2e1fca592afd4b0fc0ea4f050be3eb2aca025f6f996896660f13",
+  "original_skeleton_sha256": "2e0805999c809bfa476630c3be9a90668fd0e83789e6824d306c80c095387ea6",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "moguyoumiao",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        53,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "youmiaochonghai",
+      "size": [
+        166,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        52,
+        3
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

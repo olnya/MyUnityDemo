@@ -1,0 +1,254 @@
+{
+  "id": "a034b615-269d-45aa-9d5f-abd47a2d632a",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/a0/a034b615-269d-45aa-9d5f-abd47a2d632a.json",
+  "original_resource_path": "Qfumozheng01/Qfumozheng01",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qfumozheng01_Qfumozheng01__mpbattleres__a034b615",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qfumozheng01_Qfumozheng01__mpbattleres__a034b615/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qfumozheng01_Qfumozheng01__mpbattleres__a034b615/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qfumozheng01_Qfumozheng01__mpbattleres__a034b615/images",
+  "spine_version": "3.8.79",
+  "bones": 16,
+  "slots": 3,
+  "animations": [
+    "Qfumozheng01A",
+    "Qfumozheng01B"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 9,
+  "images_created": 9,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "texiao/1985atk_bying_00",
+      "attachment_size": [
+        270,
+        160
+      ],
+      "atlas_original": [
+        216,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/1985atk_bying_01",
+      "attachment_size": [
+        270,
+        160
+      ],
+      "atlas_original": [
+        216,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/1985atk_bying_02",
+      "attachment_size": [
+        270,
+        160
+      ],
+      "atlas_original": [
+        216,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/suojingang",
+      "attachment_size": [
+        76,
+        890
+      ],
+      "atlas_original": [
+        61,
+        712
+      ]
+    },
+    {
+      "attachment": "texiao/zk_00",
+      "attachment_size": [
+        102,
+        256
+      ],
+      "atlas_original": [
+        82,
+        205
+      ]
+    },
+    {
+      "attachment": "texiao/zk_01",
+      "attachment_size": [
+        102,
+        256
+      ],
+      "atlas_original": [
+        82,
+        205
+      ]
+    },
+    {
+      "attachment": "texiao/zk_02",
+      "attachment_size": [
+        102,
+        256
+      ],
+      "atlas_original": [
+        82,
+        205
+      ]
+    },
+    {
+      "attachment": "texiao/zk_03",
+      "attachment_size": [
+        102,
+        256
+      ],
+      "atlas_original": [
+        82,
+        205
+      ]
+    },
+    {
+      "attachment": "texiao/zk_04",
+      "attachment_size": [
+        102,
+        256
+      ],
+      "atlas_original": [
+        82,
+        205
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "e0b28e3b78e3e596cb806b65fd131f49a7dfe70c09999a6137df3783d61a0ea7",
+  "original_skeleton_sha256": "454d3023c0a13bbc0db00ba0fd34dce34701cc78c39689e046bd2aa7174df20b",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "texiao/1985atk_bying_00",
+      "size": [
+        216,
+        128
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1985atk_bying_01",
+      "size": [
+        216,
+        128
+      ],
+      "rotation": 90,
+      "offset": [
+        11,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1985atk_bying_02",
+      "size": [
+        216,
+        128
+      ],
+      "rotation": 90,
+      "offset": [
+        10,
+        39
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/suojingang",
+      "size": [
+        61,
+        712
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/zk_00",
+      "size": [
+        82,
+        205
+      ],
+      "rotation": 0,
+      "offset": [
+        22,
+        40
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/zk_01",
+      "size": [
+        82,
+        205
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        17
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/zk_02",
+      "size": [
+        82,
+        205
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/zk_03",
+      "size": [
+        82,
+        205
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/zk_04",
+      "size": [
+        82,
+        205
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        3
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

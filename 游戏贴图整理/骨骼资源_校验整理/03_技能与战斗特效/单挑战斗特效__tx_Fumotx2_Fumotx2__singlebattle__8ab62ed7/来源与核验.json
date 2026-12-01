@@ -1,0 +1,229 @@
+{
+  "id": "8ab62ed7-1495-4b8c-9284-62c087992325",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/8a/8ab62ed7-1495-4b8c-9284-62c087992325.json",
+  "original_resource_path": "tx/Fumotx2/Fumotx2",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_Fumotx2_Fumotx2__singlebattle__8ab62ed7",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_Fumotx2_Fumotx2__singlebattle__8ab62ed7/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_Fumotx2_Fumotx2__singlebattle__8ab62ed7/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_Fumotx2_Fumotx2__singlebattle__8ab62ed7/images",
+  "spine_version": "3.8.79",
+  "bones": 3,
+  "slots": 2,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 8,
+  "images_created": 8,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "1985atk_bying_00",
+      "attachment_size": [
+        135,
+        80
+      ],
+      "atlas_original": [
+        108,
+        64
+      ]
+    },
+    {
+      "attachment": "1985atk_bying_01",
+      "attachment_size": [
+        135,
+        80
+      ],
+      "atlas_original": [
+        108,
+        64
+      ]
+    },
+    {
+      "attachment": "1985atk_bying_02",
+      "attachment_size": [
+        135,
+        80
+      ],
+      "atlas_original": [
+        108,
+        64
+      ]
+    },
+    {
+      "attachment": "longshoujizhua_00",
+      "attachment_size": [
+        256,
+        256
+      ],
+      "atlas_original": [
+        205,
+        205
+      ]
+    },
+    {
+      "attachment": "longshoujizhua_02",
+      "attachment_size": [
+        256,
+        256
+      ],
+      "atlas_original": [
+        205,
+        205
+      ]
+    },
+    {
+      "attachment": "longshoujizhua_04",
+      "attachment_size": [
+        256,
+        256
+      ],
+      "atlas_original": [
+        205,
+        205
+      ]
+    },
+    {
+      "attachment": "longshoujizhua_06",
+      "attachment_size": [
+        256,
+        256
+      ],
+      "atlas_original": [
+        205,
+        205
+      ]
+    },
+    {
+      "attachment": "longshoujizhua_08",
+      "attachment_size": [
+        256,
+        256
+      ],
+      "atlas_original": [
+        205,
+        205
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "8121748091fe972307bb35257ac3b54d1436699a54464dcd0b2829642dff7ca6",
+  "original_skeleton_sha256": "e97c305931e3062bedfcccf0321c00b599ff0d16d31e91f1cbfe06b49cbff56c",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "1985atk_bying_00",
+      "size": [
+        108,
+        64
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1985atk_bying_01",
+      "size": [
+        108,
+        64
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1985atk_bying_02",
+      "size": [
+        108,
+        64
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        20
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "longshoujizhua_00",
+      "size": [
+        205,
+        205
+      ],
+      "rotation": 0,
+      "offset": [
+        90,
+        33
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "longshoujizhua_02",
+      "size": [
+        205,
+        205
+      ],
+      "rotation": 0,
+      "offset": [
+        19,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "longshoujizhua_04",
+      "size": [
+        205,
+        205
+      ],
+      "rotation": 0,
+      "offset": [
+        20,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "longshoujizhua_06",
+      "size": [
+        205,
+        205
+      ],
+      "rotation": 0,
+      "offset": [
+        35,
+        21
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "longshoujizhua_08",
+      "size": [
+        205,
+        205
+      ],
+      "rotation": 0,
+      "offset": [
+        36,
+        23
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

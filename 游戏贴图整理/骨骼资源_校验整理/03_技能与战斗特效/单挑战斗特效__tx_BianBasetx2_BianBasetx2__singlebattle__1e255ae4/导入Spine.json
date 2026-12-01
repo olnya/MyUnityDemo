@@ -1,0 +1,302 @@
+{
+  "skeleton": {
+    "hash": "mROTnzIHQQawAI0CvpxudUQzjjk",
+    "spine": "3.8.79",
+    "x": -158.12,
+    "y": -19.73,
+    "width": 330.27,
+    "height": 616.82,
+    "images": "./images/",
+    "audio": "D:/暴走/动画/暴走新动画源文件/普攻加绝招受击/./../暗器琴"
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.5,
+      "scaleY": 0.5
+    },
+    {
+      "name": "zhongxin",
+      "parent": "root"
+    },
+    {
+      "name": "texiao/bian_feng0001",
+      "parent": "zhongxin",
+      "x": 38.88,
+      "y": 23.57
+    },
+    {
+      "name": "texiao/bian_beijidimian0001",
+      "parent": "zhongxin",
+      "x": 1.57,
+      "y": -55.02
+    }
+  ],
+  "slots": [
+    {
+      "name": "texiao/bian_feng0001",
+      "bone": "texiao/bian_feng0001"
+    },
+    {
+      "name": "texiao/bian_beijidimian0001",
+      "bone": "texiao/bian_beijidimian0001"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "texiao/bian_beijidimian0001": {
+          "texiao/bian_beijidimian0001": {
+            "x": 0.43,
+            "y": 57.02,
+            "width": 310,
+            "height": 180
+          },
+          "texiao/bian_beijidimian0002": {
+            "x": 0.43,
+            "y": 57.02,
+            "width": 310,
+            "height": 180
+          },
+          "texiao/bian_beijidimian0003": {
+            "x": 0.43,
+            "y": 57.02,
+            "width": 310,
+            "height": 180
+          },
+          "texiao/bian_beijidimian0004": {
+            "x": 0.43,
+            "y": 57.02,
+            "width": 310,
+            "height": 180
+          },
+          "texiao/bian_beijidimian0005": {
+            "x": 0.43,
+            "y": 57.02,
+            "width": 310,
+            "height": 180
+          }
+        },
+        "texiao/bian_feng0001": {
+          "texiao/bian_feng0002": {
+            "x": -37.88,
+            "y": -22.57,
+            "width": 350,
+            "height": 180
+          },
+          "texiao/bian_feng0003": {
+            "x": -37.88,
+            "y": -22.57,
+            "width": 350,
+            "height": 180
+          },
+          "texiao/bian_feng0004": {
+            "x": -37.88,
+            "y": -22.57,
+            "width": 350,
+            "height": 180
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "1": {
+      "slots": {
+        "texiao/bian_beijidimian0001": {
+          "color": [
+            {
+              "time": 0.3333,
+              "color": "fcffc6ff"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 0.3333,
+              "name": "texiao/bian_beijidimian0002"
+            },
+            {
+              "time": 0.3667,
+              "name": "texiao/bian_beijidimian0003"
+            },
+            {
+              "time": 0.4,
+              "name": "texiao/bian_beijidimian0004"
+            },
+            {
+              "time": 0.4333,
+              "name": null
+            }
+          ]
+        },
+        "texiao/bian_feng0001": {
+          "color": [
+            {
+              "time": 0.3333,
+              "color": "fcffb8ff"
+            }
+          ],
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 0.3333,
+              "name": "texiao/bian_feng0002"
+            },
+            {
+              "time": 0.3667,
+              "name": "texiao/bian_feng0003"
+            },
+            {
+              "time": 0.4,
+              "name": "texiao/bian_feng0004"
+            },
+            {
+              "time": 0.4333,
+              "name": null
+            },
+            {
+              "time": 0.8333,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "texiao/bian_feng0001": {
+          "rotate": [
+            {},
+            {
+              "time": 0.3333,
+              "angle": 11.19,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333,
+              "angle": 11.19
+            }
+          ],
+          "translate": [
+            {},
+            {
+              "time": 0.3333,
+              "x": 563.64,
+              "y": 666.41,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333,
+              "x": 563.64,
+              "y": 666.41
+            }
+          ],
+          "scale": [
+            {},
+            {
+              "time": 0.3333,
+              "x": 15.007,
+              "y": 7.761,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333,
+              "x": 15.007,
+              "y": 7.761
+            }
+          ]
+        },
+        "root": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333
+            }
+          ]
+        },
+        "zhongxin": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333
+            }
+          ]
+        },
+        "texiao/bian_beijidimian0001": {
+          "rotate": [
+            {
+              "time": 0.3333,
+              "angle": 87.37
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.3333,
+              "x": 2203,
+              "y": 459.67
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.3333,
+              "x": 5.205,
+              "y": 12.847
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.0333
+        },
+        {
+          "time": 0.0667
+        },
+        {
+          "time": 0.3333
+        },
+        {
+          "time": 0.8333
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "id": "ba859b14-2de8-4fc0-9ef5-d8c67fdd1719",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/ba/ba859b14-2de8-4fc0-9ef5-d8c67fdd1719.json",
+  "original_resource_path": "TZhuaguzhang/TZhuaguzhang",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__TZhuaguzhang_TZhuaguzhang__mpbattleres__ba859b14",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__TZhuaguzhang_TZhuaguzhang__mpbattleres__ba859b14/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__TZhuaguzhang_TZhuaguzhang__mpbattleres__ba859b14/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__TZhuaguzhang_TZhuaguzhang__mpbattleres__ba859b14/images",
+  "spine_version": "3.8.75",
+  "bones": 5,
+  "slots": 3,
+  "animations": [
+    "TZhuaguzhangA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 11,
+  "images_created": 11,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "817-2",
+      "attachment_size": [
+        168,
+        68
+      ],
+      "atlas_original": [
+        52,
+        21
+      ]
+    },
+    {
+      "attachment": "817-3",
+      "attachment_size": [
+        266,
+        86
+      ],
+      "atlas_original": [
+        82,
+        27
+      ]
+    },
+    {
+      "attachment": "817-4",
+      "attachment_size": [
+        273,
+        86
+      ],
+      "atlas_original": [
+        85,
+        27
+      ]
+    },
+    {
+      "attachment": "817-5",
+      "attachment_size": [
+        274,
+        85
+      ],
+      "atlas_original": [
+        85,
+        26
+      ]
+    },
+    {
+      "attachment": "817-6",
+      "attachment_size": [
+        297,
+        81
+      ],
+      "atlas_original": [
+        92,
+        25
+      ]
+    },
+    {
+      "attachment": "817-7",
+      "attachment_size": [
+        323,
+        84
+      ],
+      "atlas_original": [
+        100,
+        26
+      ]
+    },
+    {
+      "attachment": "817-8",
+      "attachment_size": [
+        331,
+        86
+      ],
+      "atlas_original": [
+        103,
+        27
+      ]
+    },
+    {
+      "attachment": "817-9",
+      "attachment_size": [
+        328,
+        75
+      ],
+      "atlas_original": [
+        102,
+        23
+      ]
+    },
+    {
+      "attachment": "817-10",
+      "attachment_size": [
+        303,
+        72
+      ],
+      "atlas_original": [
+        94,
+        22
+      ]
+    },
+    {
+      "attachment": "Sanzhang_02",
+      "attachment_size": [
+        46,
+        52
+      ],
+      "atlas_original": [
+        14,
+        16
+      ]
+    },
+    {
+      "attachment": "Sanzhang_03",
+      "attachment_size": [
+        102,
+        114
+      ],
+      "atlas_original": [
+        32,
+        35
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "cc2ac5dc801cb2330c1a36d91c397b3531a16b61f9530719be35ba025a249c2e",
+  "original_skeleton_sha256": "9247b5eacbb20291f9b016b3862e9cd94324aa85eed1c0694b277155d608b469",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "817-10",
+      "size": [
+        94,
+        22
+      ],
+      "rotation": 90,
+      "offset": [
+        10,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "817-2",
+      "size": [
+        52,
+        21
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "817-3",
+      "size": [
+        82,
+        27
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "817-4",
+      "size": [
+        85,
+        27
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "817-5",
+      "size": [
+        85,
+        26
+      ],
+      "rotation": 90,
+      "offset": [
+        7,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "817-6",
+      "size": [
+        92,
+        25
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "817-7",
+      "size": [
+        100,
+        26
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "817-8",
+      "size": [
+        103,
+        27
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "817-9",
+      "size": [
+        102,
+        23
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Sanzhang_02",
+      "size": [
+        14,
+        16
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Sanzhang_03",
+      "size": [
+        32,
+        35
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

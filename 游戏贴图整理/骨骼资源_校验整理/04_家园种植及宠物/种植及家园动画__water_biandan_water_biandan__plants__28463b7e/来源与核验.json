@@ -1,0 +1,49 @@
+{
+  "id": "28463b7e-b74c-40be-90af-be1deeebf661",
+  "bundle": "plants",
+  "source": "assets/assets/plants/import/28/28463b7e-b74c-40be-90af-be1deeebf661.json",
+  "original_resource_path": "water_biandan/water_biandan",
+  "title": "种植及家园动画",
+  "meaning": "家园、植物、虫害或种植操作的动画，保留原始资源名。",
+  "category": "04_家园种植及宠物",
+  "folder": "04_家园种植及宠物/种植及家园动画__water_biandan_water_biandan__plants__28463b7e",
+  "skeleton_file": "04_家园种植及宠物/种植及家园动画__water_biandan_water_biandan__plants__28463b7e/导入Spine.json",
+  "atlas_file": "04_家园种植及宠物/种植及家园动画__water_biandan_water_biandan__plants__28463b7e/图集.atlas",
+  "images_dir": "04_家园种植及宠物/种植及家园动画__water_biandan_water_biandan__plants__28463b7e/images",
+  "spine_version": "3.8.79",
+  "bones": 1,
+  "slots": 1,
+  "animations": [
+    "atk"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "329d509125f4e295fc0497ca92f2d352470348fe87e10addf194683b1c326eca",
+  "original_skeleton_sha256": "878cb693617cfab9e299289df0e05fc5b957c7e23933f4e7391684e24c36477c",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "water_11183",
+      "size": [
+        400,
+        160
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

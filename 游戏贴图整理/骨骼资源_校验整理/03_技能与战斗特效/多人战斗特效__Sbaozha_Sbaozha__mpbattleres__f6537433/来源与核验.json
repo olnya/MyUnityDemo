@@ -1,0 +1,253 @@
+{
+  "id": "f6537433-cd76-4cfd-9b0c-dbc9aa75fa23",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/f6/f6537433-cd76-4cfd-9b0c-dbc9aa75fa23.json",
+  "original_resource_path": "Sbaozha/Sbaozha",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Sbaozha_Sbaozha__mpbattleres__f6537433",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Sbaozha_Sbaozha__mpbattleres__f6537433/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Sbaozha_Sbaozha__mpbattleres__f6537433/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Sbaozha_Sbaozha__mpbattleres__f6537433/images",
+  "spine_version": "3.8.75",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "SbaozhaA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 9,
+  "images_created": 9,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "bz0001",
+      "attachment_size": [
+        130,
+        130
+      ],
+      "atlas_original": [
+        40,
+        40
+      ]
+    },
+    {
+      "attachment": "bz0002",
+      "attachment_size": [
+        130,
+        130
+      ],
+      "atlas_original": [
+        40,
+        40
+      ]
+    },
+    {
+      "attachment": "bz0003",
+      "attachment_size": [
+        130,
+        130
+      ],
+      "atlas_original": [
+        40,
+        40
+      ]
+    },
+    {
+      "attachment": "bz0004",
+      "attachment_size": [
+        130,
+        130
+      ],
+      "atlas_original": [
+        40,
+        40
+      ]
+    },
+    {
+      "attachment": "bz0005",
+      "attachment_size": [
+        130,
+        130
+      ],
+      "atlas_original": [
+        40,
+        40
+      ]
+    },
+    {
+      "attachment": "bz0006",
+      "attachment_size": [
+        130,
+        130
+      ],
+      "atlas_original": [
+        40,
+        40
+      ]
+    },
+    {
+      "attachment": "bz0007",
+      "attachment_size": [
+        130,
+        130
+      ],
+      "atlas_original": [
+        40,
+        40
+      ]
+    },
+    {
+      "attachment": "bz0008",
+      "attachment_size": [
+        130,
+        130
+      ],
+      "atlas_original": [
+        40,
+        40
+      ]
+    },
+    {
+      "attachment": "bz0009",
+      "attachment_size": [
+        130,
+        130
+      ],
+      "atlas_original": [
+        40,
+        40
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "eda60c6cda57e5e782c4611b420459b094080829f1bd17a0acebd30b2181ee3e",
+  "original_skeleton_sha256": "0eeb3670dc591da532efbc1a1efb8f129ef5f669f5ebdbe7301b9562f2ea21d3",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "bz0001",
+      "size": [
+        40,
+        40
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bz0002",
+      "size": [
+        40,
+        40
+      ],
+      "rotation": 90,
+      "offset": [
+        11,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bz0003",
+      "size": [
+        40,
+        40
+      ],
+      "rotation": 90,
+      "offset": [
+        10,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bz0004",
+      "size": [
+        40,
+        40
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bz0005",
+      "size": [
+        40,
+        40
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bz0006",
+      "size": [
+        40,
+        40
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bz0007",
+      "size": [
+        40,
+        40
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bz0008",
+      "size": [
+        40,
+        40
+      ],
+      "rotation": 90,
+      "offset": [
+        4,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bz0009",
+      "size": [
+        40,
+        40
+      ],
+      "rotation": 90,
+      "offset": [
+        4,
+        3
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

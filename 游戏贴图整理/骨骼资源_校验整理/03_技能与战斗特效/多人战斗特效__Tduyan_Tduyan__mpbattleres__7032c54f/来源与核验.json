@@ -1,0 +1,277 @@
+{
+  "id": "7032c54f-7b0f-4f4f-a513-f3e596ea905c",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/70/7032c54f-7b0f-4f4f-a513-f3e596ea905c.json",
+  "original_resource_path": "Tduyan/Tduyan",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Tduyan_Tduyan__mpbattleres__7032c54f",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Tduyan_Tduyan__mpbattleres__7032c54f/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Tduyan_Tduyan__mpbattleres__7032c54f/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Tduyan_Tduyan__mpbattleres__7032c54f/images",
+  "spine_version": "3.8.75",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "TduyanA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 10,
+  "images_created": 10,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "images/touzhiah_00",
+      "attachment_size": [
+        300,
+        100
+      ],
+      "atlas_original": [
+        93,
+        31
+      ]
+    },
+    {
+      "attachment": "images/touzhiah_01",
+      "attachment_size": [
+        300,
+        100
+      ],
+      "atlas_original": [
+        93,
+        31
+      ]
+    },
+    {
+      "attachment": "images/touzhiah_02",
+      "attachment_size": [
+        300,
+        100
+      ],
+      "atlas_original": [
+        93,
+        31
+      ]
+    },
+    {
+      "attachment": "images/touzhiah_03",
+      "attachment_size": [
+        300,
+        100
+      ],
+      "atlas_original": [
+        93,
+        31
+      ]
+    },
+    {
+      "attachment": "images/touzhiah_04",
+      "attachment_size": [
+        300,
+        100
+      ],
+      "atlas_original": [
+        93,
+        31
+      ]
+    },
+    {
+      "attachment": "images/touzhiah_05",
+      "attachment_size": [
+        300,
+        100
+      ],
+      "atlas_original": [
+        93,
+        31
+      ]
+    },
+    {
+      "attachment": "images/touzhiah_06",
+      "attachment_size": [
+        300,
+        100
+      ],
+      "atlas_original": [
+        93,
+        31
+      ]
+    },
+    {
+      "attachment": "images/touzhiah_07",
+      "attachment_size": [
+        300,
+        100
+      ],
+      "atlas_original": [
+        93,
+        31
+      ]
+    },
+    {
+      "attachment": "images/touzhiah_08",
+      "attachment_size": [
+        300,
+        100
+      ],
+      "atlas_original": [
+        93,
+        31
+      ]
+    },
+    {
+      "attachment": "images/touzhiah_09",
+      "attachment_size": [
+        300,
+        100
+      ],
+      "atlas_original": [
+        93,
+        31
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "1d66fdee5a207caa4d967c63faf9f50fad3c285e2aab628499db74099db1f725",
+  "original_skeleton_sha256": "e9ba84c7526abe0b4f4c0edef01a81586cf40e326a36a92559e7ecba8df3ef2a",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "images/touzhiah_00",
+      "size": [
+        93,
+        31
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/touzhiah_01",
+      "size": [
+        93,
+        31
+      ],
+      "rotation": 0,
+      "offset": [
+        17,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/touzhiah_02",
+      "size": [
+        93,
+        31
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/touzhiah_03",
+      "size": [
+        93,
+        31
+      ],
+      "rotation": 0,
+      "offset": [
+        7,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/touzhiah_04",
+      "size": [
+        93,
+        31
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/touzhiah_05",
+      "size": [
+        93,
+        31
+      ],
+      "rotation": 0,
+      "offset": [
+        35,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/touzhiah_06",
+      "size": [
+        93,
+        31
+      ],
+      "rotation": 0,
+      "offset": [
+        46,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/touzhiah_07",
+      "size": [
+        93,
+        31
+      ],
+      "rotation": 0,
+      "offset": [
+        53,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/touzhiah_08",
+      "size": [
+        93,
+        31
+      ],
+      "rotation": 0,
+      "offset": [
+        55,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/touzhiah_09",
+      "size": [
+        93,
+        31
+      ],
+      "rotation": 0,
+      "offset": [
+        57,
+        9
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

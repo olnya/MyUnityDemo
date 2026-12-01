@@ -1,0 +1,254 @@
+{
+  "id": "fd7401b1-899c-453a-9888-882243d9b15c",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/fd/fd7401b1-899c-453a-9888-882243d9b15c.json",
+  "original_resource_path": "Qxuejiaoyin/Qxuejiaoyin",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qxuejiaoyin_Qxuejiaoyin__mpbattleres__fd7401b1",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qxuejiaoyin_Qxuejiaoyin__mpbattleres__fd7401b1/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qxuejiaoyin_Qxuejiaoyin__mpbattleres__fd7401b1/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qxuejiaoyin_Qxuejiaoyin__mpbattleres__fd7401b1/images",
+  "spine_version": "3.8.79",
+  "bones": 3,
+  "slots": 2,
+  "animations": [
+    "QxuejiaoyinA",
+    "QxuejiaoyinB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 9,
+  "images_created": 9,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "xueying_13",
+      "attachment_size": [
+        500,
+        300
+      ],
+      "atlas_original": [
+        300,
+        180
+      ]
+    },
+    {
+      "attachment": "xueying_14",
+      "attachment_size": [
+        500,
+        300
+      ],
+      "atlas_original": [
+        300,
+        180
+      ]
+    },
+    {
+      "attachment": "xueying_15",
+      "attachment_size": [
+        500,
+        300
+      ],
+      "atlas_original": [
+        300,
+        180
+      ]
+    },
+    {
+      "attachment": "xueying_16",
+      "attachment_size": [
+        500,
+        300
+      ],
+      "atlas_original": [
+        300,
+        180
+      ]
+    },
+    {
+      "attachment": "xueying_17",
+      "attachment_size": [
+        500,
+        300
+      ],
+      "atlas_original": [
+        300,
+        180
+      ]
+    },
+    {
+      "attachment": "xueyingcy_14",
+      "attachment_size": [
+        300,
+        150
+      ],
+      "atlas_original": [
+        180,
+        90
+      ]
+    },
+    {
+      "attachment": "xueyingcy_15",
+      "attachment_size": [
+        300,
+        150
+      ],
+      "atlas_original": [
+        180,
+        90
+      ]
+    },
+    {
+      "attachment": "xueyingcy_16",
+      "attachment_size": [
+        300,
+        150
+      ],
+      "atlas_original": [
+        180,
+        90
+      ]
+    },
+    {
+      "attachment": "xueyingcy_17",
+      "attachment_size": [
+        300,
+        150
+      ],
+      "atlas_original": [
+        180,
+        90
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "5c51ee7f07d21246b5957eb094a7d1646327aa79afdb982b4f15d37bde46a4e1",
+  "original_skeleton_sha256": "e65f1a5394150d7549a70e006b194e184cfa3c9b798470d8dffab86f97f28214",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "xueying_13",
+      "size": [
+        300,
+        180
+      ],
+      "rotation": 90,
+      "offset": [
+        79,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xueying_14",
+      "size": [
+        300,
+        180
+      ],
+      "rotation": 0,
+      "offset": [
+        98,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xueying_15",
+      "size": [
+        300,
+        180
+      ],
+      "rotation": 90,
+      "offset": [
+        93,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xueying_16",
+      "size": [
+        300,
+        180
+      ],
+      "rotation": 0,
+      "offset": [
+        86,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xueying_17",
+      "size": [
+        300,
+        180
+      ],
+      "rotation": 90,
+      "offset": [
+        87,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xueyingcy_14",
+      "size": [
+        180,
+        90
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xueyingcy_15",
+      "size": [
+        180,
+        90
+      ],
+      "rotation": 90,
+      "offset": [
+        12,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xueyingcy_16",
+      "size": [
+        180,
+        90
+      ],
+      "rotation": 90,
+      "offset": [
+        32,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xueyingcy_17",
+      "size": [
+        180,
+        90
+      ],
+      "rotation": 90,
+      "offset": [
+        44,
+        19
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,1186 @@
+{
+  "skeleton": {
+    "hash": "EkJ4SoE0k1auYexKLNnjVBdc+ws",
+    "spine": "3.8.79",
+    "images": "./images/",
+    "audio": "F:/朱建州工作/暴走/Cboy_男"
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "di",
+      "parent": "root",
+      "scaleX": 2,
+      "scaleY": 2
+    },
+    {
+      "name": "cglizi",
+      "parent": "root"
+    },
+    {
+      "name": "cgxishou",
+      "parent": "root"
+    },
+    {
+      "name": "sglizi",
+      "parent": "root"
+    },
+    {
+      "name": "huan3",
+      "parent": "root"
+    },
+    {
+      "name": "huan4",
+      "parent": "root"
+    },
+    {
+      "name": "cstx",
+      "parent": "root"
+    },
+    {
+      "name": "cstx2",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "chool_di_01",
+      "bone": "di",
+      "blend": "additive"
+    },
+    {
+      "name": "school_cglizi_01",
+      "bone": "cglizi",
+      "blend": "additive"
+    },
+    {
+      "name": "cgxishou",
+      "bone": "cgxishou"
+    },
+    {
+      "name": "school_sg_lizi_01",
+      "bone": "sglizi"
+    },
+    {
+      "name": "chool_glowhuan_2",
+      "bone": "huan3"
+    },
+    {
+      "name": "chool_glowhuan_3",
+      "bone": "huan4"
+    },
+    {
+      "name": "cstx_01",
+      "bone": "cstx",
+      "blend": "additive"
+    },
+    {
+      "name": "cstx_1",
+      "bone": "cstx2",
+      "blend": "additive"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "cgxishou": {
+          "school_xishou_01": {
+            "width": 320,
+            "height": 400
+          },
+          "school_xishou_02": {
+            "width": 320,
+            "height": 400
+          },
+          "school_xishou_03": {
+            "width": 320,
+            "height": 400
+          },
+          "school_xishou_04": {
+            "width": 320,
+            "height": 400
+          },
+          "school_xishou_05": {
+            "width": 320,
+            "height": 400
+          },
+          "school_xishou_06": {
+            "width": 320,
+            "height": 400
+          },
+          "school_xishou_07": {
+            "width": 320,
+            "height": 400
+          },
+          "school_xishou_08": {
+            "width": 320,
+            "height": 400
+          }
+        },
+        "chool_di_01": {
+          "chool_di_01": {
+            "width": 110,
+            "height": 128
+          }
+        },
+        "chool_glowhuan_2": {
+          "chool_glowhuan_01": {
+            "x": -2.04,
+            "y": -43.59,
+            "width": 114,
+            "height": 265
+          },
+          "chool_glowhuan_02": {
+            "x": -23.54,
+            "y": -36.59,
+            "width": 187,
+            "height": 253
+          },
+          "chool_glowhuan_03": {
+            "x": -6.04,
+            "y": 18.41,
+            "width": 234,
+            "height": 241
+          },
+          "chool_glowhuan_04": {
+            "x": -0.54,
+            "y": 17.41,
+            "width": 245,
+            "height": 243
+          },
+          "chool_glowhuan_05": {
+            "x": 0.96,
+            "y": 0.41,
+            "width": 248,
+            "height": 179
+          },
+          "chool_glowhuan_06": {
+            "x": 2.46,
+            "y": 7.41,
+            "width": 223,
+            "height": 165
+          },
+          "chool_glowhuan_07": {
+            "x": -5.54,
+            "y": 14.91,
+            "width": 205,
+            "height": 170
+          },
+          "chool_glowhuan_08": {
+            "x": -4.54,
+            "y": 13.41,
+            "width": 207,
+            "height": 173
+          },
+          "chool_glowhuan_09": {
+            "x": -2.04,
+            "y": 18.41,
+            "width": 204,
+            "height": 169
+          },
+          "chool_glowhuan_10": {
+            "x": 1.96,
+            "y": 23.91,
+            "width": 184,
+            "height": 158
+          },
+          "chool_glowhuan_11": {
+            "x": 4.46,
+            "y": 25.91,
+            "width": 95,
+            "height": 148
+          }
+        },
+        "chool_glowhuan_3": {
+          "chool_glowhuan_01": {
+            "x": -2.04,
+            "y": -43.59,
+            "width": 114,
+            "height": 265
+          },
+          "chool_glowhuan_02": {
+            "x": -23.54,
+            "y": -36.59,
+            "width": 187,
+            "height": 253
+          },
+          "chool_glowhuan_03": {
+            "x": -6.04,
+            "y": 18.41,
+            "width": 234,
+            "height": 241
+          },
+          "chool_glowhuan_04": {
+            "x": -0.54,
+            "y": 17.41,
+            "width": 245,
+            "height": 243
+          },
+          "chool_glowhuan_05": {
+            "x": 0.96,
+            "y": 0.41,
+            "width": 248,
+            "height": 179
+          },
+          "chool_glowhuan_06": {
+            "x": 2.46,
+            "y": 7.41,
+            "width": 223,
+            "height": 165
+          },
+          "chool_glowhuan_07": {
+            "x": -5.54,
+            "y": 14.91,
+            "width": 205,
+            "height": 170
+          },
+          "chool_glowhuan_08": {
+            "x": -4.54,
+            "y": 13.41,
+            "width": 207,
+            "height": 173
+          },
+          "chool_glowhuan_09": {
+            "x": -2.04,
+            "y": 18.41,
+            "width": 204,
+            "height": 169
+          },
+          "chool_glowhuan_10": {
+            "x": 1.96,
+            "y": 23.91,
+            "width": 184,
+            "height": 158
+          },
+          "chool_glowhuan_11": {
+            "x": 4.46,
+            "y": 25.91,
+            "width": 95,
+            "height": 148
+          }
+        },
+        "cstx_01": {
+          "cstx_01": {
+            "y": 0.5,
+            "width": 90,
+            "height": 175
+          },
+          "cstx_03": {
+            "y": 0.5,
+            "width": 90,
+            "height": 175
+          },
+          "cstx_05": {
+            "y": 0.5,
+            "width": 90,
+            "height": 175
+          },
+          "cstx_07": {
+            "y": 0.5,
+            "width": 90,
+            "height": 175
+          },
+          "cstx_09": {
+            "y": 0.5,
+            "width": 90,
+            "height": 175
+          },
+          "cstx_11": {
+            "y": 0.5,
+            "width": 90,
+            "height": 175
+          },
+          "cstx_13": {
+            "y": 0.5,
+            "width": 90,
+            "height": 175
+          },
+          "cstx_15": {
+            "y": 0.5,
+            "width": 90,
+            "height": 175
+          },
+          "cstx_17": {
+            "y": 0.5,
+            "width": 90,
+            "height": 175
+          },
+          "cstx_19": {
+            "y": 0.5,
+            "width": 90,
+            "height": 175
+          }
+        },
+        "cstx_1": {
+          "cstx_01": {
+            "y": 0.5,
+            "width": 90,
+            "height": 175
+          },
+          "cstx_03": {
+            "y": 0.5,
+            "width": 90,
+            "height": 175
+          },
+          "cstx_05": {
+            "y": 0.5,
+            "width": 90,
+            "height": 175
+          },
+          "cstx_07": {
+            "y": 0.5,
+            "width": 90,
+            "height": 175
+          },
+          "cstx_09": {
+            "y": 0.5,
+            "width": 90,
+            "height": 175
+          },
+          "cstx_11": {
+            "y": 0.5,
+            "width": 90,
+            "height": 175
+          },
+          "cstx_13": {
+            "y": 0.5,
+            "width": 90,
+            "height": 175
+          },
+          "cstx_15": {
+            "y": 0.5,
+            "width": 90,
+            "height": 175
+          },
+          "cstx_17": {
+            "y": 0.5,
+            "width": 90,
+            "height": 175
+          },
+          "cstx_19": {
+            "y": 0.5,
+            "width": 90,
+            "height": 175
+          }
+        },
+        "school_cglizi_01": {
+          "school_cglizi_01": {
+            "width": 220,
+            "height": 256
+          },
+          "school_cglizi_02": {
+            "width": 220,
+            "height": 256
+          },
+          "school_cglizi_03": {
+            "width": 220,
+            "height": 256
+          },
+          "school_cglizi_04": {
+            "width": 220,
+            "height": 256
+          },
+          "school_cglizi_05": {
+            "width": 220,
+            "height": 256
+          },
+          "school_cglizi_06": {
+            "width": 220,
+            "height": 256
+          },
+          "school_cglizi_07": {
+            "width": 220,
+            "height": 256
+          },
+          "school_cglizi_08": {
+            "width": 220,
+            "height": 256
+          },
+          "school_cglizi_09": {
+            "width": 220,
+            "height": 256
+          },
+          "school_cglizi_10": {
+            "width": 220,
+            "height": 256
+          },
+          "school_cglizi_11": {
+            "width": 220,
+            "height": 256
+          },
+          "school_cglizi_12": {
+            "width": 220,
+            "height": 256
+          },
+          "school_cglizi_13": {
+            "width": 220,
+            "height": 256
+          },
+          "school_cglizi_14": {
+            "width": 220,
+            "height": 256
+          },
+          "school_cglizi_15": {
+            "width": 220,
+            "height": 256
+          }
+        },
+        "school_sg_lizi_01": {
+          "school_sg_lizi_01": {
+            "width": 200,
+            "height": 300
+          },
+          "school_sg_lizi_02": {
+            "width": 200,
+            "height": 300
+          },
+          "school_sg_lizi_03": {
+            "width": 200,
+            "height": 300
+          },
+          "school_sg_lizi_04": {
+            "width": 200,
+            "height": 300
+          },
+          "school_sg_lizi_05": {
+            "width": 200,
+            "height": 300
+          },
+          "school_sg_lizi_06": {
+            "width": 200,
+            "height": 300
+          },
+          "school_sg_lizi_07": {
+            "width": 200,
+            "height": 300
+          },
+          "school_sg_lizi_08": {
+            "width": 200,
+            "height": 300
+          },
+          "school_sg_lizi_09": {
+            "width": 200,
+            "height": 300
+          },
+          "school_sg_lizi_10": {
+            "width": 200,
+            "height": 300
+          },
+          "school_sg_lizi_11": {
+            "width": 200,
+            "height": 300
+          },
+          "school_sg_lizi_12": {
+            "width": 200,
+            "height": 300
+          },
+          "school_sg_lizi_13": {
+            "width": 200,
+            "height": 300
+          },
+          "school_sg_lizi_14": {
+            "width": 200,
+            "height": 300
+          },
+          "school_sg_lizi_15": {
+            "width": 200,
+            "height": 300
+          },
+          "school_sg_lizi_16": {
+            "width": 200,
+            "height": 300
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "school_learn": {
+      "slots": {
+        "chool_di_01": {
+          "color": [
+            {
+              "color": "ffffff64",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffff64",
+              "curve": 0.253,
+              "c3": 0.621,
+              "c4": 0.48
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffffdb",
+              "curve": 0.34,
+              "c2": 0.35,
+              "c3": 0.679,
+              "c4": 0.71
+            },
+            {
+              "time": 1.3333,
+              "color": "ffffff64",
+              "curve": 0.253,
+              "c3": 0.621,
+              "c4": 0.48
+            },
+            {
+              "time": 1.6667,
+              "color": "ffffffdb",
+              "curve": 0.34,
+              "c2": 0.35,
+              "c3": 0.679,
+              "c4": 0.71
+            },
+            {
+              "time": 2.1667,
+              "color": "ffffff44"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "chool_di_01"
+            }
+          ]
+        },
+        "chool_glowhuan_2": {
+          "color": [
+            {
+              "time": 2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 2.1667,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 1,
+              "name": "chool_glowhuan_01"
+            },
+            {
+              "time": 1.1,
+              "name": "chool_glowhuan_02"
+            },
+            {
+              "time": 1.2,
+              "name": "chool_glowhuan_03"
+            },
+            {
+              "time": 1.3,
+              "name": "chool_glowhuan_04"
+            },
+            {
+              "time": 1.4,
+              "name": "chool_glowhuan_05"
+            },
+            {
+              "time": 1.5,
+              "name": "chool_glowhuan_06"
+            },
+            {
+              "time": 1.6,
+              "name": "chool_glowhuan_07"
+            },
+            {
+              "time": 1.7,
+              "name": "chool_glowhuan_08"
+            },
+            {
+              "time": 1.8,
+              "name": "chool_glowhuan_09"
+            },
+            {
+              "time": 1.9,
+              "name": "chool_glowhuan_10"
+            },
+            {
+              "time": 2,
+              "name": "chool_glowhuan_11"
+            }
+          ]
+        },
+        "chool_glowhuan_3": {
+          "color": [
+            {
+              "time": 1,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.1667,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "chool_glowhuan_01"
+            },
+            {
+              "time": 0.1,
+              "name": "chool_glowhuan_02"
+            },
+            {
+              "time": 0.2,
+              "name": "chool_glowhuan_03"
+            },
+            {
+              "time": 0.3,
+              "name": "chool_glowhuan_04"
+            },
+            {
+              "time": 0.4,
+              "name": "chool_glowhuan_05"
+            },
+            {
+              "time": 0.5,
+              "name": "chool_glowhuan_06"
+            },
+            {
+              "time": 0.6,
+              "name": "chool_glowhuan_07"
+            },
+            {
+              "time": 0.7,
+              "name": "chool_glowhuan_08"
+            },
+            {
+              "time": 0.8,
+              "name": "chool_glowhuan_09"
+            },
+            {
+              "time": 0.9,
+              "name": "chool_glowhuan_10"
+            },
+            {
+              "time": 1,
+              "name": "chool_glowhuan_11"
+            }
+          ]
+        },
+        "school_sg_lizi_01": {
+          "attachment": [
+            {
+              "name": "school_sg_lizi_01"
+            },
+            {
+              "time": 0.1333,
+              "name": "school_sg_lizi_02"
+            },
+            {
+              "time": 0.2667,
+              "name": "school_sg_lizi_03"
+            },
+            {
+              "time": 0.4,
+              "name": "school_sg_lizi_04"
+            },
+            {
+              "time": 0.5333,
+              "name": "school_sg_lizi_05"
+            },
+            {
+              "time": 0.6667,
+              "name": "school_sg_lizi_06"
+            },
+            {
+              "time": 0.8,
+              "name": "school_sg_lizi_07"
+            },
+            {
+              "time": 0.9333,
+              "name": "school_sg_lizi_08"
+            },
+            {
+              "time": 1.0667,
+              "name": "school_sg_lizi_09"
+            },
+            {
+              "time": 1.2333,
+              "name": "school_sg_lizi_10"
+            },
+            {
+              "time": 1.3667,
+              "name": "school_sg_lizi_11"
+            },
+            {
+              "time": 1.5,
+              "name": "school_sg_lizi_12"
+            },
+            {
+              "time": 1.6333,
+              "name": "school_sg_lizi_13"
+            },
+            {
+              "time": 1.7667,
+              "name": "school_sg_lizi_14"
+            },
+            {
+              "time": 1.9,
+              "name": "school_sg_lizi_15"
+            },
+            {
+              "time": 2.0333,
+              "name": "school_sg_lizi_16"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "di": {
+          "rotate": [
+            {}
+          ],
+          "translate": [
+            {
+              "x": 15,
+              "y": 149.63
+            }
+          ],
+          "scale": [
+            {
+              "x": 2.5,
+              "y": 2.5
+            }
+          ],
+          "shear": [
+            {}
+          ]
+        },
+        "sglizi": {
+          "rotate": [
+            {}
+          ],
+          "translate": [
+            {
+              "y": 124.68
+            }
+          ],
+          "scale": [
+            {
+              "x": 3,
+              "y": 3
+            }
+          ],
+          "shear": [
+            {}
+          ]
+        },
+        "huan3": {
+          "rotate": [
+            {
+              "time": 1
+            }
+          ],
+          "translate": [
+            {
+              "time": 1,
+              "x": 2.25,
+              "y": 138.17
+            }
+          ],
+          "scale": [
+            {
+              "time": 1,
+              "x": -2,
+              "y": 2
+            }
+          ],
+          "shear": [
+            {
+              "time": 1
+            }
+          ]
+        },
+        "huan4": {
+          "rotate": [
+            {}
+          ],
+          "translate": [
+            {
+              "x": 2.25,
+              "y": 138.17
+            }
+          ],
+          "scale": [
+            {
+              "x": 2,
+              "y": 2
+            }
+          ],
+          "shear": [
+            {}
+          ]
+        },
+        "root": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667
+            }
+          ]
+        }
+      }
+    },
+    "school_teach": {
+      "slots": {
+        "cgxishou": {
+          "attachment": [
+            {
+              "name": "school_xishou_01"
+            },
+            {
+              "time": 0.1333,
+              "name": "school_xishou_02"
+            },
+            {
+              "time": 0.2667,
+              "name": "school_xishou_03"
+            },
+            {
+              "time": 0.4,
+              "name": "school_xishou_04"
+            },
+            {
+              "time": 0.5333,
+              "name": "school_xishou_05"
+            },
+            {
+              "time": 0.6333,
+              "name": "school_xishou_06"
+            },
+            {
+              "time": 0.7667,
+              "name": "school_xishou_07"
+            },
+            {
+              "time": 0.9,
+              "name": "school_xishou_08"
+            }
+          ]
+        },
+        "cstx_01": {
+          "attachment": [
+            {
+              "name": "cstx_01"
+            },
+            {
+              "time": 0.1,
+              "name": "cstx_03"
+            },
+            {
+              "time": 0.2,
+              "name": "cstx_05"
+            },
+            {
+              "time": 0.3,
+              "name": "cstx_07"
+            },
+            {
+              "time": 0.4,
+              "name": "cstx_09"
+            },
+            {
+              "time": 0.5,
+              "name": "cstx_11"
+            },
+            {
+              "time": 0.6,
+              "name": "cstx_13"
+            },
+            {
+              "time": 0.7,
+              "name": "cstx_15"
+            },
+            {
+              "time": 0.8,
+              "name": "cstx_17"
+            },
+            {
+              "time": 0.9,
+              "name": "cstx_19"
+            }
+          ]
+        },
+        "cstx_1": {
+          "attachment": [
+            {
+              "name": "cstx_09"
+            },
+            {
+              "time": 0.1,
+              "name": "cstx_11"
+            },
+            {
+              "time": 0.2,
+              "name": "cstx_13"
+            },
+            {
+              "time": 0.3,
+              "name": "cstx_15"
+            },
+            {
+              "time": 0.4,
+              "name": "cstx_17"
+            },
+            {
+              "time": 0.5,
+              "name": "cstx_19"
+            },
+            {
+              "time": 0.6,
+              "name": "cstx_01"
+            },
+            {
+              "time": 0.7,
+              "name": "cstx_03"
+            },
+            {
+              "time": 0.8,
+              "name": "cstx_05"
+            },
+            {
+              "time": 0.9,
+              "name": "cstx_07"
+            }
+          ]
+        },
+        "school_cglizi_01": {
+          "attachment": [
+            {
+              "name": "school_cglizi_01"
+            },
+            {
+              "time": 0.0667,
+              "name": "school_cglizi_02"
+            },
+            {
+              "time": 0.1333,
+              "name": "school_cglizi_03"
+            },
+            {
+              "time": 0.2,
+              "name": "school_cglizi_04"
+            },
+            {
+              "time": 0.2667,
+              "name": "school_cglizi_05"
+            },
+            {
+              "time": 0.3333,
+              "name": "school_cglizi_06"
+            },
+            {
+              "time": 0.4,
+              "name": "school_cglizi_07"
+            },
+            {
+              "time": 0.4667,
+              "name": "school_cglizi_08"
+            },
+            {
+              "time": 0.5333,
+              "name": "school_cglizi_09"
+            },
+            {
+              "time": 0.6,
+              "name": "school_cglizi_10"
+            },
+            {
+              "time": 0.6667,
+              "name": "school_cglizi_11"
+            },
+            {
+              "time": 0.7333,
+              "name": "school_cglizi_12"
+            },
+            {
+              "time": 0.8,
+              "name": "school_cglizi_13"
+            },
+            {
+              "time": 0.8667,
+              "name": "school_cglizi_14"
+            },
+            {
+              "time": 0.9333,
+              "name": "school_cglizi_15"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "cglizi": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1
+            }
+          ],
+          "translate": [
+            {
+              "x": 11.11,
+              "y": 175.01,
+              "curve": "stepped"
+            },
+            {
+              "time": 1,
+              "x": 11.11,
+              "y": 175.01
+            }
+          ],
+          "scale": [
+            {
+              "x": 1.7,
+              "y": 2,
+              "curve": "stepped"
+            },
+            {
+              "time": 1,
+              "x": 1.7,
+              "y": 2
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1
+            }
+          ]
+        },
+        "cgxishou": {
+          "rotate": [
+            {}
+          ],
+          "translate": [
+            {
+              "x": -82.11,
+              "y": 146.25
+            }
+          ],
+          "scale": [
+            {
+              "x": 1.5,
+              "y": 1.3
+            }
+          ],
+          "shear": [
+            {}
+          ]
+        },
+        "cstx": {
+          "rotate": [
+            {
+              "angle": 83.06
+            }
+          ],
+          "translate": [
+            {
+              "x": -222.66,
+              "y": 190.5
+            }
+          ],
+          "scale": [
+            {
+              "x": 2,
+              "y": 2
+            }
+          ],
+          "shear": [
+            {}
+          ]
+        },
+        "cstx2": {
+          "rotate": [
+            {
+              "angle": 83.06
+            }
+          ],
+          "translate": [
+            {
+              "x": -227.79,
+              "y": 135.27
+            }
+          ],
+          "scale": [
+            {
+              "x": 2,
+              "y": 2
+            }
+          ],
+          "shear": [
+            {}
+          ]
+        },
+        "root": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1
+            }
+          ]
+        }
+      }
+    }
+  }
+}

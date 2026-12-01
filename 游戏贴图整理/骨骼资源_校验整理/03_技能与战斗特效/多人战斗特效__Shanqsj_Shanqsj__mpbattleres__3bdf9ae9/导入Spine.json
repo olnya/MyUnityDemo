@@ -1,0 +1,138 @@
+{
+  "skeleton": {
+    "hash": "eiue8t3o+ecPgLEX9W9u7s1+IIU=",
+    "spine": "3.8.75",
+    "x": -200,
+    "y": -125,
+    "width": 400,
+    "height": 250,
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "hanqisj_00",
+      "bone": "bone",
+      "attachment": "hanqisj_07"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "hanqisj_00": {
+          "hanqisj_00": {
+            "width": 400,
+            "height": 250
+          },
+          "hanqisj_01": {
+            "width": 400,
+            "height": 250
+          },
+          "hanqisj_02": {
+            "width": 400,
+            "height": 250
+          },
+          "hanqisj_03": {
+            "width": 400,
+            "height": 250
+          },
+          "hanqisj_04": {
+            "width": 400,
+            "height": 250
+          },
+          "hanqisj_05": {
+            "width": 400,
+            "height": 250
+          },
+          "hanqisj_06": {
+            "width": 400,
+            "height": 250
+          },
+          "hanqisj_07": {
+            "width": 400,
+            "height": 250
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "ShanqsjA": {
+      "slots": {
+        "hanqisj_00": {
+          "color": [
+            {
+              "time": 0.4,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "hanqisj_00"
+            },
+            {
+              "time": 0.0667,
+              "name": "hanqisj_01"
+            },
+            {
+              "time": 0.1333,
+              "name": "hanqisj_02"
+            },
+            {
+              "time": 0.2,
+              "name": "hanqisj_03"
+            },
+            {
+              "time": 0.2667,
+              "name": "hanqisj_04"
+            },
+            {
+              "time": 0.3333,
+              "name": "hanqisj_05"
+            },
+            {
+              "time": 0.4,
+              "name": "hanqisj_06"
+            },
+            {
+              "time": 0.4667,
+              "name": "hanqisj_07"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone": {
+          "rotate": [
+            {}
+          ],
+          "translate": [
+            {
+              "y": 191.83
+            }
+          ],
+          "scale": [
+            {
+              "x": 1.5,
+              "y": 1.5
+            }
+          ]
+        }
+      }
+    }
+  }
+}

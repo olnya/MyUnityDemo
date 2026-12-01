@@ -1,0 +1,62 @@
+{
+  "id": "2e7129b3-3ff9-44b9-8917-a21a4b35ad7d",
+  "bundle": "common",
+  "source": "assets/assets/common/import/2e/2e7129b3-3ff9-44b9-8917-a21a4b35ad7d.json",
+  "original_resource_path": "ui/uiSpine/mapExplore/color/event_active",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_mapExplore_color_event_active__common__2e7129b3",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_mapExplore_color_event_active__common__2e7129b3/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_mapExplore_color_event_active__common__2e7129b3/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_mapExplore_color_event_active__common__2e7129b3/images",
+  "spine_version": "3.8.79",
+  "bones": 4,
+  "slots": 3,
+  "animations": [
+    "stand"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 2,
+  "images_created": 2,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "c0448d9dbffbc59faf4d287eb1013dab76b86c5188d0528ad217b1f62a79102b",
+  "original_skeleton_sha256": "3b056a9223b5fe4441d7e3c3f08fc618748a21bc3f850ab1d789e3d59984c74f",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "event_active",
+      "size": [
+        120,
+        120
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "event_active1",
+      "size": [
+        81,
+        80
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

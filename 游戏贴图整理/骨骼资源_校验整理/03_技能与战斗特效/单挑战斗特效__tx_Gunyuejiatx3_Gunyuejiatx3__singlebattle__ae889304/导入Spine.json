@@ -1,0 +1,768 @@
+{
+  "skeleton": {
+    "hash": "4x5+BTK+DsjRzTjTzDfotxztvSQ",
+    "spine": "3.8.79",
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "dgz",
+      "parent": "root"
+    },
+    {
+      "name": "dg",
+      "parent": "dgz"
+    },
+    {
+      "name": "pd",
+      "parent": "root"
+    },
+    {
+      "name": "yanchen",
+      "parent": "root"
+    },
+    {
+      "name": "dilie",
+      "parent": "root"
+    },
+    {
+      "name": "hit",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "gangmengdilie",
+      "bone": "dilie"
+    },
+    {
+      "name": "yuejia_stone_00",
+      "bone": "pd"
+    },
+    {
+      "name": "yuejia_dg_00",
+      "bone": "dg"
+    },
+    {
+      "name": "zhakai_00001",
+      "bone": "yanchen"
+    },
+    {
+      "name": "baonu_00",
+      "bone": "hit"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "baonu_00": {
+          "baonu_00": {
+            "width": 272,
+            "height": 260
+          },
+          "baonu_01": {
+            "width": 272,
+            "height": 260
+          },
+          "baonu_02": {
+            "width": 272,
+            "height": 260
+          },
+          "baonu_03": {
+            "width": 272,
+            "height": 260
+          },
+          "baonu_04": {
+            "width": 272,
+            "height": 260
+          },
+          "baonu_05": {
+            "width": 272,
+            "height": 260
+          },
+          "baonu_06": {
+            "width": 272,
+            "height": 260
+          },
+          "baonu_07": {
+            "width": 272,
+            "height": 260
+          },
+          "baonu_08": {
+            "width": 272,
+            "height": 260
+          }
+        },
+        "gangmengdilie": {
+          "gangmengdilie": {
+            "width": 256,
+            "height": 256
+          }
+        },
+        "yuejia_dg_00": {
+          "yuejia_dg_00": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 235,
+            "height": 195
+          },
+          "yuejia_dg_01": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 235,
+            "height": 195
+          },
+          "yuejia_dg_02": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 235,
+            "height": 195
+          },
+          "yuejia_dg_03": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 235,
+            "height": 195
+          },
+          "yuejia_dg_04": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 235,
+            "height": 195
+          },
+          "yuejia_dg_05": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 235,
+            "height": 195
+          },
+          "yuejia_dg_06": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 235,
+            "height": 195
+          }
+        },
+        "yuejia_stone_00": {
+          "yuejia_stone_00": {
+            "x": 0.5,
+            "width": 177,
+            "height": 128
+          },
+          "yuejia_stone_01": {
+            "x": 0.5,
+            "width": 177,
+            "height": 128
+          },
+          "yuejia_stone_02": {
+            "x": 0.5,
+            "width": 177,
+            "height": 128
+          },
+          "yuejia_stone_03": {
+            "x": 0.5,
+            "width": 177,
+            "height": 128
+          },
+          "yuejia_stone_04": {
+            "x": 0.5,
+            "width": 177,
+            "height": 128
+          },
+          "yuejia_stone_05": {
+            "x": 0.5,
+            "width": 177,
+            "height": 128
+          },
+          "yuejia_stone_06": {
+            "x": 0.5,
+            "width": 177,
+            "height": 128
+          }
+        },
+        "zhakai_00001": {
+          "zhakai_00001": {
+            "width": 240,
+            "height": 150
+          },
+          "zhakai_00002": {
+            "width": 240,
+            "height": 150
+          },
+          "zhakai_00003": {
+            "width": 240,
+            "height": 150
+          },
+          "zhakai_00004": {
+            "width": 240,
+            "height": 150
+          },
+          "zhakai_00006": {
+            "width": 240,
+            "height": 150
+          },
+          "zhakai_00008": {
+            "width": 240,
+            "height": 150
+          },
+          "zhakai_00011": {
+            "width": 240,
+            "height": 150
+          },
+          "zhakai_00013": {
+            "width": 240,
+            "height": 150
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "1": {
+      "slots": {
+        "baonu_00": {
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 0.5333,
+              "name": "baonu_00"
+            },
+            {
+              "time": 0.5667,
+              "name": "baonu_01"
+            },
+            {
+              "time": 0.6,
+              "name": "baonu_02"
+            },
+            {
+              "time": 0.6333,
+              "name": "baonu_03"
+            },
+            {
+              "time": 0.6667,
+              "name": "baonu_04"
+            },
+            {
+              "time": 0.7,
+              "name": "baonu_05"
+            },
+            {
+              "time": 0.7333,
+              "name": "baonu_06"
+            },
+            {
+              "time": 0.7667,
+              "name": "baonu_07"
+            },
+            {
+              "time": 0.8,
+              "name": "baonu_08"
+            },
+            {
+              "time": 0.8333,
+              "name": null
+            },
+            {
+              "time": 1.1667,
+              "name": null
+            }
+          ]
+        },
+        "gangmengdilie": {
+          "color": [
+            {
+              "time": 0.8333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.1667,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 0.5333,
+              "name": "gangmengdilie"
+            },
+            {
+              "time": 1.1667,
+              "name": "gangmengdilie"
+            }
+          ]
+        },
+        "yuejia_dg_00": {
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 0.2,
+              "name": "yuejia_dg_00"
+            },
+            {
+              "time": 0.2333,
+              "name": "yuejia_dg_01"
+            },
+            {
+              "time": 0.2667,
+              "name": "yuejia_dg_02"
+            },
+            {
+              "time": 0.3,
+              "name": "yuejia_dg_03"
+            },
+            {
+              "time": 0.3333,
+              "name": "yuejia_dg_04"
+            },
+            {
+              "time": 0.3667,
+              "name": "yuejia_dg_05"
+            },
+            {
+              "time": 0.4,
+              "name": "yuejia_dg_06"
+            },
+            {
+              "time": 0.4333,
+              "name": null
+            },
+            {
+              "time": 0.5333,
+              "name": "yuejia_dg_00"
+            },
+            {
+              "time": 0.5667,
+              "name": "yuejia_dg_01"
+            },
+            {
+              "time": 0.6,
+              "name": "yuejia_dg_02"
+            },
+            {
+              "time": 0.6333,
+              "name": "yuejia_dg_03"
+            },
+            {
+              "time": 0.6667,
+              "name": "yuejia_dg_04"
+            },
+            {
+              "time": 0.7,
+              "name": "yuejia_dg_05"
+            },
+            {
+              "time": 0.7333,
+              "name": "yuejia_dg_06"
+            },
+            {
+              "time": 0.7667,
+              "name": null
+            },
+            {
+              "time": 1.1667,
+              "name": null
+            }
+          ]
+        },
+        "yuejia_stone_00": {
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 0.5333,
+              "name": "yuejia_stone_00"
+            },
+            {
+              "time": 0.6,
+              "name": "yuejia_stone_01"
+            },
+            {
+              "time": 0.6667,
+              "name": "yuejia_stone_02"
+            },
+            {
+              "time": 0.7333,
+              "name": "yuejia_stone_03"
+            },
+            {
+              "time": 0.8,
+              "name": "yuejia_stone_04"
+            },
+            {
+              "time": 0.8667,
+              "name": "yuejia_stone_05"
+            },
+            {
+              "time": 0.9333,
+              "name": "yuejia_stone_06"
+            },
+            {
+              "time": 1,
+              "name": null
+            },
+            {
+              "time": 1.1667,
+              "name": null
+            }
+          ]
+        },
+        "zhakai_00001": {
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 0.5333,
+              "name": "zhakai_00001"
+            },
+            {
+              "time": 0.5667,
+              "name": "zhakai_00002"
+            },
+            {
+              "time": 0.6,
+              "name": "zhakai_00003"
+            },
+            {
+              "time": 0.6333,
+              "name": "zhakai_00004"
+            },
+            {
+              "time": 0.7,
+              "name": "zhakai_00006"
+            },
+            {
+              "time": 0.7667,
+              "name": "zhakai_00008"
+            },
+            {
+              "time": 0.8333,
+              "name": "zhakai_00011"
+            },
+            {
+              "time": 0.9,
+              "name": "zhakai_00013"
+            },
+            {
+              "time": 0.9667,
+              "name": null
+            },
+            {
+              "time": 1.1667,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "dg": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333,
+              "angle": 4.66,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667,
+              "angle": 4.66
+            }
+          ],
+          "translate": [
+            {
+              "x": 136.65,
+              "y": 431.64,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333,
+              "x": 276.79,
+              "y": 287.42,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667,
+              "x": 276.79,
+              "y": 287.42
+            }
+          ],
+          "scale": [
+            {
+              "x": 5.208,
+              "y": 5.208,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333,
+              "x": 4.171,
+              "y": -9.424,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667,
+              "x": 4.171,
+              "y": -9.424
+            }
+          ],
+          "shear": [
+            {
+              "x": -17.03,
+              "y": -26.56,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333,
+              "x": -4.97,
+              "y": -10.34,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667,
+              "x": -4.97,
+              "y": -10.34
+            }
+          ]
+        },
+        "dgz": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667
+            }
+          ],
+          "translate": [
+            {
+              "x": -88.77,
+              "y": -4.03,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667,
+              "x": -88.77,
+              "y": -4.03
+            }
+          ],
+          "scale": [
+            {
+              "x": 1.242,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667,
+              "x": 1.242
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667
+            }
+          ]
+        },
+        "pd": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667
+            }
+          ],
+          "translate": [
+            {
+              "x": 370.68,
+              "y": 77.91,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667,
+              "x": 370.68,
+              "y": 77.91
+            }
+          ],
+          "scale": [
+            {
+              "x": 4.168,
+              "y": 4.168,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667,
+              "x": 4.168,
+              "y": 4.168
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667
+            }
+          ]
+        },
+        "yanchen": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667
+            }
+          ],
+          "translate": [
+            {
+              "x": 415.19,
+              "y": 116.92,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667,
+              "x": 415.19,
+              "y": 116.92
+            }
+          ],
+          "scale": [
+            {
+              "x": 4.459,
+              "y": 4.459,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667,
+              "x": 4.459,
+              "y": 4.459
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667
+            }
+          ]
+        },
+        "dilie": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667
+            }
+          ],
+          "translate": [
+            {
+              "x": 397.16,
+              "y": -80.08,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667,
+              "x": 397.16,
+              "y": -80.08
+            }
+          ],
+          "scale": [
+            {
+              "x": 2.131,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667,
+              "x": 2.131
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667
+            }
+          ]
+        },
+        "hit": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333,
+              "angle": 90.07,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667,
+              "angle": 90.07
+            }
+          ],
+          "translate": [
+            {
+              "x": 564.48,
+              "y": 333.98,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333,
+              "x": 428.06,
+              "y": -32.93,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667,
+              "x": 428.06,
+              "y": -32.93
+            }
+          ],
+          "scale": [
+            {
+              "x": 4.587,
+              "y": 4.587,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667,
+              "x": 4.587,
+              "y": 4.587
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 1.1667
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "skeleton": {
+    "hash": "owNpRECZoxIqWZbFK8KkMnqCJro=",
+    "spine": "3.8.75",
+    "x": -157.31,
+    "y": 50.79,
+    "width": 300,
+    "height": 300,
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root",
+      "x": -7.31,
+      "y": 200.79
+    },
+    {
+      "name": "bone2",
+      "parent": "root",
+      "x": -1.12,
+      "y": 179.78
+    }
+  ],
+  "slots": [
+    {
+      "name": "baiquanC",
+      "bone": "bone2",
+      "attachment": "baiquanC"
+    },
+    {
+      "name": "xingxing_00",
+      "bone": "bone",
+      "attachment": "xingxing_09"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "baiquanC": {
+          "baiquanC": {
+            "x": 0.5,
+            "width": 123,
+            "height": 124
+          }
+        },
+        "xingxing_00": {
+          "xingxing_00": {
+            "width": 300,
+            "height": 300
+          },
+          "xingxing_01": {
+            "width": 300,
+            "height": 300
+          },
+          "xingxing_02": {
+            "width": 300,
+            "height": 300
+          },
+          "xingxing_03": {
+            "width": 300,
+            "height": 300
+          },
+          "xingxing_04": {
+            "width": 300,
+            "height": 300
+          },
+          "xingxing_05": {
+            "width": 300,
+            "height": 300
+          },
+          "xingxing_06": {
+            "width": 300,
+            "height": 300
+          },
+          "xingxing_07": {
+            "width": 300,
+            "height": 300
+          },
+          "xingxing_08": {
+            "width": 300,
+            "height": 300
+          },
+          "xingxing_09": {
+            "width": 300,
+            "height": 300
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "SxxbzA": {
+      "slots": {
+        "baiquanC": {
+          "color": [
+            {
+              "time": 0.1,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.2667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "xingxing_00": {
+          "attachment": [
+            {
+              "name": "xingxing_00"
+            },
+            {
+              "time": 0.0333,
+              "name": "xingxing_01"
+            },
+            {
+              "time": 0.0667,
+              "name": "xingxing_02"
+            },
+            {
+              "time": 0.1,
+              "name": "xingxing_03"
+            },
+            {
+              "time": 0.1333,
+              "name": "xingxing_04"
+            },
+            {
+              "time": 0.1667,
+              "name": "xingxing_05"
+            },
+            {
+              "time": 0.2,
+              "name": "xingxing_06"
+            },
+            {
+              "time": 0.2333,
+              "name": "xingxing_07"
+            },
+            {
+              "time": 0.2667,
+              "name": "xingxing_08"
+            },
+            {
+              "time": 0.3,
+              "name": "xingxing_09"
+            },
+            {
+              "time": 0.3333,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone": {
+          "rotate": [
+            {}
+          ],
+          "translate": [
+            {
+              "x": 68.02
+            }
+          ],
+          "scale": [
+            {
+              "x": 2,
+              "y": 2
+            }
+          ]
+        },
+        "bone2": {
+          "rotate": [
+            {}
+          ],
+          "translate": [
+            {
+              "x": 54.01,
+              "y": 31.91
+            }
+          ],
+          "scale": [
+            {},
+            {
+              "time": 0.2,
+              "x": 6,
+              "y": 6
+            }
+          ]
+        }
+      }
+    }
+  }
+}

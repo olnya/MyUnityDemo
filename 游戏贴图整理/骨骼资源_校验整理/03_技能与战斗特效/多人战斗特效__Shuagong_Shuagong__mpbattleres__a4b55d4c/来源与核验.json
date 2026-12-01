@@ -1,0 +1,302 @@
+{
+  "id": "a4b55d4c-8cb4-44d7-87ad-c62b67e1f61d",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/a4/a4b55d4c-8cb4-44d7-87ad-c62b67e1f61d.json",
+  "original_resource_path": "Shuagong/Shuagong",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Shuagong_Shuagong__mpbattleres__a4b55d4c",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Shuagong_Shuagong__mpbattleres__a4b55d4c/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Shuagong_Shuagong__mpbattleres__a4b55d4c/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Shuagong_Shuagong__mpbattleres__a4b55d4c/images",
+  "spine_version": "3.8.79",
+  "bones": 6,
+  "slots": 5,
+  "animations": [
+    "ShuagongA",
+    "ShuagongB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 11,
+  "images_created": 11,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "images/SheimozhuaA_01",
+      "attachment_size": [
+        217,
+        171
+      ],
+      "atlas_original": [
+        67,
+        53
+      ]
+    },
+    {
+      "attachment": "images/SheimozhuaA_02",
+      "attachment_size": [
+        217,
+        171
+      ],
+      "atlas_original": [
+        67,
+        53
+      ]
+    },
+    {
+      "attachment": "images/SheimozhuaA_04",
+      "attachment_size": [
+        217,
+        171
+      ],
+      "atlas_original": [
+        67,
+        53
+      ]
+    },
+    {
+      "attachment": "images/SheimozhuaA_05",
+      "attachment_size": [
+        217,
+        171
+      ],
+      "atlas_original": [
+        67,
+        53
+      ]
+    },
+    {
+      "attachment": "images/SheimozhuaA_03",
+      "attachment_size": [
+        217,
+        171
+      ],
+      "atlas_original": [
+        67,
+        53
+      ]
+    },
+    {
+      "attachment": "images/Syuanying_01",
+      "attachment_size": [
+        85,
+        142
+      ],
+      "atlas_original": [
+        26,
+        44
+      ]
+    },
+    {
+      "attachment": "images/Syuanying_02",
+      "attachment_size": [
+        85,
+        131
+      ],
+      "atlas_original": [
+        26,
+        41
+      ]
+    },
+    {
+      "attachment": "images/Syuanyingyeti_01",
+      "attachment_size": [
+        173,
+        196
+      ],
+      "atlas_original": [
+        54,
+        61
+      ]
+    },
+    {
+      "attachment": "images/Syuanyingyeti_02",
+      "attachment_size": [
+        173,
+        196
+      ],
+      "atlas_original": [
+        54,
+        61
+      ]
+    },
+    {
+      "attachment": "images/Syuanyingyeti_03",
+      "attachment_size": [
+        173,
+        196
+      ],
+      "atlas_original": [
+        54,
+        61
+      ]
+    },
+    {
+      "attachment": "images/Syuanyingyeti_04",
+      "attachment_size": [
+        173,
+        196
+      ],
+      "atlas_original": [
+        54,
+        61
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "82693af97b63b660e5222ad06344672194096eed89d9eefd23b4367138f2899f",
+  "original_skeleton_sha256": "318a7b90deb92ec67afac2b8e8f90c2dd6a7a86da9806477020e3fa5a6aba427",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "images/SheimozhuaA_01",
+      "size": [
+        67,
+        53
+      ],
+      "rotation": 90,
+      "offset": [
+        11,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/SheimozhuaA_02",
+      "size": [
+        67,
+        53
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/SheimozhuaA_03",
+      "size": [
+        67,
+        53
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/SheimozhuaA_04",
+      "size": [
+        67,
+        53
+      ],
+      "rotation": 90,
+      "offset": [
+        13,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/SheimozhuaA_05",
+      "size": [
+        67,
+        53
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/Syuanying_01",
+      "size": [
+        26,
+        44
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/Syuanying_02",
+      "size": [
+        26,
+        41
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/Syuanyingyeti_01",
+      "size": [
+        54,
+        61
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/Syuanyingyeti_02",
+      "size": [
+        54,
+        61
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/Syuanyingyeti_03",
+      "size": [
+        54,
+        61
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/Syuanyingyeti_04",
+      "size": [
+        54,
+        61
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

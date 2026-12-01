@@ -1,0 +1,192 @@
+{
+  "id": "734248d6-6b48-4fde-a7f5-7c257f8654b1",
+  "bundle": "monolopBundle",
+  "source": "assets/assets/monolopBundle/import/73/734248d6-6b48-4fde-a7f5-7c257f8654b1.json",
+  "original_resource_path": "dafuweng/kapaifg",
+  "title": "大富翁动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/大富翁动画__dafuweng_kapaifg__monolopBundle__734248d6",
+  "skeleton_file": "05_界面活动及展示/大富翁动画__dafuweng_kapaifg__monolopBundle__734248d6/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/大富翁动画__dafuweng_kapaifg__monolopBundle__734248d6/图集.atlas",
+  "images_dir": "05_界面活动及展示/大富翁动画__dafuweng_kapaifg__monolopBundle__734248d6/images",
+  "spine_version": "3.8.79",
+  "bones": 6,
+  "slots": 5,
+  "animations": [
+    "kapaifg"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 12,
+  "images_created": 12,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "bcb71e7e9017d9ddf161734cf94266012818c869adc69a62e7b2e82da4f5443e",
+  "original_skeleton_sha256": "f56a3dece22ad0ed9d9acd36151ec069a1b9a689c2f7f1db98f44f61fd68ea3d",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "dafuweng_q",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "faguang_00",
+      "size": [
+        300,
+        250
+      ],
+      "rotation": 90,
+      "offset": [
+        95,
+        91
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "faguang_01",
+      "size": [
+        300,
+        250
+      ],
+      "rotation": 90,
+      "offset": [
+        42,
+        52
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "faguang_02",
+      "size": [
+        300,
+        250
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        57
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "faguang_03",
+      "size": [
+        300,
+        250
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        54
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "faguang_04",
+      "size": [
+        300,
+        250
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        52
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "faguang_05",
+      "size": [
+        300,
+        250
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        48
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "faguang_06",
+      "size": [
+        300,
+        250
+      ],
+      "rotation": 90,
+      "offset": [
+        20,
+        54
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "faguang_07",
+      "size": [
+        300,
+        250
+      ],
+      "rotation": 90,
+      "offset": [
+        45,
+        56
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "faguang_08",
+      "size": [
+        300,
+        250
+      ],
+      "rotation": 0,
+      "offset": [
+        62,
+        77
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "faguang_09",
+      "size": [
+        300,
+        250
+      ],
+      "rotation": 0,
+      "offset": [
+        122,
+        90
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "kapai_bd_00",
+      "size": [
+        50,
+        75
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

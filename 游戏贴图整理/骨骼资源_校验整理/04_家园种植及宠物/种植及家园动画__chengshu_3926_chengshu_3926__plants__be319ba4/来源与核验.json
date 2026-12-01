@@ -1,0 +1,49 @@
+{
+  "id": "be319ba4-940a-4d3a-8694-102b287653f4",
+  "bundle": "plants",
+  "source": "assets/assets/plants/import/be/be319ba4-940a-4d3a-8694-102b287653f4.json",
+  "original_resource_path": "chengshu_3926/chengshu_3926",
+  "title": "种植及家园动画",
+  "meaning": "家园、植物、虫害或种植操作的动画，保留原始资源名。",
+  "category": "04_家园种植及宠物",
+  "folder": "04_家园种植及宠物/种植及家园动画__chengshu_3926_chengshu_3926__plants__be319ba4",
+  "skeleton_file": "04_家园种植及宠物/种植及家园动画__chengshu_3926_chengshu_3926__plants__be319ba4/导入Spine.json",
+  "atlas_file": "04_家园种植及宠物/种植及家园动画__chengshu_3926_chengshu_3926__plants__be319ba4/图集.atlas",
+  "images_dir": "04_家园种植及宠物/种植及家园动画__chengshu_3926_chengshu_3926__plants__be319ba4/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "atk"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "e7da613b3877d7d0840958743accad8e35ff664ec8195c0f8cdcf5b7d718aeb4",
+  "original_skeleton_sha256": "4c9c645e02fbaa528079666e1213dd3487457608f7346ec1d0bbc9938aaa932c",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "qiannianLZ_02",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        17,
+        1
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

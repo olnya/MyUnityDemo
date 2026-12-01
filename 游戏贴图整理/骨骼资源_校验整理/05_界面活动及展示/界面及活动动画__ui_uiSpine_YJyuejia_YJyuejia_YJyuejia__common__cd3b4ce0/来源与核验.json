@@ -1,0 +1,142 @@
+{
+  "id": "cd3b4ce0-d0fe-4d9a-8737-2059310a7ba9",
+  "bundle": "common",
+  "source": "assets/assets/common/import/cd/cd3b4ce0-d0fe-4d9a-8737-2059310a7ba9.json",
+  "original_resource_path": "ui/uiSpine/YJyuejia/YJyuejia/YJyuejia",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_YJyuejia_YJyuejia_YJyuejia__common__cd3b4ce0",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_YJyuejia_YJyuejia_YJyuejia__common__cd3b4ce0/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_YJyuejia_YJyuejia_YJyuejia__common__cd3b4ce0/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_YJyuejia_YJyuejia_YJyuejia__common__cd3b4ce0/images",
+  "spine_version": "3.8.79",
+  "bones": 8,
+  "slots": 8,
+  "animations": [
+    "atk01",
+    "atk02",
+    "atk03"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 8,
+  "images_created": 8,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "26254d83a3df4a7d1dea87bf5dca2392d414e39d67b83d107635195c628e8b0e",
+  "original_skeleton_sha256": "ab2701aaa0dafd21b7ebf7f1ce173bc379c5b390dbc4bf45b847181509281d44",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "YJpingmu",
+      "size": [
+        444,
+        397
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "YJwenzi",
+      "size": [
+        144,
+        111
+      ],
+      "rotation": 0,
+      "offset": [
+        15,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "YJxianshiqi01",
+      "size": [
+        322,
+        223
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "YJxianshiqi02",
+      "size": [
+        320,
+        223
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "YJxianshiqi03",
+      "size": [
+        320,
+        223
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "YJzhizhang",
+      "size": [
+        387,
+        687
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "YJzhizheng_01",
+      "size": [
+        80,
+        77
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "YJzhizheng_02",
+      "size": [
+        74,
+        77
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        5
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

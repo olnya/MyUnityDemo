@@ -1,0 +1,369 @@
+{
+  "id": "364e4eb3-5413-4eb5-928f-176992099b48",
+  "bundle": "common",
+  "source": "assets/assets/common/import/36/364e4eb3-5413-4eb5-928f-176992099b48.json",
+  "original_resource_path": "ui/uiSpine/AJNF/AJNF_b",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_AJNF_AJNF_b__common__364e4eb3",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_AJNF_AJNF_b__common__364e4eb3/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_AJNF_AJNF_b__common__364e4eb3/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_AJNF_AJNF_b__common__364e4eb3/images",
+  "spine_version": "3.8.79",
+  "bones": 21,
+  "slots": 20,
+  "animations": [
+    "daku",
+    "huanchong",
+    "shangtiao",
+    "shouji1",
+    "shouji2",
+    "youtiao",
+    "zhanli",
+    "zuotiao",
+    "备份"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 25,
+  "images_created": 25,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "ed984d5f62908f74dfd659c14d93c7f9aa311ebd6ac8e9a1db7ee87e8b984cc8",
+  "original_skeleton_sha256": "40d8f40c17c7e2234f1630f7936f138d7cb8772c50f944d5a172eba56128a196",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "a_1105_2",
+      "size": [
+        188,
+        188
+      ],
+      "rotation": 90,
+      "offset": [
+        73,
+        69
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "a_1105_31",
+      "size": [
+        279,
+        139
+      ],
+      "rotation": 0,
+      "offset": [
+        51,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "kongfuboy_gebo11",
+      "size": [
+        3,
+        19
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "kongfuboy_gebo12",
+      "size": [
+        3,
+        19
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "kongfuboy_gebo21",
+      "size": [
+        3,
+        19
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "kongfuboy_gebo22",
+      "size": [
+        3,
+        19
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "kongfuboy_tui11",
+      "size": [
+        3,
+        19
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "kongfuboy_tui12",
+      "size": [
+        3,
+        19
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "kongfuboy_tui21",
+      "size": [
+        3,
+        19
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "kongfuboy_tui22",
+      "size": [
+        3,
+        19
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "kongfuboy_jiao1",
+      "size": [
+        3,
+        7
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "kongfuboy_jiao2",
+      "size": [
+        3,
+        7
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "kongfuboy_shou1",
+      "size": [
+        3,
+        7
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "kongfuboy_shou2",
+      "size": [
+        3,
+        7
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "kongfuboy_yifu1",
+      "size": [
+        35,
+        26
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "kongfuboy_yifu3",
+      "size": [
+        41,
+        49
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "kongfuboy_yifu5",
+      "size": [
+        1,
+        1
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tongyongface",
+      "size": [
+        1,
+        1
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "kongfugirl_yifu2",
+      "size": [
+        41,
+        49
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "nv_daku02",
+      "size": [
+        188,
+        188
+      ],
+      "rotation": 90,
+      "offset": [
+        73,
+        69
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "nv_daku03",
+      "size": [
+        188,
+        188
+      ],
+      "rotation": 90,
+      "offset": [
+        73,
+        69
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "nv_deyi",
+      "size": [
+        188,
+        188
+      ],
+      "rotation": 90,
+      "offset": [
+        73,
+        69
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "nv_jianxiao",
+      "size": [
+        188,
+        188
+      ],
+      "rotation": 90,
+      "offset": [
+        73,
+        69
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "nv_xiaozhang",
+      "size": [
+        188,
+        188
+      ],
+      "rotation": 90,
+      "offset": [
+        73,
+        69
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "upxian",
+      "size": [
+        56,
+        118
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        7
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

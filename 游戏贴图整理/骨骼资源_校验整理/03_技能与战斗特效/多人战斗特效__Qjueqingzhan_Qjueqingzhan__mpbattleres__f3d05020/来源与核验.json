@@ -1,0 +1,590 @@
+{
+  "id": "f3d05020-4009-4f06-b305-bde41b4314f8",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/f3/f3d05020-4009-4f06-b305-bde41b4314f8.json",
+  "original_resource_path": "Qjueqingzhan/Qjueqingzhan",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qjueqingzhan_Qjueqingzhan__mpbattleres__f3d05020",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qjueqingzhan_Qjueqingzhan__mpbattleres__f3d05020/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qjueqingzhan_Qjueqingzhan__mpbattleres__f3d05020/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qjueqingzhan_Qjueqingzhan__mpbattleres__f3d05020/images",
+  "spine_version": "3.8.79",
+  "bones": 6,
+  "slots": 6,
+  "animations": [
+    "QjueqingzhanA",
+    "QjueqingzhanB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 23,
+  "images_created": 23,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "daoA_18",
+      "attachment_size": [
+        80,
+        100
+      ],
+      "atlas_original": [
+        25,
+        31
+      ]
+    },
+    {
+      "attachment": "daoA_19",
+      "attachment_size": [
+        80,
+        100
+      ],
+      "atlas_original": [
+        25,
+        31
+      ]
+    },
+    {
+      "attachment": "daoA_20",
+      "attachment_size": [
+        80,
+        100
+      ],
+      "atlas_original": [
+        25,
+        31
+      ]
+    },
+    {
+      "attachment": "daoA_21",
+      "attachment_size": [
+        80,
+        100
+      ],
+      "atlas_original": [
+        25,
+        31
+      ]
+    },
+    {
+      "attachment": "daoA_22",
+      "attachment_size": [
+        80,
+        100
+      ],
+      "atlas_original": [
+        25,
+        31
+      ]
+    },
+    {
+      "attachment": "daoA_23",
+      "attachment_size": [
+        80,
+        100
+      ],
+      "atlas_original": [
+        25,
+        31
+      ]
+    },
+    {
+      "attachment": "daoB_26",
+      "attachment_size": [
+        100,
+        210
+      ],
+      "atlas_original": [
+        31,
+        65
+      ]
+    },
+    {
+      "attachment": "daoB_27",
+      "attachment_size": [
+        100,
+        210
+      ],
+      "atlas_original": [
+        31,
+        65
+      ]
+    },
+    {
+      "attachment": "daoB_28",
+      "attachment_size": [
+        100,
+        210
+      ],
+      "atlas_original": [
+        31,
+        65
+      ]
+    },
+    {
+      "attachment": "daoB_29",
+      "attachment_size": [
+        100,
+        210
+      ],
+      "atlas_original": [
+        31,
+        65
+      ]
+    },
+    {
+      "attachment": "daoB_30",
+      "attachment_size": [
+        100,
+        210
+      ],
+      "atlas_original": [
+        31,
+        65
+      ]
+    },
+    {
+      "attachment": "daoB_31",
+      "attachment_size": [
+        100,
+        210
+      ],
+      "atlas_original": [
+        31,
+        65
+      ]
+    },
+    {
+      "attachment": "gun_00017",
+      "attachment_size": [
+        100,
+        101
+      ],
+      "atlas_original": [
+        31,
+        31
+      ]
+    },
+    {
+      "attachment": "qingzi_14",
+      "attachment_size": [
+        350,
+        400
+      ],
+      "atlas_original": [
+        109,
+        124
+      ]
+    },
+    {
+      "attachment": "qingzi_15",
+      "attachment_size": [
+        350,
+        400
+      ],
+      "atlas_original": [
+        109,
+        124
+      ]
+    },
+    {
+      "attachment": "qingzi_16",
+      "attachment_size": [
+        350,
+        400
+      ],
+      "atlas_original": [
+        109,
+        124
+      ]
+    },
+    {
+      "attachment": "qingzi_17",
+      "attachment_size": [
+        350,
+        400
+      ],
+      "atlas_original": [
+        109,
+        124
+      ]
+    },
+    {
+      "attachment": "qingzi_18",
+      "attachment_size": [
+        350,
+        400
+      ],
+      "atlas_original": [
+        109,
+        124
+      ]
+    },
+    {
+      "attachment": "qingzi_19",
+      "attachment_size": [
+        350,
+        400
+      ],
+      "atlas_original": [
+        109,
+        124
+      ]
+    },
+    {
+      "attachment": "qingzi_20",
+      "attachment_size": [
+        350,
+        400
+      ],
+      "atlas_original": [
+        109,
+        124
+      ]
+    },
+    {
+      "attachment": "qingzi_21",
+      "attachment_size": [
+        350,
+        400
+      ],
+      "atlas_original": [
+        109,
+        124
+      ]
+    },
+    {
+      "attachment": "jueqing_26",
+      "attachment_size": [
+        400,
+        400
+      ],
+      "atlas_original": [
+        124,
+        124
+      ]
+    },
+    {
+      "attachment": "jueqing2_26",
+      "attachment_size": [
+        400,
+        400
+      ],
+      "atlas_original": [
+        124,
+        124
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "3737b4852ad2efaf2c21816552b60e50d7894f3ec90ca3290af72352da7dca1e",
+  "original_skeleton_sha256": "c849c0c11350973eb8e5996b1efe5aff432c8d336cb25d22055184e8afb34a7c",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "daoA_18",
+      "size": [
+        25,
+        31
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "daoA_19",
+      "size": [
+        25,
+        31
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "daoA_20",
+      "size": [
+        25,
+        31
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "daoA_21",
+      "size": [
+        25,
+        31
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "daoA_22",
+      "size": [
+        25,
+        31
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        15
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "daoA_23",
+      "size": [
+        25,
+        31
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "daoB_26",
+      "size": [
+        31,
+        65
+      ],
+      "rotation": 90,
+      "offset": [
+        4,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "daoB_27",
+      "size": [
+        31,
+        65
+      ],
+      "rotation": 90,
+      "offset": [
+        4,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "daoB_28",
+      "size": [
+        31,
+        65
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "daoB_29",
+      "size": [
+        31,
+        65
+      ],
+      "rotation": 90,
+      "offset": [
+        7,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "daoB_30",
+      "size": [
+        31,
+        65
+      ],
+      "rotation": 90,
+      "offset": [
+        7,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "daoB_31",
+      "size": [
+        31,
+        65
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "gun_00017",
+      "size": [
+        31,
+        31
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jueqing2_26",
+      "size": [
+        124,
+        124
+      ],
+      "rotation": 90,
+      "offset": [
+        44,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jueqing_26",
+      "size": [
+        124,
+        124
+      ],
+      "rotation": 90,
+      "offset": [
+        32,
+        21
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "qingzi_14",
+      "size": [
+        109,
+        124
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "qingzi_15",
+      "size": [
+        109,
+        124
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "qingzi_16",
+      "size": [
+        109,
+        124
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "qingzi_17",
+      "size": [
+        109,
+        124
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "qingzi_18",
+      "size": [
+        109,
+        124
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "qingzi_19",
+      "size": [
+        109,
+        124
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "qingzi_20",
+      "size": [
+        109,
+        124
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "qingzi_21",
+      "size": [
+        109,
+        124
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        2
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

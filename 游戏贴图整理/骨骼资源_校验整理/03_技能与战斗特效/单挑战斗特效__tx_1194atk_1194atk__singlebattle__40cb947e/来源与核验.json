@@ -1,0 +1,493 @@
+{
+  "id": "40cb947e-7fe3-4d5e-bce4-b5f44c1d691b",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/40/40cb947e-7fe3-4d5e-bce4-b5f44c1d691b.json",
+  "original_resource_path": "tx/1194atk/1194atk",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_1194atk_1194atk__singlebattle__40cb947e",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_1194atk_1194atk__singlebattle__40cb947e/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_1194atk_1194atk__singlebattle__40cb947e/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_1194atk_1194atk__singlebattle__40cb947e/images",
+  "spine_version": "3.8.79",
+  "bones": 6,
+  "slots": 3,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 19,
+  "images_created": 19,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "TX/baozha_00",
+      "attachment_size": [
+        250,
+        250
+      ],
+      "atlas_original": [
+        75,
+        75
+      ]
+    },
+    {
+      "attachment": "TX/baozha_01",
+      "attachment_size": [
+        250,
+        250
+      ],
+      "atlas_original": [
+        75,
+        75
+      ]
+    },
+    {
+      "attachment": "TX/baozha_02",
+      "attachment_size": [
+        250,
+        250
+      ],
+      "atlas_original": [
+        75,
+        75
+      ]
+    },
+    {
+      "attachment": "TX/baozha_03",
+      "attachment_size": [
+        250,
+        250
+      ],
+      "atlas_original": [
+        75,
+        75
+      ]
+    },
+    {
+      "attachment": "TX/baozha_04",
+      "attachment_size": [
+        250,
+        250
+      ],
+      "atlas_original": [
+        75,
+        75
+      ]
+    },
+    {
+      "attachment": "TX/baozha_05",
+      "attachment_size": [
+        250,
+        250
+      ],
+      "atlas_original": [
+        75,
+        75
+      ]
+    },
+    {
+      "attachment": "TX/baozha_06",
+      "attachment_size": [
+        250,
+        250
+      ],
+      "atlas_original": [
+        75,
+        75
+      ]
+    },
+    {
+      "attachment": "TX/baozha_07",
+      "attachment_size": [
+        250,
+        250
+      ],
+      "atlas_original": [
+        75,
+        75
+      ]
+    },
+    {
+      "attachment": "TX/baozha_08",
+      "attachment_size": [
+        250,
+        250
+      ],
+      "atlas_original": [
+        75,
+        75
+      ]
+    },
+    {
+      "attachment": "TX/baozha_09",
+      "attachment_size": [
+        250,
+        250
+      ],
+      "atlas_original": [
+        75,
+        75
+      ]
+    },
+    {
+      "attachment": "TX/baozha_10",
+      "attachment_size": [
+        250,
+        250
+      ],
+      "atlas_original": [
+        75,
+        75
+      ]
+    },
+    {
+      "attachment": "TX/baozha_11",
+      "attachment_size": [
+        250,
+        250
+      ],
+      "atlas_original": [
+        75,
+        75
+      ]
+    },
+    {
+      "attachment": "TX/baozha_12",
+      "attachment_size": [
+        250,
+        250
+      ],
+      "atlas_original": [
+        75,
+        75
+      ]
+    },
+    {
+      "attachment": "TX/baozha_13",
+      "attachment_size": [
+        250,
+        250
+      ],
+      "atlas_original": [
+        75,
+        75
+      ]
+    },
+    {
+      "attachment": "TX/baozha_14",
+      "attachment_size": [
+        250,
+        250
+      ],
+      "atlas_original": [
+        75,
+        75
+      ]
+    },
+    {
+      "attachment": "TX/ranshao_00",
+      "attachment_size": [
+        100,
+        100
+      ],
+      "atlas_original": [
+        30,
+        30
+      ]
+    },
+    {
+      "attachment": "TX/ranshao_02",
+      "attachment_size": [
+        100,
+        100
+      ],
+      "atlas_original": [
+        30,
+        30
+      ]
+    },
+    {
+      "attachment": "TX/ranshao_04",
+      "attachment_size": [
+        100,
+        100
+      ],
+      "atlas_original": [
+        30,
+        30
+      ]
+    },
+    {
+      "attachment": "TX/zhadan",
+      "attachment_size": [
+        319,
+        217
+      ],
+      "atlas_original": [
+        96,
+        65
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "3cee4354dcfea04de7c50480923b42418193ccc8594b8dc00d94789e90bf3057",
+  "original_skeleton_sha256": "626643390f6648ab24c9d7e6a00df2e26791c88576fa9447f55958eddb6a3a50",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "TX/baozha_00",
+      "size": [
+        75,
+        75
+      ],
+      "rotation": 0,
+      "offset": [
+        29,
+        34
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "TX/baozha_01",
+      "size": [
+        75,
+        75
+      ],
+      "rotation": 90,
+      "offset": [
+        18,
+        22
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "TX/baozha_02",
+      "size": [
+        75,
+        75
+      ],
+      "rotation": 90,
+      "offset": [
+        14,
+        19
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "TX/baozha_03",
+      "size": [
+        75,
+        75
+      ],
+      "rotation": 90,
+      "offset": [
+        9,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "TX/baozha_04",
+      "size": [
+        75,
+        75
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "TX/baozha_05",
+      "size": [
+        75,
+        75
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "TX/baozha_06",
+      "size": [
+        75,
+        75
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "TX/baozha_07",
+      "size": [
+        75,
+        75
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "TX/baozha_08",
+      "size": [
+        75,
+        75
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "TX/baozha_09",
+      "size": [
+        75,
+        75
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "TX/baozha_10",
+      "size": [
+        75,
+        75
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "TX/baozha_11",
+      "size": [
+        75,
+        75
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "TX/baozha_12",
+      "size": [
+        75,
+        75
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "TX/baozha_13",
+      "size": [
+        75,
+        75
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "TX/baozha_14",
+      "size": [
+        75,
+        75
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "TX/ranshao_00",
+      "size": [
+        30,
+        30
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "TX/ranshao_02",
+      "size": [
+        30,
+        30
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "TX/ranshao_04",
+      "size": [
+        30,
+        30
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "TX/zhadan",
+      "size": [
+        96,
+        65
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

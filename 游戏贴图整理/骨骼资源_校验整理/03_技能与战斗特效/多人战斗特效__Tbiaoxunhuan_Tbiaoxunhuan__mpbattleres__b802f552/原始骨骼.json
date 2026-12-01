@@ -1,0 +1,184 @@
+{
+  "skeleton": {
+    "hash": "zysGRWjpVAVpIEBfBINOwJqyy/c",
+    "spine": "3.8.79",
+    "x": -400,
+    "y": -100,
+    "width": 800,
+    "height": 200,
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root"
+    },
+    {
+      "name": "bone2",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "ying_00",
+      "bone": "bone2",
+      "attachment": "ying_06"
+    },
+    {
+      "name": "biao_00",
+      "bone": "bone",
+      "attachment": "biao_00"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "biao_00": {
+          "biao_00": {
+            "width": 200,
+            "height": 200
+          }
+        },
+        "ying_00": {
+          "ying_00": {
+            "width": 800,
+            "height": 100
+          },
+          "ying_01": {
+            "width": 800,
+            "height": 100
+          },
+          "ying_02": {
+            "width": 800,
+            "height": 100
+          },
+          "ying_03": {
+            "width": 800,
+            "height": 100
+          },
+          "ying_04": {
+            "width": 800,
+            "height": 100
+          },
+          "ying_05": {
+            "width": 800,
+            "height": 100
+          },
+          "ying_06": {
+            "width": 800,
+            "height": 100
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "Tbiaoxunhuan": {
+      "slots": {
+        "ying_00": {
+          "attachment": [
+            {
+              "name": "ying_00"
+            },
+            {
+              "time": 0.0333,
+              "name": "ying_01"
+            },
+            {
+              "time": 0.0667,
+              "name": "ying_02"
+            },
+            {
+              "time": 0.1,
+              "name": "ying_03"
+            },
+            {
+              "time": 0.1333,
+              "name": "ying_04"
+            },
+            {
+              "time": 0.1667,
+              "name": "ying_05"
+            },
+            {
+              "time": 0.2,
+              "name": "ying_06"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone2": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2
+            }
+          ],
+          "translate": [
+            {
+              "x": -160.09,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "x": -160.09
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.5,
+              "y": 1.2,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "x": 0.5,
+              "y": 1.2
+            }
+          ]
+        },
+        "bone": {
+          "rotate": [
+            {},
+            {
+              "time": 0.1,
+              "angle": 90
+            },
+            {
+              "time": 0.2,
+              "angle": 180
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2
+            }
+          ],
+          "scale": [
+            {
+              "x": 1.2,
+              "y": 1.2,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "x": 1.2,
+              "y": 1.2
+            }
+          ]
+        }
+      }
+    }
+  }
+}

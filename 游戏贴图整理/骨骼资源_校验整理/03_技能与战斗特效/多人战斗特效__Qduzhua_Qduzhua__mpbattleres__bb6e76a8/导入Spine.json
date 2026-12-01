@@ -1,0 +1,225 @@
+{
+  "skeleton": {
+    "hash": "y61rAfB2+ubZ+8N1fBvtrv0Mq+E",
+    "spine": "3.8.75",
+    "x": 73.12,
+    "y": -240.62,
+    "width": 500,
+    "height": 500,
+    "images": "./images/",
+    "audio": "E:/暴走/行销骨朽"
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "duzhuaB",
+      "parent": "root",
+      "x": 107.47,
+      "y": 9.38
+    },
+    {
+      "name": "duzhuA",
+      "parent": "duzhuaB",
+      "x": 215.65,
+      "scaleX": 5,
+      "scaleY": 5
+    }
+  ],
+  "slots": [
+    {
+      "name": "duzhua",
+      "bone": "duzhuA",
+      "attachment": "duzhua_04"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "duzhua": {
+          "duzhua_00": {
+            "width": 100,
+            "height": 100
+          },
+          "duzhua_01": {
+            "width": 100,
+            "height": 100
+          },
+          "duzhua_02": {
+            "width": 100,
+            "height": 100
+          },
+          "duzhua_03": {
+            "width": 100,
+            "height": 100
+          },
+          "duzhua_04": {
+            "width": 100,
+            "height": 100
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "hit": {},
+    "sfx_quanbig1_wav": {}
+  },
+  "animations": {
+    "QduzhuaA": {
+      "slots": {
+        "duzhua": {
+          "color": [
+            {
+              "time": 0.2667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "duzhua_00"
+            },
+            {
+              "time": 0.0667,
+              "name": "duzhua_01"
+            },
+            {
+              "time": 0.1333,
+              "name": "duzhua_02"
+            },
+            {
+              "time": 0.2,
+              "name": "duzhua_03"
+            },
+            {
+              "time": 0.2667,
+              "name": "duzhua_04"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "duzhuA": {
+          "rotate": [
+            {}
+          ],
+          "translate": [
+            {
+              "x": -361.54,
+              "y": 29.54
+            }
+          ],
+          "scale": [
+            {}
+          ],
+          "shear": [
+            {}
+          ]
+        }
+      },
+      "events": [
+        {
+          "name": "sfx_quanbig1_wav"
+        },
+        {
+          "time": 0.0667,
+          "name": "hit"
+        }
+      ]
+    },
+    "QduzhuaB": {
+      "slots": {
+        "duzhua": {
+          "color": [
+            {
+              "time": 0.2667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "duzhua_00"
+            },
+            {
+              "time": 0.0667,
+              "name": "duzhua_01"
+            },
+            {
+              "time": 0.1333,
+              "name": "duzhua_02"
+            },
+            {
+              "time": 0.2,
+              "name": "duzhua_03"
+            },
+            {
+              "time": 0.2667,
+              "name": "duzhua_04"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "duzhuA": {
+          "rotate": [
+            {}
+          ],
+          "translate": [
+            {
+              "x": -225.6,
+              "y": -65.63
+            }
+          ],
+          "scale": [
+            {
+              "y": -1
+            }
+          ],
+          "shear": [
+            {}
+          ]
+        },
+        "duzhuaB": {
+          "rotate": [
+            {
+              "angle": 81.22
+            }
+          ],
+          "translate": [
+            {
+              "x": -318.34,
+              "y": 355.99
+            }
+          ],
+          "scale": [
+            {
+              "x": -1
+            }
+          ],
+          "shear": [
+            {}
+          ]
+        }
+      },
+      "events": [
+        {
+          "name": "sfx_quanbig1_wav"
+        },
+        {
+          "time": 0.0667,
+          "name": "hit"
+        }
+      ]
+    }
+  }
+}

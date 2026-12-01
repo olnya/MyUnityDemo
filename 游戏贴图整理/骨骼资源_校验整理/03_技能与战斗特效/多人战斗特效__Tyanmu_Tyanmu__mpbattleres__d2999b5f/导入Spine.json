@@ -1,0 +1,99 @@
+{
+  "skeleton": {
+    "hash": "wCFVwAy2eLGPBpfVRsjtrcdMvOg",
+    "spine": "3.8.75",
+    "x": -90,
+    "y": -50,
+    "width": 180,
+    "height": 100,
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root"
+    },
+    {
+      "name": "bone2",
+      "parent": "bone",
+      "length": 336.6
+    }
+  ],
+  "slots": [
+    {
+      "name": "shouji0001",
+      "bone": "bone2",
+      "attachment": "shouji0004"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "shouji0001": {
+          "shouji0001": {
+            "width": 180,
+            "height": 100
+          },
+          "shouji0002": {
+            "width": 180,
+            "height": 100
+          },
+          "shouji0003": {
+            "width": 180,
+            "height": 100
+          },
+          "shouji0004": {
+            "width": 180,
+            "height": 100
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "TyanmuA": {
+      "slots": {
+        "shouji0001": {
+          "attachment": [
+            {
+              "name": "shouji0001"
+            },
+            {
+              "time": 0.0333,
+              "name": "shouji0002"
+            },
+            {
+              "time": 0.0667,
+              "name": "shouji0003"
+            },
+            {
+              "time": 0.1,
+              "name": "shouji0004"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone2": {
+          "scale": [
+            {
+              "x": 1.5,
+              "y": 1.5
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.1
+        }
+      ]
+    }
+  }
+}

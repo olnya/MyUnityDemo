@@ -1,0 +1,205 @@
+{
+  "id": "05794713-8eba-4cd5-b6a4-d6dc71cdf547",
+  "bundle": "common",
+  "source": "assets/assets/common/import/05/05794713-8eba-4cd5-b6a4-d6dc71cdf547.json",
+  "original_resource_path": "ui/uiSpine/chuangjiao/chuangjiao",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_chuangjiao_chuangjiao__common__05794713",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_chuangjiao_chuangjiao__common__05794713/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_chuangjiao_chuangjiao__common__05794713/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_chuangjiao_chuangjiao__common__05794713/images",
+  "spine_version": "3.8.79",
+  "bones": 4,
+  "slots": 4,
+  "animations": [
+    "chuangjiao"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 7,
+  "images_created": 7,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "chuangjiao0001",
+      "attachment_size": [
+        336,
+        162
+      ],
+      "atlas_original": [
+        235,
+        113
+      ]
+    },
+    {
+      "attachment": "chuangjiao0002",
+      "attachment_size": [
+        336,
+        162
+      ],
+      "atlas_original": [
+        235,
+        113
+      ]
+    },
+    {
+      "attachment": "chuangjiao0003",
+      "attachment_size": [
+        336,
+        162
+      ],
+      "atlas_original": [
+        235,
+        113
+      ]
+    },
+    {
+      "attachment": "chuangjiao0004",
+      "attachment_size": [
+        336,
+        162
+      ],
+      "atlas_original": [
+        235,
+        113
+      ]
+    },
+    {
+      "attachment": "guanji_1",
+      "attachment_size": [
+        640,
+        693
+      ],
+      "atlas_original": [
+        448,
+        485
+      ]
+    },
+    {
+      "attachment": "guanji_4",
+      "attachment_size": [
+        635,
+        689
+      ],
+      "atlas_original": [
+        445,
+        482
+      ]
+    },
+    {
+      "attachment": "guanji_5",
+      "attachment_size": [
+        648,
+        695
+      ],
+      "atlas_original": [
+        454,
+        487
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "7e485b21e4af36a0650946d4ca0470b1b9fbb6b8886252486bc2d411bdae50ee",
+  "original_skeleton_sha256": "a714cff387dfdeaf9d4369cf97b10cf6628aff8bcdb1d483531ebed4754b49b7",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "chuangjiao0001",
+      "size": [
+        235,
+        113
+      ],
+      "rotation": 90,
+      "offset": [
+        28,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "chuangjiao0002",
+      "size": [
+        235,
+        113
+      ],
+      "rotation": 90,
+      "offset": [
+        14,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "chuangjiao0003",
+      "size": [
+        235,
+        113
+      ],
+      "rotation": 0,
+      "offset": [
+        93,
+        39
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "chuangjiao0004",
+      "size": [
+        235,
+        113
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        60
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guanji_1",
+      "size": [
+        448,
+        485
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guanji_4",
+      "size": [
+        445,
+        482
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guanji_5",
+      "size": [
+        454,
+        487
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

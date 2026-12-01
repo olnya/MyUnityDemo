@@ -1,0 +1,373 @@
+{
+  "id": "347ff315-f23e-4611-9b6c-7506fec3bca1",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/34/347ff315-f23e-4611-9b6c-7506fec3bca1.json",
+  "original_resource_path": "Sxins/Sxins",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Sxins_Sxins__mpbattleres__347ff315",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Sxins_Sxins__mpbattleres__347ff315/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Sxins_Sxins__mpbattleres__347ff315/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Sxins_Sxins__mpbattleres__347ff315/images",
+  "spine_version": "3.8.75",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "SxinsA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 14,
+  "images_created": 14,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "images/anqi_xin0001",
+      "attachment_size": [
+        162,
+        136
+      ],
+      "atlas_original": [
+        50,
+        42
+      ]
+    },
+    {
+      "attachment": "images/anqi_xin0002",
+      "attachment_size": [
+        162,
+        136
+      ],
+      "atlas_original": [
+        50,
+        42
+      ]
+    },
+    {
+      "attachment": "images/anqi_xin0003",
+      "attachment_size": [
+        162,
+        136
+      ],
+      "atlas_original": [
+        50,
+        42
+      ]
+    },
+    {
+      "attachment": "images/anqi_xin0004",
+      "attachment_size": [
+        162,
+        136
+      ],
+      "atlas_original": [
+        50,
+        42
+      ]
+    },
+    {
+      "attachment": "images/anqi_xin0005",
+      "attachment_size": [
+        162,
+        136
+      ],
+      "atlas_original": [
+        50,
+        42
+      ]
+    },
+    {
+      "attachment": "images/anqi_xin0006",
+      "attachment_size": [
+        162,
+        136
+      ],
+      "atlas_original": [
+        50,
+        42
+      ]
+    },
+    {
+      "attachment": "images/anqi_xin0007",
+      "attachment_size": [
+        162,
+        136
+      ],
+      "atlas_original": [
+        50,
+        42
+      ]
+    },
+    {
+      "attachment": "images/anqi_xin0008",
+      "attachment_size": [
+        162,
+        136
+      ],
+      "atlas_original": [
+        50,
+        42
+      ]
+    },
+    {
+      "attachment": "images/anqi_xin0009",
+      "attachment_size": [
+        162,
+        136
+      ],
+      "atlas_original": [
+        50,
+        42
+      ]
+    },
+    {
+      "attachment": "images/anqi_xin0010",
+      "attachment_size": [
+        162,
+        136
+      ],
+      "atlas_original": [
+        50,
+        42
+      ]
+    },
+    {
+      "attachment": "images/anqi_xin0011",
+      "attachment_size": [
+        162,
+        136
+      ],
+      "atlas_original": [
+        50,
+        42
+      ]
+    },
+    {
+      "attachment": "images/anqi_xin0012",
+      "attachment_size": [
+        162,
+        136
+      ],
+      "atlas_original": [
+        50,
+        42
+      ]
+    },
+    {
+      "attachment": "images/anqi_xin0013",
+      "attachment_size": [
+        162,
+        136
+      ],
+      "atlas_original": [
+        50,
+        42
+      ]
+    },
+    {
+      "attachment": "images/anqi_xin0014",
+      "attachment_size": [
+        162,
+        136
+      ],
+      "atlas_original": [
+        50,
+        42
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "8e04af1b46d929db11ad53322891b5cbf197c4b16060a54b9579ba9d07610949",
+  "original_skeleton_sha256": "138a1401733c31d1eb10a73f9e0449c3807568705098596defb3b8dc4f03406a",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "images/anqi_xin0001",
+      "size": [
+        50,
+        42
+      ],
+      "rotation": 0,
+      "offset": [
+        14,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/anqi_xin0002",
+      "size": [
+        50,
+        42
+      ],
+      "rotation": 0,
+      "offset": [
+        14,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/anqi_xin0003",
+      "size": [
+        50,
+        42
+      ],
+      "rotation": 0,
+      "offset": [
+        14,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/anqi_xin0004",
+      "size": [
+        50,
+        42
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/anqi_xin0005",
+      "size": [
+        50,
+        42
+      ],
+      "rotation": 90,
+      "offset": [
+        13,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/anqi_xin0006",
+      "size": [
+        50,
+        42
+      ],
+      "rotation": 90,
+      "offset": [
+        13,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/anqi_xin0007",
+      "size": [
+        50,
+        42
+      ],
+      "rotation": 90,
+      "offset": [
+        12,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/anqi_xin0008",
+      "size": [
+        50,
+        42
+      ],
+      "rotation": 0,
+      "offset": [
+        11,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/anqi_xin0009",
+      "size": [
+        50,
+        42
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/anqi_xin0010",
+      "size": [
+        50,
+        42
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/anqi_xin0011",
+      "size": [
+        50,
+        42
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/anqi_xin0012",
+      "size": [
+        50,
+        42
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/anqi_xin0013",
+      "size": [
+        50,
+        42
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/anqi_xin0014",
+      "size": [
+        50,
+        42
+      ],
+      "rotation": 90,
+      "offset": [
+        18,
+        9
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "id": "101c22ae-ee6b-4afb-a706-fc027050abe3",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/10/101c22ae-ee6b-4afb-a706-fc027050abe3.json",
+  "original_resource_path": "tx/GunLiumangtx2/GunLiumangtx2",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_GunLiumangtx2_GunLiumangtx2__singlebattle__101c22ae",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_GunLiumangtx2_GunLiumangtx2__singlebattle__101c22ae/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_GunLiumangtx2_GunLiumangtx2__singlebattle__101c22ae/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_GunLiumangtx2_GunLiumangtx2__singlebattle__101c22ae/images",
+  "spine_version": "3.8.79",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 5,
+  "images_created": 5,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "texiao/liumanggun/liumanggun_pugong0111_00015",
+      "attachment_size": [
+        375,
+        140
+      ],
+      "atlas_original": [
+        188,
+        70
+      ]
+    },
+    {
+      "attachment": "texiao/liumanggun/liumanggun_pugong0111_00016",
+      "attachment_size": [
+        375,
+        140
+      ],
+      "atlas_original": [
+        188,
+        70
+      ]
+    },
+    {
+      "attachment": "texiao/liumanggun/liumanggun_pugong0111_00018",
+      "attachment_size": [
+        375,
+        140
+      ],
+      "atlas_original": [
+        188,
+        70
+      ]
+    },
+    {
+      "attachment": "texiao/liumanggun/liumanggun_pugong0111_00020",
+      "attachment_size": [
+        375,
+        140
+      ],
+      "atlas_original": [
+        188,
+        70
+      ]
+    },
+    {
+      "attachment": "texiao/liumanggun/liumanggun_pugong0111_00022",
+      "attachment_size": [
+        375,
+        140
+      ],
+      "atlas_original": [
+        188,
+        70
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "bf6fedde293473865c5a54702f35ee4168a64161d62ed2c6bd59d838476217ad",
+  "original_skeleton_sha256": "8c8a05ef2e4e2dcd553a635458c9189ff83b92e00904cce6c63cb6948799188e",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "texiao/liumanggun/liumanggun_pugong0111_00015",
+      "size": [
+        188,
+        70
+      ],
+      "rotation": 0,
+      "offset": [
+        17,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/liumanggun/liumanggun_pugong0111_00016",
+      "size": [
+        188,
+        70
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/liumanggun/liumanggun_pugong0111_00018",
+      "size": [
+        188,
+        70
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/liumanggun/liumanggun_pugong0111_00020",
+      "size": [
+        188,
+        70
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/liumanggun/liumanggun_pugong0111_00022",
+      "size": [
+        188,
+        70
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        3
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

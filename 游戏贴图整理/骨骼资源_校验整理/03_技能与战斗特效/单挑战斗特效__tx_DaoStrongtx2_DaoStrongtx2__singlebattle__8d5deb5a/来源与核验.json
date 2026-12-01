@@ -1,0 +1,157 @@
+{
+  "id": "8d5deb5a-0d83-49a5-894e-d7a2c85b109e",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/8d/8d5deb5a-0d83-49a5-894e-d7a2c85b109e.json",
+  "original_resource_path": "tx/DaoStrongtx2/DaoStrongtx2",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_DaoStrongtx2_DaoStrongtx2__singlebattle__8d5deb5a",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_DaoStrongtx2_DaoStrongtx2__singlebattle__8d5deb5a/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_DaoStrongtx2_DaoStrongtx2__singlebattle__8d5deb5a/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_DaoStrongtx2_DaoStrongtx2__singlebattle__8d5deb5a/images",
+  "spine_version": "3.8.79",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 5,
+  "images_created": 5,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "texiao/gangmeng/laolq_00046",
+      "attachment_size": [
+        318,
+        256
+      ],
+      "atlas_original": [
+        254,
+        205
+      ]
+    },
+    {
+      "attachment": "texiao/gangmeng/laolq_00047",
+      "attachment_size": [
+        318,
+        256
+      ],
+      "atlas_original": [
+        254,
+        205
+      ]
+    },
+    {
+      "attachment": "texiao/gangmeng/laolq_00048",
+      "attachment_size": [
+        318,
+        256
+      ],
+      "atlas_original": [
+        254,
+        205
+      ]
+    },
+    {
+      "attachment": "texiao/gangmeng/laolq_00050",
+      "attachment_size": [
+        318,
+        256
+      ],
+      "atlas_original": [
+        254,
+        205
+      ]
+    },
+    {
+      "attachment": "texiao/gangmeng/laolq_00051",
+      "attachment_size": [
+        318,
+        256
+      ],
+      "atlas_original": [
+        254,
+        205
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "ec9ca66411cbb39389c976865d117831c174ad0874306ee97427a64ed45f97ac",
+  "original_skeleton_sha256": "88b94a889ab1d833f206561c775fd42256ba5b3c265053a3d74f2e47c0a61865",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "texiao/gangmeng/laolq_00046",
+      "size": [
+        254,
+        205
+      ],
+      "rotation": 0,
+      "offset": [
+        51,
+        85
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmeng/laolq_00047",
+      "size": [
+        254,
+        205
+      ],
+      "rotation": 0,
+      "offset": [
+        51,
+        85
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmeng/laolq_00048",
+      "size": [
+        254,
+        205
+      ],
+      "rotation": 0,
+      "offset": [
+        53,
+        86
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmeng/laolq_00050",
+      "size": [
+        254,
+        205
+      ],
+      "rotation": 0,
+      "offset": [
+        91,
+        88
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmeng/laolq_00051",
+      "size": [
+        254,
+        205
+      ],
+      "rotation": 0,
+      "offset": [
+        116,
+        89
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

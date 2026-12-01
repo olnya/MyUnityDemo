@@ -1,0 +1,85 @@
+{
+  "id": "76c142af-a7a2-466c-ac77-7c375dacf000",
+  "bundle": "common",
+  "source": "assets/assets/common/import/76/76c142af-a7a2-466c-ac77-7c375dacf000.json",
+  "original_resource_path": "ui/uiSpine/chuilian/chuilian",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_chuilian_chuilian__common__76c142af",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_chuilian_chuilian__common__76c142af/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_chuilian_chuilian__common__76c142af/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_chuilian_chuilian__common__76c142af/images",
+  "spine_version": "3.8.79",
+  "bones": 1,
+  "slots": 1,
+  "animations": [
+    "Animation1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 2,
+  "images_created": 2,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "duanzao01",
+      "attachment_size": [
+        720,
+        772
+      ],
+      "atlas_original": [
+        360,
+        386
+      ]
+    },
+    {
+      "attachment": "duanzao02",
+      "attachment_size": [
+        720,
+        772
+      ],
+      "atlas_original": [
+        360,
+        386
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "1cdccf18bccfefde68dca0e8641a4ec81ffd6829d582ac2b5e2d1bfee562c9ca",
+  "original_skeleton_sha256": "607b987b32d0b164049530dcbbf9611f1239c4a372beb2deffe95182411cc589",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "duanzao01",
+      "size": [
+        360,
+        386
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "duanzao02",
+      "size": [
+        360,
+        386
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

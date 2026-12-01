@@ -1,0 +1,356 @@
+{
+  "skeleton": {
+    "hash": "TieKDLWfdjFfsw4dfTD2dipGkOQ",
+    "spine": "3.8.79",
+    "x": -228.48,
+    "y": -227.79,
+    "width": 450,
+    "height": 450,
+    "images": "./images/",
+    "audio": "E:/暴走/螺旋丸"
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root",
+      "x": -3.48,
+      "y": -2.79
+    },
+    {
+      "name": "bone2",
+      "parent": "root",
+      "x": -5.7,
+      "y": 5.96
+    }
+  ],
+  "slots": [
+    {
+      "name": "daoguang0001",
+      "bone": "bone",
+      "attachment": "daoguang_05"
+    },
+    {
+      "name": "shouji_00",
+      "bone": "bone2",
+      "attachment": "shouji_06",
+      "blend": "additive"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "daoguang0001": {
+          "daoguang_00": {
+            "width": 450,
+            "height": 450
+          },
+          "daoguang_01": {
+            "width": 450,
+            "height": 450
+          },
+          "daoguang_02": {
+            "width": 450,
+            "height": 450
+          },
+          "daoguang_03": {
+            "width": 450,
+            "height": 450
+          },
+          "daoguang_04": {
+            "width": 450,
+            "height": 450
+          },
+          "daoguang_05": {
+            "width": 450,
+            "height": 450
+          }
+        },
+        "shouji_00": {
+          "shouji_00": {
+            "width": 200,
+            "height": 200
+          },
+          "shouji_01": {
+            "width": 200,
+            "height": 200
+          },
+          "shouji_02": {
+            "width": 200,
+            "height": 200
+          },
+          "shouji_03": {
+            "width": 200,
+            "height": 200
+          },
+          "shouji_04": {
+            "width": 200,
+            "height": 200
+          },
+          "shouji_05": {
+            "width": 200,
+            "height": 200
+          },
+          "shouji_06": {
+            "width": 200,
+            "height": 200
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "hit": {}
+  },
+  "animations": {
+    "QdaoguangA": {
+      "slots": {
+        "daoguang0001": {
+          "attachment": [
+            {
+              "name": "daoguang_00"
+            },
+            {
+              "time": 0.0333,
+              "name": "daoguang_01"
+            },
+            {
+              "time": 0.0667,
+              "name": "daoguang_02"
+            },
+            {
+              "time": 0.1,
+              "name": "daoguang_03"
+            },
+            {
+              "time": 0.1667,
+              "name": "daoguang_04"
+            },
+            {
+              "time": 0.2333,
+              "name": "daoguang_05"
+            },
+            {
+              "time": 0.3,
+              "name": null
+            }
+          ]
+        },
+        "shouji_00": {
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 0.0333,
+              "name": "shouji_00"
+            },
+            {
+              "time": 0.0667,
+              "name": "shouji_01"
+            },
+            {
+              "time": 0.1,
+              "name": "shouji_02"
+            },
+            {
+              "time": 0.1333,
+              "name": "shouji_03"
+            },
+            {
+              "time": 0.1667,
+              "name": "shouji_04"
+            },
+            {
+              "time": 0.2,
+              "name": "shouji_05"
+            },
+            {
+              "time": 0.2333,
+              "name": "shouji_06"
+            },
+            {
+              "time": 0.2667,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone": {
+          "rotate": [
+            {
+              "angle": 161.96
+            }
+          ],
+          "translate": [
+            {
+              "x": 14.72,
+              "y": 133.63
+            }
+          ],
+          "scale": [
+            {
+              "x": 1.895,
+              "y": 1.115
+            }
+          ]
+        },
+        "bone2": {
+          "rotate": [
+            {
+              "time": 0.0333,
+              "angle": 15.67
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.0333,
+              "x": -84.09,
+              "y": -2.8
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.0333,
+              "x": 2.5,
+              "y": 2.5
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "time": 0.0333,
+          "name": "hit"
+        }
+      ]
+    },
+    "QdaoguangB": {
+      "slots": {
+        "daoguang0001": {
+          "attachment": [
+            {
+              "name": "daoguang_00"
+            },
+            {
+              "time": 0.0333,
+              "name": "daoguang_01"
+            },
+            {
+              "time": 0.0667,
+              "name": "daoguang_02"
+            },
+            {
+              "time": 0.1,
+              "name": "daoguang_03"
+            },
+            {
+              "time": 0.1667,
+              "name": "daoguang_04"
+            },
+            {
+              "time": 0.2333,
+              "name": "daoguang_05"
+            },
+            {
+              "time": 0.3,
+              "name": null
+            }
+          ]
+        },
+        "shouji_00": {
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 0.0333,
+              "name": "shouji_00"
+            },
+            {
+              "time": 0.0667,
+              "name": "shouji_01"
+            },
+            {
+              "time": 0.1,
+              "name": "shouji_02"
+            },
+            {
+              "time": 0.1333,
+              "name": "shouji_03"
+            },
+            {
+              "time": 0.1667,
+              "name": "shouji_04"
+            },
+            {
+              "time": 0.2,
+              "name": "shouji_05"
+            },
+            {
+              "time": 0.2333,
+              "name": "shouji_06"
+            },
+            {
+              "time": 0.2667,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone": {
+          "rotate": [
+            {
+              "angle": 130.63
+            }
+          ],
+          "translate": [
+            {
+              "x": 20.1,
+              "y": 274.95
+            }
+          ],
+          "scale": [
+            {
+              "x": 1.5,
+              "y": 1.2
+            }
+          ]
+        },
+        "bone2": {
+          "rotate": [
+            {
+              "time": 0.0333,
+              "angle": -65.18
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.0333,
+              "x": -144.41,
+              "y": 270.39
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.0333,
+              "x": 2.5,
+              "y": 2.5
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "time": 0.0333,
+          "name": "hit"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,371 @@
+{
+  "id": "552aff4e-3930-49ff-b140-4e3816d7039b",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/55/552aff4e-3930-49ff-b140-4e3816d7039b.json",
+  "original_resource_path": "tx/JianTaijitx1/JianTaijitx1",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_JianTaijitx1_JianTaijitx1__singlebattle__552aff4e",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_JianTaijitx1_JianTaijitx1__singlebattle__552aff4e/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_JianTaijitx1_JianTaijitx1__singlebattle__552aff4e/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_JianTaijitx1_JianTaijitx1__singlebattle__552aff4e/images",
+  "spine_version": "3.8.79",
+  "bones": 6,
+  "slots": 5,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 13,
+  "images_created": 13,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "manroujty",
+      "attachment_size": [
+        70,
+        410
+      ],
+      "atlas_original": [
+        21,
+        123
+      ]
+    },
+    {
+      "attachment": "manroujty",
+      "attachment_size": [
+        70,
+        410
+      ],
+      "atlas_original": [
+        21,
+        123
+      ]
+    },
+    {
+      "attachment": "manroujty",
+      "attachment_size": [
+        70,
+        410
+      ],
+      "atlas_original": [
+        21,
+        123
+      ]
+    },
+    {
+      "attachment": "taijij1_00",
+      "attachment_size": [
+        300,
+        240
+      ],
+      "atlas_original": [
+        90,
+        72
+      ]
+    },
+    {
+      "attachment": "taijij1_01",
+      "attachment_size": [
+        300,
+        240
+      ],
+      "atlas_original": [
+        90,
+        72
+      ]
+    },
+    {
+      "attachment": "taijij1_02",
+      "attachment_size": [
+        300,
+        240
+      ],
+      "atlas_original": [
+        90,
+        72
+      ]
+    },
+    {
+      "attachment": "taijij1_03",
+      "attachment_size": [
+        300,
+        240
+      ],
+      "atlas_original": [
+        90,
+        72
+      ]
+    },
+    {
+      "attachment": "taijij1_04",
+      "attachment_size": [
+        300,
+        240
+      ],
+      "atlas_original": [
+        90,
+        72
+      ]
+    },
+    {
+      "attachment": "taijij1_05",
+      "attachment_size": [
+        300,
+        240
+      ],
+      "atlas_original": [
+        90,
+        72
+      ]
+    },
+    {
+      "attachment": "taijijg1_00",
+      "attachment_size": [
+        512,
+        150
+      ],
+      "atlas_original": [
+        154,
+        45
+      ]
+    },
+    {
+      "attachment": "taijijg1_01",
+      "attachment_size": [
+        512,
+        150
+      ],
+      "atlas_original": [
+        154,
+        45
+      ]
+    },
+    {
+      "attachment": "taijijg1_02",
+      "attachment_size": [
+        512,
+        150
+      ],
+      "atlas_original": [
+        154,
+        45
+      ]
+    },
+    {
+      "attachment": "taijijg1_03",
+      "attachment_size": [
+        512,
+        150
+      ],
+      "atlas_original": [
+        154,
+        45
+      ]
+    },
+    {
+      "attachment": "taijijg1_04",
+      "attachment_size": [
+        512,
+        150
+      ],
+      "atlas_original": [
+        154,
+        45
+      ]
+    },
+    {
+      "attachment": "taijijg1_05",
+      "attachment_size": [
+        512,
+        150
+      ],
+      "atlas_original": [
+        154,
+        45
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "51468d2ba6c9fd4c8758da8a156c01f97ea07cbc38a04c4ee954e7b82e81b14e",
+  "original_skeleton_sha256": "5fd9b57c02058dee2d2eb84030d38c7d773abc61a3dae5060bbbc27dfed6f467",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "manroujty",
+      "size": [
+        21,
+        123
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "taijij1_00",
+      "size": [
+        90,
+        72
+      ],
+      "rotation": 90,
+      "offset": [
+        16,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "taijij1_01",
+      "size": [
+        90,
+        72
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "taijij1_02",
+      "size": [
+        90,
+        72
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "taijij1_03",
+      "size": [
+        90,
+        72
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "taijij1_04",
+      "size": [
+        90,
+        72
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "taijij1_05",
+      "size": [
+        90,
+        72
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "taijijg1_00",
+      "size": [
+        154,
+        45
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "taijijg1_01",
+      "size": [
+        154,
+        45
+      ],
+      "rotation": 0,
+      "offset": [
+        17,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "taijijg1_02",
+      "size": [
+        154,
+        45
+      ],
+      "rotation": 0,
+      "offset": [
+        38,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "taijijg1_03",
+      "size": [
+        154,
+        45
+      ],
+      "rotation": 0,
+      "offset": [
+        48,
+        18
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "taijijg1_04",
+      "size": [
+        154,
+        45
+      ],
+      "rotation": 0,
+      "offset": [
+        89,
+        19
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "taijijg1_05",
+      "size": [
+        154,
+        45
+      ],
+      "rotation": 0,
+      "offset": [
+        104,
+        19
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

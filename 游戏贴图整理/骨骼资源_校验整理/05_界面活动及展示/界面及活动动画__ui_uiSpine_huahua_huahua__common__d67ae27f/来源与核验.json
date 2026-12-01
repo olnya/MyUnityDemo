@@ -1,0 +1,264 @@
+{
+  "id": "d67ae27f-8bec-4f20-bcd6-cf1c46935a63",
+  "bundle": "common",
+  "source": "assets/assets/common/import/d6/d67ae27f-8bec-4f20-bcd6-cf1c46935a63.json",
+  "original_resource_path": "ui/uiSpine/huahua/huahua",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_huahua_huahua__common__d67ae27f",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_huahua_huahua__common__d67ae27f/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_huahua_huahua__common__d67ae27f/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_huahua_huahua__common__d67ae27f/images",
+  "spine_version": "3.8.79",
+  "bones": 8,
+  "slots": 10,
+  "animations": [
+    "Animation"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 9,
+  "images_created": 9,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "HH_hua1",
+      "attachment_size": [
+        299,
+        278
+      ],
+      "atlas_original": [
+        150,
+        139
+      ]
+    },
+    {
+      "attachment": "HH_hua2",
+      "attachment_size": [
+        411,
+        316
+      ],
+      "atlas_original": [
+        206,
+        158
+      ]
+    },
+    {
+      "attachment": "HH_huaban",
+      "attachment_size": [
+        720,
+        458
+      ],
+      "atlas_original": [
+        360,
+        229
+      ]
+    },
+    {
+      "attachment": "HH_huabi",
+      "attachment_size": [
+        132,
+        208
+      ],
+      "atlas_original": [
+        66,
+        104
+      ]
+    },
+    {
+      "attachment": "HH_shen",
+      "attachment_size": [
+        246,
+        226
+      ],
+      "atlas_original": [
+        123,
+        113
+      ]
+    },
+    {
+      "attachment": "HH_shou1",
+      "attachment_size": [
+        174,
+        188
+      ],
+      "atlas_original": [
+        87,
+        94
+      ]
+    },
+    {
+      "attachment": "HH_shou2",
+      "attachment_size": [
+        165,
+        93
+      ],
+      "atlas_original": [
+        83,
+        47
+      ]
+    },
+    {
+      "attachment": "HH_shou2",
+      "attachment_size": [
+        165,
+        93
+      ],
+      "atlas_original": [
+        83,
+        47
+      ]
+    },
+    {
+      "attachment": "HH_tou",
+      "attachment_size": [
+        317,
+        272
+      ],
+      "atlas_original": [
+        159,
+        136
+      ]
+    },
+    {
+      "attachment": "XZ_qiang",
+      "attachment_size": [
+        72,
+        48
+      ],
+      "atlas_original": [
+        36,
+        24
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "543d05c094b8e49f4a0ff1ed7837a56725d4f772eed74aac8ad00cf2692b09c1",
+  "original_skeleton_sha256": "624393ca38b3531394244c003fea5da0fe2b9488fd5033f4b19ac571d9586752",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "HH_hua1",
+      "size": [
+        150,
+        139
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "HH_hua2",
+      "size": [
+        206,
+        158
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "HH_huaban",
+      "size": [
+        360,
+        229
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "HH_huabi",
+      "size": [
+        66,
+        104
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "HH_shen",
+      "size": [
+        123,
+        113
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "HH_shou1",
+      "size": [
+        87,
+        94
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "HH_shou2",
+      "size": [
+        83,
+        47
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "HH_tou",
+      "size": [
+        159,
+        136
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "XZ_qiang",
+      "size": [
+        36,
+        24
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

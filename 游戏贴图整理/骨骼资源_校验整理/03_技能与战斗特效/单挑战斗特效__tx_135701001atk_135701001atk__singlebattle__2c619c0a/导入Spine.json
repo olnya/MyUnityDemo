@@ -1,0 +1,960 @@
+{
+  "skeleton": {
+    "hash": "xAN1Br68CZGFEu0LrodQeUJ8OdM",
+    "spine": "3.8.79",
+    "images": "./images/",
+    "audio": "D:/暴走/暴走新单人/拳/拳脚(绝招）/./拳脚(绝招）"
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.5,
+      "scaleY": 0.5
+    },
+    {
+      "name": "zhongxin",
+      "parent": "root"
+    },
+    {
+      "name": "135701",
+      "parent": "zhongxin"
+    },
+    {
+      "name": "135702gj",
+      "parent": "135701"
+    },
+    {
+      "name": "135702gj2",
+      "parent": "135701"
+    },
+    {
+      "name": "135702gj3",
+      "parent": "135701"
+    },
+    {
+      "name": "135702gj4",
+      "parent": "135701"
+    },
+    {
+      "name": "135702gj5",
+      "parent": "135701"
+    }
+  ],
+  "slots": [
+    {
+      "name": "quanTX/135702/135702hy_00",
+      "bone": "135702gj"
+    },
+    {
+      "name": "quanTX/135702/135702zk_00",
+      "bone": "135702gj5"
+    },
+    {
+      "name": "quanTX/135702/135702huan_00",
+      "bone": "135702gj2"
+    },
+    {
+      "name": "quanTX/135702/135702zhua_00",
+      "bone": "135702gj3"
+    },
+    {
+      "name": "quanTX/135702/135702zk2_00",
+      "bone": "135702gj4"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "quanTX/135702/135702huan_00": {
+          "quanTX/135702/135702huan_00": {
+            "width": 580,
+            "height": 180
+          }
+        },
+        "quanTX/135702/135702hy_00": {
+          "quanTX/135702/135702hy_00": {
+            "width": 420,
+            "height": 420
+          },
+          "quanTX/135702/135702hy_01": {
+            "width": 420,
+            "height": 420
+          },
+          "quanTX/135702/135702hy_02": {
+            "width": 420,
+            "height": 420
+          },
+          "quanTX/135702/135702hy_03": {
+            "width": 420,
+            "height": 420
+          },
+          "quanTX/135702/135702hy_04": {
+            "width": 420,
+            "height": 420
+          },
+          "quanTX/135702/135702hy_05": {
+            "width": 420,
+            "height": 420
+          },
+          "quanTX/135702/135702hy_06": {
+            "width": 420,
+            "height": 420
+          },
+          "quanTX/135702/135702hy_07": {
+            "width": 420,
+            "height": 420
+          },
+          "quanTX/135702/135702hy_08": {
+            "width": 420,
+            "height": 420
+          },
+          "quanTX/135702/135702hy_09": {
+            "width": 420,
+            "height": 420
+          },
+          "quanTX/135702/135702hy_10": {
+            "width": 420,
+            "height": 420
+          },
+          "quanTX/135702/135702hy_11": {
+            "width": 420,
+            "height": 420
+          },
+          "quanTX/135702/135702hy_12": {
+            "width": 420,
+            "height": 420
+          }
+        },
+        "quanTX/135702/135702zhua_00": {
+          "quanTX/135702/135702zhua_00": {
+            "y": 0.5,
+            "width": 60,
+            "height": 67
+          }
+        },
+        "quanTX/135702/135702zk2_00": {
+          "quanTX/135702/135702zk2_00": {
+            "width": 500,
+            "height": 270
+          },
+          "quanTX/135702/135702zk2_02": {
+            "width": 500,
+            "height": 270
+          },
+          "quanTX/135702/135702zk2_04": {
+            "width": 500,
+            "height": 270
+          },
+          "quanTX/135702/135702zk2_06": {
+            "width": 500,
+            "height": 270
+          },
+          "quanTX/135702/135702zk2_08": {
+            "width": 500,
+            "height": 270
+          },
+          "quanTX/135702/135702zk2_10": {
+            "width": 500,
+            "height": 270
+          },
+          "quanTX/135702/135702zk2_12": {
+            "width": 500,
+            "height": 270
+          },
+          "quanTX/135702/135702zk2_14": {
+            "width": 500,
+            "height": 270
+          },
+          "quanTX/135702/135702zk2_16": {
+            "width": 500,
+            "height": 270
+          }
+        },
+        "quanTX/135702/135702zk_00": {
+          "quanTX/135702/135702zk_00": {
+            "width": 260,
+            "height": 260
+          },
+          "quanTX/135702/135702zk_02": {
+            "width": 260,
+            "height": 260
+          },
+          "quanTX/135702/135702zk_04": {
+            "width": 260,
+            "height": 260
+          },
+          "quanTX/135702/135702zk_06": {
+            "width": 260,
+            "height": 260
+          },
+          "quanTX/135702/135702zk_08": {
+            "width": 260,
+            "height": 260
+          },
+          "quanTX/135702/135702zk_10": {
+            "width": 260,
+            "height": 260
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "1": {
+      "slots": {
+        "quanTX/135702/135702huan_00": {
+          "color": [
+            {
+              "time": 1.6,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.7333,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 1.5333,
+              "name": "quanTX/135702/135702huan_00"
+            },
+            {
+              "time": 2.1667,
+              "name": "quanTX/135702/135702huan_00"
+            }
+          ]
+        },
+        "quanTX/135702/135702hy_00": {
+          "color": [
+            {
+              "time": 1.5,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.9333,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 1.0667,
+              "name": "quanTX/135702/135702hy_00"
+            },
+            {
+              "time": 1.1,
+              "name": "quanTX/135702/135702hy_01"
+            },
+            {
+              "time": 1.1333,
+              "name": "quanTX/135702/135702hy_02"
+            },
+            {
+              "time": 1.1667,
+              "name": "quanTX/135702/135702hy_03"
+            },
+            {
+              "time": 1.2,
+              "name": "quanTX/135702/135702hy_04"
+            },
+            {
+              "time": 1.2333,
+              "name": "quanTX/135702/135702hy_05"
+            },
+            {
+              "time": 1.2667,
+              "name": "quanTX/135702/135702hy_06"
+            },
+            {
+              "time": 1.3,
+              "name": "quanTX/135702/135702hy_07"
+            },
+            {
+              "time": 1.3333,
+              "name": "quanTX/135702/135702hy_08"
+            },
+            {
+              "time": 1.3667,
+              "name": "quanTX/135702/135702hy_09"
+            },
+            {
+              "time": 1.4,
+              "name": "quanTX/135702/135702hy_10"
+            },
+            {
+              "time": 1.4333,
+              "name": "quanTX/135702/135702hy_11"
+            },
+            {
+              "time": 1.4667,
+              "name": "quanTX/135702/135702hy_12"
+            },
+            {
+              "time": 1.5,
+              "name": "quanTX/135702/135702hy_00"
+            },
+            {
+              "time": 1.5333,
+              "name": "quanTX/135702/135702hy_01"
+            },
+            {
+              "time": 1.5667,
+              "name": "quanTX/135702/135702hy_02"
+            },
+            {
+              "time": 1.6,
+              "name": "quanTX/135702/135702hy_03"
+            },
+            {
+              "time": 1.6333,
+              "name": "quanTX/135702/135702hy_04"
+            },
+            {
+              "time": 1.6667,
+              "name": "quanTX/135702/135702hy_05"
+            },
+            {
+              "time": 1.7,
+              "name": "quanTX/135702/135702hy_06"
+            },
+            {
+              "time": 1.7333,
+              "name": "quanTX/135702/135702hy_07"
+            },
+            {
+              "time": 1.7667,
+              "name": "quanTX/135702/135702hy_08"
+            },
+            {
+              "time": 1.8,
+              "name": "quanTX/135702/135702hy_09"
+            },
+            {
+              "time": 1.8333,
+              "name": "quanTX/135702/135702hy_10"
+            },
+            {
+              "time": 1.8667,
+              "name": "quanTX/135702/135702hy_11"
+            },
+            {
+              "time": 1.9,
+              "name": "quanTX/135702/135702hy_12"
+            },
+            {
+              "time": 1.9333,
+              "name": "quanTX/135702/135702hy_00"
+            },
+            {
+              "time": 2.1667,
+              "name": "quanTX/135702/135702hy_00"
+            }
+          ]
+        },
+        "quanTX/135702/135702zhua_00": {
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 2.1667,
+              "name": null
+            }
+          ]
+        },
+        "quanTX/135702/135702zk2_00": {
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 1.6,
+              "name": "quanTX/135702/135702zk2_00"
+            },
+            {
+              "time": 1.6333,
+              "name": "quanTX/135702/135702zk2_02"
+            },
+            {
+              "time": 1.6667,
+              "name": "quanTX/135702/135702zk2_04"
+            },
+            {
+              "time": 1.7,
+              "name": "quanTX/135702/135702zk2_06"
+            },
+            {
+              "time": 1.7333,
+              "name": "quanTX/135702/135702zk2_08"
+            },
+            {
+              "time": 1.7667,
+              "name": "quanTX/135702/135702zk2_10"
+            },
+            {
+              "time": 1.8,
+              "name": "quanTX/135702/135702zk2_12"
+            },
+            {
+              "time": 1.8333,
+              "name": "quanTX/135702/135702zk2_14"
+            },
+            {
+              "time": 1.8667,
+              "name": "quanTX/135702/135702zk2_16"
+            },
+            {
+              "time": 1.9,
+              "name": null
+            },
+            {
+              "time": 2.1667,
+              "name": null
+            }
+          ]
+        },
+        "quanTX/135702/135702zk_00": {
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 1.5333,
+              "name": "quanTX/135702/135702zk_00"
+            },
+            {
+              "time": 1.5667,
+              "name": "quanTX/135702/135702zk_02"
+            },
+            {
+              "time": 1.6,
+              "name": "quanTX/135702/135702zk_04"
+            },
+            {
+              "time": 1.6333,
+              "name": "quanTX/135702/135702zk_06"
+            },
+            {
+              "time": 1.6667,
+              "name": "quanTX/135702/135702zk_08"
+            },
+            {
+              "time": 1.7,
+              "name": "quanTX/135702/135702zk_10"
+            },
+            {
+              "time": 1.7333,
+              "name": null
+            },
+            {
+              "time": 2.1667,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "135701": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667
+            }
+          ]
+        },
+        "root": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6333,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.9333,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6333,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.9333,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6333,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.9333,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667
+            }
+          ]
+        },
+        "zhongxin": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667
+            }
+          ],
+          "translate": [
+            {
+              "x": 1743.48,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667,
+              "x": 1743.48
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667
+            }
+          ]
+        },
+        "135702gj": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.0667,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.5,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.5333,
+              "angle": -13.42,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667,
+              "angle": -13.42
+            }
+          ],
+          "translate": [
+            {
+              "x": 63.58,
+              "y": 1430.64,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.0667,
+              "x": 63.58,
+              "y": 1430.64,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.5,
+              "x": 63.58,
+              "y": 1430.64,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.5333,
+              "x": 166.94,
+              "y": 1120.56,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667,
+              "x": 166.94,
+              "y": 1120.56
+            }
+          ],
+          "scale": [
+            {
+              "x": 4,
+              "y": 4,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.0667,
+              "x": 4,
+              "y": 4,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.5,
+              "x": 4,
+              "y": 4,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667,
+              "x": 4,
+              "y": 4
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.0667,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.5,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667
+            }
+          ]
+        },
+        "135702gj2": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.5333,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667
+            }
+          ],
+          "translate": [
+            {
+              "x": 385.26,
+              "y": 523.62,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.5333,
+              "x": 385.26,
+              "y": 523.62,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667,
+              "x": 385.26,
+              "y": 523.62
+            }
+          ],
+          "scale": [
+            {
+              "x": 3,
+              "y": 3,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.5333,
+              "x": 3,
+              "y": 3
+            },
+            {
+              "time": 1.6,
+              "x": 10,
+              "y": 10
+            },
+            {
+              "time": 1.7333,
+              "x": 11,
+              "y": 11,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667,
+              "x": 11,
+              "y": 11
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.5333,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667
+            }
+          ]
+        },
+        "135702gj5": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.5333,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667
+            }
+          ],
+          "translate": [
+            {
+              "x": 373.56,
+              "y": 596.1,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.5333,
+              "x": 373.56,
+              "y": 596.1,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667,
+              "x": 373.56,
+              "y": 596.1
+            }
+          ],
+          "scale": [
+            {
+              "x": 4,
+              "y": 4,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.5333,
+              "x": 4,
+              "y": 4,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667,
+              "x": 4,
+              "y": 4
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.5333,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667
+            }
+          ]
+        },
+        "135702gj4": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.6,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667
+            }
+          ],
+          "translate": [
+            {
+              "x": 294.08,
+              "y": 524.57,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.6,
+              "x": 294.08,
+              "y": 524.57,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667,
+              "x": 294.08,
+              "y": 524.57
+            }
+          ],
+          "scale": [
+            {
+              "x": 4,
+              "y": 4,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.6,
+              "x": 4,
+              "y": 4,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667,
+              "x": 4,
+              "y": 4
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.6,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667
+            }
+          ]
+        },
+        "135702gj3": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 2.1667
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 2.1667
+        }
+      ]
+    }
+  }
+}

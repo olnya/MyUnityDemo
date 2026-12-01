@@ -1,0 +1,663 @@
+{
+  "skeleton": {
+    "hash": "MIzJ0SXbc167vOcZ3nwLwW2x6uc",
+    "spine": "3.8.79",
+    "x": -343.32,
+    "y": -229.05,
+    "width": 685,
+    "height": 473,
+    "images": "./images/",
+    "audio": "D:/孙健/孙健（工作）/新单人动画/images"
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root",
+      "x": -8.18,
+      "y": 27.15
+    },
+    {
+      "name": "bone2",
+      "parent": "root",
+      "x": -0.5,
+      "y": 46.67
+    },
+    {
+      "name": "bone3",
+      "parent": "bone2",
+      "x": 2.67,
+      "y": 3.48
+    }
+  ],
+  "slots": [
+    {
+      "name": "dice_biaopan",
+      "bone": "bone",
+      "attachment": "dice_biaopan"
+    },
+    {
+      "name": "dice_num",
+      "bone": "bone2",
+      "attachment": "dice_num"
+    },
+    {
+      "name": "wenhao111",
+      "bone": "bone3",
+      "attachment": "wenhao111"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "dice_biaopan": {
+          "dice_biaopan": {
+            "x": 7.36,
+            "y": -19.7,
+            "width": 685,
+            "height": 473
+          }
+        },
+        "dice_num": {
+          "dice_num": {
+            "x": -0.42,
+            "y": -1.02,
+            "width": 175,
+            "height": 175
+          }
+        },
+        "wenhao111": {
+          "wenhao111": {
+            "y": -5.5,
+            "width": 42,
+            "height": 153
+          },
+          "wenhao222": {
+            "y": -5.5,
+            "width": 42,
+            "height": 153
+          },
+          "wenhao333": {
+            "y": -5.5,
+            "width": 42,
+            "height": 153
+          },
+          "wenhao444": {
+            "y": -5.5,
+            "width": 42,
+            "height": 153
+          },
+          "wenhao555": {
+            "y": -5.5,
+            "width": 42,
+            "height": 153
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "hit": {},
+    "miss": {},
+    "stop": {}
+  },
+  "animations": {
+    "atk01": {
+      "slots": {
+        "dice_biaopan": {
+          "attachment": [
+            {
+              "name": "dice_biaopan"
+            },
+            {
+              "time": 0.2,
+              "name": "dice_biaopan"
+            }
+          ]
+        },
+        "dice_num": {
+          "attachment": [
+            {
+              "name": "dice_num"
+            },
+            {
+              "time": 0.2,
+              "name": "dice_num"
+            }
+          ]
+        },
+        "wenhao111": {
+          "attachment": [
+            {
+              "name": "wenhao111"
+            },
+            {
+              "time": 0.0333,
+              "name": "wenhao444"
+            },
+            {
+              "time": 0.0667,
+              "name": "wenhao555"
+            },
+            {
+              "time": 0.1,
+              "name": null
+            },
+            {
+              "time": 0.1333,
+              "name": "wenhao222"
+            },
+            {
+              "time": 0.1667,
+              "name": "wenhao333"
+            },
+            {
+              "time": 0.2,
+              "name": "wenhao111"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "root": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2
+            }
+          ],
+          "translate": [
+            {
+              "x": 0.7,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "x": 0.7
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2
+            }
+          ]
+        },
+        "bone": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2
+            }
+          ]
+        },
+        "bone2": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2
+            }
+          ]
+        },
+        "bone3": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.2
+        }
+      ]
+    },
+    "atk02": {
+      "slots": {
+        "dice_biaopan": {
+          "attachment": [
+            {
+              "name": "dice_biaopan"
+            },
+            {
+              "time": 0.3333,
+              "name": "dice_biaopan"
+            }
+          ]
+        },
+        "dice_num": {
+          "attachment": [
+            {
+              "name": "dice_num"
+            },
+            {
+              "time": 0.3333,
+              "name": "dice_num"
+            }
+          ]
+        },
+        "wenhao111": {
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 0.3333,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "root": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333
+            }
+          ],
+          "translate": [
+            {
+              "x": 0.7,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333,
+              "x": 0.7
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333
+            }
+          ]
+        },
+        "bone": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333
+            }
+          ]
+        },
+        "bone2": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333
+            }
+          ]
+        },
+        "bone3": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.3333
+        }
+      ]
+    },
+    "atk03": {
+      "slots": {
+        "dice_biaopan": {
+          "attachment": [
+            {
+              "name": "dice_biaopan"
+            }
+          ]
+        },
+        "dice_num": {
+          "attachment": [
+            {
+              "name": "dice_num"
+            }
+          ]
+        },
+        "wenhao111": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "root": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333
+            }
+          ],
+          "translate": [
+            {
+              "x": 0.7,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333,
+              "x": 0.7
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333
+            }
+          ]
+        },
+        "bone": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333
+            }
+          ]
+        },
+        "bone2": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333
+            }
+          ]
+        },
+        "bone3": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {}
+      ]
+    }
+  }
+}

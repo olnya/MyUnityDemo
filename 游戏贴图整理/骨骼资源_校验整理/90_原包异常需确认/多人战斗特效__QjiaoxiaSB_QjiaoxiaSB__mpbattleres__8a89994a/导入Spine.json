@@ -1,0 +1,165 @@
+{
+  "skeleton": {
+    "hash": "HEsRh2qt3qmip8XfeNW1Y5Haevo",
+    "spine": "3.8.79",
+    "x": 791.24,
+    "y": 161,
+    "width": 900,
+    "height": 900,
+    "images": "./images/",
+    "audio": "E:/暴走/水上漂"
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "QjiaoxiaSB",
+      "parent": "root",
+      "x": 1241.24,
+      "y": 611,
+      "scaleX": 3,
+      "scaleY": 3
+    }
+  ],
+  "slots": [
+    {
+      "name": "QjiaoxiaSB",
+      "bone": "QjiaoxiaSB",
+      "attachment": "shuishangpiao_11"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "QjiaoxiaSB": {
+          "shuishangpiao_00": {
+            "width": 300,
+            "height": 300
+          },
+          "shuishangpiao_01": {
+            "width": 300,
+            "height": 300
+          },
+          "shuishangpiao_02": {
+            "width": 300,
+            "height": 300
+          },
+          "shuishangpiao_03": {
+            "width": 300,
+            "height": 300
+          },
+          "shuishangpiao_04": {
+            "width": 300,
+            "height": 300
+          },
+          "shuishangpiao_05": {
+            "width": 300,
+            "height": 300
+          },
+          "shuishangpiao_06": {
+            "width": 300,
+            "height": 300
+          },
+          "shuishangpiao_07": {
+            "width": 300,
+            "height": 300
+          },
+          "shuishangpiao_08": {
+            "width": 300,
+            "height": 300
+          },
+          "shuishangpiao_09": {
+            "width": 300,
+            "height": 300
+          },
+          "shuishangpiao_10": {
+            "width": 300,
+            "height": 300
+          },
+          "shuishangpiao_11": {
+            "width": 300,
+            "height": 300
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "QjiaoxiaSBA": {
+      "slots": {
+        "QjiaoxiaSB": {
+          "attachment": [
+            {
+              "name": "shuishangpiao_00"
+            },
+            {
+              "time": 0.0667,
+              "name": "shuishangpiao_01"
+            },
+            {
+              "time": 0.1333,
+              "name": "shuishangpiao_02"
+            },
+            {
+              "time": 0.2,
+              "name": "shuishangpiao_03"
+            },
+            {
+              "time": 0.2667,
+              "name": "shuishangpiao_04"
+            },
+            {
+              "time": 0.3333,
+              "name": "shuishangpiao_05"
+            },
+            {
+              "time": 0.4,
+              "name": "shuishangpiao_06"
+            },
+            {
+              "time": 0.4667,
+              "name": "shuishangpiao_07"
+            },
+            {
+              "time": 0.5333,
+              "name": "shuishangpiao_08"
+            },
+            {
+              "time": 0.6,
+              "name": "shuishangpiao_09"
+            },
+            {
+              "time": 0.6667,
+              "name": "shuishangpiao_10"
+            },
+            {
+              "time": 0.7333,
+              "name": "shuishangpiao_11"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "QjiaoxiaSB": {
+          "rotate": [
+            {}
+          ],
+          "translate": [
+            {
+              "x": -1241.24,
+              "y": -611
+            }
+          ],
+          "scale": [
+            {}
+          ],
+          "shear": [
+            {}
+          ]
+        }
+      }
+    }
+  }
+}

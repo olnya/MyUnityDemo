@@ -1,0 +1,970 @@
+{
+  "id": "2bf2e8f0-f37a-4b3e-a587-aacb68f18078",
+  "bundle": "common",
+  "source": "assets/assets/common/import/2b/2bf2e8f0-f37a-4b3e-a587-aacb68f18078.json",
+  "original_resource_path": "ui/uiSpine/friend/unique skill1",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_friend_unique skill1__common__2bf2e8f0",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_friend_unique skill1__common__2bf2e8f0/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_friend_unique skill1__common__2bf2e8f0/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_friend_unique skill1__common__2bf2e8f0/images",
+  "spine_version": "3.8.79",
+  "bones": 14,
+  "slots": 11,
+  "animations": [
+    "unique skill"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 32,
+  "images_created": 32,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "Speedlined_glow_00",
+      "attachment_size": [
+        64,
+        64
+      ],
+      "atlas_original": [
+        58,
+        58
+      ]
+    },
+    {
+      "attachment": "Speedlined_smoke_00",
+      "attachment_size": [
+        136,
+        97
+      ],
+      "atlas_original": [
+        122,
+        87
+      ]
+    },
+    {
+      "attachment": "Speedlined_smoke_01",
+      "attachment_size": [
+        136,
+        97
+      ],
+      "atlas_original": [
+        122,
+        87
+      ]
+    },
+    {
+      "attachment": "Speedlined_smoke_02",
+      "attachment_size": [
+        136,
+        97
+      ],
+      "atlas_original": [
+        122,
+        87
+      ]
+    },
+    {
+      "attachment": "Speedlined_smoke_03",
+      "attachment_size": [
+        136,
+        97
+      ],
+      "atlas_original": [
+        122,
+        87
+      ]
+    },
+    {
+      "attachment": "Speedlined_smoke_04",
+      "attachment_size": [
+        136,
+        97
+      ],
+      "atlas_original": [
+        122,
+        87
+      ]
+    },
+    {
+      "attachment": "Speedlined_smoke_05",
+      "attachment_size": [
+        136,
+        97
+      ],
+      "atlas_original": [
+        122,
+        87
+      ]
+    },
+    {
+      "attachment": "Speedlined_smoke_06",
+      "attachment_size": [
+        136,
+        97
+      ],
+      "atlas_original": [
+        122,
+        87
+      ]
+    },
+    {
+      "attachment": "Speedlined_smoke_07",
+      "attachment_size": [
+        136,
+        97
+      ],
+      "atlas_original": [
+        122,
+        87
+      ]
+    },
+    {
+      "attachment": "Speedlined_smoke_08",
+      "attachment_size": [
+        136,
+        97
+      ],
+      "atlas_original": [
+        122,
+        87
+      ]
+    },
+    {
+      "attachment": "Speedlined_smoke_09",
+      "attachment_size": [
+        136,
+        97
+      ],
+      "atlas_original": [
+        122,
+        87
+      ]
+    },
+    {
+      "attachment": "Speedlined_smoke_10",
+      "attachment_size": [
+        136,
+        97
+      ],
+      "atlas_original": [
+        122,
+        87
+      ]
+    },
+    {
+      "attachment": "Speedlined_smoke_11",
+      "attachment_size": [
+        136,
+        97
+      ],
+      "atlas_original": [
+        122,
+        87
+      ]
+    },
+    {
+      "attachment": "Speedlined_smoke_12",
+      "attachment_size": [
+        136,
+        97
+      ],
+      "atlas_original": [
+        122,
+        87
+      ]
+    },
+    {
+      "attachment": "Speedlined_smoke_13",
+      "attachment_size": [
+        136,
+        97
+      ],
+      "atlas_original": [
+        122,
+        87
+      ]
+    },
+    {
+      "attachment": "Speedlined_smoke_14",
+      "attachment_size": [
+        136,
+        97
+      ],
+      "atlas_original": [
+        122,
+        87
+      ]
+    },
+    {
+      "attachment": "Speedlined_smoke_00",
+      "attachment_size": [
+        136,
+        97
+      ],
+      "atlas_original": [
+        122,
+        87
+      ]
+    },
+    {
+      "attachment": "Speedlined_smoke_01",
+      "attachment_size": [
+        136,
+        97
+      ],
+      "atlas_original": [
+        122,
+        87
+      ]
+    },
+    {
+      "attachment": "Speedlined_smoke_02",
+      "attachment_size": [
+        136,
+        97
+      ],
+      "atlas_original": [
+        122,
+        87
+      ]
+    },
+    {
+      "attachment": "Speedlined_smoke_03",
+      "attachment_size": [
+        136,
+        97
+      ],
+      "atlas_original": [
+        122,
+        87
+      ]
+    },
+    {
+      "attachment": "Speedlined_smoke_04",
+      "attachment_size": [
+        136,
+        97
+      ],
+      "atlas_original": [
+        122,
+        87
+      ]
+    },
+    {
+      "attachment": "Speedlined_smoke_05",
+      "attachment_size": [
+        136,
+        97
+      ],
+      "atlas_original": [
+        122,
+        87
+      ]
+    },
+    {
+      "attachment": "Speedlined_smoke_06",
+      "attachment_size": [
+        136,
+        97
+      ],
+      "atlas_original": [
+        122,
+        87
+      ]
+    },
+    {
+      "attachment": "Speedlined_smoke_07",
+      "attachment_size": [
+        136,
+        97
+      ],
+      "atlas_original": [
+        122,
+        87
+      ]
+    },
+    {
+      "attachment": "Speedlined_smoke_08",
+      "attachment_size": [
+        136,
+        97
+      ],
+      "atlas_original": [
+        122,
+        87
+      ]
+    },
+    {
+      "attachment": "Speedlined_smoke_09",
+      "attachment_size": [
+        136,
+        97
+      ],
+      "atlas_original": [
+        122,
+        87
+      ]
+    },
+    {
+      "attachment": "Speedlined_smoke_10",
+      "attachment_size": [
+        136,
+        97
+      ],
+      "atlas_original": [
+        122,
+        87
+      ]
+    },
+    {
+      "attachment": "Speedlined_smoke_11",
+      "attachment_size": [
+        136,
+        97
+      ],
+      "atlas_original": [
+        122,
+        87
+      ]
+    },
+    {
+      "attachment": "Speedlined_smoke_12",
+      "attachment_size": [
+        136,
+        97
+      ],
+      "atlas_original": [
+        122,
+        87
+      ]
+    },
+    {
+      "attachment": "Speedlined_smoke_13",
+      "attachment_size": [
+        136,
+        97
+      ],
+      "atlas_original": [
+        122,
+        87
+      ]
+    },
+    {
+      "attachment": "Speedlined_smoke_14",
+      "attachment_size": [
+        136,
+        97
+      ],
+      "atlas_original": [
+        122,
+        87
+      ]
+    },
+    {
+      "attachment": "Speedlinedi_01",
+      "attachment_size": [
+        360,
+        128
+      ],
+      "atlas_original": [
+        324,
+        115
+      ]
+    },
+    {
+      "attachment": "Speedlinedi_03",
+      "attachment_size": [
+        360,
+        128
+      ],
+      "atlas_original": [
+        324,
+        115
+      ]
+    },
+    {
+      "attachment": "Speedlinedi_05",
+      "attachment_size": [
+        360,
+        128
+      ],
+      "atlas_original": [
+        324,
+        115
+      ]
+    },
+    {
+      "attachment": "Speedlinedi_07",
+      "attachment_size": [
+        360,
+        128
+      ],
+      "atlas_original": [
+        324,
+        115
+      ]
+    },
+    {
+      "attachment": "Speedlinedi_09",
+      "attachment_size": [
+        360,
+        128
+      ],
+      "atlas_original": [
+        324,
+        115
+      ]
+    },
+    {
+      "attachment": "Speedlinedi_11",
+      "attachment_size": [
+        360,
+        128
+      ],
+      "atlas_original": [
+        324,
+        115
+      ]
+    },
+    {
+      "attachment": "Speedlinedi_13",
+      "attachment_size": [
+        360,
+        128
+      ],
+      "atlas_original": [
+        324,
+        115
+      ]
+    },
+    {
+      "attachment": "Speedlinedi_15",
+      "attachment_size": [
+        360,
+        128
+      ],
+      "atlas_original": [
+        324,
+        115
+      ]
+    },
+    {
+      "attachment": "Speedlinedi_17",
+      "attachment_size": [
+        360,
+        128
+      ],
+      "atlas_original": [
+        324,
+        115
+      ]
+    },
+    {
+      "attachment": "di",
+      "attachment_size": [
+        720,
+        220
+      ],
+      "atlas_original": [
+        648,
+        198
+      ]
+    },
+    {
+      "attachment": "line2_00",
+      "attachment_size": [
+        256,
+        32
+      ],
+      "atlas_original": [
+        230,
+        29
+      ]
+    },
+    {
+      "attachment": "line1_00",
+      "attachment_size": [
+        524,
+        32
+      ],
+      "atlas_original": [
+        472,
+        29
+      ]
+    },
+    {
+      "attachment": "lizi1",
+      "attachment_size": [
+        562,
+        135
+      ],
+      "atlas_original": [
+        506,
+        122
+      ]
+    },
+    {
+      "attachment": "lizi2",
+      "attachment_size": [
+        473,
+        183
+      ],
+      "atlas_original": [
+        426,
+        165
+      ]
+    },
+    {
+      "attachment": "moji1_00",
+      "attachment_size": [
+        720,
+        80
+      ],
+      "atlas_original": [
+        648,
+        72
+      ]
+    },
+    {
+      "attachment": "moji2",
+      "attachment_size": [
+        720,
+        126
+      ],
+      "atlas_original": [
+        648,
+        113
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "6762bb97350ad3013a980de7998af4c02092be77b88d898b0916b01b532962cf",
+  "original_skeleton_sha256": "1c3aa95db0f809d02d4a4636d8e0599022b71be120c61fd8124ea4f9f8afa266",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "Speedlined_glow_00",
+      "size": [
+        58,
+        58
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        29
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Speedlined_smoke_00",
+      "size": [
+        122,
+        87
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Speedlined_smoke_01",
+      "size": [
+        122,
+        87
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Speedlined_smoke_02",
+      "size": [
+        122,
+        87
+      ],
+      "rotation": 90,
+      "offset": [
+        10,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Speedlined_smoke_03",
+      "size": [
+        122,
+        87
+      ],
+      "rotation": 0,
+      "offset": [
+        11,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Speedlined_smoke_04",
+      "size": [
+        122,
+        87
+      ],
+      "rotation": 0,
+      "offset": [
+        11,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Speedlined_smoke_05",
+      "size": [
+        122,
+        87
+      ],
+      "rotation": 0,
+      "offset": [
+        11,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Speedlined_smoke_06",
+      "size": [
+        122,
+        87
+      ],
+      "rotation": 90,
+      "offset": [
+        10,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Speedlined_smoke_07",
+      "size": [
+        122,
+        87
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Speedlined_smoke_08",
+      "size": [
+        122,
+        87
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Speedlined_smoke_09",
+      "size": [
+        122,
+        87
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Speedlined_smoke_10",
+      "size": [
+        122,
+        87
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Speedlined_smoke_11",
+      "size": [
+        122,
+        87
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Speedlined_smoke_12",
+      "size": [
+        122,
+        87
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Speedlined_smoke_13",
+      "size": [
+        122,
+        87
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Speedlined_smoke_14",
+      "size": [
+        122,
+        87
+      ],
+      "rotation": 90,
+      "offset": [
+        9,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Speedlinedi_01",
+      "size": [
+        324,
+        115
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Speedlinedi_03",
+      "size": [
+        324,
+        115
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Speedlinedi_05",
+      "size": [
+        324,
+        115
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Speedlinedi_07",
+      "size": [
+        324,
+        115
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Speedlinedi_09",
+      "size": [
+        324,
+        115
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Speedlinedi_11",
+      "size": [
+        324,
+        115
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Speedlinedi_13",
+      "size": [
+        324,
+        115
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Speedlinedi_15",
+      "size": [
+        324,
+        115
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Speedlinedi_17",
+      "size": [
+        324,
+        115
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "di",
+      "size": [
+        648,
+        198
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "line1_00",
+      "size": [
+        472,
+        29
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "line2_00",
+      "size": [
+        230,
+        29
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "lizi1",
+      "size": [
+        506,
+        122
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "lizi2",
+      "size": [
+        426,
+        165
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "moji1_00",
+      "size": [
+        648,
+        72
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "moji2",
+      "size": [
+        648,
+        113
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

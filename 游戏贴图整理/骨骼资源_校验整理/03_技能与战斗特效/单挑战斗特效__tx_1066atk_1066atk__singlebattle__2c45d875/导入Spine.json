@@ -1,0 +1,1053 @@
+{
+  "skeleton": {
+    "hash": "CjQk/V1tykH0NgDQj4rQClvuynM",
+    "spine": "3.8.79",
+    "images": "./images/",
+    "audio": "D:/暴走/暴走新单人/拳/拳脚(绝招）"
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.5,
+      "scaleY": 0.5
+    },
+    {
+      "name": "1066",
+      "parent": "root"
+    },
+    {
+      "name": "1066fo",
+      "parent": "1066"
+    },
+    {
+      "name": "1066fo2",
+      "parent": "1066",
+      "scaleX": 3,
+      "scaleY": 3
+    },
+    {
+      "name": "1066fo3",
+      "parent": "1066"
+    },
+    {
+      "name": "1066fo4",
+      "parent": "1066"
+    },
+    {
+      "name": "1066fo5",
+      "parent": "1066"
+    }
+  ],
+  "slots": [
+    {
+      "name": "quanTX/10662/10662_yan_00",
+      "bone": "1066fo"
+    },
+    {
+      "name": "quanTX/10662/jingang_00",
+      "bone": "1066fo2"
+    },
+    {
+      "name": "quanTX/10662/1169_cy_00",
+      "bone": "1066fo4"
+    },
+    {
+      "name": "quanTX/10662/yanchen0011",
+      "bone": "1066fo3"
+    },
+    {
+      "name": "quanTX/10662/7061gangmeng_00010",
+      "bone": "1066fo5"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "quanTX/10662/10662_yan_00": {
+          "quanTX/10662/10662_yan_00": {
+            "width": 450,
+            "height": 200
+          },
+          "quanTX/10662/10662_yan_01": {
+            "width": 450,
+            "height": 200
+          },
+          "quanTX/10662/10662_yan_02": {
+            "width": 450,
+            "height": 200
+          },
+          "quanTX/10662/10662_yan_03": {
+            "width": 450,
+            "height": 200
+          },
+          "quanTX/10662/10662_yan_04": {
+            "width": 450,
+            "height": 200
+          },
+          "quanTX/10662/10662_yan_05": {
+            "width": 450,
+            "height": 200
+          },
+          "quanTX/10662/10662_yan_06": {
+            "width": 450,
+            "height": 200
+          },
+          "quanTX/10662/10662_yan_07": {
+            "width": 450,
+            "height": 200
+          },
+          "quanTX/10662/10662_yan_08": {
+            "width": 450,
+            "height": 200
+          },
+          "quanTX/10662/10662_yan_09": {
+            "width": 450,
+            "height": 200
+          },
+          "quanTX/10662/10662_yan_10": {
+            "width": 450,
+            "height": 200
+          },
+          "quanTX/10662/10662_yan_11": {
+            "width": 450,
+            "height": 200
+          },
+          "quanTX/10662/10662_yan_12": {
+            "width": 450,
+            "height": 200
+          },
+          "quanTX/10662/10662_yan_13": {
+            "width": 450,
+            "height": 200
+          }
+        },
+        "quanTX/10662/1169_cy_00": {
+          "quanTX/10662/1169_cy_00": {
+            "x": 0.5,
+            "width": 575,
+            "height": 256
+          },
+          "quanTX/10662/1169_cy_01": {
+            "x": 0.5,
+            "width": 575,
+            "height": 256
+          },
+          "quanTX/10662/1169_cy_02": {
+            "x": 0.5,
+            "width": 575,
+            "height": 256
+          },
+          "quanTX/10662/1169_cy_03": {
+            "x": 0.5,
+            "width": 575,
+            "height": 256
+          }
+        },
+        "quanTX/10662/7061gangmeng_00010": {
+          "quanTX/10662/7061gangmeng_00010": {
+            "width": 256,
+            "height": 256
+          },
+          "quanTX/10662/7061gangmeng_00011": {
+            "width": 256,
+            "height": 256
+          },
+          "quanTX/10662/7061gangmeng_00012": {
+            "width": 256,
+            "height": 256
+          },
+          "quanTX/10662/7061gangmeng_00013": {
+            "width": 256,
+            "height": 256
+          },
+          "quanTX/10662/7061gangmeng_00014": {
+            "width": 256,
+            "height": 256
+          },
+          "quanTX/10662/7061gangmeng_00015": {
+            "width": 256,
+            "height": 256
+          },
+          "quanTX/10662/7061gangmeng_00016": {
+            "width": 256,
+            "height": 256
+          }
+        },
+        "quanTX/10662/jingang_00": {
+          "quanTX/10662/jingang_00": {
+            "width": 550,
+            "height": 500
+          }
+        },
+        "quanTX/10662/yanchen0011": {
+          "quanTX/10662/yanchen0011": {
+            "width": 600,
+            "height": 150
+          },
+          "quanTX/10662/yanchen0012": {
+            "width": 600,
+            "height": 150
+          },
+          "quanTX/10662/yanchen0013": {
+            "width": 600,
+            "height": 150
+          },
+          "quanTX/10662/yanchen0014": {
+            "width": 600,
+            "height": 150
+          },
+          "quanTX/10662/yanchen0015": {
+            "width": 600,
+            "height": 150
+          },
+          "quanTX/10662/yanchen0016": {
+            "width": 600,
+            "height": 150
+          },
+          "quanTX/10662/yanchen0017": {
+            "width": 600,
+            "height": 150
+          },
+          "quanTX/10662/yanchen0018": {
+            "width": 600,
+            "height": 150
+          },
+          "quanTX/10662/yanchen0019": {
+            "width": 600,
+            "height": 150
+          },
+          "quanTX/10662/yanchen0020": {
+            "width": 600,
+            "height": 150
+          },
+          "quanTX/10662/yanchen0021": {
+            "width": 600,
+            "height": 150
+          },
+          "quanTX/10662/yanchen0022": {
+            "width": 600,
+            "height": 150
+          },
+          "quanTX/10662/yanchen0023": {
+            "width": 600,
+            "height": 150
+          },
+          "quanTX/10662/yanchen0024": {
+            "width": 600,
+            "height": 150
+          },
+          "quanTX/10662/yanchen0025": {
+            "width": 600,
+            "height": 150
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "1": {
+      "slots": {
+        "quanTX/10662/1169_cy_00": {
+          "color": [
+            {
+              "time": 2.5,
+              "color": "ffffffaa"
+            }
+          ],
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 2.5,
+              "name": "quanTX/10662/1169_cy_00"
+            },
+            {
+              "time": 2.5333,
+              "name": "quanTX/10662/1169_cy_01"
+            },
+            {
+              "time": 2.5667,
+              "name": "quanTX/10662/1169_cy_02"
+            },
+            {
+              "time": 2.6,
+              "name": "quanTX/10662/1169_cy_03"
+            },
+            {
+              "time": 2.6333,
+              "name": null
+            },
+            {
+              "time": 3,
+              "name": null
+            }
+          ]
+        },
+        "quanTX/10662/7061gangmeng_00010": {
+          "color": [
+            {
+              "time": 2.5667,
+              "color": "fff29aff",
+              "curve": "stepped"
+            },
+            {
+              "time": 2.6,
+              "color": "ffffffff"
+            }
+          ],
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 2.5667,
+              "name": "quanTX/10662/7061gangmeng_00010"
+            },
+            {
+              "time": 2.6,
+              "name": "quanTX/10662/7061gangmeng_00011"
+            },
+            {
+              "time": 2.6333,
+              "name": "quanTX/10662/7061gangmeng_00012"
+            },
+            {
+              "time": 2.6667,
+              "name": "quanTX/10662/7061gangmeng_00013"
+            },
+            {
+              "time": 2.7,
+              "name": "quanTX/10662/7061gangmeng_00014"
+            },
+            {
+              "time": 2.7333,
+              "name": "quanTX/10662/7061gangmeng_00015"
+            },
+            {
+              "time": 2.7667,
+              "name": "quanTX/10662/7061gangmeng_00016"
+            },
+            {
+              "time": 2.8,
+              "name": null
+            },
+            {
+              "time": 3,
+              "name": null
+            }
+          ]
+        },
+        "quanTX/10662/10662_yan_00": {
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 0.2333,
+              "name": "quanTX/10662/10662_yan_00"
+            },
+            {
+              "time": 0.2667,
+              "name": "quanTX/10662/10662_yan_01"
+            },
+            {
+              "time": 0.3,
+              "name": "quanTX/10662/10662_yan_02"
+            },
+            {
+              "time": 0.3333,
+              "name": "quanTX/10662/10662_yan_03"
+            },
+            {
+              "time": 0.3667,
+              "name": "quanTX/10662/10662_yan_04"
+            },
+            {
+              "time": 0.4,
+              "name": "quanTX/10662/10662_yan_05"
+            },
+            {
+              "time": 0.4333,
+              "name": "quanTX/10662/10662_yan_06"
+            },
+            {
+              "time": 0.4667,
+              "name": "quanTX/10662/10662_yan_07"
+            },
+            {
+              "time": 0.5,
+              "name": "quanTX/10662/10662_yan_08"
+            },
+            {
+              "time": 0.5333,
+              "name": "quanTX/10662/10662_yan_09"
+            },
+            {
+              "time": 0.5667,
+              "name": "quanTX/10662/10662_yan_10"
+            },
+            {
+              "time": 0.6,
+              "name": "quanTX/10662/10662_yan_11"
+            },
+            {
+              "time": 0.6333,
+              "name": "quanTX/10662/10662_yan_12"
+            },
+            {
+              "time": 0.6667,
+              "name": "quanTX/10662/10662_yan_13"
+            },
+            {
+              "time": 0.7,
+              "name": null
+            },
+            {
+              "time": 3,
+              "name": null
+            }
+          ]
+        },
+        "quanTX/10662/jingang_00": {
+          "color": [
+            {
+              "time": 0.1667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2667,
+              "color": "ffffffce",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4333,
+              "color": "ffffffce"
+            },
+            {
+              "time": 0.7667,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 0.1667,
+              "name": "quanTX/10662/jingang_00"
+            },
+            {
+              "time": 3,
+              "name": "quanTX/10662/jingang_00"
+            }
+          ]
+        },
+        "quanTX/10662/yanchen0011": {
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 2.5,
+              "name": "quanTX/10662/yanchen0011"
+            },
+            {
+              "time": 2.5333,
+              "name": "quanTX/10662/yanchen0012"
+            },
+            {
+              "time": 2.5667,
+              "name": "quanTX/10662/yanchen0013"
+            },
+            {
+              "time": 2.6,
+              "name": "quanTX/10662/yanchen0014"
+            },
+            {
+              "time": 2.6333,
+              "name": "quanTX/10662/yanchen0015"
+            },
+            {
+              "time": 2.6667,
+              "name": "quanTX/10662/yanchen0016"
+            },
+            {
+              "time": 2.7,
+              "name": "quanTX/10662/yanchen0017"
+            },
+            {
+              "time": 2.7333,
+              "name": "quanTX/10662/yanchen0018"
+            },
+            {
+              "time": 2.7667,
+              "name": "quanTX/10662/yanchen0019"
+            },
+            {
+              "time": 2.8,
+              "name": "quanTX/10662/yanchen0020"
+            },
+            {
+              "time": 2.8333,
+              "name": "quanTX/10662/yanchen0021"
+            },
+            {
+              "time": 2.8667,
+              "name": "quanTX/10662/yanchen0022"
+            },
+            {
+              "time": 2.9,
+              "name": "quanTX/10662/yanchen0023"
+            },
+            {
+              "time": 2.9333,
+              "name": "quanTX/10662/yanchen0024"
+            },
+            {
+              "time": 2.9667,
+              "name": "quanTX/10662/yanchen0025"
+            },
+            {
+              "time": 3,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "1066": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 3
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 3
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 3
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 3
+            }
+          ]
+        },
+        "root": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2333,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4667,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.3333,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.5667,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.9333,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.0667,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.4333,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.5,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.9333,
+              "curve": "stepped"
+            },
+            {
+              "time": 3
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2333,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4667,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.3333,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.5667,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.9333,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.0667,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.4333,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.5,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.9333,
+              "curve": "stepped"
+            },
+            {
+              "time": 3
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2333,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4667,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.3333,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.5667,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.9333,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.0667,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.4333,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.5,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.9333,
+              "curve": "stepped"
+            },
+            {
+              "time": 3
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 3
+            }
+          ]
+        },
+        "1066fo": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2333,
+              "curve": "stepped"
+            },
+            {
+              "time": 3
+            }
+          ],
+          "translate": [
+            {},
+            {
+              "time": 0.2333,
+              "x": 39.54,
+              "y": 197.68,
+              "curve": "stepped"
+            },
+            {
+              "time": 3,
+              "x": 39.54,
+              "y": 197.68
+            }
+          ],
+          "scale": [
+            {},
+            {
+              "time": 0.2333,
+              "x": 3,
+              "y": 3,
+              "curve": "stepped"
+            },
+            {
+              "time": 3,
+              "x": 3,
+              "y": 3
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2333,
+              "curve": "stepped"
+            },
+            {
+              "time": 3
+            }
+          ]
+        },
+        "1066fo2": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "curve": "stepped"
+            },
+            {
+              "time": 3
+            }
+          ],
+          "translate": [
+            {},
+            {
+              "time": 0.1667,
+              "y": 668.22,
+              "curve": "stepped"
+            },
+            {
+              "time": 3,
+              "y": 668.22
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "curve": "stepped"
+            },
+            {
+              "time": 3
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "curve": "stepped"
+            },
+            {
+              "time": 3
+            }
+          ]
+        },
+        "1066fo4": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 2.5,
+              "curve": "stepped"
+            },
+            {
+              "time": 3
+            }
+          ],
+          "translate": [
+            {},
+            {
+              "time": 2.5,
+              "x": -52.56,
+              "y": 352.88
+            },
+            {
+              "time": 2.5333,
+              "x": 307.83,
+              "y": 352.88
+            },
+            {
+              "time": 2.5667,
+              "x": 765.82,
+              "y": 352.88,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.6,
+              "x": 765.82,
+              "y": 352.88,
+              "curve": "stepped"
+            },
+            {
+              "time": 3,
+              "x": 765.82,
+              "y": 352.88
+            }
+          ],
+          "scale": [
+            {},
+            {
+              "time": 2.5,
+              "x": -3,
+              "y": -3,
+              "curve": "stepped"
+            },
+            {
+              "time": 3,
+              "x": -3,
+              "y": -3
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 2.5,
+              "curve": "stepped"
+            },
+            {
+              "time": 3
+            }
+          ]
+        },
+        "1066fo3": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 2.5,
+              "curve": "stepped"
+            },
+            {
+              "time": 3
+            }
+          ],
+          "translate": [
+            {},
+            {
+              "time": 2.5,
+              "x": 1096.17,
+              "y": 127.64
+            },
+            {
+              "time": 2.5333,
+              "x": 1351.85,
+              "y": 127.64
+            },
+            {
+              "time": 2.5667,
+              "x": 1160.09,
+              "y": 127.64
+            },
+            {
+              "time": 2.6,
+              "x": 1057.82,
+              "y": 127.64
+            },
+            {
+              "time": 2.6333,
+              "x": 993.9,
+              "y": 127.64
+            },
+            {
+              "time": 2.6667,
+              "x": 974.72,
+              "y": 127.64
+            },
+            {
+              "time": 2.9333,
+              "x": 719.04,
+              "y": 127.64,
+              "curve": "stepped"
+            },
+            {
+              "time": 3,
+              "x": 719.04,
+              "y": 127.64
+            }
+          ],
+          "scale": [
+            {},
+            {
+              "time": 2.5,
+              "x": 3,
+              "y": 3,
+              "curve": "stepped"
+            },
+            {
+              "time": 3,
+              "x": 3,
+              "y": 3
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 2.5,
+              "curve": "stepped"
+            },
+            {
+              "time": 3
+            }
+          ]
+        },
+        "1066fo5": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 2.5667,
+              "curve": "stepped"
+            },
+            {
+              "time": 3
+            }
+          ],
+          "translate": [
+            {},
+            {
+              "time": 2.5667,
+              "x": 1509.11,
+              "y": 495.53,
+              "curve": "stepped"
+            },
+            {
+              "time": 3,
+              "x": 1509.11,
+              "y": 495.53
+            }
+          ],
+          "scale": [
+            {},
+            {
+              "time": 2.5667,
+              "x": 6,
+              "y": 6,
+              "curve": "stepped"
+            },
+            {
+              "time": 3,
+              "x": 6,
+              "y": 6
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 2.5667,
+              "curve": "stepped"
+            },
+            {
+              "time": 3
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 3
+        }
+      ]
+    }
+  }
+}

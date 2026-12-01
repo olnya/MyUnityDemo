@@ -1,0 +1,158 @@
+{
+  "id": "00709e76-e131-41c5-b70c-4d670bddfc09",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/00/00709e76-e131-41c5-b70c-4d670bddfc09.json",
+  "original_resource_path": "Qlongzhuafei/Qlongzhuafei",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qlongzhuafei_Qlongzhuafei__mpbattleres__00709e76",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qlongzhuafei_Qlongzhuafei__mpbattleres__00709e76/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qlongzhuafei_Qlongzhuafei__mpbattleres__00709e76/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qlongzhuafei_Qlongzhuafei__mpbattleres__00709e76/images",
+  "spine_version": "3.8.75",
+  "bones": 8,
+  "slots": 5,
+  "animations": [
+    "QlongzhuafeiA",
+    "QlongzhuafeiB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 5,
+  "images_created": 5,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "longzhua_03",
+      "attachment_size": [
+        50,
+        49
+      ],
+      "atlas_original": [
+        16,
+        15
+      ]
+    },
+    {
+      "attachment": "longzhua_04",
+      "attachment_size": [
+        57,
+        46
+      ],
+      "atlas_original": [
+        18,
+        14
+      ]
+    },
+    {
+      "attachment": "longzhua_05",
+      "attachment_size": [
+        67,
+        62
+      ],
+      "atlas_original": [
+        21,
+        19
+      ]
+    },
+    {
+      "attachment": "longzhua_06",
+      "attachment_size": [
+        67,
+        62
+      ],
+      "atlas_original": [
+        21,
+        19
+      ]
+    },
+    {
+      "attachment": "longzhuashen",
+      "attachment_size": [
+        285,
+        313
+      ],
+      "atlas_original": [
+        88,
+        97
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "07df33d749d97a1adf364b2f67d067288a224bf16718b7a1905c1c9782600b15",
+  "original_skeleton_sha256": "9adefee04b337da1db8c7bdd2e6f7517cf0ef265040acf7700a38dcac3ad94c8",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "longzhua_03",
+      "size": [
+        16,
+        15
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "longzhua_04",
+      "size": [
+        18,
+        14
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "longzhua_06",
+      "size": [
+        21,
+        19
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "longzhua_05",
+      "size": [
+        21,
+        19
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "longzhuashen",
+      "size": [
+        88,
+        97
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

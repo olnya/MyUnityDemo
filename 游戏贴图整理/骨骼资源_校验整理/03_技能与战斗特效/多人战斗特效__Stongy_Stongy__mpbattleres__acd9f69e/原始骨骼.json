@@ -1,0 +1,217 @@
+{
+  "skeleton": {
+    "hash": "K4XSbo6VSwRJlshfaXG9uq2EJSY",
+    "spine": "3.8.79",
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "tb_0000",
+      "bone": "bone"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "tb_0000": {
+          "tb_0000": {
+            "width": 480,
+            "height": 410
+          },
+          "tb_0001": {
+            "width": 480,
+            "height": 410
+          },
+          "tb_0002": {
+            "width": 480,
+            "height": 410
+          },
+          "tb_0003": {
+            "width": 480,
+            "height": 410
+          },
+          "tb_0004": {
+            "width": 480,
+            "height": 410
+          },
+          "tb_0005": {
+            "width": 480,
+            "height": 410
+          },
+          "tb_0006": {
+            "width": 480,
+            "height": 410
+          },
+          "tb_0007": {
+            "width": 480,
+            "height": 410
+          },
+          "tb_0008": {
+            "width": 480,
+            "height": 410
+          },
+          "tb_0009": {
+            "width": 480,
+            "height": 410
+          },
+          "tb_0010": {
+            "width": 480,
+            "height": 410
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "StongyA": {
+      "slots": {
+        "tb_0000": {
+          "attachment": [
+            {
+              "name": "tb_0000"
+            },
+            {
+              "time": 0.0333,
+              "name": "tb_0001"
+            },
+            {
+              "time": 0.0667,
+              "name": "tb_0002"
+            },
+            {
+              "time": 0.1,
+              "name": "tb_0003"
+            },
+            {
+              "time": 0.1333,
+              "name": "tb_0004"
+            },
+            {
+              "time": 0.1667,
+              "name": "tb_0005"
+            },
+            {
+              "time": 0.2,
+              "name": "tb_0006"
+            },
+            {
+              "time": 0.2333,
+              "name": "tb_0007"
+            },
+            {
+              "time": 0.2667,
+              "name": "tb_0008"
+            },
+            {
+              "time": 0.3,
+              "name": "tb_0009"
+            },
+            {
+              "time": 0.3333,
+              "name": "tb_0010"
+            },
+            {
+              "time": 0.3667,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3667
+            }
+          ],
+          "translate": [
+            {
+              "x": 41.75,
+              "y": 205.95,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3667,
+              "x": 41.75,
+              "y": 205.95
+            }
+          ],
+          "scale": [
+            {
+              "x": 1.5,
+              "y": 1.5,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3667,
+              "x": 1.5,
+              "y": 1.5
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3667
+            }
+          ]
+        },
+        "root": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.3
+        }
+      ]
+    }
+  }
+}

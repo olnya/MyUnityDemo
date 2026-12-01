@@ -1,0 +1,103 @@
+{
+  "skeleton": {
+    "hash": "YcOw+MbpawCda/2RK4e2EWZiMd8",
+    "spine": "3.8.75",
+    "x": -63.14,
+    "y": 168.17,
+    "width": 180,
+    "height": 20,
+    "images": "",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root"
+    },
+    {
+      "name": "bone2",
+      "parent": "bone",
+      "length": 129.02,
+      "rotation": 89.55,
+      "x": -0.58,
+      "y": 177
+    }
+  ],
+  "slots": [
+    {
+      "name": "zidan0001",
+      "bone": "bone2",
+      "attachment": "zidan0002"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "zidan0001": {
+          "zidan0001": {
+            "x": 1.23,
+            "y": -30,
+            "rotation": -89.55,
+            "width": 180,
+            "height": 20
+          },
+          "zidan0002": {
+            "x": 1.38,
+            "y": -27.44,
+            "rotation": -89.55,
+            "width": 180,
+            "height": 20
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "TzdanA": {
+      "slots": {
+        "zidan0001": {
+          "attachment": [
+            {
+              "name": "zidan0001"
+            },
+            {
+              "time": 0.0333,
+              "name": "zidan0002"
+            },
+            {
+              "time": 0.0667,
+              "name": "zidan0002"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone2": {
+          "scale": [
+            {
+              "x": 1.5,
+              "y": 1.5
+            }
+          ]
+        },
+        "root": {
+          "translate": [
+            {
+              "y": 158.06
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.0667
+        }
+      ]
+    }
+  }
+}

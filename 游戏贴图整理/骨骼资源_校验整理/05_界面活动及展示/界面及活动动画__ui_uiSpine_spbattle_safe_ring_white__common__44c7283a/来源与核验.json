@@ -1,0 +1,49 @@
+{
+  "id": "44c7283a-3bbe-4228-bf3f-1d4414fe0391",
+  "bundle": "common",
+  "source": "assets/assets/common/import/44/44c7283a-3bbe-4228-bf3f-1d4414fe0391.json",
+  "original_resource_path": "ui/uiSpine/spbattle/safe_ring_white",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_spbattle_safe_ring_white__common__44c7283a",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_spbattle_safe_ring_white__common__44c7283a/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_spbattle_safe_ring_white__common__44c7283a/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_spbattle_safe_ring_white__common__44c7283a/images",
+  "spine_version": "3.8.79",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "safe_ring_whiteA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "a078c9668ea95bf08183cde4bf84877a965501e91c575c85f526b8d5f22f26aa",
+  "original_skeleton_sha256": "16e9e465b9dbd9e53657621f9f8d611a49b399a0ab4556505f44864780a50934",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "safe_ringgl_00",
+      "size": [
+        386,
+        386
+      ],
+      "rotation": 0,
+      "offset": [
+        18,
+        19
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": "e3da9f4f-5823-4b6c-867b-816e4b3999c9",
+  "bundle": "dollBundle",
+  "source": "assets/assets/dollBundle/import/e3/e3da9f4f-5823-4b6c-867b-816e4b3999c9.json",
+  "original_resource_path": "resource/doll/doll_draw",
+  "title": "抓娃娃动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/抓娃娃动画__resource_doll_doll_draw__dollBundle__e3da9f4f",
+  "skeleton_file": "05_界面活动及展示/抓娃娃动画__resource_doll_doll_draw__dollBundle__e3da9f4f/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/抓娃娃动画__resource_doll_doll_draw__dollBundle__e3da9f4f/图集.atlas",
+  "images_dir": "05_界面活动及展示/抓娃娃动画__resource_doll_doll_draw__dollBundle__e3da9f4f/images",
+  "spine_version": "3.8.79",
+  "bones": 6,
+  "slots": 5,
+  "animations": [
+    "doll_draw"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 12,
+  "images_created": 12,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "efc595af3b32326b48f583d7e92ac288a25f025340c1335d011ae85b9ce1df72",
+  "original_skeleton_sha256": "ca894950005c805ea0db57ab41dd7d552459b0ff11324234d2add4474ffa8b6b",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "doll_draw_hange_00",
+      "size": [
+        110,
+        118
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_draw_quan_00",
+      "size": [
+        140,
+        140
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_hook_roll_light_00",
+      "size": [
+        100,
+        60
+      ],
+      "rotation": 0,
+      "offset": [
+        50,
+        43
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_hook_roll_light_01",
+      "size": [
+        100,
+        60
+      ],
+      "rotation": 90,
+      "offset": [
+        31,
+        37
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_hook_roll_light_02",
+      "size": [
+        100,
+        60
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        17
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_hook_roll_light_03",
+      "size": [
+        100,
+        60
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_hook_roll_light_04",
+      "size": [
+        100,
+        60
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_hook_roll_light_05",
+      "size": [
+        100,
+        60
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_hook_roll_light_06",
+      "size": [
+        100,
+        60
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_hook_roll_light_07",
+      "size": [
+        100,
+        60
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_hook_roll_light_08",
+      "size": [
+        100,
+        60
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_hook_roll_light_09",
+      "size": [
+        100,
+        60
+      ],
+      "rotation": 0,
+      "offset": [
+        7,
+        5
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

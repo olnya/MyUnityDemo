@@ -1,0 +1,62 @@
+{
+  "id": "2c0b75a0-217c-43e4-9eb6-bd0def843207",
+  "bundle": "common",
+  "source": "assets/assets/common/import/2c/2c0b75a0-217c-43e4-9eb6-bd0def843207.json",
+  "original_resource_path": "ui/uiSpine/mapExplore/black/tusk_track",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_mapExplore_black_tusk_track__common__2c0b75a0",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_mapExplore_black_tusk_track__common__2c0b75a0/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_mapExplore_black_tusk_track__common__2c0b75a0/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_mapExplore_black_tusk_track__common__2c0b75a0/images",
+  "spine_version": "3.8.79",
+  "bones": 5,
+  "slots": 4,
+  "animations": [
+    "tusk_track"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 2,
+  "images_created": 2,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "dc434bcc200c0a690616685730cdda6bf0e1f950665887700f24482297630d0d",
+  "original_skeleton_sha256": "7eef518f549bbd597f6aaeb46a5bef618c86901fdf51688a829d728c7803723b",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "tusk_track_1",
+      "size": [
+        54,
+        34
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tusk_track_2",
+      "size": [
+        38,
+        51
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        1
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

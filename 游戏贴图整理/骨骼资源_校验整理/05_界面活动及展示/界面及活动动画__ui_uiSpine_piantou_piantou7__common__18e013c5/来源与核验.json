@@ -1,0 +1,638 @@
+{
+  "id": "18e013c5-2f1a-436f-8c6e-708cb2a873ec",
+  "bundle": "common",
+  "source": "assets/assets/common/import/18/18e013c5-2f1a-436f-8c6e-708cb2a873ec.json",
+  "original_resource_path": "ui/uiSpine/piantou/piantou7",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_piantou_piantou7__common__18e013c5",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_piantou_piantou7__common__18e013c5/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_piantou_piantou7__common__18e013c5/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_piantou_piantou7__common__18e013c5/images",
+  "spine_version": "3.8.79",
+  "bones": 15,
+  "slots": 25,
+  "animations": [
+    "piantou7",
+    "piantou7_end"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 25,
+  "images_created": 25,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "01",
+      "attachment_size": [
+        72,
+        128
+      ],
+      "atlas_original": [
+        36,
+        64
+      ]
+    },
+    {
+      "attachment": "P07_01_01",
+      "attachment_size": [
+        1304,
+        418
+      ],
+      "atlas_original": [
+        652,
+        209
+      ]
+    },
+    {
+      "attachment": "P07_01_02",
+      "attachment_size": [
+        1294,
+        406
+      ],
+      "atlas_original": [
+        647,
+        203
+      ]
+    },
+    {
+      "attachment": "P07_01_02_2",
+      "attachment_size": [
+        815,
+        410
+      ],
+      "atlas_original": [
+        408,
+        205
+      ]
+    },
+    {
+      "attachment": "P07_01_03",
+      "attachment_size": [
+        397,
+        212
+      ],
+      "atlas_original": [
+        199,
+        106
+      ]
+    },
+    {
+      "attachment": "P07_01_04",
+      "attachment_size": [
+        431,
+        229
+      ],
+      "atlas_original": [
+        216,
+        115
+      ]
+    },
+    {
+      "attachment": "P07_02_01",
+      "attachment_size": [
+        769,
+        481
+      ],
+      "atlas_original": [
+        385,
+        241
+      ]
+    },
+    {
+      "attachment": "P07_02_02",
+      "attachment_size": [
+        762,
+        469
+      ],
+      "atlas_original": [
+        381,
+        235
+      ]
+    },
+    {
+      "attachment": "P07_02_03",
+      "attachment_size": [
+        443,
+        223
+      ],
+      "atlas_original": [
+        222,
+        112
+      ]
+    },
+    {
+      "attachment": "P07_03_03",
+      "attachment_size": [
+        1440,
+        708
+      ],
+      "atlas_original": [
+        720,
+        354
+      ]
+    },
+    {
+      "attachment": "P07_03_031",
+      "attachment_size": [
+        1440,
+        1684
+      ],
+      "atlas_original": [
+        720,
+        842
+      ]
+    },
+    {
+      "attachment": "P07_04_01",
+      "attachment_size": [
+        1440,
+        1186
+      ],
+      "atlas_original": [
+        720,
+        593
+      ]
+    },
+    {
+      "attachment": "P07_04_02",
+      "attachment_size": [
+        864,
+        1092
+      ],
+      "atlas_original": [
+        432,
+        546
+      ]
+    },
+    {
+      "attachment": "P07_04_02_1",
+      "attachment_size": [
+        1440,
+        1684
+      ],
+      "atlas_original": [
+        720,
+        842
+      ]
+    },
+    {
+      "attachment": "P07_04_03",
+      "attachment_size": [
+        1440,
+        1176
+      ],
+      "atlas_original": [
+        720,
+        588
+      ]
+    },
+    {
+      "attachment": "P07_04_05",
+      "attachment_size": [
+        1440,
+        1176
+      ],
+      "atlas_original": [
+        720,
+        588
+      ]
+    },
+    {
+      "attachment": "P07_04_06",
+      "attachment_size": [
+        271,
+        256
+      ],
+      "atlas_original": [
+        136,
+        128
+      ]
+    },
+    {
+      "attachment": "P07_04_07",
+      "attachment_size": [
+        271,
+        281
+      ],
+      "atlas_original": [
+        136,
+        141
+      ]
+    },
+    {
+      "attachment": "P07_04_08",
+      "attachment_size": [
+        288,
+        276
+      ],
+      "atlas_original": [
+        144,
+        138
+      ]
+    },
+    {
+      "attachment": "P07_04_09",
+      "attachment_size": [
+        237,
+        300
+      ],
+      "atlas_original": [
+        119,
+        150
+      ]
+    },
+    {
+      "attachment": "P07_05_01",
+      "attachment_size": [
+        654,
+        414
+      ],
+      "atlas_original": [
+        327,
+        207
+      ]
+    },
+    {
+      "attachment": "P07_05_02",
+      "attachment_size": [
+        393,
+        473
+      ],
+      "atlas_original": [
+        197,
+        237
+      ]
+    },
+    {
+      "attachment": "P07_05_03",
+      "attachment_size": [
+        648,
+        401
+      ],
+      "atlas_original": [
+        324,
+        201
+      ]
+    },
+    {
+      "attachment": "P07_05_04",
+      "attachment_size": [
+        429,
+        222
+      ],
+      "atlas_original": [
+        215,
+        111
+      ]
+    },
+    {
+      "attachment": "Pheidi",
+      "attachment_size": [
+        144,
+        100
+      ],
+      "atlas_original": [
+        72,
+        50
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "c10ecd90cdeccb97363c6f3b2d46f48d0ab8c6936f9427d4768d177a3f420834",
+  "original_skeleton_sha256": "d6061b13d3e59a26a1d751126e5a5200ce6e9737dcbcba7fef3a6a884cfe0119",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "01",
+      "size": [
+        36,
+        64
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P07_01_01",
+      "size": [
+        652,
+        209
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P07_01_02",
+      "size": [
+        647,
+        203
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P07_01_02_2",
+      "size": [
+        408,
+        205
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P07_01_03",
+      "size": [
+        199,
+        106
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P07_01_04",
+      "size": [
+        216,
+        115
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P07_02_01",
+      "size": [
+        385,
+        241
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P07_02_02",
+      "size": [
+        381,
+        235
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P07_02_03",
+      "size": [
+        222,
+        112
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P07_03_03",
+      "size": [
+        720,
+        354
+      ],
+      "rotation": 90,
+      "offset": [
+        240,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P07_03_031",
+      "size": [
+        720,
+        842
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        19
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P07_04_01",
+      "size": [
+        720,
+        593
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P07_04_02",
+      "size": [
+        432,
+        546
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P07_04_02_1",
+      "size": [
+        720,
+        842
+      ],
+      "rotation": 90,
+      "offset": [
+        215,
+        65
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P07_04_03",
+      "size": [
+        720,
+        588
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P07_04_05",
+      "size": [
+        720,
+        588
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P07_04_06",
+      "size": [
+        136,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P07_04_07",
+      "size": [
+        136,
+        141
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P07_04_08",
+      "size": [
+        144,
+        138
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P07_04_09",
+      "size": [
+        119,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P07_05_01",
+      "size": [
+        327,
+        207
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P07_05_02",
+      "size": [
+        197,
+        237
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P07_05_03",
+      "size": [
+        324,
+        201
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P07_05_04",
+      "size": [
+        215,
+        111
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Pheidi",
+      "size": [
+        72,
+        50
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

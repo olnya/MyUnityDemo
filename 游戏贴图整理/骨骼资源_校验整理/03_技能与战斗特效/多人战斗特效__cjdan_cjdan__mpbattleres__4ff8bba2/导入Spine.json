@@ -1,0 +1,93 @@
+{
+  "skeleton": {
+    "hash": "KciZbVndM9ScfuSC8cfl/dRqwCI",
+    "spine": "3.8.79",
+    "x": -100,
+    "y": -100,
+    "width": 200,
+    "height": 200,
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "images/cjdan_jc",
+      "bone": "bone",
+      "attachment": "images/cjdan_jc"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "images/cjdan_jc": {
+          "images/cjdan_jc": {
+            "width": 200,
+            "height": 200
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "cjdanA": {
+      "bones": {
+        "bone": {
+          "rotate": [
+            {},
+            {
+              "time": 0.3333,
+              "angle": 180
+            },
+            {
+              "time": 0.6667
+            }
+          ],
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {}
+          ],
+          "shear": [
+            {}
+          ]
+        }
+      }
+    },
+    "cjdanB": {
+      "bones": {
+        "bone": {
+          "rotate": [
+            {},
+            {
+              "time": 0.3333,
+              "angle": 180
+            },
+            {
+              "time": 0.6667
+            }
+          ],
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {}
+          ],
+          "shear": [
+            {}
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "id": "baefd27d-df8f-4943-ac4b-95561dc304a9",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/ba/baefd27d-df8f-4943-ac4b-95561dc304a9.json",
+  "original_resource_path": "tx/DaoFiretx2/DaoFiretx2",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_DaoFiretx2_DaoFiretx2__singlebattle__baefd27d",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_DaoFiretx2_DaoFiretx2__singlebattle__baefd27d/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_DaoFiretx2_DaoFiretx2__singlebattle__baefd27d/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_DaoFiretx2_DaoFiretx2__singlebattle__baefd27d/images",
+  "spine_version": "3.8.79",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 8,
+  "images_created": 8,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "texiao/lieyandao/htwo_00003",
+      "attachment_size": [
+        340,
+        220
+      ],
+      "atlas_original": [
+        272,
+        176
+      ]
+    },
+    {
+      "attachment": "texiao/lieyandao/htwo_00004",
+      "attachment_size": [
+        340,
+        220
+      ],
+      "atlas_original": [
+        272,
+        176
+      ]
+    },
+    {
+      "attachment": "texiao/lieyandao/htwo_00005",
+      "attachment_size": [
+        340,
+        220
+      ],
+      "atlas_original": [
+        272,
+        176
+      ]
+    },
+    {
+      "attachment": "texiao/lieyandao/htwo_00006",
+      "attachment_size": [
+        340,
+        220
+      ],
+      "atlas_original": [
+        272,
+        176
+      ]
+    },
+    {
+      "attachment": "texiao/lieyandao/htwo_00008",
+      "attachment_size": [
+        340,
+        220
+      ],
+      "atlas_original": [
+        272,
+        176
+      ]
+    },
+    {
+      "attachment": "texiao/lieyandao/htwo_00010",
+      "attachment_size": [
+        340,
+        220
+      ],
+      "atlas_original": [
+        272,
+        176
+      ]
+    },
+    {
+      "attachment": "texiao/lieyandao/htwo_00011",
+      "attachment_size": [
+        340,
+        220
+      ],
+      "atlas_original": [
+        272,
+        176
+      ]
+    },
+    {
+      "attachment": "texiao/lieyandao/sam_00000",
+      "attachment_size": [
+        320,
+        225
+      ],
+      "atlas_original": [
+        256,
+        180
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "1c89a8ddb6a94944d479ded7744a3ccb566e08319380314fd8935f3598d0d002",
+  "original_skeleton_sha256": "a45fb3371ebdf6ff960ab261a0a1a9b9a4453c5fb2062c5cdbaba58cac65694e",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "texiao/lieyandao/htwo_00003",
+      "size": [
+        272,
+        176
+      ],
+      "rotation": 0,
+      "offset": [
+        26,
+        57
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/lieyandao/htwo_00004",
+      "size": [
+        272,
+        176
+      ],
+      "rotation": 90,
+      "offset": [
+        40,
+        43
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/lieyandao/htwo_00005",
+      "size": [
+        272,
+        176
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/lieyandao/htwo_00006",
+      "size": [
+        272,
+        176
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/lieyandao/htwo_00008",
+      "size": [
+        272,
+        176
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/lieyandao/htwo_00010",
+      "size": [
+        272,
+        176
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/lieyandao/htwo_00011",
+      "size": [
+        272,
+        176
+      ],
+      "rotation": 0,
+      "offset": [
+        28,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/lieyandao/sam_00000",
+      "size": [
+        256,
+        180
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        4
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "e5b31fb9-df38-480b-9860-cb4b670865a3",
+  "bundle": "monolopBundle",
+  "source": "assets/assets/monolopBundle/import/e5/e5b31fb9-df38-480b-9860-cb4b670865a3.json",
+  "original_resource_path": "dafuweng/upanddown",
+  "title": "大富翁动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/大富翁动画__dafuweng_upanddown__monolopBundle__e5b31fb9",
+  "skeleton_file": "05_界面活动及展示/大富翁动画__dafuweng_upanddown__monolopBundle__e5b31fb9/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/大富翁动画__dafuweng_upanddown__monolopBundle__e5b31fb9/图集.atlas",
+  "images_dir": "05_界面活动及展示/大富翁动画__dafuweng_upanddown__monolopBundle__e5b31fb9/images",
+  "spine_version": "3.8.79",
+  "bones": 3,
+  "slots": 3,
+  "animations": [
+    "arrow_down",
+    "arrow_up"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 2,
+  "images_created": 2,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "8b4d8cdcc0222521ee4ee28ecd83ce7446d03179d186c3dc024bbf25523a4192",
+  "original_skeleton_sha256": "70c3539dcbd611e2f65d6b6ec81bcd076f02d7c1d94ad8f5e5940adf73d80e41",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "down",
+      "size": [
+        35,
+        50
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "up",
+      "size": [
+        28,
+        48
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        2
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

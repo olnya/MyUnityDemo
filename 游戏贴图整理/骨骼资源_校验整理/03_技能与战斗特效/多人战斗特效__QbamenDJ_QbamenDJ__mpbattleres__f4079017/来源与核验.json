@@ -1,0 +1,493 @@
+{
+  "id": "f4079017-63b0-4213-ba57-718f3b8a6e9e",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/f4/f4079017-63b0-4213-ba57-718f3b8a6e9e.json",
+  "original_resource_path": "QbamenDJ/QbamenDJ",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__QbamenDJ_QbamenDJ__mpbattleres__f4079017",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__QbamenDJ_QbamenDJ__mpbattleres__f4079017/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__QbamenDJ_QbamenDJ__mpbattleres__f4079017/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__QbamenDJ_QbamenDJ__mpbattleres__f4079017/images",
+  "spine_version": "3.8.75",
+  "bones": 3,
+  "slots": 2,
+  "animations": [
+    "QbamenDJA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 19,
+  "images_created": 19,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "bamen_02",
+      "attachment_size": [
+        200,
+        300
+      ],
+      "atlas_original": [
+        62,
+        93
+      ]
+    },
+    {
+      "attachment": "bamen_03",
+      "attachment_size": [
+        200,
+        300
+      ],
+      "atlas_original": [
+        62,
+        93
+      ]
+    },
+    {
+      "attachment": "bamen_04",
+      "attachment_size": [
+        200,
+        300
+      ],
+      "atlas_original": [
+        62,
+        93
+      ]
+    },
+    {
+      "attachment": "bamen_05",
+      "attachment_size": [
+        200,
+        300
+      ],
+      "atlas_original": [
+        62,
+        93
+      ]
+    },
+    {
+      "attachment": "bamen_06",
+      "attachment_size": [
+        200,
+        300
+      ],
+      "atlas_original": [
+        62,
+        93
+      ]
+    },
+    {
+      "attachment": "bamen_07",
+      "attachment_size": [
+        200,
+        300
+      ],
+      "atlas_original": [
+        62,
+        93
+      ]
+    },
+    {
+      "attachment": "bamen_08",
+      "attachment_size": [
+        200,
+        300
+      ],
+      "atlas_original": [
+        62,
+        93
+      ]
+    },
+    {
+      "attachment": "bamen_09",
+      "attachment_size": [
+        200,
+        300
+      ],
+      "atlas_original": [
+        62,
+        93
+      ]
+    },
+    {
+      "attachment": "bamen_10",
+      "attachment_size": [
+        200,
+        300
+      ],
+      "atlas_original": [
+        62,
+        93
+      ]
+    },
+    {
+      "attachment": "bamen_11",
+      "attachment_size": [
+        200,
+        300
+      ],
+      "atlas_original": [
+        62,
+        93
+      ]
+    },
+    {
+      "attachment": "bamen_12",
+      "attachment_size": [
+        200,
+        300
+      ],
+      "atlas_original": [
+        62,
+        93
+      ]
+    },
+    {
+      "attachment": "bamen_13",
+      "attachment_size": [
+        200,
+        300
+      ],
+      "atlas_original": [
+        62,
+        93
+      ]
+    },
+    {
+      "attachment": "bamen_14",
+      "attachment_size": [
+        200,
+        300
+      ],
+      "atlas_original": [
+        62,
+        93
+      ]
+    },
+    {
+      "attachment": "baoqi_02",
+      "attachment_size": [
+        251,
+        251
+      ],
+      "atlas_original": [
+        78,
+        78
+      ]
+    },
+    {
+      "attachment": "baoqi_03",
+      "attachment_size": [
+        251,
+        251
+      ],
+      "atlas_original": [
+        78,
+        78
+      ]
+    },
+    {
+      "attachment": "baoqi_04",
+      "attachment_size": [
+        251,
+        251
+      ],
+      "atlas_original": [
+        78,
+        78
+      ]
+    },
+    {
+      "attachment": "baoqi_05",
+      "attachment_size": [
+        251,
+        251
+      ],
+      "atlas_original": [
+        78,
+        78
+      ]
+    },
+    {
+      "attachment": "baoqi_06",
+      "attachment_size": [
+        251,
+        251
+      ],
+      "atlas_original": [
+        78,
+        78
+      ]
+    },
+    {
+      "attachment": "baoqi_07",
+      "attachment_size": [
+        251,
+        251
+      ],
+      "atlas_original": [
+        78,
+        78
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "8bfa61860a51587004481a284e943848277a5af20fb6d31f485989ac80acd908",
+  "original_skeleton_sha256": "32e84169b69d98fbaa2bc699a294bec340334fa9cfd422deae1e068243fd5d26",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "bamen_02",
+      "size": [
+        62,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        7,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bamen_03",
+      "size": [
+        62,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bamen_04",
+      "size": [
+        62,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bamen_05",
+      "size": [
+        62,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bamen_06",
+      "size": [
+        62,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bamen_07",
+      "size": [
+        62,
+        93
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bamen_08",
+      "size": [
+        62,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bamen_09",
+      "size": [
+        62,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bamen_10",
+      "size": [
+        62,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bamen_11",
+      "size": [
+        62,
+        93
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bamen_12",
+      "size": [
+        62,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bamen_13",
+      "size": [
+        62,
+        93
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bamen_14",
+      "size": [
+        62,
+        93
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baoqi_02",
+      "size": [
+        78,
+        78
+      ],
+      "rotation": 90,
+      "offset": [
+        28,
+        23
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baoqi_03",
+      "size": [
+        78,
+        78
+      ],
+      "rotation": 0,
+      "offset": [
+        19,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baoqi_04",
+      "size": [
+        78,
+        78
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baoqi_05",
+      "size": [
+        78,
+        78
+      ],
+      "rotation": 0,
+      "offset": [
+        15,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baoqi_06",
+      "size": [
+        78,
+        78
+      ],
+      "rotation": 0,
+      "offset": [
+        15,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baoqi_07",
+      "size": [
+        78,
+        78
+      ],
+      "rotation": 90,
+      "offset": [
+        15,
+        10
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

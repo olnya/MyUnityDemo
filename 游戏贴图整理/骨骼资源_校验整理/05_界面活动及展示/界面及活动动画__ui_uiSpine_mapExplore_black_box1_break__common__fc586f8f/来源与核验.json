@@ -1,0 +1,193 @@
+{
+  "id": "fc586f8f-2897-4059-84b8-64e653ba9d2d",
+  "bundle": "common",
+  "source": "assets/assets/common/import/fc/fc586f8f-2897-4059-84b8-64e653ba9d2d.json",
+  "original_resource_path": "ui/uiSpine/mapExplore/black/box1_break",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_mapExplore_black_box1_break__common__fc586f8f",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_mapExplore_black_box1_break__common__fc586f8f/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_mapExplore_black_box1_break__common__fc586f8f/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_mapExplore_black_box1_break__common__fc586f8f/images",
+  "spine_version": "3.8.79",
+  "bones": 8,
+  "slots": 7,
+  "animations": [
+    "broken",
+    "stand"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 12,
+  "images_created": 12,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "1a728abcf9eeae1e3440f72b7586133ee93bce7f5fceebea066bf6c58e2b11e5",
+  "original_skeleton_sha256": "2be05ba841b5d15e7a5d9066cba10695fbf61e27cfb70a70ae4da2b2ed584d3c",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "box1_break",
+      "size": [
+        120,
+        120
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "box1_break1",
+      "size": [
+        120,
+        120
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "suipian1",
+      "size": [
+        52,
+        41
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "suipian2",
+      "size": [
+        52,
+        34
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "suipian3",
+      "size": [
+        56,
+        43
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "suipian4",
+      "size": [
+        43,
+        30
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "suipian5",
+      "size": [
+        61,
+        53
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "suipian6",
+      "size": [
+        95,
+        69
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "中箱",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "中箱2",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "破损小箱",
+      "size": [
+        80,
+        80
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "破损小箱2",
+      "size": [
+        80,
+        80
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        4
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "id": "fb6cc142-7e78-4c8a-a328-f591ca2316a7",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/fb/fb6cc142-7e78-4c8a-a328-f591ca2316a7.json",
+  "original_resource_path": "Q115901001/Q115901001",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Q115901001_Q115901001__mpbattleres__fb6cc142",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Q115901001_Q115901001__mpbattleres__fb6cc142/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Q115901001_Q115901001__mpbattleres__fb6cc142/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Q115901001_Q115901001__mpbattleres__fb6cc142/images",
+  "spine_version": "3.8.79",
+  "bones": 4,
+  "slots": 3,
+  "animations": [
+    "Q115901001A",
+    "Q115901001B"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 8,
+  "images_created": 8,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "heiqi_00",
+      "attachment_size": [
+        585,
+        566
+      ],
+      "atlas_original": [
+        181,
+        175
+      ]
+    },
+    {
+      "attachment": "heiqi2_00",
+      "attachment_size": [
+        350,
+        345
+      ],
+      "atlas_original": [
+        109,
+        107
+      ]
+    },
+    {
+      "attachment": "huagong_00",
+      "attachment_size": [
+        250,
+        200
+      ],
+      "atlas_original": [
+        78,
+        62
+      ]
+    },
+    {
+      "attachment": "huagong_01",
+      "attachment_size": [
+        250,
+        200
+      ],
+      "atlas_original": [
+        78,
+        62
+      ]
+    },
+    {
+      "attachment": "huagong_02",
+      "attachment_size": [
+        250,
+        200
+      ],
+      "atlas_original": [
+        78,
+        62
+      ]
+    },
+    {
+      "attachment": "huagong_03",
+      "attachment_size": [
+        250,
+        200
+      ],
+      "atlas_original": [
+        78,
+        62
+      ]
+    },
+    {
+      "attachment": "huagong_04",
+      "attachment_size": [
+        250,
+        200
+      ],
+      "atlas_original": [
+        78,
+        62
+      ]
+    },
+    {
+      "attachment": "huagong_05",
+      "attachment_size": [
+        250,
+        200
+      ],
+      "atlas_original": [
+        78,
+        62
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "8a610e3a90df609bec3b237358cb693b3cccf15b25e2d105a8be254bc83668e8",
+  "original_skeleton_sha256": "5975702ea71940f3c156bd53956d359f44073afd5003c474fd2bcee5c1af4aab",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "heiqi2_00",
+      "size": [
+        109,
+        107
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "heiqi_00",
+      "size": [
+        181,
+        175
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "huagong_00",
+      "size": [
+        78,
+        62
+      ],
+      "rotation": 90,
+      "offset": [
+        14,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "huagong_01",
+      "size": [
+        78,
+        62
+      ],
+      "rotation": 0,
+      "offset": [
+        14,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "huagong_02",
+      "size": [
+        78,
+        62
+      ],
+      "rotation": 0,
+      "offset": [
+        19,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "huagong_03",
+      "size": [
+        78,
+        62
+      ],
+      "rotation": 0,
+      "offset": [
+        20,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "huagong_04",
+      "size": [
+        78,
+        62
+      ],
+      "rotation": 0,
+      "offset": [
+        20,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "huagong_05",
+      "size": [
+        78,
+        62
+      ],
+      "rotation": 0,
+      "offset": [
+        21,
+        8
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

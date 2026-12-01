@@ -1,0 +1,493 @@
+{
+  "id": "0f3c228e-3f4b-4701-bdec-aa058fdce2f3",
+  "bundle": "common",
+  "source": "assets/assets/common/import/0f/0f3c228e-3f4b-4701-bdec-aa058fdce2f3.json",
+  "original_resource_path": "ui/uiSpine/gaizao/gaizao",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_gaizao_gaizao__common__0f3c228e",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_gaizao_gaizao__common__0f3c228e/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_gaizao_gaizao__common__0f3c228e/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_gaizao_gaizao__common__0f3c228e/images",
+  "spine_version": "3.8.79",
+  "bones": 15,
+  "slots": 19,
+  "animations": [
+    "gaizao"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 19,
+  "images_created": 19,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "GZ_banshou",
+      "attachment_size": [
+        103,
+        342
+      ],
+      "atlas_original": [
+        52,
+        171
+      ]
+    },
+    {
+      "attachment": "GZ_beijing",
+      "attachment_size": [
+        235,
+        67
+      ],
+      "atlas_original": [
+        118,
+        34
+      ]
+    },
+    {
+      "attachment": "GZ_chuang",
+      "attachment_size": [
+        720,
+        309
+      ],
+      "atlas_original": [
+        360,
+        155
+      ]
+    },
+    {
+      "attachment": "GZ_guangying",
+      "attachment_size": [
+        720,
+        1280
+      ],
+      "atlas_original": [
+        360,
+        640
+      ]
+    },
+    {
+      "attachment": "GZ_guangying2",
+      "attachment_size": [
+        720,
+        1280
+      ],
+      "atlas_original": [
+        360,
+        640
+      ]
+    },
+    {
+      "attachment": "GZ_jiao",
+      "attachment_size": [
+        232,
+        84
+      ],
+      "atlas_original": [
+        116,
+        42
+      ]
+    },
+    {
+      "attachment": "GZ_renti",
+      "attachment_size": [
+        437,
+        279
+      ],
+      "atlas_original": [
+        219,
+        140
+      ]
+    },
+    {
+      "attachment": "GZ_rentou",
+      "attachment_size": [
+        388,
+        312
+      ],
+      "atlas_original": [
+        194,
+        156
+      ]
+    },
+    {
+      "attachment": "GZ_rentui",
+      "attachment_size": [
+        443,
+        258
+      ],
+      "atlas_original": [
+        222,
+        129
+      ]
+    },
+    {
+      "attachment": "GZ_shenti",
+      "attachment_size": [
+        337,
+        294
+      ],
+      "atlas_original": [
+        169,
+        147
+      ]
+    },
+    {
+      "attachment": "GZ_tou",
+      "attachment_size": [
+        316,
+        308
+      ],
+      "atlas_original": [
+        158,
+        154
+      ]
+    },
+    {
+      "attachment": "GZ_wenzhang",
+      "attachment_size": [
+        720,
+        1280
+      ],
+      "atlas_original": [
+        360,
+        640
+      ]
+    },
+    {
+      "attachment": "GZ_youbi",
+      "attachment_size": [
+        176,
+        193
+      ],
+      "atlas_original": [
+        88,
+        97
+      ]
+    },
+    {
+      "attachment": "GZ_zhuguang",
+      "attachment_size": [
+        720,
+        1280
+      ],
+      "atlas_original": [
+        360,
+        640
+      ]
+    },
+    {
+      "attachment": "GZ_zhuguang2",
+      "attachment_size": [
+        720,
+        1280
+      ],
+      "atlas_original": [
+        360,
+        640
+      ]
+    },
+    {
+      "attachment": "GZ_zujian",
+      "attachment_size": [
+        139,
+        278
+      ],
+      "atlas_original": [
+        70,
+        139
+      ]
+    },
+    {
+      "attachment": "GZ_zujian2",
+      "attachment_size": [
+        96,
+        256
+      ],
+      "atlas_original": [
+        48,
+        128
+      ]
+    },
+    {
+      "attachment": "GZ_zujian3",
+      "attachment_size": [
+        94,
+        82
+      ],
+      "atlas_original": [
+        47,
+        41
+      ]
+    },
+    {
+      "attachment": "GZ_zuobi",
+      "attachment_size": [
+        187,
+        97
+      ],
+      "atlas_original": [
+        94,
+        49
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "3bff41b79c4b5f15d6190b78db50494bba451fc1e4228f7ab191fb5d71ad522f",
+  "original_skeleton_sha256": "3f972ed473ea4377cae3aab5ba494ad1a64153705c712034a369e9a55004c07a",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "GZ_banshou",
+      "size": [
+        52,
+        171
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "GZ_beijing",
+      "size": [
+        118,
+        34
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "GZ_chuang",
+      "size": [
+        360,
+        155
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "GZ_guangying",
+      "size": [
+        360,
+        640
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        57
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "GZ_guangying2",
+      "size": [
+        360,
+        640
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "GZ_jiao",
+      "size": [
+        116,
+        42
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "GZ_renti",
+      "size": [
+        219,
+        140
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "GZ_rentou",
+      "size": [
+        194,
+        156
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "GZ_rentui",
+      "size": [
+        222,
+        129
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "GZ_shenti",
+      "size": [
+        169,
+        147
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "GZ_tou",
+      "size": [
+        158,
+        154
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "GZ_wenzhang",
+      "size": [
+        360,
+        640
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        153
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "GZ_youbi",
+      "size": [
+        88,
+        97
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "GZ_zhuguang",
+      "size": [
+        360,
+        640
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "GZ_zhuguang2",
+      "size": [
+        360,
+        640
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "GZ_zujian",
+      "size": [
+        70,
+        139
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "GZ_zujian2",
+      "size": [
+        48,
+        128
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "GZ_zujian3",
+      "size": [
+        47,
+        41
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "GZ_zuobi",
+      "size": [
+        94,
+        49
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

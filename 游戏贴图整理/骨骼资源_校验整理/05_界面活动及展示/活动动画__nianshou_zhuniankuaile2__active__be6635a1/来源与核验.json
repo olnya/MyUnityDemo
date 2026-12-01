@@ -1,0 +1,640 @@
+{
+  "id": "be6635a1-b118-4b77-b5fc-fca7f8a4b950",
+  "bundle": "active",
+  "source": "assets/assets/active/import/be/be6635a1-b118-4b77-b5fc-fca7f8a4b950.json",
+  "original_resource_path": "nianshou/zhuniankuaile2",
+  "title": "活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/活动动画__nianshou_zhuniankuaile2__active__be6635a1",
+  "skeleton_file": "05_界面活动及展示/活动动画__nianshou_zhuniankuaile2__active__be6635a1/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/活动动画__nianshou_zhuniankuaile2__active__be6635a1/图集.atlas",
+  "images_dir": "05_界面活动及展示/活动动画__nianshou_zhuniankuaile2__active__be6635a1/images",
+  "spine_version": "3.8.79",
+  "bones": 32,
+  "slots": 20,
+  "animations": [
+    "hunmi",
+    "jingxia",
+    "stand",
+    "walk"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 25,
+  "images_created": 25,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "F_shier1",
+      "attachment_size": [
+        100,
+        103
+      ],
+      "atlas_original": [
+        23,
+        24
+      ]
+    },
+    {
+      "attachment": "F_shier2",
+      "attachment_size": [
+        120,
+        138
+      ],
+      "atlas_original": [
+        28,
+        32
+      ]
+    },
+    {
+      "attachment": "F_shishenti",
+      "attachment_size": [
+        750,
+        442
+      ],
+      "atlas_original": [
+        173,
+        102
+      ]
+    },
+    {
+      "attachment": "F_shitou1",
+      "attachment_size": [
+        623,
+        533
+      ],
+      "atlas_original": [
+        143,
+        123
+      ]
+    },
+    {
+      "attachment": "F_shitou2",
+      "attachment_size": [
+        250,
+        221
+      ],
+      "atlas_original": [
+        58,
+        51
+      ]
+    },
+    {
+      "attachment": "F_shitui1_1",
+      "attachment_size": [
+        149,
+        163
+      ],
+      "atlas_original": [
+        34,
+        37
+      ]
+    },
+    {
+      "attachment": "F_shitui1_2",
+      "attachment_size": [
+        136,
+        137
+      ],
+      "atlas_original": [
+        31,
+        32
+      ]
+    },
+    {
+      "attachment": "F_shitui1_3",
+      "attachment_size": [
+        125,
+        81
+      ],
+      "atlas_original": [
+        29,
+        19
+      ]
+    },
+    {
+      "attachment": "F_shitui2_1",
+      "attachment_size": [
+        152,
+        158
+      ],
+      "atlas_original": [
+        35,
+        36
+      ]
+    },
+    {
+      "attachment": "F_shitui2_2",
+      "attachment_size": [
+        117,
+        120
+      ],
+      "atlas_original": [
+        27,
+        28
+      ]
+    },
+    {
+      "attachment": "F_shitui2_3",
+      "attachment_size": [
+        105,
+        85
+      ],
+      "atlas_original": [
+        24,
+        20
+      ]
+    },
+    {
+      "attachment": "F_shitui3_1",
+      "attachment_size": [
+        135,
+        147
+      ],
+      "atlas_original": [
+        31,
+        34
+      ]
+    },
+    {
+      "attachment": "F_shitui3_2",
+      "attachment_size": [
+        123,
+        121
+      ],
+      "atlas_original": [
+        28,
+        28
+      ]
+    },
+    {
+      "attachment": "F_shitui3_3",
+      "attachment_size": [
+        113,
+        71
+      ],
+      "atlas_original": [
+        26,
+        16
+      ]
+    },
+    {
+      "attachment": "F_shitui4_1",
+      "attachment_size": [
+        146,
+        152
+      ],
+      "atlas_original": [
+        34,
+        35
+      ]
+    },
+    {
+      "attachment": "F_shitui4_2",
+      "attachment_size": [
+        112,
+        115
+      ],
+      "atlas_original": [
+        26,
+        26
+      ]
+    },
+    {
+      "attachment": "F_shitui4_3",
+      "attachment_size": [
+        101,
+        82
+      ],
+      "atlas_original": [
+        23,
+        19
+      ]
+    },
+    {
+      "attachment": "F_shiwei",
+      "attachment_size": [
+        225,
+        267
+      ],
+      "atlas_original": [
+        52,
+        61
+      ]
+    },
+    {
+      "attachment": "F_shiyan1",
+      "attachment_size": [
+        368,
+        250
+      ],
+      "atlas_original": [
+        85,
+        58
+      ]
+    },
+    {
+      "attachment": "F_shiyan2",
+      "attachment_size": [
+        351,
+        256
+      ],
+      "atlas_original": [
+        81,
+        59
+      ]
+    },
+    {
+      "attachment": "F_shiyan3",
+      "attachment_size": [
+        362,
+        227
+      ],
+      "atlas_original": [
+        83,
+        52
+      ]
+    },
+    {
+      "attachment": "S-F_shiyan4",
+      "attachment_size": [
+        370,
+        250
+      ],
+      "atlas_original": [
+        85,
+        58
+      ]
+    },
+    {
+      "attachment": "S-F_shiyan5",
+      "attachment_size": [
+        535,
+        369
+      ],
+      "atlas_original": [
+        123,
+        85
+      ]
+    },
+    {
+      "attachment": "F_shizui1",
+      "attachment_size": [
+        357,
+        284
+      ],
+      "atlas_original": [
+        82,
+        65
+      ]
+    },
+    {
+      "attachment": "F_shizui2",
+      "attachment_size": [
+        357,
+        268
+      ],
+      "atlas_original": [
+        82,
+        62
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "9a8ee8294f2656303b2a29fdc2f33567ccebb67f356af056fcea2349e740ba75",
+  "original_skeleton_sha256": "195df8a5e1830c8e488b48b9c1221e3fba4d39c760cfd5172ababcdb95a5a620",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "S-F_shier1",
+      "size": [
+        23,
+        24
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "S-F_shier2",
+      "size": [
+        28,
+        32
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "S-F_shishenti",
+      "size": [
+        173,
+        102
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "S-F_shitou1",
+      "size": [
+        143,
+        123
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "S-F_shitou2",
+      "size": [
+        58,
+        51
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "S-F_shitui1_1",
+      "size": [
+        34,
+        37
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "S-F_shitui1_2",
+      "size": [
+        31,
+        32
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "S-F_shitui1_3",
+      "size": [
+        29,
+        19
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "S-F_shitui2_1",
+      "size": [
+        35,
+        36
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "S-F_shitui2_2",
+      "size": [
+        27,
+        28
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "S-F_shitui2_3",
+      "size": [
+        24,
+        20
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "S-F_shitui3_1",
+      "size": [
+        31,
+        34
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "S-F_shitui3_2",
+      "size": [
+        28,
+        28
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "S-F_shitui3_3",
+      "size": [
+        26,
+        16
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "S-F_shitui4_1",
+      "size": [
+        34,
+        35
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "S-F_shitui4_2",
+      "size": [
+        26,
+        26
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "S-F_shitui4_3",
+      "size": [
+        23,
+        19
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "S-F_shiwei",
+      "size": [
+        52,
+        61
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "S-F_shiyan1",
+      "size": [
+        85,
+        58
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "S-F_shiyan2",
+      "size": [
+        81,
+        59
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "S-F_shiyan3",
+      "size": [
+        83,
+        52
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "S-F_shiyan4",
+      "size": [
+        85,
+        58
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "S-F_shiyan5",
+      "size": [
+        123,
+        85
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "S-F_shizui1",
+      "size": [
+        82,
+        65
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "S-F_shizui2",
+      "size": [
+        82,
+        62
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "id": "8f83911c-b9c0-4060-a889-1bea69c667c4",
+  "bundle": "common",
+  "source": "assets/assets/common/import/8f/8f83911c-b9c0-4060-a889-1bea69c667c4.json",
+  "original_resource_path": "ui/uiSpine/dayu/dayu",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_dayu_dayu__common__8f83911c",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_dayu_dayu__common__8f83911c/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_dayu_dayu__common__8f83911c/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_dayu_dayu__common__8f83911c/images",
+  "spine_version": "3.8.79",
+  "bones": 7,
+  "slots": 7,
+  "animations": [
+    "Animation1",
+    "yuchumo1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 9,
+  "images_created": 9,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "522bc2b9540a91f41b7d8872fff053becbbec2d5b2f41d8bd1dd55b5c5859b1a",
+  "original_skeleton_sha256": "3cc7e7526ca9609dac1bc3ed14528ba56b805709ea109fd4af039bf8dfde5831",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "shuibo01",
+      "size": [
+        50,
+        19
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shuibo03",
+      "size": [
+        87,
+        23
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shuobo02",
+      "size": [
+        71,
+        23
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yudangban",
+      "size": [
+        123,
+        99
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yutou",
+      "size": [
+        90,
+        68
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yuyan",
+      "size": [
+        9,
+        9
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yuzui",
+      "size": [
+        23,
+        52
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "池塘",
+      "size": [
+        720,
+        480
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "鱼竿",
+      "size": [
+        190,
+        381
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

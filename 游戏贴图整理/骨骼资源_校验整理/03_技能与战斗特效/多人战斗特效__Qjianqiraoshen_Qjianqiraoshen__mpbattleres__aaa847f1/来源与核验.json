@@ -1,0 +1,83 @@
+{
+  "id": "aaa847f1-805d-43e2-b471-83d9b8e15332",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/aa/aaa847f1-805d-43e2-b471-83d9b8e15332.json",
+  "original_resource_path": "Qjianqiraoshen/Qjianqiraoshen",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qjianqiraoshen_Qjianqiraoshen__mpbattleres__aaa847f1",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qjianqiraoshen_Qjianqiraoshen__mpbattleres__aaa847f1/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qjianqiraoshen_Qjianqiraoshen__mpbattleres__aaa847f1/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qjianqiraoshen_Qjianqiraoshen__mpbattleres__aaa847f1/images",
+  "spine_version": "3.8.75",
+  "bones": 6,
+  "slots": 3,
+  "animations": [
+    "QjianqiraoshenA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "images/jianhuanrao",
+      "attachment_size": [
+        198,
+        42
+      ],
+      "atlas_original": [
+        61,
+        13
+      ]
+    },
+    {
+      "attachment": "images/jianhuanrao",
+      "attachment_size": [
+        198,
+        42
+      ],
+      "atlas_original": [
+        61,
+        13
+      ]
+    },
+    {
+      "attachment": "images/jianhuanrao",
+      "attachment_size": [
+        198,
+        42
+      ],
+      "atlas_original": [
+        61,
+        13
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "15987a6881467f8320612b2939291a76e66553f258a40c60bf3234d9b42598f1",
+  "original_skeleton_sha256": "f7c078a7351fd80afa7a30e32d7afd868c8f5af7f6932d7ca60b7df63fab4b39",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "images/jianhuanrao",
+      "size": [
+        61,
+        13
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

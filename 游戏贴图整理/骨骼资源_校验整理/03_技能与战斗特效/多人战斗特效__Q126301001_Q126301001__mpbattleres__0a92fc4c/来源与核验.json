@@ -1,0 +1,326 @@
+{
+  "id": "0a92fc4c-1ff8-4602-a282-29ee227e0097",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/0a/0a92fc4c-1ff8-4602-a282-29ee227e0097.json",
+  "original_resource_path": "Q126301001/Q126301001",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Q126301001_Q126301001__mpbattleres__0a92fc4c",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Q126301001_Q126301001__mpbattleres__0a92fc4c/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Q126301001_Q126301001__mpbattleres__0a92fc4c/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Q126301001_Q126301001__mpbattleres__0a92fc4c/images",
+  "spine_version": "3.8.79",
+  "bones": 5,
+  "slots": 2,
+  "animations": [
+    "Q126301001A",
+    "Q126301001B"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 12,
+  "images_created": 12,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "texiao/1263/1263jietou_00",
+      "attachment_size": [
+        128,
+        100
+      ],
+      "atlas_original": [
+        64,
+        50
+      ]
+    },
+    {
+      "attachment": "texiao/1263/1263jietou_01",
+      "attachment_size": [
+        128,
+        100
+      ],
+      "atlas_original": [
+        64,
+        50
+      ]
+    },
+    {
+      "attachment": "texiao/1263/1263jietou_02",
+      "attachment_size": [
+        128,
+        100
+      ],
+      "atlas_original": [
+        64,
+        50
+      ]
+    },
+    {
+      "attachment": "texiao/1263/1263jietou_03",
+      "attachment_size": [
+        128,
+        100
+      ],
+      "atlas_original": [
+        64,
+        50
+      ]
+    },
+    {
+      "attachment": "texiao/1263/1263sj_00",
+      "attachment_size": [
+        128,
+        256
+      ],
+      "atlas_original": [
+        64,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/1263/1263sj_01",
+      "attachment_size": [
+        128,
+        256
+      ],
+      "atlas_original": [
+        64,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/1263/1263sj_02",
+      "attachment_size": [
+        128,
+        256
+      ],
+      "atlas_original": [
+        64,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/1263/1263sj_03",
+      "attachment_size": [
+        128,
+        256
+      ],
+      "atlas_original": [
+        64,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/1263/1263sj_04",
+      "attachment_size": [
+        128,
+        256
+      ],
+      "atlas_original": [
+        64,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/1263/1263sj_05",
+      "attachment_size": [
+        128,
+        256
+      ],
+      "atlas_original": [
+        64,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/1263/1263sj_06",
+      "attachment_size": [
+        128,
+        256
+      ],
+      "atlas_original": [
+        64,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/1263/1263sj_07",
+      "attachment_size": [
+        128,
+        256
+      ],
+      "atlas_original": [
+        64,
+        128
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "9b79d14a5306e4a051b847d96417b0a652142215095515c6203406640685c210",
+  "original_skeleton_sha256": "74be19d84a2d20d42ba8263437c8b6d7e164b7d343a3a12e593506023c2341a8",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "texiao/1263/1263jietou_00",
+      "size": [
+        64,
+        50
+      ],
+      "rotation": 0,
+      "offset": [
+        18,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1263/1263jietou_01",
+      "size": [
+        64,
+        50
+      ],
+      "rotation": 90,
+      "offset": [
+        4,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1263/1263jietou_02",
+      "size": [
+        64,
+        50
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1263/1263jietou_03",
+      "size": [
+        64,
+        50
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1263/1263sj_00",
+      "size": [
+        64,
+        128
+      ],
+      "rotation": 90,
+      "offset": [
+        12,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1263/1263sj_01",
+      "size": [
+        64,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        7,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1263/1263sj_02",
+      "size": [
+        64,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1263/1263sj_03",
+      "size": [
+        64,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1263/1263sj_04",
+      "size": [
+        64,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        19
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1263/1263sj_05",
+      "size": [
+        64,
+        128
+      ],
+      "rotation": 90,
+      "offset": [
+        4,
+        34
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1263/1263sj_06",
+      "size": [
+        64,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        18,
+        42
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1263/1263sj_07",
+      "size": [
+        64,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        38,
+        44
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

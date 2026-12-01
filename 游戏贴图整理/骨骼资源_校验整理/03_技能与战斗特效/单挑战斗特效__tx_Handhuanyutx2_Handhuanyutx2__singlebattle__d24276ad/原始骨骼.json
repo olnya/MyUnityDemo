@@ -1,0 +1,357 @@
+{
+  "skeleton": {
+    "hash": "cv8stSF+Bvq6fTVnudpDqf4yMlI",
+    "spine": "3.8.79",
+    "images": "./images/",
+    "audio": "E:/暴走spine/动画/暴走新动画源文件/单人战斗新增骨骼文件/拳脚/特效/拳脚（普攻）/Handhuanyutx1"
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "jida2",
+      "parent": "root"
+    },
+    {
+      "name": "jida",
+      "parent": "root"
+    },
+    {
+      "name": "hit",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "huanyu_jida2_01",
+      "bone": "jida2"
+    },
+    {
+      "name": "huanyu_hit1_00",
+      "bone": "hit"
+    },
+    {
+      "name": "huanyu_jida_00",
+      "bone": "jida"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "huanyu_hit1_00": {
+          "huanyu_hit1_00": {
+            "x": 0.5,
+            "width": 289,
+            "height": 240
+          },
+          "huanyu_hit1_01": {
+            "x": 0.5,
+            "width": 289,
+            "height": 240
+          },
+          "huanyu_hit1_02": {
+            "x": 0.5,
+            "width": 289,
+            "height": 240
+          },
+          "huanyu_hit1_03": {
+            "x": 0.5,
+            "width": 289,
+            "height": 240
+          },
+          "huanyu_hit1_04": {
+            "x": 0.5,
+            "width": 289,
+            "height": 240
+          },
+          "huanyu_hit1_05": {
+            "x": 0.5,
+            "width": 289,
+            "height": 240
+          },
+          "huanyu_hit1_06": {
+            "x": 0.5,
+            "width": 289,
+            "height": 240
+          },
+          "huanyu_hit1_07": {
+            "x": 0.5,
+            "width": 289,
+            "height": 240
+          }
+        },
+        "huanyu_jida2_01": {
+          "huanyu_jida2_02": {
+            "x": 0.5,
+            "width": 201,
+            "height": 136
+          },
+          "huanyu_jida2_03": {
+            "x": 0.5,
+            "width": 201,
+            "height": 136
+          },
+          "huanyu_jida2_04": {
+            "x": 0.5,
+            "width": 201,
+            "height": 136
+          },
+          "huanyu_jida2_05": {
+            "x": 0.5,
+            "width": 201,
+            "height": 136
+          },
+          "huanyu_jida2_06": {
+            "x": 0.5,
+            "width": 201,
+            "height": 136
+          },
+          "huanyu_jida2_07": {
+            "x": 0.5,
+            "width": 201,
+            "height": 136
+          }
+        },
+        "huanyu_jida_00": {
+          "huanyu_jida_01": {
+            "x": 0.5,
+            "width": 135,
+            "height": 124
+          },
+          "huanyu_jida_02": {
+            "x": 0.5,
+            "width": 135,
+            "height": 124
+          },
+          "huanyu_jida_03": {
+            "x": 0.5,
+            "width": 135,
+            "height": 124
+          },
+          "huanyu_jida_04": {
+            "x": 0.5,
+            "width": 135,
+            "height": 124
+          },
+          "huanyu_jida_05": {
+            "x": 0.5,
+            "width": 135,
+            "height": 124
+          },
+          "huanyu_jida_06": {
+            "x": 0.5,
+            "width": 135,
+            "height": 124
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "1": {
+      "slots": {
+        "huanyu_hit1_00": {
+          "attachment": [
+            {
+              "time": 0.2,
+              "name": "huanyu_hit1_00"
+            },
+            {
+              "time": 0.2667,
+              "name": "huanyu_hit1_01"
+            },
+            {
+              "time": 0.3333,
+              "name": "huanyu_hit1_02"
+            },
+            {
+              "time": 0.3667,
+              "name": "huanyu_hit1_03"
+            },
+            {
+              "time": 0.4333,
+              "name": "huanyu_hit1_04"
+            },
+            {
+              "time": 0.4667,
+              "name": "huanyu_hit1_05"
+            },
+            {
+              "time": 0.5333,
+              "name": "huanyu_hit1_06"
+            },
+            {
+              "time": 0.5667,
+              "name": "huanyu_hit1_07"
+            },
+            {
+              "time": 0.6333,
+              "name": "huanyu_hit1_00"
+            },
+            {
+              "time": 0.7,
+              "name": "huanyu_hit1_01"
+            },
+            {
+              "time": 0.7667,
+              "name": "huanyu_hit1_02"
+            },
+            {
+              "time": 0.8333,
+              "name": "huanyu_hit1_03"
+            },
+            {
+              "time": 0.9,
+              "name": "huanyu_hit1_04"
+            },
+            {
+              "time": 0.9667,
+              "name": "huanyu_hit1_05"
+            },
+            {
+              "time": 1.0333,
+              "name": "huanyu_hit1_06"
+            },
+            {
+              "time": 1.1,
+              "name": "huanyu_hit1_07"
+            },
+            {
+              "time": 1.1667,
+              "name": null
+            }
+          ]
+        },
+        "huanyu_jida2_01": {
+          "attachment": [
+            {
+              "time": 0.6333,
+              "name": "huanyu_jida2_02"
+            },
+            {
+              "time": 0.6667,
+              "name": "huanyu_jida2_03"
+            },
+            {
+              "time": 0.7333,
+              "name": "huanyu_jida2_04"
+            },
+            {
+              "time": 0.7667,
+              "name": "huanyu_jida2_05"
+            },
+            {
+              "time": 0.8333,
+              "name": "huanyu_jida2_06"
+            },
+            {
+              "time": 0.8667,
+              "name": "huanyu_jida2_07"
+            },
+            {
+              "time": 0.9333,
+              "name": null
+            }
+          ]
+        },
+        "huanyu_jida_00": {
+          "attachment": [
+            {
+              "time": 0.2333,
+              "name": "huanyu_jida_01"
+            },
+            {
+              "time": 0.2667,
+              "name": "huanyu_jida_02"
+            },
+            {
+              "time": 0.3,
+              "name": "huanyu_jida_03"
+            },
+            {
+              "time": 0.3333,
+              "name": "huanyu_jida_05"
+            },
+            {
+              "time": 0.3667,
+              "name": "huanyu_jida_06"
+            },
+            {
+              "time": 0.4,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "jida2": {
+          "translate": [
+            {
+              "x": 303.37,
+              "y": 210.76
+            }
+          ],
+          "scale": [
+            {
+              "x": -5.558,
+              "y": 5.558
+            }
+          ]
+        },
+        "jida": {
+          "rotate": [
+            {
+              "angle": -117.95
+            }
+          ],
+          "translate": [
+            {
+              "x": 59.91,
+              "y": 253.9
+            }
+          ],
+          "scale": [
+            {
+              "x": -6,
+              "y": 6
+            }
+          ],
+          "shear": [
+            {
+              "x": -15.59,
+              "y": -16.58
+            }
+          ]
+        },
+        "hit": {
+          "translate": [
+            {
+              "x": 305.76,
+              "y": 446.42,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6333,
+              "x": 459.3,
+              "y": 270.41
+            }
+          ],
+          "scale": [
+            {
+              "x": 3,
+              "y": 3,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6333,
+              "x": -3,
+              "y": 3
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,590 @@
+{
+  "skeleton": {
+    "hash": "AKkCSxufZM8iQzqWkzZ3sdeQO34",
+    "spine": "3.8.79",
+    "x": -159.05,
+    "y": -38.64,
+    "width": 331.8,
+    "height": 616.82,
+    "images": "../../../images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.5,
+      "scaleY": 0.5
+    },
+    {
+      "name": "TX",
+      "parent": "root"
+    },
+    {
+      "name": "sj1",
+      "parent": "TX"
+    },
+    {
+      "name": "gunz",
+      "parent": "TX"
+    },
+    {
+      "name": "gung",
+      "parent": "gunz"
+    },
+    {
+      "name": "gung1",
+      "parent": "gung",
+      "rotation": 0.1
+    }
+  ],
+  "slots": [
+    {
+      "name": "texiao/quangedang_sj_00",
+      "bone": "sj1"
+    },
+    {
+      "name": "texiao/jianbasejg2_00",
+      "bone": "gung1"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "texiao/jianbasejg2_00": {
+          "texiao/jianbasejg2_00": {
+            "width": 386,
+            "height": 386
+          },
+          "texiao/jianbasejg2_01": {
+            "width": 386,
+            "height": 386
+          },
+          "texiao/jianbasejg2_02": {
+            "width": 386,
+            "height": 386
+          },
+          "texiao/jianbasejg2_03": {
+            "width": 386,
+            "height": 386
+          }
+        },
+        "texiao/quangedang_sj_00": {
+          "texiao/quangedang_sj_00": {
+            "width": 400,
+            "height": 350
+          },
+          "texiao/quangedang_sj_01": {
+            "width": 400,
+            "height": 350
+          },
+          "texiao/quangedang_sj_02": {
+            "width": 400,
+            "height": 350
+          },
+          "texiao/quangedang_sj_03": {
+            "width": 400,
+            "height": 350
+          },
+          "texiao/quangedang_sj_04": {
+            "width": 400,
+            "height": 350
+          },
+          "texiao/quangedang_sj_05": {
+            "width": 400,
+            "height": 350
+          },
+          "texiao/quangedang_sj_06": {
+            "width": 400,
+            "height": 350
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "1": {
+      "slots": {
+        "texiao/jianbasejg2_00": {
+          "attachment": [
+            {
+              "time": 0.2,
+              "name": "texiao/jianbasejg2_00"
+            },
+            {
+              "time": 0.2333,
+              "name": "texiao/jianbasejg2_01"
+            },
+            {
+              "time": 0.2667,
+              "name": "texiao/jianbasejg2_02"
+            },
+            {
+              "time": 0.3,
+              "name": "texiao/jianbasejg2_03"
+            },
+            {
+              "time": 0.3333,
+              "name": null
+            },
+            {
+              "time": 0.8,
+              "name": "texiao/jianbasejg2_00"
+            },
+            {
+              "time": 0.8333,
+              "name": "texiao/jianbasejg2_01"
+            },
+            {
+              "time": 0.8667,
+              "name": "texiao/jianbasejg2_02"
+            },
+            {
+              "time": 0.9,
+              "name": "texiao/jianbasejg2_03"
+            },
+            {
+              "time": 0.9333,
+              "name": null
+            }
+          ]
+        },
+        "texiao/quangedang_sj_00": {
+          "attachment": [
+            {
+              "time": 0.2333,
+              "name": "texiao/quangedang_sj_00"
+            },
+            {
+              "time": 0.2667,
+              "name": "texiao/quangedang_sj_02"
+            },
+            {
+              "time": 0.3,
+              "name": "texiao/quangedang_sj_04"
+            },
+            {
+              "time": 0.3333,
+              "name": "texiao/quangedang_sj_05"
+            },
+            {
+              "time": 0.4,
+              "name": "texiao/quangedang_sj_06"
+            },
+            {
+              "time": 0.4667,
+              "name": null
+            },
+            {
+              "time": 0.8,
+              "name": "texiao/quangedang_sj_00"
+            },
+            {
+              "time": 0.8333,
+              "name": "texiao/quangedang_sj_02"
+            },
+            {
+              "time": 0.8667,
+              "name": "texiao/quangedang_sj_04"
+            },
+            {
+              "time": 0.9,
+              "name": "texiao/quangedang_sj_05"
+            },
+            {
+              "time": 0.9667,
+              "name": "texiao/quangedang_sj_06"
+            },
+            {
+              "time": 1.0333,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "root": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2667,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5667,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.7667,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.3333
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2667,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5667,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.7667,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.3333
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2667,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5667,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.7667,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.3333
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2667,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5667,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.7667,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.3333
+            }
+          ]
+        },
+        "gung1": {
+          "rotate": [
+            {
+              "time": 0.2,
+              "angle": 155.13
+            },
+            {
+              "time": 0.2333,
+              "angle": -146.05
+            },
+            {
+              "time": 0.3,
+              "angle": -115.79,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8,
+              "angle": -49.68
+            },
+            {
+              "time": 0.8333,
+              "angle": -88.39
+            },
+            {
+              "time": 0.9,
+              "angle": -102.11
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.2,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.2,
+              "x": 5,
+              "y": 5,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8,
+              "x": -5,
+              "y": 5
+            }
+          ],
+          "shear": [
+            {
+              "time": 0.2,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8
+            }
+          ]
+        },
+        "gung": {
+          "rotate": [
+            {
+              "time": 0.2,
+              "angle": 16.36,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8,
+              "angle": -0.02
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.2,
+              "x": 274.29,
+              "y": 325.86,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8,
+              "x": 1098.16,
+              "y": 674.31
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.2,
+              "x": 1.212,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8,
+              "x": 1.212
+            }
+          ],
+          "shear": [
+            {
+              "time": 0.2,
+              "y": 17.37,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8,
+              "y": 17.37
+            }
+          ]
+        },
+        "gunz": {
+          "rotate": [
+            {
+              "time": 0.2,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.2,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.2,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8
+            }
+          ],
+          "shear": [
+            {
+              "time": 0.2,
+              "y": -25.47,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8
+            }
+          ]
+        },
+        "sj1": {
+          "rotate": [
+            {
+              "time": 0.2333,
+              "angle": -120.3,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8,
+              "angle": -20.39
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.2333,
+              "x": 1424.68,
+              "y": 165.84,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8,
+              "x": 1968.6,
+              "y": 786.67
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.2333,
+              "x": 3,
+              "y": 3,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8,
+              "x": 3,
+              "y": 3
+            }
+          ],
+          "shear": [
+            {
+              "time": 0.2333,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.1667
+        },
+        {
+          "time": 0.2
+        },
+        {
+          "time": 0.5
+        },
+        {
+          "time": 0.5333
+        },
+        {
+          "time": 0.7667
+        },
+        {
+          "time": 0.8
+        },
+        {
+          "time": 1.3333
+        }
+      ]
+    }
+  }
+}

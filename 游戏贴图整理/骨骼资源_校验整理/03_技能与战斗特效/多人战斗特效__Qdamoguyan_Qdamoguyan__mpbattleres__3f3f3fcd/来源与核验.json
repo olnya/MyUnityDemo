@@ -1,0 +1,258 @@
+{
+  "id": "3f3f3fcd-fd26-4861-8462-8a70efe02ab3",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/3f/3f3f3fcd-fd26-4861-8462-8a70efe02ab3.json",
+  "original_resource_path": "Qdamoguyan/Qdamoguyan",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qdamoguyan_Qdamoguyan__mpbattleres__3f3f3fcd",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qdamoguyan_Qdamoguyan__mpbattleres__3f3f3fcd/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qdamoguyan_Qdamoguyan__mpbattleres__3f3f3fcd/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qdamoguyan_Qdamoguyan__mpbattleres__3f3f3fcd/images",
+  "spine_version": "3.8.79",
+  "bones": 42,
+  "slots": 35,
+  "animations": [
+    "QdamoguyanA",
+    "QdamoguyanB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 17,
+  "images_created": 17,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "0d1fda36a8154ad462c83d5ba92812577b1272f6f640ad0d3e1074c8c5a1071e",
+  "original_skeleton_sha256": "94562f04105cd584a80d47e54a75971eb6361ca4afed8d2faea423cfc1623ff3",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "1886_gunz_01",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guiji_00",
+      "size": [
+        512,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guiji_01",
+      "size": [
+        512,
+        128
+      ],
+      "rotation": 90,
+      "offset": [
+        72,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guiji_02",
+      "size": [
+        512,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        79,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guiji_03",
+      "size": [
+        512,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        96,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guiji_04",
+      "size": [
+        512,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        75,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guiji_05",
+      "size": [
+        512,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        62,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guiji_06",
+      "size": [
+        512,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        51,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guiji_07",
+      "size": [
+        512,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        41,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guiji_08",
+      "size": [
+        512,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        50,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guiji_09",
+      "size": [
+        512,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        60,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guiji_10",
+      "size": [
+        512,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        69,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guiji_11",
+      "size": [
+        512,
+        128
+      ],
+      "rotation": 90,
+      "offset": [
+        83,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guiji_12",
+      "size": [
+        512,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        99,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guiji_13",
+      "size": [
+        512,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        236,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guiji_14",
+      "size": [
+        512,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        316,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "smoke",
+      "size": [
+        90,
+        90
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

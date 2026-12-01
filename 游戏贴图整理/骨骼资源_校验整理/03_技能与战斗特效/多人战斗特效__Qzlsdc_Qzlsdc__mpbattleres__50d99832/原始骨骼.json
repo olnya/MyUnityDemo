@@ -1,0 +1,538 @@
+{
+  "skeleton": {
+    "hash": "Su47Ez2uGllW1raRXX9a3+j2juE=",
+    "spine": "3.8.75",
+    "images": "",
+    "audio": "D:/xx/暴走/Qzlsdc真利涉大川"
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root"
+    },
+    {
+      "name": "tx",
+      "parent": "bone",
+      "length": 306,
+      "rotation": 0.19
+    }
+  ],
+  "slots": [
+    {
+      "name": "qi0001",
+      "bone": "tx"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "qi0001": {
+          "qi0001": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 289,
+            "height": 485
+          },
+          "qi0002": {
+            "x": 0.5,
+            "y": 0.5,
+            "rotation": -0.19,
+            "width": 289,
+            "height": 485
+          },
+          "qi0003": {
+            "x": 0.5,
+            "y": 0.5,
+            "rotation": -0.19,
+            "width": 289,
+            "height": 485
+          },
+          "qi0004": {
+            "x": 0.5,
+            "y": 0.5,
+            "rotation": -0.19,
+            "width": 289,
+            "height": 485
+          },
+          "qi0005": {
+            "x": 0.5,
+            "y": 0.5,
+            "rotation": -0.19,
+            "width": 289,
+            "height": 485
+          },
+          "qi0006": {
+            "x": 0.5,
+            "y": 0.5,
+            "rotation": -0.19,
+            "width": 289,
+            "height": 485
+          },
+          "qi0007": {
+            "x": 0.5,
+            "y": 0.5,
+            "rotation": -0.19,
+            "width": 289,
+            "height": 485
+          },
+          "qi0008": {
+            "x": 0.5,
+            "y": 0.5,
+            "rotation": -0.19,
+            "width": 289,
+            "height": 485
+          },
+          "qi0009": {
+            "x": 0.5,
+            "y": 0.5,
+            "rotation": -0.19,
+            "width": 289,
+            "height": 485
+          },
+          "qi0010": {
+            "x": 0.5,
+            "y": 0.5,
+            "rotation": -0.19,
+            "width": 289,
+            "height": 485
+          },
+          "qi0011": {
+            "x": 0.5,
+            "y": 0.5,
+            "rotation": -0.19,
+            "width": 289,
+            "height": 485
+          },
+          "qi0012": {
+            "x": 0.5,
+            "y": 0.5,
+            "rotation": -0.19,
+            "width": 289,
+            "height": 485
+          },
+          "qi0013": {
+            "x": 0.5,
+            "y": 0.5,
+            "rotation": -0.19,
+            "width": 289,
+            "height": 485
+          },
+          "qi0014": {
+            "x": 0.5,
+            "y": 0.5,
+            "rotation": -0.19,
+            "width": 289,
+            "height": 485
+          },
+          "qi0015": {
+            "x": 0.5,
+            "y": 0.5,
+            "rotation": -0.19,
+            "width": 289,
+            "height": 485
+          },
+          "qi0016": {
+            "x": 0.5,
+            "y": 0.5,
+            "rotation": -0.19,
+            "width": 289,
+            "height": 485
+          },
+          "qi0017": {
+            "x": 0.5,
+            "y": 0.5,
+            "rotation": -0.19,
+            "width": 289,
+            "height": 485
+          },
+          "qi0018": {
+            "x": 0.5,
+            "y": 0.5,
+            "rotation": -0.19,
+            "width": 289,
+            "height": 485
+          },
+          "qi0019": {
+            "x": 0.5,
+            "y": 0.5,
+            "rotation": -0.19,
+            "width": 289,
+            "height": 485
+          },
+          "qi0020": {
+            "x": 0.5,
+            "y": 0.5,
+            "rotation": -0.19,
+            "width": 289,
+            "height": 485
+          },
+          "qi0021": {
+            "x": 0.5,
+            "y": 0.5,
+            "rotation": -0.19,
+            "width": 289,
+            "height": 485
+          },
+          "qi0022": {
+            "x": 0.5,
+            "y": 0.5,
+            "rotation": -0.19,
+            "width": 289,
+            "height": 485
+          },
+          "qi0023": {
+            "x": 0.5,
+            "y": 0.5,
+            "rotation": -0.19,
+            "width": 289,
+            "height": 485
+          },
+          "qi0024": {
+            "x": 0.5,
+            "y": 0.5,
+            "rotation": -0.19,
+            "width": 289,
+            "height": 485
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "hit": {},
+    "sfx_lishe_wav": {}
+  },
+  "animations": {
+    "QzlsdcA": {
+      "slots": {
+        "qi0001": {
+          "attachment": [
+            {
+              "name": "qi0001"
+            },
+            {
+              "time": 0.0667,
+              "name": "qi0002"
+            },
+            {
+              "time": 0.1333,
+              "name": "qi0003"
+            },
+            {
+              "time": 0.2,
+              "name": "qi0004"
+            },
+            {
+              "time": 0.2667,
+              "name": "qi0005"
+            },
+            {
+              "time": 0.3333,
+              "name": "qi0006"
+            },
+            {
+              "time": 0.4,
+              "name": "qi0007"
+            },
+            {
+              "time": 0.4667,
+              "name": "qi0008"
+            },
+            {
+              "time": 0.5333,
+              "name": "qi0009"
+            },
+            {
+              "time": 0.6,
+              "name": "qi0010"
+            },
+            {
+              "time": 0.6667,
+              "name": "qi0011"
+            },
+            {
+              "time": 0.7333,
+              "name": "qi0012"
+            },
+            {
+              "time": 0.8,
+              "name": "qi0013"
+            },
+            {
+              "time": 0.8667,
+              "name": "qi0014"
+            },
+            {
+              "time": 0.9333,
+              "name": "qi0015"
+            },
+            {
+              "time": 1,
+              "name": "qi0016"
+            },
+            {
+              "time": 1.0667,
+              "name": "qi0017"
+            },
+            {
+              "time": 1.1333,
+              "name": "qi0018"
+            },
+            {
+              "time": 1.2,
+              "name": "qi0019"
+            },
+            {
+              "time": 1.2667,
+              "name": "qi0020"
+            },
+            {
+              "time": 1.3333,
+              "name": "qi0021"
+            },
+            {
+              "time": 1.4,
+              "name": "qi0022"
+            },
+            {
+              "time": 1.4667,
+              "name": "qi0023"
+            },
+            {
+              "time": 1.5333,
+              "name": "qi0024"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "tx": {
+          "translate": [
+            {
+              "x": -122.46,
+              "y": -195.94,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1333,
+              "x": -122.46,
+              "y": -195.94
+            },
+            {
+              "time": 1.1667,
+              "x": -206.46,
+              "y": -381.94
+            }
+          ],
+          "scale": [
+            {
+              "x": 4,
+              "y": 4,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1333,
+              "x": 4,
+              "y": 4
+            },
+            {
+              "time": 1.1667,
+              "x": 5,
+              "y": 5
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 1.5333
+        }
+      ],
+      "events": [
+        {
+          "name": "sfx_lishe_wav"
+        },
+        {
+          "time": 1.1333,
+          "name": "hit"
+        }
+      ]
+    },
+    "QzlsdcB": {
+      "slots": {
+        "qi0001": {
+          "attachment": [
+            {
+              "name": "qi0001"
+            },
+            {
+              "time": 0.0667,
+              "name": "qi0002"
+            },
+            {
+              "time": 0.1333,
+              "name": "qi0003"
+            },
+            {
+              "time": 0.2,
+              "name": "qi0004"
+            },
+            {
+              "time": 0.2667,
+              "name": "qi0005"
+            },
+            {
+              "time": 0.3333,
+              "name": "qi0006"
+            },
+            {
+              "time": 0.4,
+              "name": "qi0007"
+            },
+            {
+              "time": 0.4667,
+              "name": "qi0008"
+            },
+            {
+              "time": 0.5333,
+              "name": "qi0009"
+            },
+            {
+              "time": 0.6,
+              "name": "qi0010"
+            },
+            {
+              "time": 0.6667,
+              "name": "qi0011"
+            },
+            {
+              "time": 0.7333,
+              "name": "qi0012"
+            },
+            {
+              "time": 0.8,
+              "name": "qi0013"
+            },
+            {
+              "time": 0.8667,
+              "name": "qi0014"
+            },
+            {
+              "time": 0.9333,
+              "name": "qi0015"
+            },
+            {
+              "time": 1,
+              "name": "qi0016"
+            },
+            {
+              "time": 1.0667,
+              "name": "qi0017"
+            },
+            {
+              "time": 1.1333,
+              "name": "qi0018"
+            },
+            {
+              "time": 1.2,
+              "name": "qi0019"
+            },
+            {
+              "time": 1.2667,
+              "name": "qi0020"
+            },
+            {
+              "time": 1.3333,
+              "name": "qi0021"
+            },
+            {
+              "time": 1.4,
+              "name": "qi0022"
+            },
+            {
+              "time": 1.4667,
+              "name": "qi0023"
+            },
+            {
+              "time": 1.5333,
+              "name": "qi0024"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "tx": {
+          "rotate": [
+            {
+              "angle": -120.02
+            }
+          ],
+          "translate": [
+            {
+              "x": -299.46,
+              "y": 574.99,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1333,
+              "x": -299.46,
+              "y": 574.99
+            },
+            {
+              "time": 1.1667,
+              "x": -371.46,
+              "y": 682.99
+            },
+            {
+              "time": 1.2,
+              "x": -377.46,
+              "y": 766.99
+            },
+            {
+              "time": 1.2667,
+              "x": -539.46,
+              "y": 1006.99
+            }
+          ],
+          "scale": [
+            {
+              "x": 4,
+              "y": 4,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667,
+              "x": 4,
+              "y": 4
+            },
+            {
+              "time": 1.2,
+              "x": 5,
+              "y": 5
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 1.5333
+        }
+      ],
+      "events": [
+        {
+          "name": "sfx_lishe_wav"
+        },
+        {
+          "time": 1.1333,
+          "name": "hit"
+        }
+      ]
+    }
+  }
+}

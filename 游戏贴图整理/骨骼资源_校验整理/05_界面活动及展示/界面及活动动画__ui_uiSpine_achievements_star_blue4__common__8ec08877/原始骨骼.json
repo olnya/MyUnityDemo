@@ -1,0 +1,112 @@
+{
+  "skeleton": {
+    "hash": "rNPwnpn3IiKxmfyOONBh0vuAVFA",
+    "spine": "3.8.79",
+    "x": -18.19,
+    "y": -17.84,
+    "width": 36,
+    "height": 36,
+    "images": "./images/",
+    "audio": "D:/暴走/2022.6.20/星图/star_white1"
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "pot_b2",
+      "bone": "bone",
+      "attachment": "pot_c4"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "pot_b2": {
+          "pot_c4": {
+            "x": -0.19,
+            "y": 0.16,
+            "width": 36,
+            "height": 36
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "1": {
+      "bones": {
+        "bone": {
+          "scale": [
+            {
+              "x": 0.727,
+              "y": 0.727,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 0.6667,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 1.3333,
+              "x": 0.727,
+              "y": 0.727,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 2,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 3,
+              "x": 0.727,
+              "y": 0.727,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 4,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 5,
+              "x": 0.727,
+              "y": 0.727,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 5.3333,
+              "x": 0.818,
+              "y": 0.818,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 6,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 6.6667,
+              "x": 0.727,
+              "y": 0.727
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "c755df9b-5b86-4f2c-9f8a-957a38ef2fed",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/c7/c755df9b-5b86-4f2c-9f8a-957a38ef2fed.json",
+  "original_resource_path": "Tzhiqi/Tzhiqi",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Tzhiqi_Tzhiqi__mpbattleres__c755df9b",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Tzhiqi_Tzhiqi__mpbattleres__c755df9b/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Tzhiqi_Tzhiqi__mpbattleres__c755df9b/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Tzhiqi_Tzhiqi__mpbattleres__c755df9b/images",
+  "spine_version": "3.8.75",
+  "bones": 3,
+  "slots": 2,
+  "animations": [
+    "TzhiqiA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "liumaishenjian",
+      "attachment_size": [
+        253,
+        51
+      ],
+      "atlas_original": [
+        78,
+        16
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "0430b8f21e24e6e0f106e437cee8b4dd2b2ec1fe3d66b1e2b632ed303860c20c",
+  "original_skeleton_sha256": "73a03b583aa1b0ade520daa8092ca2f5cd36fba3d3c5d79d8cf5a30e937a4fc0",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "liumaishenjian",
+      "size": [
+        78,
+        16
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        5
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

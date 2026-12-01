@@ -1,0 +1,92 @@
+{
+  "id": "c4751663-ba08-4c1f-851a-114b3bb4afc3",
+  "bundle": "common",
+  "source": "assets/assets/common/import/c4/c4751663-ba08-4c1f-851a-114b3bb4afc3.json",
+  "original_resource_path": "ui/uiSpine/Gemfusion/Gemlight",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_Gemfusion_Gemlight__common__c4751663",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_Gemfusion_Gemlight__common__c4751663/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_Gemfusion_Gemlight__common__c4751663/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_Gemfusion_Gemlight__common__c4751663/images",
+  "spine_version": "3.8.79",
+  "bones": 12,
+  "slots": 11,
+  "animations": [
+    "light1",
+    "light2",
+    "light3",
+    "light4",
+    "light5"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 4,
+  "images_created": 4,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "5c095394f9d0b1fd008c30b7a302ecde987f1c5bb5c4fba5ba5a99c66099d115",
+  "original_skeleton_sha256": "1e4a485c65a88e9d93ff310bb6e9460ea56ccd0c0c5e2aa03d7b0c6c2bfcd489",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "guang/Gemfusion_bjguan",
+      "size": [
+        264,
+        200
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guang/Gemfusion_tx_guang03",
+      "size": [
+        74,
+        50
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guang/Gf_guang05",
+      "size": [
+        23,
+        100
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guang/Gf_guang06",
+      "size": [
+        80,
+        25
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        2
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

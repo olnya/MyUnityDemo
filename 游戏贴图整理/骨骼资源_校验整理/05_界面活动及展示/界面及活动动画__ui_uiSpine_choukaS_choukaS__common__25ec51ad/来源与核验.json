@@ -1,0 +1,88 @@
+{
+  "id": "25ec51ad-5ca7-4017-b494-91fcc15c9b86",
+  "bundle": "common",
+  "source": "assets/assets/common/import/25/25ec51ad-5ca7-4017-b494-91fcc15c9b86.json",
+  "original_resource_path": "ui/uiSpine/choukaS/choukaS",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_choukaS_choukaS__common__25ec51ad",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_choukaS_choukaS__common__25ec51ad/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_choukaS_choukaS__common__25ec51ad/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_choukaS_choukaS__common__25ec51ad/images",
+  "spine_version": "3.8.79",
+  "bones": 7,
+  "slots": 9,
+  "animations": [
+    "atk"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 4,
+  "images_created": 4,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "68deffc97713fcab9206d2ae0f9343b39113e95caf318b11e20d6a656a13f19c",
+  "original_skeleton_sha256": "a80b8dcca3753ef0505068ff083ae0b374bc6a037f39d01363ba5a57c76ae668",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "dazhuzhu",
+      "size": [
+        194,
+        192
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "kapai1",
+      "size": [
+        89,
+        143
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "wazuiA",
+      "size": [
+        297,
+        157
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhenmang",
+      "size": [
+        200,
+        200
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        4
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

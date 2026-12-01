@@ -1,0 +1,181 @@
+{
+  "id": "49f32c60-9d42-4f60-a4ac-9717d1ce3073",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/49/49f32c60-9d42-4f60-a4ac-9717d1ce3073.json",
+  "original_resource_path": "tx/JianXieetx2/JianXieetx2",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_JianXieetx2_JianXieetx2__singlebattle__49f32c60",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_JianXieetx2_JianXieetx2__singlebattle__49f32c60/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_JianXieetx2_JianXieetx2__singlebattle__49f32c60/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_JianXieetx2_JianXieetx2__singlebattle__49f32c60/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 6,
+  "images_created": 6,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "xiee_jc_00",
+      "attachment_size": [
+        720,
+        150
+      ],
+      "atlas_original": [
+        216,
+        45
+      ]
+    },
+    {
+      "attachment": "xiee_jc_01",
+      "attachment_size": [
+        720,
+        150
+      ],
+      "atlas_original": [
+        216,
+        45
+      ]
+    },
+    {
+      "attachment": "xiee_jc_02",
+      "attachment_size": [
+        720,
+        150
+      ],
+      "atlas_original": [
+        216,
+        45
+      ]
+    },
+    {
+      "attachment": "xiee_jc_03",
+      "attachment_size": [
+        720,
+        150
+      ],
+      "atlas_original": [
+        216,
+        45
+      ]
+    },
+    {
+      "attachment": "xiee_jc_04",
+      "attachment_size": [
+        720,
+        150
+      ],
+      "atlas_original": [
+        216,
+        45
+      ]
+    },
+    {
+      "attachment": "xiee_jc_05",
+      "attachment_size": [
+        720,
+        150
+      ],
+      "atlas_original": [
+        216,
+        45
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "a868ee0432bc1127431b0b3835301ae48fc0c70adab8c4cc9bc0a19b9f7f6172",
+  "original_skeleton_sha256": "6b70608a4548f36e24da92741e90cd167835ab7827fa39eb2e7f2fc38cb2b9c4",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "xiee_jc_00",
+      "size": [
+        216,
+        45
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xiee_jc_01",
+      "size": [
+        216,
+        45
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xiee_jc_02",
+      "size": [
+        216,
+        45
+      ],
+      "rotation": 0,
+      "offset": [
+        30,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xiee_jc_03",
+      "size": [
+        216,
+        45
+      ],
+      "rotation": 0,
+      "offset": [
+        39,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xiee_jc_04",
+      "size": [
+        216,
+        45
+      ],
+      "rotation": 0,
+      "offset": [
+        45,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xiee_jc_05",
+      "size": [
+        216,
+        45
+      ],
+      "rotation": 90,
+      "offset": [
+        49,
+        1
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

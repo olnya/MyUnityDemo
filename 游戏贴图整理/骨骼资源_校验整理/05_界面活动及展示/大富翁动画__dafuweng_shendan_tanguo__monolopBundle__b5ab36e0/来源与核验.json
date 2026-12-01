@@ -1,0 +1,336 @@
+{
+  "id": "b5ab36e0-72f1-43db-9b0c-9c7738876237",
+  "bundle": "monolopBundle",
+  "source": "assets/assets/monolopBundle/import/b5/b5ab36e0-72f1-43db-9b0c-9c7738876237.json",
+  "original_resource_path": "dafuweng/shendan_tanguo",
+  "title": "大富翁动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/大富翁动画__dafuweng_shendan_tanguo__monolopBundle__b5ab36e0",
+  "skeleton_file": "05_界面活动及展示/大富翁动画__dafuweng_shendan_tanguo__monolopBundle__b5ab36e0/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/大富翁动画__dafuweng_shendan_tanguo__monolopBundle__b5ab36e0/图集.atlas",
+  "images_dir": "05_界面活动及展示/大富翁动画__dafuweng_shendan_tanguo__monolopBundle__b5ab36e0/images",
+  "spine_version": "3.8.79",
+  "bones": 25,
+  "slots": 20,
+  "animations": [
+    "atk1",
+    "atk2"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 23,
+  "images_created": 23,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "4e68d3e4e2215a5f7c08f172e6882093211e6c26b7c6a8981735893c9d589268",
+  "original_skeleton_sha256": "113d0d6d067b415fc87ac69f4912065a30cb0094a7d71cdb695fbe44b66d684f",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "lizi_00",
+      "size": [
+        400,
+        400
+      ],
+      "rotation": 90,
+      "offset": [
+        140,
+        110
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "lizi_01",
+      "size": [
+        400,
+        400
+      ],
+      "rotation": 90,
+      "offset": [
+        86,
+        21
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "lizi_02",
+      "size": [
+        400,
+        400
+      ],
+      "rotation": 90,
+      "offset": [
+        62,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "lizi_03",
+      "size": [
+        400,
+        400
+      ],
+      "rotation": 90,
+      "offset": [
+        52,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "lizi_05",
+      "size": [
+        400,
+        400
+      ],
+      "rotation": 90,
+      "offset": [
+        38,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "lizi_07",
+      "size": [
+        400,
+        400
+      ],
+      "rotation": 0,
+      "offset": [
+        28,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "lizi_09",
+      "size": [
+        400,
+        400
+      ],
+      "rotation": 0,
+      "offset": [
+        22,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "lizi_11",
+      "size": [
+        400,
+        400
+      ],
+      "rotation": 90,
+      "offset": [
+        17,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "lizi_13",
+      "size": [
+        400,
+        400
+      ],
+      "rotation": 90,
+      "offset": [
+        15,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "lizi_15",
+      "size": [
+        400,
+        400
+      ],
+      "rotation": 0,
+      "offset": [
+        14,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "lizi_17",
+      "size": [
+        400,
+        400
+      ],
+      "rotation": 90,
+      "offset": [
+        15,
+        140
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shendan_tanguo_1",
+      "size": [
+        61,
+        61
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shendan_tanguo_10",
+      "size": [
+        293,
+        296
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shendan_tanguo_101",
+      "size": [
+        293,
+        296
+      ],
+      "rotation": 90,
+      "offset": [
+        18,
+        18
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shendan_tanguo_11",
+      "size": [
+        175,
+        175
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shendan_tanguo_2",
+      "size": [
+        61,
+        67
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shendan_tanguo_3",
+      "size": [
+        78,
+        48
+      ],
+      "rotation": 0,
+      "offset": [
+        15,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shendan_tanguo_4",
+      "size": [
+        85,
+        47
+      ],
+      "rotation": 0,
+      "offset": [
+        16,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shendan_tanguo_5",
+      "size": [
+        222,
+        167
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shendan_tanguo_6",
+      "size": [
+        42,
+        25
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shendan_tanguo_7",
+      "size": [
+        198,
+        97
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shendan_tanguo_8",
+      "size": [
+        286,
+        149
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shendan_tanguo_9",
+      "size": [
+        202,
+        220
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

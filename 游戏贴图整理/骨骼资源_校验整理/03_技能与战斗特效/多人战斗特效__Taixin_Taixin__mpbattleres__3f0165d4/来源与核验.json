@@ -1,0 +1,349 @@
+{
+  "id": "3f0165d4-b6d5-4a0d-83f5-78e6ee35f415",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/3f/3f0165d4-b6d5-4a0d-83f5-78e6ee35f415.json",
+  "original_resource_path": "Taixin/Taixin",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Taixin_Taixin__mpbattleres__3f0165d4",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Taixin_Taixin__mpbattleres__3f0165d4/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Taixin_Taixin__mpbattleres__3f0165d4/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Taixin_Taixin__mpbattleres__3f0165d4/images",
+  "spine_version": "3.8.75",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "TaixinA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 13,
+  "images_created": 13,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "aixin0001",
+      "attachment_size": [
+        120,
+        73
+      ],
+      "atlas_original": [
+        37,
+        23
+      ]
+    },
+    {
+      "attachment": "aixin0002",
+      "attachment_size": [
+        120,
+        73
+      ],
+      "atlas_original": [
+        37,
+        23
+      ]
+    },
+    {
+      "attachment": "aixin0003",
+      "attachment_size": [
+        120,
+        73
+      ],
+      "atlas_original": [
+        37,
+        23
+      ]
+    },
+    {
+      "attachment": "aixin0004",
+      "attachment_size": [
+        120,
+        73
+      ],
+      "atlas_original": [
+        37,
+        23
+      ]
+    },
+    {
+      "attachment": "aixin0005",
+      "attachment_size": [
+        120,
+        73
+      ],
+      "atlas_original": [
+        37,
+        23
+      ]
+    },
+    {
+      "attachment": "aixin0006",
+      "attachment_size": [
+        120,
+        73
+      ],
+      "atlas_original": [
+        37,
+        23
+      ]
+    },
+    {
+      "attachment": "aixin0007",
+      "attachment_size": [
+        120,
+        73
+      ],
+      "atlas_original": [
+        37,
+        23
+      ]
+    },
+    {
+      "attachment": "aixin0008",
+      "attachment_size": [
+        120,
+        73
+      ],
+      "atlas_original": [
+        37,
+        23
+      ]
+    },
+    {
+      "attachment": "aixin0009",
+      "attachment_size": [
+        120,
+        73
+      ],
+      "atlas_original": [
+        37,
+        23
+      ]
+    },
+    {
+      "attachment": "aixin0010",
+      "attachment_size": [
+        120,
+        73
+      ],
+      "atlas_original": [
+        37,
+        23
+      ]
+    },
+    {
+      "attachment": "aixin0011",
+      "attachment_size": [
+        120,
+        73
+      ],
+      "atlas_original": [
+        37,
+        23
+      ]
+    },
+    {
+      "attachment": "aixin0012",
+      "attachment_size": [
+        120,
+        73
+      ],
+      "atlas_original": [
+        37,
+        23
+      ]
+    },
+    {
+      "attachment": "aixin0013",
+      "attachment_size": [
+        120,
+        73
+      ],
+      "atlas_original": [
+        37,
+        23
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "c4b37bff56325287db180f6e691dd47ea0347195f59a776ef1e3474726889139",
+  "original_skeleton_sha256": "0749ae6ba73f49063c2a5e1b5fb34d68785160dce6e6f27e2bee28fdb9780624",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "aixin0001",
+      "size": [
+        37,
+        23
+      ],
+      "rotation": 0,
+      "offset": [
+        20,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "aixin0002",
+      "size": [
+        37,
+        23
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "aixin0003",
+      "size": [
+        37,
+        23
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "aixin0004",
+      "size": [
+        37,
+        23
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "aixin0005",
+      "size": [
+        37,
+        23
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "aixin0006",
+      "size": [
+        37,
+        23
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "aixin0007",
+      "size": [
+        37,
+        23
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "aixin0008",
+      "size": [
+        37,
+        23
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "aixin0009",
+      "size": [
+        37,
+        23
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "aixin0010",
+      "size": [
+        37,
+        23
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "aixin0011",
+      "size": [
+        37,
+        23
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "aixin0012",
+      "size": [
+        37,
+        23
+      ],
+      "rotation": 0,
+      "offset": [
+        20,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "aixin0013",
+      "size": [
+        37,
+        23
+      ],
+      "rotation": 0,
+      "offset": [
+        20,
+        3
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

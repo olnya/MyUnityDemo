@@ -1,0 +1,49 @@
+{
+  "id": "c64d3410-ab53-4246-8221-9caa2dfcd21c",
+  "bundle": "plants",
+  "source": "assets/assets/plants/import/c6/c64d3410-ab53-4246-8221-9caa2dfcd21c.json",
+  "original_resource_path": "water_shuitong/water_shuitong",
+  "title": "种植及家园动画",
+  "meaning": "家园、植物、虫害或种植操作的动画，保留原始资源名。",
+  "category": "04_家园种植及宠物",
+  "folder": "04_家园种植及宠物/种植及家园动画__water_shuitong_water_shuitong__plants__c64d3410",
+  "skeleton_file": "04_家园种植及宠物/种植及家园动画__water_shuitong_water_shuitong__plants__c64d3410/导入Spine.json",
+  "atlas_file": "04_家园种植及宠物/种植及家园动画__water_shuitong_water_shuitong__plants__c64d3410/图集.atlas",
+  "images_dir": "04_家园种植及宠物/种植及家园动画__water_shuitong_water_shuitong__plants__c64d3410/images",
+  "spine_version": "3.8.79",
+  "bones": 1,
+  "slots": 1,
+  "animations": [
+    "atk"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "a55229f9d6ce55b89ea96d3b0157be1c2db0bdeaf3e4a1f3e7d6f18f3c218c15",
+  "original_skeleton_sha256": "d84e3bf684ce56b0c5d4d817ca743ad25583a017ce319e58b7f2c23cc8854d36",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "water_11473",
+      "size": [
+        160,
+        240
+      ],
+      "rotation": 0,
+      "offset": [
+        14,
+        13
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

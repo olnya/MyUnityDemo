@@ -1,0 +1,232 @@
+{
+  "id": "aeeb3ceb-774b-4215-ba17-33dea74ad8dc",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/ae/aeeb3ceb-774b-4215-ba17-33dea74ad8dc.json",
+  "original_resource_path": "Qmjszz/Qmjszz",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qmjszz_Qmjszz__mpbattleres__aeeb3ceb",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qmjszz_Qmjszz__mpbattleres__aeeb3ceb/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qmjszz_Qmjszz__mpbattleres__aeeb3ceb/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qmjszz_Qmjszz__mpbattleres__aeeb3ceb/images",
+  "spine_version": "3.8.79",
+  "bones": 13,
+  "slots": 9,
+  "animations": [
+    "QmjszzA",
+    "QmjszzB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 15,
+  "images_created": 15,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "0fbc888d127c1ef767ab86a0d3c21331553222f5a87bac71db0482ebe7694d61",
+  "original_skeleton_sha256": "514234688e5faae04e1d38068c70e76cf04962ad6de6a00b193e2f78404dfb66",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "2085atk_moji1_00",
+      "size": [
+        860,
+        203
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        41
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2085atk_moji2_00",
+      "size": [
+        512,
+        107
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        25
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2085atk_moji3_00",
+      "size": [
+        512,
+        107
+      ],
+      "rotation": 90,
+      "offset": [
+        11,
+        25
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2085atk_mojibs_00",
+      "size": [
+        860,
+        203
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        41
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2085atk_mojibs_01",
+      "size": [
+        860,
+        203
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        41
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2085atk_mojibs_02",
+      "size": [
+        860,
+        203
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        41
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2085atk_mojibs_03",
+      "size": [
+        860,
+        203
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        42
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "miejue_hit1_00",
+      "size": [
+        180,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        7,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "miejue_hit1_01",
+      "size": [
+        180,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "miejue_hit1_02",
+      "size": [
+        180,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "miejue_hit1_03",
+      "size": [
+        180,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "miejue_hit1_04",
+      "size": [
+        180,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        27,
+        18
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "miejue_hit1_05",
+      "size": [
+        180,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        45,
+        29
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "miejue_hit1_06",
+      "size": [
+        180,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        71,
+        43
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "miejue_hit1_07",
+      "size": [
+        180,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        70,
+        48
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

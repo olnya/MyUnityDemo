@@ -1,0 +1,192 @@
+{
+  "id": "b33087fc-547d-4673-9cd2-2854f4ac92e5",
+  "bundle": "common",
+  "source": "assets/assets/common/import/b3/b33087fc-547d-4673-9cd2-2854f4ac92e5.json",
+  "original_resource_path": "ui/uiSpine/zhandouzhong/zhandouzhong",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_zhandouzhong_zhandouzhong__common__b33087fc",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_zhandouzhong_zhandouzhong__common__b33087fc/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_zhandouzhong_zhandouzhong__common__b33087fc/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_zhandouzhong_zhandouzhong__common__b33087fc/images",
+  "spine_version": "3.8.79",
+  "bones": 4,
+  "slots": 3,
+  "animations": [
+    "atk_01"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 6,
+  "images_created": 6,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "guang_00",
+      "attachment_size": [
+        550,
+        400
+      ],
+      "atlas_original": [
+        94,
+        68
+      ]
+    },
+    {
+      "attachment": "guang_01",
+      "attachment_size": [
+        550,
+        400
+      ],
+      "atlas_original": [
+        94,
+        68
+      ]
+    },
+    {
+      "attachment": "guang_02",
+      "attachment_size": [
+        550,
+        400
+      ],
+      "atlas_original": [
+        94,
+        68
+      ]
+    },
+    {
+      "attachment": "guang_03",
+      "attachment_size": [
+        550,
+        400
+      ],
+      "atlas_original": [
+        94,
+        68
+      ]
+    },
+    {
+      "attachment": "guang_04",
+      "attachment_size": [
+        550,
+        400
+      ],
+      "atlas_original": [
+        94,
+        68
+      ]
+    },
+    {
+      "attachment": "jianS_2",
+      "attachment_size": [
+        200,
+        500
+      ],
+      "atlas_original": [
+        34,
+        85
+      ]
+    },
+    {
+      "attachment": "jianS_2",
+      "attachment_size": [
+        200,
+        500
+      ],
+      "atlas_original": [
+        34,
+        85
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "1600a484735c6dd69baca4e938ffcd4b2a43f09ad8043cc6e46bf36c47e44531",
+  "original_skeleton_sha256": "fee864ca59989f0750b4c5aacfe37ee548cd216b7c54fd570f0f64524c232d68",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "guang_00",
+      "size": [
+        94,
+        68
+      ],
+      "rotation": 90,
+      "offset": [
+        25,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guang_01",
+      "size": [
+        94,
+        68
+      ],
+      "rotation": 0,
+      "offset": [
+        24,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guang_02",
+      "size": [
+        94,
+        68
+      ],
+      "rotation": 0,
+      "offset": [
+        24,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guang_03",
+      "size": [
+        94,
+        68
+      ],
+      "rotation": 0,
+      "offset": [
+        24,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guang_04",
+      "size": [
+        94,
+        68
+      ],
+      "rotation": 0,
+      "offset": [
+        23,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jianS_2",
+      "size": [
+        34,
+        85
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        5
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

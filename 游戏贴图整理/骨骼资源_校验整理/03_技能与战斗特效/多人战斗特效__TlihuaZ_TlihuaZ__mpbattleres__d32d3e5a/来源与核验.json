@@ -1,0 +1,61 @@
+{
+  "id": "d32d3e5a-9a70-46fb-b42e-d9f033c1f4f5",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/d3/d32d3e5a-9a70-46fb-b42e-d9f033c1f4f5.json",
+  "original_resource_path": "TlihuaZ/TlihuaZ",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__TlihuaZ_TlihuaZ__mpbattleres__d32d3e5a",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__TlihuaZ_TlihuaZ__mpbattleres__d32d3e5a/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__TlihuaZ_TlihuaZ__mpbattleres__d32d3e5a/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__TlihuaZ_TlihuaZ__mpbattleres__d32d3e5a/images",
+  "spine_version": "3.8.75",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "TlihuaZA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "images/zhen222_23",
+      "attachment_size": [
+        50,
+        180
+      ],
+      "atlas_original": [
+        16,
+        56
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "3dc230701a77f3591d078b6daea0e9fed139ea72abbe561f123d401d269a9018",
+  "original_skeleton_sha256": "26e8c0d202a9c7a02808befc8a7905acdee797886b6ee8bc231590c1f7bf689c",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "images/zhen222_23",
+      "size": [
+        16,
+        56
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        5
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

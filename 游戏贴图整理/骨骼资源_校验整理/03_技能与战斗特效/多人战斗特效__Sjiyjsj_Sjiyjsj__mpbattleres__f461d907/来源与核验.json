@@ -1,0 +1,373 @@
+{
+  "id": "f461d907-b8c2-4d39-b89a-ac71a3446eb2",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/f4/f461d907-b8c2-4d39-b89a-ac71a3446eb2.json",
+  "original_resource_path": "Sjiyjsj/Sjiyjsj",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Sjiyjsj_Sjiyjsj__mpbattleres__f461d907",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Sjiyjsj_Sjiyjsj__mpbattleres__f461d907/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Sjiyjsj_Sjiyjsj__mpbattleres__f461d907/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Sjiyjsj_Sjiyjsj__mpbattleres__f461d907/images",
+  "spine_version": "3.8.75",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "SjiyjsjA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 14,
+  "images_created": 14,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "jiyjsj0001",
+      "attachment_size": [
+        242,
+        140
+      ],
+      "atlas_original": [
+        75,
+        43
+      ]
+    },
+    {
+      "attachment": "jiyjsj0002",
+      "attachment_size": [
+        242,
+        140
+      ],
+      "atlas_original": [
+        75,
+        43
+      ]
+    },
+    {
+      "attachment": "jiyjsj0003",
+      "attachment_size": [
+        242,
+        140
+      ],
+      "atlas_original": [
+        75,
+        43
+      ]
+    },
+    {
+      "attachment": "jiyjsj0004",
+      "attachment_size": [
+        242,
+        140
+      ],
+      "atlas_original": [
+        75,
+        43
+      ]
+    },
+    {
+      "attachment": "jiyjsj0005",
+      "attachment_size": [
+        242,
+        140
+      ],
+      "atlas_original": [
+        75,
+        43
+      ]
+    },
+    {
+      "attachment": "jiyjsj0006",
+      "attachment_size": [
+        242,
+        140
+      ],
+      "atlas_original": [
+        75,
+        43
+      ]
+    },
+    {
+      "attachment": "jiyjsj0007",
+      "attachment_size": [
+        242,
+        140
+      ],
+      "atlas_original": [
+        75,
+        43
+      ]
+    },
+    {
+      "attachment": "jiyjsj0008",
+      "attachment_size": [
+        242,
+        140
+      ],
+      "atlas_original": [
+        75,
+        43
+      ]
+    },
+    {
+      "attachment": "jiyjsj0009",
+      "attachment_size": [
+        242,
+        140
+      ],
+      "atlas_original": [
+        75,
+        43
+      ]
+    },
+    {
+      "attachment": "jiyjsj0010",
+      "attachment_size": [
+        242,
+        140
+      ],
+      "atlas_original": [
+        75,
+        43
+      ]
+    },
+    {
+      "attachment": "jiyjsj0011",
+      "attachment_size": [
+        242,
+        140
+      ],
+      "atlas_original": [
+        75,
+        43
+      ]
+    },
+    {
+      "attachment": "jiyjsj0012",
+      "attachment_size": [
+        242,
+        140
+      ],
+      "atlas_original": [
+        75,
+        43
+      ]
+    },
+    {
+      "attachment": "jiyjsj0013",
+      "attachment_size": [
+        242,
+        140
+      ],
+      "atlas_original": [
+        75,
+        43
+      ]
+    },
+    {
+      "attachment": "jiyjsj0014",
+      "attachment_size": [
+        242,
+        140
+      ],
+      "atlas_original": [
+        75,
+        43
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "02ea40541f0a5f145b2815659d6ebf73a483763d56fab04f6787f39844b2cb1f",
+  "original_skeleton_sha256": "bd813cd7f63902219391cadc18fc65e06df4183a2e5c6745238f72e82f0a56db",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "jiyjsj0001",
+      "size": [
+        75,
+        43
+      ],
+      "rotation": 90,
+      "offset": [
+        9,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jiyjsj0002",
+      "size": [
+        75,
+        43
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jiyjsj0003",
+      "size": [
+        75,
+        43
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jiyjsj0004",
+      "size": [
+        75,
+        43
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jiyjsj0005",
+      "size": [
+        75,
+        43
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jiyjsj0006",
+      "size": [
+        75,
+        43
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jiyjsj0007",
+      "size": [
+        75,
+        43
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jiyjsj0008",
+      "size": [
+        75,
+        43
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jiyjsj0009",
+      "size": [
+        75,
+        43
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jiyjsj0010",
+      "size": [
+        75,
+        43
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jiyjsj0011",
+      "size": [
+        75,
+        43
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jiyjsj0012",
+      "size": [
+        75,
+        43
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jiyjsj0013",
+      "size": [
+        75,
+        43
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jiyjsj0014",
+      "size": [
+        75,
+        43
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        14
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

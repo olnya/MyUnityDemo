@@ -1,0 +1,279 @@
+{
+  "id": "6edf2912-fd20-486d-89dc-7942fa64974f",
+  "bundle": "monolopBundle",
+  "source": "assets/assets/monolopBundle/import/6e/6edf2912-fd20-486d-89dc-7942fa64974f.json",
+  "original_resource_path": "dafuweng/shendan_shu",
+  "title": "大富翁动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/大富翁动画__dafuweng_shendan_shu__monolopBundle__6edf2912",
+  "skeleton_file": "05_界面活动及展示/大富翁动画__dafuweng_shendan_shu__monolopBundle__6edf2912/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/大富翁动画__dafuweng_shendan_shu__monolopBundle__6edf2912/图集.atlas",
+  "images_dir": "05_界面活动及展示/大富翁动画__dafuweng_shendan_shu__monolopBundle__6edf2912/images",
+  "spine_version": "3.8.79",
+  "bones": 18,
+  "slots": 12,
+  "animations": [
+    "chuxian",
+    "standby",
+    "xiaoshi"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 10,
+  "images_created": 10,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "shendan_shu_1",
+      "attachment_size": [
+        204,
+        364
+      ],
+      "atlas_original": [
+        63,
+        113
+      ]
+    },
+    {
+      "attachment": "shendan_shu_115",
+      "attachment_size": [
+        355,
+        316
+      ],
+      "atlas_original": [
+        110,
+        98
+      ]
+    },
+    {
+      "attachment": "shendan_shu_114",
+      "attachment_size": [
+        168,
+        313
+      ],
+      "atlas_original": [
+        52,
+        97
+      ]
+    },
+    {
+      "attachment": "shendan_shu_16",
+      "attachment_size": [
+        112,
+        138
+      ],
+      "atlas_original": [
+        35,
+        43
+      ]
+    },
+    {
+      "attachment": "shendan_shu_17",
+      "attachment_size": [
+        186,
+        222
+      ],
+      "atlas_original": [
+        58,
+        69
+      ]
+    },
+    {
+      "attachment": "shendan_shu_120",
+      "attachment_size": [
+        162,
+        210
+      ],
+      "atlas_original": [
+        50,
+        65
+      ]
+    },
+    {
+      "attachment": "shendan_shu_19",
+      "attachment_size": [
+        135,
+        83
+      ],
+      "atlas_original": [
+        42,
+        26
+      ]
+    },
+    {
+      "attachment": "shendan_shu_133",
+      "attachment_size": [
+        150,
+        71
+      ],
+      "atlas_original": [
+        47,
+        22
+      ]
+    },
+    {
+      "attachment": "shendan_shu_13",
+      "attachment_size": [
+        380,
+        247
+      ],
+      "atlas_original": [
+        118,
+        77
+      ]
+    },
+    {
+      "attachment": "shendan_shu_12",
+      "attachment_size": [
+        99,
+        177
+      ],
+      "atlas_original": [
+        31,
+        55
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "e4c14cafa1fcc8512272c586aa6173ecb37420d2a7587067e56b42c0419d9184",
+  "original_skeleton_sha256": "0d078ddade1b76415e0a66ae8dd4cc64e2dbbdf147574df8a52666fe30e2fd26",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "shendan_shu_1",
+      "size": [
+        63,
+        113
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shendan_shu_114",
+      "size": [
+        52,
+        97
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shendan_shu_115",
+      "size": [
+        110,
+        98
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shendan_shu_12",
+      "size": [
+        31,
+        55
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shendan_shu_120",
+      "size": [
+        50,
+        65
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shendan_shu_13",
+      "size": [
+        118,
+        77
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shendan_shu_133",
+      "size": [
+        47,
+        22
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shendan_shu_16",
+      "size": [
+        35,
+        43
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shendan_shu_17",
+      "size": [
+        58,
+        69
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shendan_shu_19",
+      "size": [
+        42,
+        26
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

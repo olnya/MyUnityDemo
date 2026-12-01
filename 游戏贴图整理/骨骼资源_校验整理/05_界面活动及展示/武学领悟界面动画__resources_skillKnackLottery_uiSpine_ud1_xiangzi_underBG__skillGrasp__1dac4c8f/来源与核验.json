@@ -1,0 +1,64 @@
+{
+  "id": "1dac4c8f-c5a1-4a90-a449-781d70f8144b",
+  "bundle": "skillGrasp",
+  "source": "assets/assets/skillGrasp/import/1d/1dac4c8f-c5a1-4a90-a449-781d70f8144b.json",
+  "original_resource_path": "resources/skillKnackLottery/uiSpine/ud1/xiangzi_underBG",
+  "title": "武学领悟界面动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/武学领悟界面动画__resources_skillKnackLottery_uiSpine_ud1_xiangzi_underBG__skillGrasp__1dac4c8f",
+  "skeleton_file": "05_界面活动及展示/武学领悟界面动画__resources_skillKnackLottery_uiSpine_ud1_xiangzi_underBG__skillGrasp__1dac4c8f/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/武学领悟界面动画__resources_skillKnackLottery_uiSpine_ud1_xiangzi_underBG__skillGrasp__1dac4c8f/图集.atlas",
+  "images_dir": "05_界面活动及展示/武学领悟界面动画__resources_skillKnackLottery_uiSpine_ud1_xiangzi_underBG__skillGrasp__1dac4c8f/images",
+  "spine_version": "3.8.79",
+  "bones": 5,
+  "slots": 1,
+  "animations": [
+    "xiangzi_underBG_dan_chou_first",
+    "xiangzi_underBG_dan_chou_last",
+    "xiangzi_underBG_shi_lian_chou_first",
+    "xiangzi_underBG_shi_lian_chou_last"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "image/bg",
+      "attachment_size": [
+        4,
+        4
+      ],
+      "atlas_original": [
+        1,
+        1
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "7eaf862eaffb2c0368dc7a75328f08fc1201cf4ff1c979e9be1cd86d6b7442a6",
+  "original_skeleton_sha256": "e49cbf8e3149b2a88d3ceaf519b13e7c8d28d3f00c60bbaece0abb4f9283f03c",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "image/bg",
+      "size": [
+        1,
+        1
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

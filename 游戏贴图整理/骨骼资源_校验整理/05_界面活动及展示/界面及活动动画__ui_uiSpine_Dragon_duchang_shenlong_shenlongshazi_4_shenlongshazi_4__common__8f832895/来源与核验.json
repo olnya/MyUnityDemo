@@ -1,0 +1,162 @@
+{
+  "id": "8f832895-2132-49e3-bf5e-11aa9b0c8b6d",
+  "bundle": "common",
+  "source": "assets/assets/common/import/8f/8f832895-2132-49e3-bf5e-11aa9b0c8b6d.json",
+  "original_resource_path": "ui/uiSpine/Dragon/duchang_shenlong/shenlongshazi_4/shenlongshazi_4",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_Dragon_duchang_shenlong_shenlongshazi_4_shenlongshazi_4__common__8f832895",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_Dragon_duchang_shenlong_shenlongshazi_4_shenlongshazi_4__common__8f832895/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_Dragon_duchang_shenlong_shenlongshazi_4_shenlongshazi_4__common__8f832895/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_Dragon_duchang_shenlong_shenlongshazi_4_shenlongshazi_4__common__8f832895/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 2,
+  "animations": [
+    "Animation1",
+    "group4",
+    "group5",
+    "group_1",
+    "group_2",
+    "group_3",
+    "group_4",
+    "group_5",
+    "group_6",
+    "initial"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 9,
+  "images_created": 9,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "a0224929fa9f36621df2ba5f502a62e9d79a332a1ad055b2a0f44233123aeedb",
+  "original_skeleton_sha256": "07ad15507fd0119d9eed892b216fb3784d86ba7f1874d031a32e7907965c3be0",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "K1",
+      "size": [
+        49,
+        58
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "K2",
+      "size": [
+        49,
+        58
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "K3",
+      "size": [
+        49,
+        58
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "N1",
+      "size": [
+        56,
+        66
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "N2",
+      "size": [
+        56,
+        64
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "N3",
+      "size": [
+        56,
+        66
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "N4",
+      "size": [
+        56,
+        66
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "N5",
+      "size": [
+        56,
+        64
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "N6",
+      "size": [
+        56,
+        65
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

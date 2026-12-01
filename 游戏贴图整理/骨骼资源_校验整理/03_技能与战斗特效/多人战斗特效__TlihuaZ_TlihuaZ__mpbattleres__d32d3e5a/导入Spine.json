@@ -1,0 +1,77 @@
+{
+  "skeleton": {
+    "hash": "koiW2zsFaUZB9S04hCn6PjYXhlY",
+    "spine": "3.8.75",
+    "x": -90.99,
+    "y": -26.31,
+    "width": 180.97,
+    "height": 53.61,
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root",
+      "rotation": 90,
+      "x": -0.5,
+      "y": 0.5
+    }
+  ],
+  "slots": [
+    {
+      "name": "images/zhen222_23",
+      "bone": "bone",
+      "attachment": "images/zhen222_23"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "images/zhen222_23": {
+          "images/zhen222_23": {
+            "rotation": 1.15,
+            "width": 50,
+            "height": 180
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "TlihuaZA": {
+      "bones": {
+        "bone": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333
+            }
+          ]
+        }
+      }
+    }
+  }
+}

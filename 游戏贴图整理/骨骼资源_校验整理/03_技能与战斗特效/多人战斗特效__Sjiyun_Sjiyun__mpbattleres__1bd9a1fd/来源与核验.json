@@ -1,0 +1,325 @@
+{
+  "id": "1bd9a1fd-ecf2-4945-92ab-5249e54f0182",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/1b/1bd9a1fd-ecf2-4945-92ab-5249e54f0182.json",
+  "original_resource_path": "Sjiyun/Sjiyun",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Sjiyun_Sjiyun__mpbattleres__1bd9a1fd",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Sjiyun_Sjiyun__mpbattleres__1bd9a1fd/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Sjiyun_Sjiyun__mpbattleres__1bd9a1fd/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Sjiyun_Sjiyun__mpbattleres__1bd9a1fd/images",
+  "spine_version": "3.8.75",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "SjiyunA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 12,
+  "images_created": 12,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "jiyunjy0001",
+      "attachment_size": [
+        130,
+        50
+      ],
+      "atlas_original": [
+        40,
+        16
+      ]
+    },
+    {
+      "attachment": "jiyunjy0002",
+      "attachment_size": [
+        130,
+        50
+      ],
+      "atlas_original": [
+        40,
+        16
+      ]
+    },
+    {
+      "attachment": "jiyunjy0003",
+      "attachment_size": [
+        130,
+        50
+      ],
+      "atlas_original": [
+        40,
+        16
+      ]
+    },
+    {
+      "attachment": "jiyunjy0004",
+      "attachment_size": [
+        130,
+        50
+      ],
+      "atlas_original": [
+        40,
+        16
+      ]
+    },
+    {
+      "attachment": "jiyunjy0005",
+      "attachment_size": [
+        130,
+        50
+      ],
+      "atlas_original": [
+        40,
+        16
+      ]
+    },
+    {
+      "attachment": "jiyunjy0006",
+      "attachment_size": [
+        130,
+        50
+      ],
+      "atlas_original": [
+        40,
+        16
+      ]
+    },
+    {
+      "attachment": "jiyunjy0007",
+      "attachment_size": [
+        130,
+        50
+      ],
+      "atlas_original": [
+        40,
+        16
+      ]
+    },
+    {
+      "attachment": "jiyunjy0008",
+      "attachment_size": [
+        130,
+        50
+      ],
+      "atlas_original": [
+        40,
+        16
+      ]
+    },
+    {
+      "attachment": "jiyunjy0009",
+      "attachment_size": [
+        130,
+        50
+      ],
+      "atlas_original": [
+        40,
+        16
+      ]
+    },
+    {
+      "attachment": "jiyunjy0010",
+      "attachment_size": [
+        130,
+        50
+      ],
+      "atlas_original": [
+        40,
+        16
+      ]
+    },
+    {
+      "attachment": "jiyunjy0011",
+      "attachment_size": [
+        130,
+        50
+      ],
+      "atlas_original": [
+        40,
+        16
+      ]
+    },
+    {
+      "attachment": "jiyunjy0012",
+      "attachment_size": [
+        130,
+        50
+      ],
+      "atlas_original": [
+        40,
+        16
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "d78a576ae19b20d22afe89e5e7ddfa7bc67390939ecf1471932f6ce6ddbc9312",
+  "original_skeleton_sha256": "f182cff907442141fb014e57c2acbe46bb7483d281f43a8d98078de5131f7fc1",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "jiyunjy0001",
+      "size": [
+        40,
+        16
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jiyunjy0002",
+      "size": [
+        40,
+        16
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jiyunjy0003",
+      "size": [
+        40,
+        16
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jiyunjy0004",
+      "size": [
+        40,
+        16
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jiyunjy0005",
+      "size": [
+        40,
+        16
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jiyunjy0006",
+      "size": [
+        40,
+        16
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jiyunjy0007",
+      "size": [
+        40,
+        16
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jiyunjy0008",
+      "size": [
+        40,
+        16
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jiyunjy0009",
+      "size": [
+        40,
+        16
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jiyunjy0010",
+      "size": [
+        40,
+        16
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jiyunjy0012",
+      "size": [
+        40,
+        16
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jiyunjy0011",
+      "size": [
+        40,
+        16
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        3
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

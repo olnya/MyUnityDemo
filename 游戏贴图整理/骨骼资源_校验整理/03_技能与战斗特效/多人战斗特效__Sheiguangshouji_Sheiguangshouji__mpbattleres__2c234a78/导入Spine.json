@@ -1,0 +1,219 @@
+{
+  "skeleton": {
+    "hash": "g2HcEcqdj9tnSbKD1lKmM6ob1UY=",
+    "spine": "3.8.75",
+    "x": -513.68,
+    "y": -276.97,
+    "width": 1000,
+    "height": 600,
+    "images": "./images/",
+    "audio": "E:/暴走/玄冥神掌/黑光受击"
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "Sheiguangshouji",
+      "parent": "root",
+      "x": -13.68,
+      "y": 23.03,
+      "scaleX": 2,
+      "scaleY": 2
+    },
+    {
+      "name": "shouji2",
+      "parent": "root",
+      "x": 1.01,
+      "y": 20.72
+    }
+  ],
+  "slots": [
+    {
+      "name": "heiguangA_00",
+      "bone": "shouji2",
+      "attachment": "heiguangA_06"
+    },
+    {
+      "name": "Sheiguangshouji",
+      "bone": "Sheiguangshouji",
+      "attachment": "heiguangshouji_03"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "heiguangA_00": {
+          "heiguangA_00": {
+            "width": 250,
+            "height": 150
+          },
+          "heiguangA_01": {
+            "width": 250,
+            "height": 150
+          },
+          "heiguangA_02": {
+            "width": 250,
+            "height": 150
+          },
+          "heiguangA_03": {
+            "width": 250,
+            "height": 150
+          },
+          "heiguangA_04": {
+            "width": 250,
+            "height": 150
+          },
+          "heiguangA_05": {
+            "width": 250,
+            "height": 150
+          },
+          "heiguangA_06": {
+            "width": 250,
+            "height": 150
+          }
+        },
+        "Sheiguangshouji": {
+          "heiguangshouji_00": {
+            "width": 500,
+            "height": 300
+          },
+          "heiguangshouji_01": {
+            "width": 500,
+            "height": 300
+          },
+          "heiguangshouji_02": {
+            "width": 500,
+            "height": 300
+          },
+          "heiguangshouji_03": {
+            "width": 500,
+            "height": 300
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "sfx_wuqihit2_wav": {}
+  },
+  "animations": {
+    "SheiguangshoujiA": {
+      "slots": {
+        "heiguangA_00": {
+          "color": [
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "heiguangA_00"
+            },
+            {
+              "time": 0.0333,
+              "name": "heiguangA_01"
+            },
+            {
+              "time": 0.0667,
+              "name": "heiguangA_02"
+            },
+            {
+              "time": 0.1,
+              "name": "heiguangA_03"
+            },
+            {
+              "time": 0.1333,
+              "name": "heiguangA_04"
+            },
+            {
+              "time": 0.1667,
+              "name": "heiguangA_05"
+            },
+            {
+              "time": 0.2,
+              "name": "heiguangA_06"
+            }
+          ]
+        },
+        "Sheiguangshouji": {
+          "color": [
+            {
+              "time": 0.1,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.1333,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "heiguangshouji_00"
+            },
+            {
+              "time": 0.0333,
+              "name": "heiguangshouji_01"
+            },
+            {
+              "time": 0.0667,
+              "name": "heiguangshouji_02"
+            },
+            {
+              "time": 0.1,
+              "name": "heiguangshouji_03"
+            },
+            {
+              "time": 0.1333,
+              "name": "heiguangshouji_03"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "Sheiguangshouji": {
+          "rotate": [
+            {}
+          ],
+          "translate": [
+            {
+              "x": 24.61,
+              "y": 139.47
+            }
+          ],
+          "scale": [
+            {
+              "x": 1.5,
+              "y": 1.5
+            }
+          ]
+        },
+        "shouji2": {
+          "translate": [
+            {
+              "x": 28.71,
+              "y": 168.18
+            }
+          ],
+          "scale": [
+            {
+              "x": 3,
+              "y": 3
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "name": "sfx_wuqihit2_wav"
+        }
+      ]
+    }
+  }
+}

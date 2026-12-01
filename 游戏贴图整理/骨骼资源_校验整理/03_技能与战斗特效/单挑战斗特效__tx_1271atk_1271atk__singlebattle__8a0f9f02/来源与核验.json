@@ -1,0 +1,441 @@
+{
+  "id": "8a0f9f02-886c-4213-98fb-a6e1e1e6d5ec",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/8a/8a0f9f02-886c-4213-98fb-a6e1e1e6d5ec.json",
+  "original_resource_path": "tx/1271atk/1271atk",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_1271atk_1271atk__singlebattle__8a0f9f02",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_1271atk_1271atk__singlebattle__8a0f9f02/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_1271atk_1271atk__singlebattle__8a0f9f02/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_1271atk_1271atk__singlebattle__8a0f9f02/images",
+  "spine_version": "3.8.79",
+  "bones": 10,
+  "slots": 7,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 15,
+  "images_created": 15,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "texiao/1427/kol",
+      "attachment_size": [
+        210,
+        210
+      ],
+      "atlas_original": [
+        105,
+        105
+      ]
+    },
+    {
+      "attachment": "texiao/wuqingdao/wuqing_127100033",
+      "attachment_size": [
+        256,
+        335
+      ],
+      "atlas_original": [
+        128,
+        168
+      ]
+    },
+    {
+      "attachment": "texiao/wuqingdao/wuqing_127100034",
+      "attachment_size": [
+        256,
+        335
+      ],
+      "atlas_original": [
+        128,
+        168
+      ]
+    },
+    {
+      "attachment": "texiao/wuqingdao/wuqing_127100035",
+      "attachment_size": [
+        256,
+        335
+      ],
+      "atlas_original": [
+        128,
+        168
+      ]
+    },
+    {
+      "attachment": "texiao/wuqingdao/wuqing_127100036",
+      "attachment_size": [
+        256,
+        335
+      ],
+      "atlas_original": [
+        128,
+        168
+      ]
+    },
+    {
+      "attachment": "texiao/wuqingdao/wuqing_127100037",
+      "attachment_size": [
+        256,
+        335
+      ],
+      "atlas_original": [
+        128,
+        168
+      ]
+    },
+    {
+      "attachment": "texiao/wuqingdao/wuqing_127100038",
+      "attachment_size": [
+        256,
+        335
+      ],
+      "atlas_original": [
+        128,
+        168
+      ]
+    },
+    {
+      "attachment": "texiao/wuqingdao/wuqing_127100039",
+      "attachment_size": [
+        256,
+        335
+      ],
+      "atlas_original": [
+        128,
+        168
+      ]
+    },
+    {
+      "attachment": "texiao/wuqingdao/wuqing_127100040",
+      "attachment_size": [
+        256,
+        335
+      ],
+      "atlas_original": [
+        128,
+        168
+      ]
+    },
+    {
+      "attachment": "texiao/wuqingdao/wuqing_127100041",
+      "attachment_size": [
+        256,
+        335
+      ],
+      "atlas_original": [
+        128,
+        168
+      ]
+    },
+    {
+      "attachment": "texiao/wuqingdao/wuqingtongyonghei_00000",
+      "attachment_size": [
+        128,
+        128
+      ],
+      "atlas_original": [
+        64,
+        64
+      ]
+    },
+    {
+      "attachment": "texiao/wuqingdao/wuqing_127100042_00035",
+      "attachment_size": [
+        256,
+        575
+      ],
+      "atlas_original": [
+        128,
+        288
+      ]
+    },
+    {
+      "attachment": "texiao/wuqingdao/qingzi_01",
+      "attachment_size": [
+        350,
+        400
+      ],
+      "atlas_original": [
+        175,
+        200
+      ]
+    },
+    {
+      "attachment": "texiao/wuqingdao/qingzi_02",
+      "attachment_size": [
+        400,
+        400
+      ],
+      "atlas_original": [
+        200,
+        200
+      ]
+    },
+    {
+      "attachment": "texiao/wuqingdao/qingzi_03",
+      "attachment_size": [
+        400,
+        400
+      ],
+      "atlas_original": [
+        200,
+        200
+      ]
+    },
+    {
+      "attachment": "texiao/wuqingdao/qingzi_03",
+      "attachment_size": [
+        400,
+        400
+      ],
+      "atlas_original": [
+        200,
+        200
+      ]
+    },
+    {
+      "attachment": "texiao/wuqingdao/qingzi_01",
+      "attachment_size": [
+        350,
+        400
+      ],
+      "atlas_original": [
+        175,
+        200
+      ]
+    },
+    {
+      "attachment": "texiao/wuqingdao/qingzi_02",
+      "attachment_size": [
+        400,
+        400
+      ],
+      "atlas_original": [
+        200,
+        200
+      ]
+    },
+    {
+      "attachment": "texiao/wuqingdao/qingzi_03",
+      "attachment_size": [
+        400,
+        400
+      ],
+      "atlas_original": [
+        200,
+        200
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "89d21791d0883f69a5b49621e5d420ee61a1b9fd568c666f50711f30c0bda68f",
+  "original_skeleton_sha256": "f2e04c8ee16f7e74d8e25f1162a47115d5e913871af688d86cc833cb446121a8",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "texiao/1427/kol",
+      "size": [
+        105,
+        105
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/wuqingdao/qingzi_01",
+      "size": [
+        175,
+        200
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/wuqingdao/qingzi_02",
+      "size": [
+        200,
+        200
+      ],
+      "rotation": 0,
+      "offset": [
+        42,
+        25
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/wuqingdao/qingzi_03",
+      "size": [
+        200,
+        200
+      ],
+      "rotation": 0,
+      "offset": [
+        62,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/wuqingdao/wuqing_127100033",
+      "size": [
+        128,
+        168
+      ],
+      "rotation": 90,
+      "offset": [
+        12,
+        79
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/wuqingdao/wuqing_127100034",
+      "size": [
+        128,
+        168
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        64
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/wuqingdao/wuqing_127100035",
+      "size": [
+        128,
+        168
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        70
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/wuqingdao/wuqing_127100036",
+      "size": [
+        128,
+        168
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/wuqingdao/wuqing_127100037",
+      "size": [
+        128,
+        168
+      ],
+      "rotation": 90,
+      "offset": [
+        35,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/wuqingdao/wuqing_127100038",
+      "size": [
+        128,
+        168
+      ],
+      "rotation": 0,
+      "offset": [
+        57,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/wuqingdao/wuqing_127100039",
+      "size": [
+        128,
+        168
+      ],
+      "rotation": 90,
+      "offset": [
+        73,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/wuqingdao/wuqing_127100040",
+      "size": [
+        128,
+        168
+      ],
+      "rotation": 0,
+      "offset": [
+        73,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/wuqingdao/wuqing_127100041",
+      "size": [
+        128,
+        168
+      ],
+      "rotation": 90,
+      "offset": [
+        73,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/wuqingdao/wuqing_127100042_00035",
+      "size": [
+        128,
+        288
+      ],
+      "rotation": 0,
+      "offset": [
+        11,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/wuqingdao/wuqingtongyonghei_00000",
+      "size": [
+        64,
+        64
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

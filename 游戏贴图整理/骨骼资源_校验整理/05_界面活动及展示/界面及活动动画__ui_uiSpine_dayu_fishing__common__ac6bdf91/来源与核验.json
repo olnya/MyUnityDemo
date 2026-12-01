@@ -1,0 +1,116 @@
+{
+  "id": "ac6bdf91-409e-46a5-bff0-bc5c06c4157a",
+  "bundle": "common",
+  "source": "assets/assets/common/import/ac/ac6bdf91-409e-46a5-bff0-bc5c06c4157a.json",
+  "original_resource_path": "ui/uiSpine/dayu/fishing",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_dayu_fishing__common__ac6bdf91",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_dayu_fishing__common__ac6bdf91/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_dayu_fishing__common__ac6bdf91/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_dayu_fishing__common__ac6bdf91/images",
+  "spine_version": "3.8.79",
+  "bones": 5,
+  "slots": 6,
+  "animations": [
+    "Animation1",
+    "waitting",
+    "waitting_1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 6,
+  "images_created": 6,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "48bac7a980830d1c7ddf41283892320eef1ddfbc03a3f881657bad811aabcc13",
+  "original_skeleton_sha256": "34f1a6b9484037563837339f40144951d8436d1d1afb00a8f36ea87bae7ad36b",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "fu01",
+      "size": [
+        59,
+        74
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "fuzi",
+      "size": [
+        25,
+        71
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shuibo01",
+      "size": [
+        50,
+        19
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shuibo03",
+      "size": [
+        87,
+        23
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shuobo02",
+      "size": [
+        71,
+        23
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xuehua",
+      "size": [
+        50,
+        50
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

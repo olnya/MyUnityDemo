@@ -1,0 +1,50 @@
+{
+  "id": "32e649b0-8377-45c1-8386-633d462f653a",
+  "bundle": "common",
+  "source": "assets/assets/common/import/32/32e649b0-8377-45c1-8386-633d462f653a.json",
+  "original_resource_path": "ui/uiSpine/spbattle/y_rectangle",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_spbattle_y_rectangle__common__32e649b0",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_spbattle_y_rectangle__common__32e649b0/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_spbattle_y_rectangle__common__32e649b0/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_spbattle_y_rectangle__common__32e649b0/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "y_rectangleA",
+    "y_rectangleB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "8cf66be9c42ef86e5e41f97bc70bfae4be037cc98827b681a7b314dc5893717e",
+  "original_skeleton_sha256": "0b30c402c3b7ccdec5936b787a7a62cca35a07dcf6b208ff0e1d82589eddb1e1",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "ju_yl",
+      "size": [
+        112,
+        258
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

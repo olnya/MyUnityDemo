@@ -1,0 +1,349 @@
+{
+  "id": "5aefb4a3-b292-4a68-80b0-8da818e83eaa",
+  "bundle": "common",
+  "source": "assets/assets/common/import/5a/5aefb4a3-b292-4a68-80b0-8da818e83eaa.json",
+  "original_resource_path": "ui/uiSpine/neilibipin/rw_nlbp_blood",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_neilibipin_rw_nlbp_blood__common__5aefb4a3",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_neilibipin_rw_nlbp_blood__common__5aefb4a3/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_neilibipin_rw_nlbp_blood__common__5aefb4a3/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_neilibipin_rw_nlbp_blood__common__5aefb4a3/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "rw_nlbp_blood"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 13,
+  "images_created": 13,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "nlbp_blood_00",
+      "attachment_size": [
+        256,
+        450
+      ],
+      "atlas_original": [
+        102,
+        180
+      ]
+    },
+    {
+      "attachment": "nlbp_blood_01",
+      "attachment_size": [
+        256,
+        450
+      ],
+      "atlas_original": [
+        102,
+        180
+      ]
+    },
+    {
+      "attachment": "nlbp_blood_02",
+      "attachment_size": [
+        256,
+        450
+      ],
+      "atlas_original": [
+        102,
+        180
+      ]
+    },
+    {
+      "attachment": "nlbp_blood_03",
+      "attachment_size": [
+        256,
+        450
+      ],
+      "atlas_original": [
+        102,
+        180
+      ]
+    },
+    {
+      "attachment": "nlbp_blood_04",
+      "attachment_size": [
+        256,
+        450
+      ],
+      "atlas_original": [
+        102,
+        180
+      ]
+    },
+    {
+      "attachment": "nlbp_blood_05",
+      "attachment_size": [
+        256,
+        450
+      ],
+      "atlas_original": [
+        102,
+        180
+      ]
+    },
+    {
+      "attachment": "nlbp_blood_06",
+      "attachment_size": [
+        256,
+        450
+      ],
+      "atlas_original": [
+        102,
+        180
+      ]
+    },
+    {
+      "attachment": "nlbp_blood_07",
+      "attachment_size": [
+        256,
+        450
+      ],
+      "atlas_original": [
+        102,
+        180
+      ]
+    },
+    {
+      "attachment": "nlbp_blood_08",
+      "attachment_size": [
+        256,
+        450
+      ],
+      "atlas_original": [
+        102,
+        180
+      ]
+    },
+    {
+      "attachment": "nlbp_blood_09",
+      "attachment_size": [
+        256,
+        450
+      ],
+      "atlas_original": [
+        102,
+        180
+      ]
+    },
+    {
+      "attachment": "nlbp_blood_10",
+      "attachment_size": [
+        256,
+        450
+      ],
+      "atlas_original": [
+        102,
+        180
+      ]
+    },
+    {
+      "attachment": "nlbp_blood_11",
+      "attachment_size": [
+        256,
+        450
+      ],
+      "atlas_original": [
+        102,
+        180
+      ]
+    },
+    {
+      "attachment": "nlbp_blood_12",
+      "attachment_size": [
+        256,
+        450
+      ],
+      "atlas_original": [
+        102,
+        180
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "4d3edd1efe9ff8726de6c1ede36110a1e4990e7b63ca839f55656f3307dc3345",
+  "original_skeleton_sha256": "089db854d740e2148480789d26351a718f1411edce74b427689b455ff77b3ffe",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "nlbp_blood_00",
+      "size": [
+        102,
+        180
+      ],
+      "rotation": 90,
+      "offset": [
+        19,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "nlbp_blood_01",
+      "size": [
+        102,
+        180
+      ],
+      "rotation": 90,
+      "offset": [
+        19,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "nlbp_blood_02",
+      "size": [
+        102,
+        180
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "nlbp_blood_03",
+      "size": [
+        102,
+        180
+      ],
+      "rotation": 90,
+      "offset": [
+        4,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "nlbp_blood_04",
+      "size": [
+        102,
+        180
+      ],
+      "rotation": 90,
+      "offset": [
+        4,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "nlbp_blood_05",
+      "size": [
+        102,
+        180
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        17
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "nlbp_blood_06",
+      "size": [
+        102,
+        180
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        17
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "nlbp_blood_07",
+      "size": [
+        102,
+        180
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        17
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "nlbp_blood_08",
+      "size": [
+        102,
+        180
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        17
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "nlbp_blood_09",
+      "size": [
+        102,
+        180
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        17
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "nlbp_blood_10",
+      "size": [
+        102,
+        180
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        17
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "nlbp_blood_11",
+      "size": [
+        102,
+        180
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        17
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "nlbp_blood_12",
+      "size": [
+        102,
+        180
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        17
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,781 @@
+{
+  "id": "aac4461f-8fdb-4849-bfdd-12f3c79903b8",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/aa/aac4461f-8fdb-4849-bfdd-12f3c79903b8.json",
+  "original_resource_path": "tx/Yueyingtx2/Yueyingtx2",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_Yueyingtx2_Yueyingtx2__singlebattle__aac4461f",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_Yueyingtx2_Yueyingtx2__singlebattle__aac4461f/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_Yueyingtx2_Yueyingtx2__singlebattle__aac4461f/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_Yueyingtx2_Yueyingtx2__singlebattle__aac4461f/images",
+  "spine_version": "3.8.79",
+  "bones": 6,
+  "slots": 5,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 31,
+  "images_created": 31,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "yueyingbian_atk_01",
+      "attachment_size": [
+        171,
+        99
+      ],
+      "atlas_original": [
+        86,
+        50
+      ]
+    },
+    {
+      "attachment": "yueyingbian_atk_02",
+      "attachment_size": [
+        171,
+        99
+      ],
+      "atlas_original": [
+        86,
+        50
+      ]
+    },
+    {
+      "attachment": "yueyingbian_atk_03",
+      "attachment_size": [
+        171,
+        99
+      ],
+      "atlas_original": [
+        86,
+        50
+      ]
+    },
+    {
+      "attachment": "yueyingbian_atk_04",
+      "attachment_size": [
+        171,
+        99
+      ],
+      "atlas_original": [
+        86,
+        50
+      ]
+    },
+    {
+      "attachment": "yueyingbian_atk_05",
+      "attachment_size": [
+        171,
+        99
+      ],
+      "atlas_original": [
+        86,
+        50
+      ]
+    },
+    {
+      "attachment": "yueyingbian_atk_06",
+      "attachment_size": [
+        171,
+        99
+      ],
+      "atlas_original": [
+        86,
+        50
+      ]
+    },
+    {
+      "attachment": "fq_00038",
+      "attachment_size": [
+        171,
+        99
+      ],
+      "atlas_original": [
+        86,
+        50
+      ]
+    },
+    {
+      "attachment": "fq_00040",
+      "attachment_size": [
+        171,
+        99
+      ],
+      "atlas_original": [
+        86,
+        50
+      ]
+    },
+    {
+      "attachment": "fq_00042",
+      "attachment_size": [
+        171,
+        99
+      ],
+      "atlas_original": [
+        86,
+        50
+      ]
+    },
+    {
+      "attachment": "fq_00044",
+      "attachment_size": [
+        171,
+        99
+      ],
+      "atlas_original": [
+        86,
+        50
+      ]
+    },
+    {
+      "attachment": "fq_00046",
+      "attachment_size": [
+        171,
+        99
+      ],
+      "atlas_original": [
+        86,
+        50
+      ]
+    },
+    {
+      "attachment": "yueyingatk2_a2_0",
+      "attachment_size": [
+        256,
+        256
+      ],
+      "atlas_original": [
+        128,
+        128
+      ]
+    },
+    {
+      "attachment": "yueyingatk2_a2_1",
+      "attachment_size": [
+        256,
+        256
+      ],
+      "atlas_original": [
+        128,
+        128
+      ]
+    },
+    {
+      "attachment": "yueyingatk2_a2_2",
+      "attachment_size": [
+        256,
+        256
+      ],
+      "atlas_original": [
+        128,
+        128
+      ]
+    },
+    {
+      "attachment": "yueyingatk2_a2_3",
+      "attachment_size": [
+        256,
+        256
+      ],
+      "atlas_original": [
+        128,
+        128
+      ]
+    },
+    {
+      "attachment": "yueyingatk2_a2_4",
+      "attachment_size": [
+        256,
+        256
+      ],
+      "atlas_original": [
+        128,
+        128
+      ]
+    },
+    {
+      "attachment": "yueyingatk2_a2_5",
+      "attachment_size": [
+        256,
+        256
+      ],
+      "atlas_original": [
+        128,
+        128
+      ]
+    },
+    {
+      "attachment": "yueyingatk2_hit_0",
+      "attachment_size": [
+        247,
+        179
+      ],
+      "atlas_original": [
+        124,
+        90
+      ]
+    },
+    {
+      "attachment": "yueyingatk2_hit_1",
+      "attachment_size": [
+        247,
+        179
+      ],
+      "atlas_original": [
+        124,
+        90
+      ]
+    },
+    {
+      "attachment": "yueyingatk2_hit_2",
+      "attachment_size": [
+        247,
+        179
+      ],
+      "atlas_original": [
+        124,
+        90
+      ]
+    },
+    {
+      "attachment": "yueyingatk2_hit_3",
+      "attachment_size": [
+        247,
+        179
+      ],
+      "atlas_original": [
+        124,
+        90
+      ]
+    },
+    {
+      "attachment": "yueyingatk2_hit_4",
+      "attachment_size": [
+        247,
+        179
+      ],
+      "atlas_original": [
+        124,
+        90
+      ]
+    },
+    {
+      "attachment": "yueyingatk2_hit_5",
+      "attachment_size": [
+        247,
+        179
+      ],
+      "atlas_original": [
+        124,
+        90
+      ]
+    },
+    {
+      "attachment": "yueyingatk2_hit_6",
+      "attachment_size": [
+        247,
+        179
+      ],
+      "atlas_original": [
+        124,
+        90
+      ]
+    },
+    {
+      "attachment": "yueyingatk2_hit_7",
+      "attachment_size": [
+        247,
+        179
+      ],
+      "atlas_original": [
+        124,
+        90
+      ]
+    },
+    {
+      "attachment": "yueyingatk2_hit_8",
+      "attachment_size": [
+        247,
+        179
+      ],
+      "atlas_original": [
+        124,
+        90
+      ]
+    },
+    {
+      "attachment": "yueyinghit2_0",
+      "attachment_size": [
+        16,
+        175
+      ],
+      "atlas_original": [
+        8,
+        88
+      ]
+    },
+    {
+      "attachment": "yueyinghit2_1",
+      "attachment_size": [
+        16,
+        175
+      ],
+      "atlas_original": [
+        8,
+        88
+      ]
+    },
+    {
+      "attachment": "yueyinghit2_2",
+      "attachment_size": [
+        16,
+        175
+      ],
+      "atlas_original": [
+        8,
+        88
+      ]
+    },
+    {
+      "attachment": "yueyinghit2_3",
+      "attachment_size": [
+        16,
+        175
+      ],
+      "atlas_original": [
+        8,
+        88
+      ]
+    },
+    {
+      "attachment": "yueyinghit2_4",
+      "attachment_size": [
+        16,
+        175
+      ],
+      "atlas_original": [
+        8,
+        88
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "b623b10324083242d331d3ee4612b869bb36d256ce26627a25900f1e6d3a85a9",
+  "original_skeleton_sha256": "dca305cd28581d257d73e6428d45e41a4c47f7dfae87821053d343748aa399c7",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "fq_00038",
+      "size": [
+        86,
+        50
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "fq_00040",
+      "size": [
+        86,
+        50
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "fq_00042",
+      "size": [
+        86,
+        50
+      ],
+      "rotation": 0,
+      "offset": [
+        15,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "fq_00044",
+      "size": [
+        86,
+        50
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "fq_00046",
+      "size": [
+        86,
+        50
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yueyingatk2_a2_0",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 90,
+      "offset": [
+        27,
+        50
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yueyingatk2_a2_1",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        27,
+        44
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yueyingatk2_a2_2",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 90,
+      "offset": [
+        33,
+        22
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yueyingatk2_a2_3",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 90,
+      "offset": [
+        45,
+        20
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yueyingatk2_a2_4",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 90,
+      "offset": [
+        54,
+        17
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yueyingatk2_a2_5",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        74,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yueyingatk2_hit_0",
+      "size": [
+        124,
+        90
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yueyingatk2_hit_1",
+      "size": [
+        124,
+        90
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yueyingatk2_hit_2",
+      "size": [
+        124,
+        90
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yueyingatk2_hit_3",
+      "size": [
+        124,
+        90
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yueyingatk2_hit_4",
+      "size": [
+        124,
+        90
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yueyingatk2_hit_5",
+      "size": [
+        124,
+        90
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yueyingatk2_hit_6",
+      "size": [
+        124,
+        90
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yueyingatk2_hit_7",
+      "size": [
+        124,
+        90
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yueyingatk2_hit_8",
+      "size": [
+        124,
+        90
+      ],
+      "rotation": 0,
+      "offset": [
+        33,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yueyingbian_atk_01",
+      "size": [
+        86,
+        50
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yueyingbian_atk_02",
+      "size": [
+        86,
+        50
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yueyingbian_atk_03",
+      "size": [
+        86,
+        50
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yueyingbian_atk_04",
+      "size": [
+        86,
+        50
+      ],
+      "rotation": 90,
+      "offset": [
+        15,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yueyingbian_atk_05",
+      "size": [
+        86,
+        50
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yueyingbian_atk_06",
+      "size": [
+        86,
+        50
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yueyinghit2_0",
+      "size": [
+        8,
+        88
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        54
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yueyinghit2_1",
+      "size": [
+        8,
+        88
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        17
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yueyinghit2_2",
+      "size": [
+        8,
+        88
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        17
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yueyinghit2_3",
+      "size": [
+        8,
+        88
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yueyinghit2_4",
+      "size": [
+        8,
+        88
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

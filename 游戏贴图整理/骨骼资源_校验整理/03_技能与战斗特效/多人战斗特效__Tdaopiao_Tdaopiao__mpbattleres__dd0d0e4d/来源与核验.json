@@ -1,0 +1,61 @@
+{
+  "id": "dd0d0e4d-d654-4a94-bdbd-14ff3b3d7355",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/dd/dd0d0e4d-d654-4a94-bdbd-14ff3b3d7355.json",
+  "original_resource_path": "Tdaopiao/Tdaopiao",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Tdaopiao_Tdaopiao__mpbattleres__dd0d0e4d",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Tdaopiao_Tdaopiao__mpbattleres__dd0d0e4d/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Tdaopiao_Tdaopiao__mpbattleres__dd0d0e4d/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Tdaopiao_Tdaopiao__mpbattleres__dd0d0e4d/images",
+  "spine_version": "3.8.75",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "TdaopiaoA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "daop",
+      "attachment_size": [
+        100,
+        100
+      ],
+      "atlas_original": [
+        34,
+        34
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "9e0ccd118b0ece135b479fe7deb50714229535c90caf49a66515c492395df9e2",
+  "original_skeleton_sha256": "10546e4db03a1b3306e76d949c5564a2af0e719ef6efcf52f3af619b1085ad00",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "daop",
+      "size": [
+        34,
+        34
+      ],
+      "rotation": 90,
+      "offset": [
+        7,
+        3
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

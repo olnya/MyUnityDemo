@@ -1,0 +1,166 @@
+{
+  "skeleton": {
+    "hash": "MB25Lgz0OvWpjHOKUZ4ouxMIXTo",
+    "spine": "3.8.75",
+    "x": -101.48,
+    "y": -109.6,
+    "width": 200,
+    "height": 250,
+    "images": "./images/",
+    "audio": "E:/暴走/蝶舞飞天/受击"
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "zhihuan",
+      "parent": "root",
+      "x": -1.48,
+      "y": 15.4
+    }
+  ],
+  "slots": [
+    {
+      "name": "zhihuan",
+      "bone": "zhihuan",
+      "attachment": "zhihuan_07"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "zhihuan": {
+          "zhihuan_00": {
+            "width": 200,
+            "height": 250
+          },
+          "zhihuan_01": {
+            "width": 200,
+            "height": 250
+          },
+          "zhihuan_02": {
+            "width": 200,
+            "height": 250
+          },
+          "zhihuan_03": {
+            "width": 200,
+            "height": 250
+          },
+          "zhihuan_04": {
+            "width": 200,
+            "height": 250
+          },
+          "zhihuan_05": {
+            "width": 200,
+            "height": 250
+          },
+          "zhihuan_06": {
+            "width": 200,
+            "height": 250
+          },
+          "zhihuan_07": {
+            "width": 200,
+            "height": 250
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "sfx_hit_wav": {}
+  },
+  "animations": {
+    "Szhihuan": {
+      "slots": {
+        "zhihuan": {
+          "color": [
+            {
+              "time": 0.2333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.2667,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "zhihuan_00"
+            },
+            {
+              "time": 0.0333,
+              "name": "zhihuan_01"
+            },
+            {
+              "time": 0.0667,
+              "name": "zhihuan_02"
+            },
+            {
+              "time": 0.1,
+              "name": "zhihuan_03"
+            },
+            {
+              "time": 0.1333,
+              "name": "zhihuan_04"
+            },
+            {
+              "time": 0.1667,
+              "name": "zhihuan_05"
+            },
+            {
+              "time": 0.2,
+              "name": "zhihuan_06"
+            },
+            {
+              "time": 0.2333,
+              "name": "zhihuan_07"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "zhihuan": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4667
+            }
+          ],
+          "translate": [
+            {
+              "x": 14.94,
+              "y": 273.83,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4667,
+              "x": 14.94,
+              "y": 273.83
+            }
+          ],
+          "scale": [
+            {
+              "x": 2,
+              "y": 2,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4667,
+              "x": 2,
+              "y": 2
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "name": "sfx_hit_wav"
+        }
+      ]
+    }
+  }
+}

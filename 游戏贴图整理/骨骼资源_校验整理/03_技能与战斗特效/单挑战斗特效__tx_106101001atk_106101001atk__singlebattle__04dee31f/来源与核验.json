@@ -1,0 +1,231 @@
+{
+  "id": "04dee31f-ebd2-492c-aa07-53a430e3605a",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/04/04dee31f-ebd2-492c-aa07-53a430e3605a.json",
+  "original_resource_path": "tx/106101001atk/106101001atk",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_106101001atk_106101001atk__singlebattle__04dee31f",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_106101001atk_106101001atk__singlebattle__04dee31f/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_106101001atk_106101001atk__singlebattle__04dee31f/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_106101001atk_106101001atk__singlebattle__04dee31f/images",
+  "spine_version": "3.8.79",
+  "bones": 4,
+  "slots": 2,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 15,
+  "images_created": 15,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "4e86d8f6057c3352aa13b9b13a114427f77c47711b3ce37d28225f705248960a",
+  "original_skeleton_sha256": "266617fdd976806e51bbae80719543f46d5b4b2e9694db06f8635b166ca0c058",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "texiao/xieedao/qixuedao_00026",
+      "size": [
+        150,
+        180
+      ],
+      "rotation": 0,
+      "offset": [
+        30,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xieedao/qixuedao_00028",
+      "size": [
+        150,
+        180
+      ],
+      "rotation": 0,
+      "offset": [
+        24,
+        18
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xieedao/qixuedao_00030",
+      "size": [
+        150,
+        180
+      ],
+      "rotation": 90,
+      "offset": [
+        16,
+        20
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xieedao/qixuedao_00032",
+      "size": [
+        150,
+        180
+      ],
+      "rotation": 90,
+      "offset": [
+        10,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xieedao/qixuedao_00034",
+      "size": [
+        150,
+        180
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xieedao/qixuedao_00036",
+      "size": [
+        150,
+        180
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xieedao/qixuedao_00038",
+      "size": [
+        150,
+        180
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xieedao/qixuedao_00041",
+      "size": [
+        300,
+        180
+      ],
+      "rotation": 90,
+      "offset": [
+        64,
+        28
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xieedao/qixuedao_00042",
+      "size": [
+        300,
+        180
+      ],
+      "rotation": 0,
+      "offset": [
+        21,
+        29
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xieedao/qixuedao_00044",
+      "size": [
+        300,
+        180
+      ],
+      "rotation": 0,
+      "offset": [
+        11,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xieedao/qixuedao_00045",
+      "size": [
+        300,
+        180
+      ],
+      "rotation": 0,
+      "offset": [
+        11,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xieedao/qixuedao_00046",
+      "size": [
+        300,
+        180
+      ],
+      "rotation": 0,
+      "offset": [
+        11,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xieedao/qixuedao_00047",
+      "size": [
+        300,
+        180
+      ],
+      "rotation": 0,
+      "offset": [
+        80,
+        20
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xieedao/qixuedao_00049",
+      "size": [
+        300,
+        180
+      ],
+      "rotation": 90,
+      "offset": [
+        126,
+        19
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xieedao/qixuedao_00051",
+      "size": [
+        300,
+        180
+      ],
+      "rotation": 90,
+      "offset": [
+        253,
+        19
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

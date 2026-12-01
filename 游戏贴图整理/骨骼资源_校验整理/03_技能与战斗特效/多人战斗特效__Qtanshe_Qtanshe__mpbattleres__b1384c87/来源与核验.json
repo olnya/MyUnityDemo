@@ -1,0 +1,254 @@
+{
+  "id": "b1384c87-6016-4d3b-8892-6a1c39dac02d",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/b1/b1384c87-6016-4d3b-8892-6a1c39dac02d.json",
+  "original_resource_path": "Qtanshe/Qtanshe",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qtanshe_Qtanshe__mpbattleres__b1384c87",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qtanshe_Qtanshe__mpbattleres__b1384c87/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qtanshe_Qtanshe__mpbattleres__b1384c87/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qtanshe_Qtanshe__mpbattleres__b1384c87/images",
+  "spine_version": "3.8.75",
+  "bones": 3,
+  "slots": 2,
+  "animations": [
+    "QtansheA",
+    "QtansheB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 9,
+  "images_created": 9,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "Axuli_02",
+      "attachment_size": [
+        83,
+        82
+      ],
+      "atlas_original": [
+        26,
+        25
+      ]
+    },
+    {
+      "attachment": "Axuli_03",
+      "attachment_size": [
+        83,
+        82
+      ],
+      "atlas_original": [
+        26,
+        25
+      ]
+    },
+    {
+      "attachment": "Axuli_04",
+      "attachment_size": [
+        83,
+        82
+      ],
+      "atlas_original": [
+        26,
+        25
+      ]
+    },
+    {
+      "attachment": "Axuli_05",
+      "attachment_size": [
+        83,
+        82
+      ],
+      "atlas_original": [
+        26,
+        25
+      ]
+    },
+    {
+      "attachment": "Axuli_06",
+      "attachment_size": [
+        83,
+        82
+      ],
+      "atlas_original": [
+        26,
+        25
+      ]
+    },
+    {
+      "attachment": "Axuli_07",
+      "attachment_size": [
+        83,
+        82
+      ],
+      "atlas_original": [
+        26,
+        25
+      ]
+    },
+    {
+      "attachment": "Axuli_08",
+      "attachment_size": [
+        83,
+        82
+      ],
+      "atlas_original": [
+        26,
+        25
+      ]
+    },
+    {
+      "attachment": "Axuli_09",
+      "attachment_size": [
+        83,
+        82
+      ],
+      "atlas_original": [
+        26,
+        25
+      ]
+    },
+    {
+      "attachment": "jingangshoua_02",
+      "attachment_size": [
+        55,
+        82
+      ],
+      "atlas_original": [
+        17,
+        25
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "0ff31c47120df543e6ca2cfe99bcf191400391c41abe70c94498a2cff09b06f4",
+  "original_skeleton_sha256": "bf36799c17f8944a44879c00025ce76e7685033e4b1fbeb04ee730db49bedb78",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "Axuli_02",
+      "size": [
+        26,
+        25
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Axuli_03",
+      "size": [
+        26,
+        25
+      ],
+      "rotation": 0,
+      "offset": [
+        7,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Axuli_04",
+      "size": [
+        26,
+        25
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Axuli_05",
+      "size": [
+        26,
+        25
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Axuli_06",
+      "size": [
+        26,
+        25
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Axuli_07",
+      "size": [
+        26,
+        25
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Axuli_08",
+      "size": [
+        26,
+        25
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Axuli_09",
+      "size": [
+        26,
+        25
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jingangshoua_02",
+      "size": [
+        17,
+        25
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

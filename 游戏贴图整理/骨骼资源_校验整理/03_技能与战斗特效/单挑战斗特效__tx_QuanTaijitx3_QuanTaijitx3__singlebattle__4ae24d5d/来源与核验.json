@@ -1,0 +1,445 @@
+{
+  "id": "4ae24d5d-23ff-4049-842d-861506873e65",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/4a/4ae24d5d-23ff-4049-842d-861506873e65.json",
+  "original_resource_path": "tx/QuanTaijitx3/QuanTaijitx3",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_QuanTaijitx3_QuanTaijitx3__singlebattle__4ae24d5d",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_QuanTaijitx3_QuanTaijitx3__singlebattle__4ae24d5d/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_QuanTaijitx3_QuanTaijitx3__singlebattle__4ae24d5d/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_QuanTaijitx3_QuanTaijitx3__singlebattle__4ae24d5d/images",
+  "spine_version": "3.8.79",
+  "bones": 4,
+  "slots": 2,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 17,
+  "images_created": 17,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "quanTX/guputongtongyonn_00019",
+      "attachment_size": [
+        524,
+        220
+      ],
+      "atlas_original": [
+        157,
+        66
+      ]
+    },
+    {
+      "attachment": "quanTX/guputongtongyonn_00020",
+      "attachment_size": [
+        524,
+        220
+      ],
+      "atlas_original": [
+        157,
+        66
+      ]
+    },
+    {
+      "attachment": "quanTX/guputongtongyonn_00021",
+      "attachment_size": [
+        524,
+        220
+      ],
+      "atlas_original": [
+        157,
+        66
+      ]
+    },
+    {
+      "attachment": "quanTX/guputongtongyonn_00022",
+      "attachment_size": [
+        524,
+        220
+      ],
+      "atlas_original": [
+        157,
+        66
+      ]
+    },
+    {
+      "attachment": "quanTX/guputongtongyonn_00023",
+      "attachment_size": [
+        524,
+        220
+      ],
+      "atlas_original": [
+        157,
+        66
+      ]
+    },
+    {
+      "attachment": "quanTX/guputongtongyonn_00024",
+      "attachment_size": [
+        524,
+        220
+      ],
+      "atlas_original": [
+        157,
+        66
+      ]
+    },
+    {
+      "attachment": "quanTX/guputongtongyonn_00025",
+      "attachment_size": [
+        524,
+        220
+      ],
+      "atlas_original": [
+        157,
+        66
+      ]
+    },
+    {
+      "attachment": "quanTX/guputongtongyonn_00026",
+      "attachment_size": [
+        524,
+        220
+      ],
+      "atlas_original": [
+        157,
+        66
+      ]
+    },
+    {
+      "attachment": "quanTX/guputongtongyonn_00027",
+      "attachment_size": [
+        524,
+        220
+      ],
+      "atlas_original": [
+        157,
+        66
+      ]
+    },
+    {
+      "attachment": "quanTX/guputongtongyonn_00028",
+      "attachment_size": [
+        524,
+        220
+      ],
+      "atlas_original": [
+        157,
+        66
+      ]
+    },
+    {
+      "attachment": "quanTX/guputongtongy_00011",
+      "attachment_size": [
+        263,
+        252
+      ],
+      "atlas_original": [
+        79,
+        76
+      ]
+    },
+    {
+      "attachment": "quanTX/guputongtongy_00012",
+      "attachment_size": [
+        263,
+        252
+      ],
+      "atlas_original": [
+        79,
+        76
+      ]
+    },
+    {
+      "attachment": "quanTX/guputongtongy_00013",
+      "attachment_size": [
+        263,
+        252
+      ],
+      "atlas_original": [
+        79,
+        76
+      ]
+    },
+    {
+      "attachment": "quanTX/guputongtongy_00014",
+      "attachment_size": [
+        263,
+        252
+      ],
+      "atlas_original": [
+        79,
+        76
+      ]
+    },
+    {
+      "attachment": "quanTX/guputongtongy_00015",
+      "attachment_size": [
+        263,
+        252
+      ],
+      "atlas_original": [
+        79,
+        76
+      ]
+    },
+    {
+      "attachment": "quanTX/guputongtongy_00016",
+      "attachment_size": [
+        263,
+        252
+      ],
+      "atlas_original": [
+        79,
+        76
+      ]
+    },
+    {
+      "attachment": "quanTX/guputongtongy_00017",
+      "attachment_size": [
+        263,
+        252
+      ],
+      "atlas_original": [
+        79,
+        76
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "918d0d6e61ffd9fd6e5c3a3d488f7029d51a8870695a31ed94291648faaa45a1",
+  "original_skeleton_sha256": "fdff922b12bd9a3d4f4547c13f07b808495a117634c0daeb17da583e82ebc67e",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "quanTX/guputongtongy_00011",
+      "size": [
+        79,
+        76
+      ],
+      "rotation": 0,
+      "offset": [
+        19,
+        18
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/guputongtongy_00012",
+      "size": [
+        79,
+        76
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/guputongtongy_00013",
+      "size": [
+        79,
+        76
+      ],
+      "rotation": 90,
+      "offset": [
+        10,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/guputongtongy_00014",
+      "size": [
+        79,
+        76
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/guputongtongy_00015",
+      "size": [
+        79,
+        76
+      ],
+      "rotation": 0,
+      "offset": [
+        14,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/guputongtongy_00016",
+      "size": [
+        79,
+        76
+      ],
+      "rotation": 0,
+      "offset": [
+        16,
+        26
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/guputongtongy_00017",
+      "size": [
+        79,
+        76
+      ],
+      "rotation": 90,
+      "offset": [
+        14,
+        18
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/guputongtongyonn_00019",
+      "size": [
+        157,
+        66
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/guputongtongyonn_00020",
+      "size": [
+        157,
+        66
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/guputongtongyonn_00021",
+      "size": [
+        157,
+        66
+      ],
+      "rotation": 0,
+      "offset": [
+        17,
+        15
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/guputongtongyonn_00022",
+      "size": [
+        157,
+        66
+      ],
+      "rotation": 0,
+      "offset": [
+        22,
+        15
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/guputongtongyonn_00023",
+      "size": [
+        157,
+        66
+      ],
+      "rotation": 90,
+      "offset": [
+        28,
+        15
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/guputongtongyonn_00024",
+      "size": [
+        157,
+        66
+      ],
+      "rotation": 0,
+      "offset": [
+        62,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/guputongtongyonn_00025",
+      "size": [
+        157,
+        66
+      ],
+      "rotation": 0,
+      "offset": [
+        60,
+        17
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/guputongtongyonn_00026",
+      "size": [
+        157,
+        66
+      ],
+      "rotation": 90,
+      "offset": [
+        77,
+        18
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/guputongtongyonn_00027",
+      "size": [
+        157,
+        66
+      ],
+      "rotation": 90,
+      "offset": [
+        93,
+        20
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/guputongtongyonn_00028",
+      "size": [
+        157,
+        66
+      ],
+      "rotation": 90,
+      "offset": [
+        99,
+        20
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

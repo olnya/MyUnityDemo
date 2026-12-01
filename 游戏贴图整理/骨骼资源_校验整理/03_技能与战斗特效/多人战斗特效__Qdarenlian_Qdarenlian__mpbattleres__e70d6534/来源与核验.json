@@ -1,0 +1,95 @@
+{
+  "id": "e70d6534-9ca8-4072-87d3-16d896552e7c",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/e7/e70d6534-9ca8-4072-87d3-16d896552e7c.json",
+  "original_resource_path": "Qdarenlian/Qdarenlian",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qdarenlian_Qdarenlian__mpbattleres__e70d6534",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qdarenlian_Qdarenlian__mpbattleres__e70d6534/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qdarenlian_Qdarenlian__mpbattleres__e70d6534/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qdarenlian_Qdarenlian__mpbattleres__e70d6534/images",
+  "spine_version": "3.8.79",
+  "bones": 5,
+  "slots": 4,
+  "animations": [
+    "QdarenlianA",
+    "QdarenlianB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "bazhang_00",
+      "attachment_size": [
+        500,
+        500
+      ],
+      "atlas_original": [
+        155,
+        155
+      ]
+    },
+    {
+      "attachment": "bazhang_00",
+      "attachment_size": [
+        500,
+        500
+      ],
+      "atlas_original": [
+        155,
+        155
+      ]
+    },
+    {
+      "attachment": "bazhang_00",
+      "attachment_size": [
+        500,
+        500
+      ],
+      "atlas_original": [
+        155,
+        155
+      ]
+    },
+    {
+      "attachment": "bazhang_00",
+      "attachment_size": [
+        500,
+        500
+      ],
+      "atlas_original": [
+        155,
+        155
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "269d9f10d494a7a2eaab30eff28ad6a5f0d05ec916b2618e4a049c343bea95ac",
+  "original_skeleton_sha256": "8340d82908461fcf43495ba0425675af5416a14ce002dd336fea95f4d2b56d10",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "bazhang_00",
+      "size": [
+        155,
+        155
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

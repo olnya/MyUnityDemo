@@ -1,0 +1,369 @@
+{
+  "id": "92aa3d14-600a-43d8-a35a-e56e764247ad",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/92/92aa3d14-600a-43d8-a35a-e56e764247ad.json",
+  "original_resource_path": "tx/DaoSuduPigtx1/DaoSuduPigtx1",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_DaoSuduPigtx1_DaoSuduPigtx1__singlebattle__92aa3d14",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_DaoSuduPigtx1_DaoSuduPigtx1__singlebattle__92aa3d14/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_DaoSuduPigtx1_DaoSuduPigtx1__singlebattle__92aa3d14/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_DaoSuduPigtx1_DaoSuduPigtx1__singlebattle__92aa3d14/images",
+  "spine_version": "3.8.79",
+  "bones": 6,
+  "slots": 4,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 12,
+  "images_created": 12,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "texiao/gangmeng/laolq_00047",
+      "attachment_size": [
+        318,
+        256
+      ],
+      "atlas_original": [
+        254,
+        205
+      ]
+    },
+    {
+      "attachment": "texiao/gangmeng/laolq_00048",
+      "attachment_size": [
+        318,
+        256
+      ],
+      "atlas_original": [
+        254,
+        205
+      ]
+    },
+    {
+      "attachment": "texiao/jianxhci_00",
+      "attachment_size": [
+        150,
+        225
+      ],
+      "atlas_original": [
+        120,
+        180
+      ]
+    },
+    {
+      "attachment": "texiao/jianxhci_01",
+      "attachment_size": [
+        150,
+        225
+      ],
+      "atlas_original": [
+        120,
+        180
+      ]
+    },
+    {
+      "attachment": "texiao/jianxhci_02",
+      "attachment_size": [
+        150,
+        225
+      ],
+      "atlas_original": [
+        120,
+        180
+      ]
+    },
+    {
+      "attachment": "texiao/jianxhci_03",
+      "attachment_size": [
+        150,
+        225
+      ],
+      "atlas_original": [
+        120,
+        180
+      ]
+    },
+    {
+      "attachment": "texiao/jianxhci_00",
+      "attachment_size": [
+        150,
+        225
+      ],
+      "atlas_original": [
+        120,
+        180
+      ]
+    },
+    {
+      "attachment": "texiao/jianxhci_01",
+      "attachment_size": [
+        150,
+        225
+      ],
+      "atlas_original": [
+        120,
+        180
+      ]
+    },
+    {
+      "attachment": "texiao/jianxhci_02",
+      "attachment_size": [
+        150,
+        225
+      ],
+      "atlas_original": [
+        120,
+        180
+      ]
+    },
+    {
+      "attachment": "texiao/jianxhci_03",
+      "attachment_size": [
+        150,
+        225
+      ],
+      "atlas_original": [
+        120,
+        180
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_00",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_01",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_02",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_03",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_04",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_05",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "637bc4a600989474f76ee199778be521d59a973ac418ac92abc3008eec3b6319",
+  "original_skeleton_sha256": "149a59ceffa696f853e70c47adae25c4a73d92962969ec01f6129da870d59151",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "texiao/gangmeng/laolq_00047",
+      "size": [
+        254,
+        205
+      ],
+      "rotation": 0,
+      "offset": [
+        51,
+        85
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmeng/laolq_00048",
+      "size": [
+        254,
+        205
+      ],
+      "rotation": 0,
+      "offset": [
+        53,
+        86
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/jianxhci_00",
+      "size": [
+        120,
+        180
+      ],
+      "rotation": 90,
+      "offset": [
+        32,
+        20
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/jianxhci_01",
+      "size": [
+        120,
+        180
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/jianxhci_02",
+      "size": [
+        120,
+        180
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/jianxhci_03",
+      "size": [
+        120,
+        180
+      ],
+      "rotation": 90,
+      "offset": [
+        7,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xuejian_00",
+      "size": [
+        256,
+        102
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xuejian_01",
+      "size": [
+        256,
+        102
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xuejian_02",
+      "size": [
+        256,
+        102
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xuejian_03",
+      "size": [
+        256,
+        102
+      ],
+      "rotation": 0,
+      "offset": [
+        16,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xuejian_04",
+      "size": [
+        256,
+        102
+      ],
+      "rotation": 0,
+      "offset": [
+        15,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xuejian_05",
+      "size": [
+        256,
+        102
+      ],
+      "rotation": 0,
+      "offset": [
+        16,
+        8
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

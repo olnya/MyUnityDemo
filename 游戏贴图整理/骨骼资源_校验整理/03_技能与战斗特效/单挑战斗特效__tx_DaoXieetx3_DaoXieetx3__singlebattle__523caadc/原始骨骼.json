@@ -1,0 +1,283 @@
+{
+  "skeleton": {
+    "hash": "V4l1rIxzwEP5lnMsReZZE8rMBkA",
+    "spine": "3.8.79",
+    "images": "../../../images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.5,
+      "scaleY": 0.5
+    },
+    {
+      "name": "zhongxin",
+      "parent": "root"
+    },
+    {
+      "name": "xieepugong",
+      "parent": "zhongxin"
+    }
+  ],
+  "slots": [
+    {
+      "name": "xieepugong",
+      "bone": "xieepugong"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "xieepugong": {
+          "texiao/xieedao/xieepugong_00030": {
+            "width": 250,
+            "height": 70
+          },
+          "texiao/xieedao/xieepugong_00031": {
+            "width": 250,
+            "height": 70
+          },
+          "texiao/xieedao/xieepugong_00032": {
+            "width": 250,
+            "height": 70
+          },
+          "texiao/xieedao/xieepugong_00033": {
+            "width": 250,
+            "height": 70
+          },
+          "texiao/xieedao/xieepugong_00035": {
+            "width": 250,
+            "height": 70
+          },
+          "texiao/xieedao/xieepugong_00037": {
+            "width": 250,
+            "height": 70
+          },
+          "texiao/xieedao/xieepugong_00041": {
+            "width": 180,
+            "height": 50
+          },
+          "texiao/xieedao/xieepugong_00043": {
+            "width": 180,
+            "height": 50
+          },
+          "texiao/xieedao/xieepugong_00045": {
+            "width": 180,
+            "height": 50
+          },
+          "texiao/xieedao/xieepugong_00047": {
+            "width": 180,
+            "height": 50
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "1": {
+      "slots": {
+        "xieepugong": {
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 0.2333,
+              "name": "texiao/xieedao/xieepugong_00030"
+            },
+            {
+              "time": 0.2667,
+              "name": "texiao/xieedao/xieepugong_00031"
+            },
+            {
+              "time": 0.3,
+              "name": "texiao/xieedao/xieepugong_00032"
+            },
+            {
+              "time": 0.3333,
+              "name": "texiao/xieedao/xieepugong_00033"
+            },
+            {
+              "time": 0.3667,
+              "name": "texiao/xieedao/xieepugong_00035"
+            },
+            {
+              "time": 0.4,
+              "name": "texiao/xieedao/xieepugong_00037"
+            },
+            {
+              "time": 0.4333,
+              "name": null
+            },
+            {
+              "time": 1.0667,
+              "name": "texiao/xieedao/xieepugong_00041"
+            },
+            {
+              "time": 1.1,
+              "name": "texiao/xieedao/xieepugong_00043"
+            },
+            {
+              "time": 1.1333,
+              "name": "texiao/xieedao/xieepugong_00045"
+            },
+            {
+              "time": 1.1667,
+              "name": "texiao/xieedao/xieepugong_00047"
+            },
+            {
+              "time": 1.2,
+              "name": null
+            },
+            {
+              "time": 1.7333,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "xieepugong": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.7333
+            }
+          ],
+          "translate": [
+            {
+              "x": 184.29,
+              "y": 491.83
+            },
+            {
+              "time": 0.2,
+              "x": -136.22,
+              "y": 827.05
+            },
+            {
+              "time": 0.2333,
+              "x": 675.7,
+              "y": 431.75,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.9667,
+              "x": 675.7,
+              "y": 431.75,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.0333,
+              "x": 175.14,
+              "y": 807.59,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.0667,
+              "x": 466.42,
+              "y": 431.75,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.7333,
+              "x": 466.42,
+              "y": 431.75
+            }
+          ],
+          "scale": [
+            {
+              "x": 10,
+              "y": 10,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.7333,
+              "x": 10,
+              "y": 10
+            }
+          ]
+        },
+        "root": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.7333
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.7333
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.7333
+            }
+          ]
+        },
+        "zhongxin": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.7333
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.7333
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.7333
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.2333
+        },
+        {
+          "time": 0.2667
+        },
+        {
+          "time": 0.4
+        },
+        {
+          "time": 1.0333
+        },
+        {
+          "time": 1.0667
+        },
+        {
+          "time": 1.5333
+        },
+        {
+          "time": 1.7333
+        }
+      ]
+    }
+  }
+}

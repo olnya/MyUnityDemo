@@ -1,0 +1,257 @@
+{
+  "id": "b6b5b9ed-70bb-425a-be21-4eface5269f8",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/b6/b6b5b9ed-70bb-425a-be21-4eface5269f8.json",
+  "original_resource_path": "5150_eff/5150_eff",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__5150_eff_5150_eff__mpbattleres__b6b5b9ed",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__5150_eff_5150_eff__mpbattleres__b6b5b9ed/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__5150_eff_5150_eff__mpbattleres__b6b5b9ed/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__5150_eff_5150_eff__mpbattleres__b6b5b9ed/images",
+  "spine_version": "3.8.79",
+  "bones": 14,
+  "slots": 6,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 17,
+  "images_created": 17,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "40a3155b1a9c2f4b391b6a1fb77a9d2223e7f8cd49253a84671e947e76a4a9ed",
+  "original_skeleton_sha256": "00edf0acee9676e7a8f4deb9feb9270451d0c418c8bfc6c6d09ca24d43f7ce7f",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "5150_xuanf_00",
+      "size": [
+        256,
+        256
+      ],
+      "rotation": 90,
+      "offset": [
+        22,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "5150_xuanf_01",
+      "size": [
+        256,
+        256
+      ],
+      "rotation": 0,
+      "offset": [
+        22,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "5150_xuanf_02",
+      "size": [
+        256,
+        256
+      ],
+      "rotation": 0,
+      "offset": [
+        16,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "5150_xuanf_03",
+      "size": [
+        256,
+        256
+      ],
+      "rotation": 90,
+      "offset": [
+        17,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "5150_xuanf_04",
+      "size": [
+        256,
+        256
+      ],
+      "rotation": 90,
+      "offset": [
+        17,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "5150_xuanf_05",
+      "size": [
+        256,
+        256
+      ],
+      "rotation": 90,
+      "offset": [
+        19,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "5150_xuanf_06",
+      "size": [
+        256,
+        256
+      ],
+      "rotation": 90,
+      "offset": [
+        21,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "5150_xuanf_07",
+      "size": [
+        256,
+        256
+      ],
+      "rotation": 90,
+      "offset": [
+        24,
+        15
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "5150_xuanf_08",
+      "size": [
+        256,
+        256
+      ],
+      "rotation": 90,
+      "offset": [
+        28,
+        17
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "5150_xuanf_09",
+      "size": [
+        256,
+        256
+      ],
+      "rotation": 0,
+      "offset": [
+        31,
+        19
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "5150_xuanf_10",
+      "size": [
+        256,
+        256
+      ],
+      "rotation": 90,
+      "offset": [
+        33,
+        21
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "5150_xuanf_11",
+      "size": [
+        256,
+        256
+      ],
+      "rotation": 90,
+      "offset": [
+        35,
+        21
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "5150_xuanf_12",
+      "size": [
+        256,
+        256
+      ],
+      "rotation": 90,
+      "offset": [
+        37,
+        22
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "5150_xuanf_13",
+      "size": [
+        256,
+        256
+      ],
+      "rotation": 90,
+      "offset": [
+        42,
+        22
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "5150_xuanf_14",
+      "size": [
+        256,
+        256
+      ],
+      "rotation": 90,
+      "offset": [
+        23,
+        17
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "5150_xuanw_00",
+      "size": [
+        512,
+        512
+      ],
+      "rotation": 0,
+      "offset": [
+        56,
+        70
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "5150eff_dibu_00",
+      "size": [
+        320,
+        320
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

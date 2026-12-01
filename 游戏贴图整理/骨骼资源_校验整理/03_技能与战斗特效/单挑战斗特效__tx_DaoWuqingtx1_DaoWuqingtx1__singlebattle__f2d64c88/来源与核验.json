@@ -1,0 +1,181 @@
+{
+  "id": "f2d64c88-3bd4-49d3-b592-6e87917e61f2",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/f2/f2d64c88-3bd4-49d3-b592-6e87917e61f2.json",
+  "original_resource_path": "tx/DaoWuqingtx1/DaoWuqingtx1",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_DaoWuqingtx1_DaoWuqingtx1__singlebattle__f2d64c88",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_DaoWuqingtx1_DaoWuqingtx1__singlebattle__f2d64c88/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_DaoWuqingtx1_DaoWuqingtx1__singlebattle__f2d64c88/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_DaoWuqingtx1_DaoWuqingtx1__singlebattle__f2d64c88/images",
+  "spine_version": "3.8.79",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 6,
+  "images_created": 6,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "texiao/wuqingdao/pugong_wuqing_9_00016",
+      "attachment_size": [
+        205,
+        120
+      ],
+      "atlas_original": [
+        164,
+        96
+      ]
+    },
+    {
+      "attachment": "texiao/wuqingdao/pugong_wuqing_9_00017",
+      "attachment_size": [
+        205,
+        120
+      ],
+      "atlas_original": [
+        164,
+        96
+      ]
+    },
+    {
+      "attachment": "texiao/wuqingdao/pugong_wuqing_9_00018",
+      "attachment_size": [
+        205,
+        120
+      ],
+      "atlas_original": [
+        164,
+        96
+      ]
+    },
+    {
+      "attachment": "texiao/wuqingdao/pugong_wuqing_9_00019",
+      "attachment_size": [
+        205,
+        120
+      ],
+      "atlas_original": [
+        164,
+        96
+      ]
+    },
+    {
+      "attachment": "texiao/wuqingdao/pugong_wuqing_9_00020",
+      "attachment_size": [
+        205,
+        120
+      ],
+      "atlas_original": [
+        164,
+        96
+      ]
+    },
+    {
+      "attachment": "texiao/wuqingdao/pugong_wuqing_9_00021",
+      "attachment_size": [
+        205,
+        120
+      ],
+      "atlas_original": [
+        164,
+        96
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "0a3d555088d0569c9ccf0403b60184e73f278b89380852b7c46e3627e65d9d4d",
+  "original_skeleton_sha256": "d81bf030904b1e6c62eae52be6fd6120e0edc9571d59a5a7181d3e363234756f",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "texiao/wuqingdao/pugong_wuqing_9_00016",
+      "size": [
+        164,
+        96
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/wuqingdao/pugong_wuqing_9_00017",
+      "size": [
+        164,
+        96
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/wuqingdao/pugong_wuqing_9_00018",
+      "size": [
+        164,
+        96
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/wuqingdao/pugong_wuqing_9_00019",
+      "size": [
+        164,
+        96
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/wuqingdao/pugong_wuqing_9_00020",
+      "size": [
+        164,
+        96
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/wuqingdao/pugong_wuqing_9_00021",
+      "size": [
+        164,
+        96
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        7
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

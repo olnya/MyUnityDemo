@@ -1,0 +1,61 @@
+{
+  "id": "37052642-26d8-4d65-8843-23c2df99b3ee",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/37/37052642-26d8-4d65-8843-23c2df99b3ee.json",
+  "original_resource_path": "Truodianbiaoji/Truodianbiaoji",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Truodianbiaoji_Truodianbiaoji__mpbattleres__37052642",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Truodianbiaoji_Truodianbiaoji__mpbattleres__37052642/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Truodianbiaoji_Truodianbiaoji__mpbattleres__37052642/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Truodianbiaoji_Truodianbiaoji__mpbattleres__37052642/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "TruodianbiaojiA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "apple_00",
+      "attachment_size": [
+        128,
+        128
+      ],
+      "atlas_original": [
+        64,
+        64
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "2b725ffc0ebdbcdbd1fd658b73482ea5a98eaa5ed71ce2404c85b438341b39b1",
+  "original_skeleton_sha256": "069be45d5a851d50b393ae1d2cb93f6bbdfae753c0ba29af9ea85cb043459a10",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "apple_00",
+      "size": [
+        64,
+        64
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        4
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "33dd7a47-0b6e-44dc-a8b0-4135bd0c7b5f",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/33/33dd7a47-0b6e-44dc-a8b0-4135bd0c7b5f.json",
+  "original_resource_path": "Szhax/Szhaxin",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Szhax_Szhaxin__mpbattleres__33dd7a47",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Szhax_Szhaxin__mpbattleres__33dd7a47/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Szhax_Szhaxin__mpbattleres__33dd7a47/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Szhax_Szhaxin__mpbattleres__33dd7a47/images",
+  "spine_version": "3.8.75",
+  "bones": 7,
+  "slots": 3,
+  "animations": [
+    "SzhaxinA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 2,
+  "images_created": 2,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "zax",
+      "attachment_size": [
+        100,
+        100
+      ],
+      "atlas_original": [
+        31,
+        31
+      ]
+    },
+    {
+      "attachment": "ffz",
+      "attachment_size": [
+        30,
+        65
+      ],
+      "atlas_original": [
+        9,
+        20
+      ]
+    },
+    {
+      "attachment": "ffz",
+      "attachment_size": [
+        30,
+        65
+      ],
+      "atlas_original": [
+        9,
+        20
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "a8b4cf1aa555aa507fe8077affe87657d4a291711b6bc55b94806ee21bf23aba",
+  "original_skeleton_sha256": "220ef26b5e30d98573aa32e55cfba4679719348fef6776fb1a8c6270d271fd3e",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "ffz",
+      "size": [
+        9,
+        20
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zax",
+      "size": [
+        31,
+        31
+      ],
+      "rotation": 0,
+      "offset": [
+        7,
+        8
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

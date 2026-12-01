@@ -1,0 +1,154 @@
+{
+  "id": "d7574d77-aa3c-41c4-8e01-aeba0c3b6891",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/d7/d7574d77-aa3c-41c4-8e01-aeba0c3b6891.json",
+  "original_resource_path": "rsdan/rsdan",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__rsdan_rsdan__mpbattleres__d7574d77",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__rsdan_rsdan__mpbattleres__d7574d77/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__rsdan_rsdan__mpbattleres__d7574d77/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__rsdan_rsdan__mpbattleres__d7574d77/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "rsdanA",
+    "rsdanB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 9,
+  "images_created": 9,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "5f3bebb70814052cf01dc15fa852e161c7b4a24c066f1c422464b7ba255dbc74",
+  "original_skeleton_sha256": "672bbae52d25cfd12e20cb40e7ec777e6c4a40fd0caa2622ce95d5cc7d2bd9d4",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "images/rsdan_00",
+      "size": [
+        110,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/rsdan_01",
+      "size": [
+        110,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/rsdan_02",
+      "size": [
+        110,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/rsdan_04",
+      "size": [
+        110,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/rsdan_05",
+      "size": [
+        110,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/rsdan_06",
+      "size": [
+        110,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/rsdan_07",
+      "size": [
+        110,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/rsdan_08",
+      "size": [
+        110,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/rsdan_09",
+      "size": [
+        110,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

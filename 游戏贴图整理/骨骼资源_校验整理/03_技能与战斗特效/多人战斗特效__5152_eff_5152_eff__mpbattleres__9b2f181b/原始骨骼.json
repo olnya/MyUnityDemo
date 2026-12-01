@@ -1,0 +1,169 @@
+{
+  "skeleton": {
+    "hash": "Ej0ZDhqhrY7Yp9oES3oGwDTQMJ8",
+    "spine": "3.8.79",
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "5152_syren_01",
+      "bone": "bone"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "5152_syren_01": {
+          "5152_syren_01": {
+            "width": 256,
+            "height": 450
+          },
+          "5152_syren_02": {
+            "width": 256,
+            "height": 450
+          },
+          "5152_syren_03": {
+            "width": 256,
+            "height": 450
+          },
+          "5152_syren_04": {
+            "width": 256,
+            "height": 450
+          },
+          "5152_syren_05": {
+            "width": 256,
+            "height": 450
+          },
+          "5152_syren_06": {
+            "width": 256,
+            "height": 450
+          },
+          "5152_syren_07": {
+            "width": 256,
+            "height": 450
+          },
+          "5152_syren_08": {
+            "width": 256,
+            "height": 450
+          },
+          "5152_syren_09": {
+            "width": 256,
+            "height": 450
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "1": {
+      "slots": {
+        "5152_syren_01": {
+          "attachment": [
+            {
+              "name": "5152_syren_01"
+            },
+            {
+              "time": 0.0667,
+              "name": "5152_syren_02"
+            },
+            {
+              "time": 0.1333,
+              "name": "5152_syren_03"
+            },
+            {
+              "time": 0.2333,
+              "name": "5152_syren_04"
+            },
+            {
+              "time": 0.3,
+              "name": "5152_syren_05"
+            },
+            {
+              "time": 0.3667,
+              "name": "5152_syren_06"
+            },
+            {
+              "time": 0.4333,
+              "name": "5152_syren_07"
+            },
+            {
+              "time": 0.5,
+              "name": "5152_syren_08"
+            },
+            {
+              "time": 0.6,
+              "name": "5152_syren_09"
+            },
+            {
+              "time": 0.6667,
+              "name": "5152_syren_01"
+            },
+            {
+              "time": 0.7333,
+              "name": "5152_syren_02"
+            },
+            {
+              "time": 0.8,
+              "name": "5152_syren_03"
+            },
+            {
+              "time": 0.9,
+              "name": "5152_syren_04"
+            },
+            {
+              "time": 0.9667,
+              "name": "5152_syren_05"
+            },
+            {
+              "time": 1.0333,
+              "name": "5152_syren_06"
+            },
+            {
+              "time": 1.1,
+              "name": "5152_syren_07"
+            },
+            {
+              "time": 1.1667,
+              "name": "5152_syren_08"
+            },
+            {
+              "time": 1.2667,
+              "name": "5152_syren_09"
+            },
+            {
+              "time": 1.3333,
+              "name": "5152_syren_01"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone": {
+          "translate": [
+            {
+              "x": -20.57,
+              "y": 304.44
+            }
+          ],
+          "scale": [
+            {
+              "x": 1.8,
+              "y": 1.7
+            }
+          ]
+        }
+      }
+    }
+  }
+}

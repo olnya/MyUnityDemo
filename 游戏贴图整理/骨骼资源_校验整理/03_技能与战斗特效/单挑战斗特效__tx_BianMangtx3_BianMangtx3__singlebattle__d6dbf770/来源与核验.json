@@ -1,0 +1,310 @@
+{
+  "id": "d6dbf770-ebac-4e6a-892f-dd966bab44d1",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/d6/d6dbf770-ebac-4e6a-892f-dd966bab44d1.json",
+  "original_resource_path": "tx/BianMangtx3/BianMangtx3",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_BianMangtx3_BianMangtx3__singlebattle__d6dbf770",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_BianMangtx3_BianMangtx3__singlebattle__d6dbf770/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_BianMangtx3_BianMangtx3__singlebattle__d6dbf770/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_BianMangtx3_BianMangtx3__singlebattle__d6dbf770/images",
+  "spine_version": "3.8.79",
+  "bones": 5,
+  "slots": 4,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 10,
+  "images_created": 10,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "bian_feng0002",
+      "attachment_size": [
+        350,
+        180
+      ],
+      "atlas_original": [
+        175,
+        90
+      ]
+    },
+    {
+      "attachment": "bian_feng0003",
+      "attachment_size": [
+        350,
+        180
+      ],
+      "atlas_original": [
+        175,
+        90
+      ]
+    },
+    {
+      "attachment": "bian_feng0004",
+      "attachment_size": [
+        350,
+        180
+      ],
+      "atlas_original": [
+        175,
+        90
+      ]
+    },
+    {
+      "attachment": "bian_feng0002",
+      "attachment_size": [
+        350,
+        180
+      ],
+      "atlas_original": [
+        175,
+        90
+      ]
+    },
+    {
+      "attachment": "bian_feng0003",
+      "attachment_size": [
+        350,
+        180
+      ],
+      "atlas_original": [
+        175,
+        90
+      ]
+    },
+    {
+      "attachment": "bian_feng0004",
+      "attachment_size": [
+        350,
+        180
+      ],
+      "atlas_original": [
+        175,
+        90
+      ]
+    },
+    {
+      "attachment": "bian_fuchen_she0001",
+      "attachment_size": [
+        528,
+        412
+      ],
+      "atlas_original": [
+        264,
+        206
+      ]
+    },
+    {
+      "attachment": "bian_fuchen_she0002",
+      "attachment_size": [
+        528,
+        412
+      ],
+      "atlas_original": [
+        264,
+        206
+      ]
+    },
+    {
+      "attachment": "bian_fucheng_hit0001",
+      "attachment_size": [
+        400,
+        400
+      ],
+      "atlas_original": [
+        200,
+        200
+      ]
+    },
+    {
+      "attachment": "bian_fucheng_hit0002",
+      "attachment_size": [
+        400,
+        400
+      ],
+      "atlas_original": [
+        200,
+        200
+      ]
+    },
+    {
+      "attachment": "bian_fucheng_hit0003",
+      "attachment_size": [
+        400,
+        400
+      ],
+      "atlas_original": [
+        200,
+        200
+      ]
+    },
+    {
+      "attachment": "bian_fucheng_hit0004",
+      "attachment_size": [
+        400,
+        400
+      ],
+      "atlas_original": [
+        200,
+        200
+      ]
+    },
+    {
+      "attachment": "bian_fucheng_hit0005",
+      "attachment_size": [
+        400,
+        400
+      ],
+      "atlas_original": [
+        200,
+        200
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "08e19daa7638d17ce73186dd0ce4ff7381b69b8325c58dd10a027d6a0cb62d98",
+  "original_skeleton_sha256": "8b7d44a3d7bf26fcd476abaff95abfd8ad5dea27eb395da79037295b15f81a52",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "bian_feng0002",
+      "size": [
+        175,
+        90
+      ],
+      "rotation": 0,
+      "offset": [
+        18,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bian_feng0003",
+      "size": [
+        175,
+        90
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bian_feng0004",
+      "size": [
+        175,
+        90
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bian_fuchen_she0001",
+      "size": [
+        264,
+        206
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bian_fuchen_she0002",
+      "size": [
+        264,
+        206
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        34
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bian_fucheng_hit0001",
+      "size": [
+        200,
+        200
+      ],
+      "rotation": 0,
+      "offset": [
+        26,
+        31
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bian_fucheng_hit0002",
+      "size": [
+        200,
+        200
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        27
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bian_fucheng_hit0003",
+      "size": [
+        200,
+        200
+      ],
+      "rotation": 0,
+      "offset": [
+        23,
+        23
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bian_fucheng_hit0004",
+      "size": [
+        200,
+        200
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        18
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bian_fucheng_hit0005",
+      "size": [
+        200,
+        200
+      ],
+      "rotation": 90,
+      "offset": [
+        26,
+        26
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

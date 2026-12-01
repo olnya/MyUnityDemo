@@ -1,0 +1,710 @@
+{
+  "skeleton": {
+    "hash": "Wjuph16l6FkQmDbWxoC9qJjHJkA",
+    "spine": "3.8.79",
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.5,
+      "scaleY": 0.5
+    },
+    {
+      "name": "zhongxin",
+      "parent": "root"
+    },
+    {
+      "name": "135702",
+      "parent": "zhongxin"
+    },
+    {
+      "name": "atk1",
+      "parent": "135702"
+    },
+    {
+      "name": "sj1",
+      "parent": "135702"
+    }
+  ],
+  "slots": [
+    {
+      "name": "quanTX/135701/135701sj_00",
+      "bone": "sj1"
+    },
+    {
+      "name": "quanTX/135701/135701xh_00",
+      "bone": "atk1"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "quanTX/135701/135701sj_00": {
+          "quanTX/135701/135701sj_00": {
+            "width": 750,
+            "height": 500
+          },
+          "quanTX/135701/135701sj_01": {
+            "width": 750,
+            "height": 500
+          },
+          "quanTX/135701/135701sj_02": {
+            "width": 750,
+            "height": 500
+          },
+          "quanTX/135701/135701sj_03": {
+            "width": 750,
+            "height": 500
+          },
+          "quanTX/135701/135701sj_04": {
+            "width": 750,
+            "height": 500
+          },
+          "quanTX/135701/135701sj_05": {
+            "width": 750,
+            "height": 500
+          },
+          "quanTX/135701/135701sj_06": {
+            "width": 750,
+            "height": 500
+          },
+          "quanTX/135701/135701sj_07": {
+            "width": 750,
+            "height": 500
+          },
+          "quanTX/135701/135701sj_08": {
+            "width": 750,
+            "height": 500
+          },
+          "quanTX/135701/135701sj_09": {
+            "width": 750,
+            "height": 500
+          },
+          "quanTX/135701/135701sj_10": {
+            "width": 750,
+            "height": 500
+          },
+          "quanTX/135701/135701sj_11": {
+            "width": 750,
+            "height": 500
+          }
+        },
+        "quanTX/135701/135701xh_00": {
+          "quanTX/135701/135701xh_00": {
+            "width": 650,
+            "height": 550
+          },
+          "quanTX/135701/135701xh_01": {
+            "width": 650,
+            "height": 550
+          },
+          "quanTX/135701/135701xh_02": {
+            "width": 650,
+            "height": 550
+          },
+          "quanTX/135701/135701xh_03": {
+            "width": 650,
+            "height": 550
+          },
+          "quanTX/135701/135701xh_04": {
+            "width": 650,
+            "height": 550
+          },
+          "quanTX/135701/135701xh_05": {
+            "width": 650,
+            "height": 550
+          },
+          "quanTX/135701/135701xh_06": {
+            "width": 650,
+            "height": 550
+          },
+          "quanTX/135701/135701xh_07": {
+            "width": 650,
+            "height": 550
+          },
+          "quanTX/135701/135701xh_08": {
+            "width": 650,
+            "height": 550
+          },
+          "quanTX/135701/135701xh_09": {
+            "width": 650,
+            "height": 550
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "1": {
+      "slots": {
+        "quanTX/135701/135701sj_00": {
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 3.4,
+              "name": "quanTX/135701/135701sj_00"
+            },
+            {
+              "time": 3.4667,
+              "name": "quanTX/135701/135701sj_01"
+            },
+            {
+              "time": 3.5333,
+              "name": "quanTX/135701/135701sj_02"
+            },
+            {
+              "time": 3.5667,
+              "name": "quanTX/135701/135701sj_03"
+            },
+            {
+              "time": 3.6,
+              "name": "quanTX/135701/135701sj_04"
+            },
+            {
+              "time": 3.6333,
+              "name": "quanTX/135701/135701sj_05"
+            },
+            {
+              "time": 3.7,
+              "name": "quanTX/135701/135701sj_06"
+            },
+            {
+              "time": 3.7667,
+              "name": "quanTX/135701/135701sj_07"
+            },
+            {
+              "time": 3.8,
+              "name": "quanTX/135701/135701sj_08"
+            },
+            {
+              "time": 3.8333,
+              "name": "quanTX/135701/135701sj_09"
+            },
+            {
+              "time": 3.8667,
+              "name": "quanTX/135701/135701sj_10"
+            },
+            {
+              "time": 3.9,
+              "name": "quanTX/135701/135701sj_11"
+            },
+            {
+              "time": 3.9333,
+              "name": null
+            }
+          ]
+        },
+        "quanTX/135701/135701xh_00": {
+          "color": [
+            {
+              "time": 3.4667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 3.5667,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 1.5333,
+              "name": "quanTX/135701/135701xh_00"
+            },
+            {
+              "time": 1.5667,
+              "name": "quanTX/135701/135701xh_01"
+            },
+            {
+              "time": 1.6,
+              "name": "quanTX/135701/135701xh_02"
+            },
+            {
+              "time": 1.6333,
+              "name": "quanTX/135701/135701xh_03"
+            },
+            {
+              "time": 1.6667,
+              "name": "quanTX/135701/135701xh_04"
+            },
+            {
+              "time": 1.7,
+              "name": "quanTX/135701/135701xh_05"
+            },
+            {
+              "time": 1.7333,
+              "name": "quanTX/135701/135701xh_06"
+            },
+            {
+              "time": 1.7667,
+              "name": "quanTX/135701/135701xh_07"
+            },
+            {
+              "time": 1.8,
+              "name": "quanTX/135701/135701xh_08"
+            },
+            {
+              "time": 1.8333,
+              "name": "quanTX/135701/135701xh_09"
+            },
+            {
+              "time": 1.8667,
+              "name": "quanTX/135701/135701xh_00"
+            },
+            {
+              "time": 1.9,
+              "name": "quanTX/135701/135701xh_01"
+            },
+            {
+              "time": 1.9333,
+              "name": "quanTX/135701/135701xh_02"
+            },
+            {
+              "time": 1.9667,
+              "name": "quanTX/135701/135701xh_03"
+            },
+            {
+              "time": 2,
+              "name": "quanTX/135701/135701xh_04"
+            },
+            {
+              "time": 2.0333,
+              "name": "quanTX/135701/135701xh_05"
+            },
+            {
+              "time": 2.0667,
+              "name": "quanTX/135701/135701xh_06"
+            },
+            {
+              "time": 2.1,
+              "name": "quanTX/135701/135701xh_07"
+            },
+            {
+              "time": 2.1333,
+              "name": "quanTX/135701/135701xh_08"
+            },
+            {
+              "time": 2.1667,
+              "name": "quanTX/135701/135701xh_09"
+            },
+            {
+              "time": 2.2,
+              "name": "quanTX/135701/135701xh_00"
+            },
+            {
+              "time": 2.2333,
+              "name": "quanTX/135701/135701xh_01"
+            },
+            {
+              "time": 2.2667,
+              "name": "quanTX/135701/135701xh_02"
+            },
+            {
+              "time": 2.3,
+              "name": "quanTX/135701/135701xh_03"
+            },
+            {
+              "time": 2.3333,
+              "name": "quanTX/135701/135701xh_04"
+            },
+            {
+              "time": 2.3667,
+              "name": "quanTX/135701/135701xh_05"
+            },
+            {
+              "time": 2.4,
+              "name": "quanTX/135701/135701xh_06"
+            },
+            {
+              "time": 2.4333,
+              "name": "quanTX/135701/135701xh_07"
+            },
+            {
+              "time": 2.4667,
+              "name": "quanTX/135701/135701xh_08"
+            },
+            {
+              "time": 2.5,
+              "name": "quanTX/135701/135701xh_09"
+            },
+            {
+              "time": 2.5333,
+              "name": "quanTX/135701/135701xh_00"
+            },
+            {
+              "time": 2.5667,
+              "name": "quanTX/135701/135701xh_01"
+            },
+            {
+              "time": 2.6,
+              "name": "quanTX/135701/135701xh_02"
+            },
+            {
+              "time": 2.6333,
+              "name": "quanTX/135701/135701xh_03"
+            },
+            {
+              "time": 2.6667,
+              "name": "quanTX/135701/135701xh_04"
+            },
+            {
+              "time": 2.7,
+              "name": "quanTX/135701/135701xh_05"
+            },
+            {
+              "time": 2.7333,
+              "name": "quanTX/135701/135701xh_06"
+            },
+            {
+              "time": 2.7667,
+              "name": "quanTX/135701/135701xh_07"
+            },
+            {
+              "time": 2.8,
+              "name": "quanTX/135701/135701xh_08"
+            },
+            {
+              "time": 2.8333,
+              "name": "quanTX/135701/135701xh_09"
+            },
+            {
+              "time": 2.8667,
+              "name": "quanTX/135701/135701xh_00"
+            },
+            {
+              "time": 2.9,
+              "name": "quanTX/135701/135701xh_01"
+            },
+            {
+              "time": 2.9333,
+              "name": "quanTX/135701/135701xh_02"
+            },
+            {
+              "time": 2.9667,
+              "name": "quanTX/135701/135701xh_03"
+            },
+            {
+              "time": 3,
+              "name": "quanTX/135701/135701xh_04"
+            },
+            {
+              "time": 3.0333,
+              "name": "quanTX/135701/135701xh_05"
+            },
+            {
+              "time": 3.0667,
+              "name": "quanTX/135701/135701xh_06"
+            },
+            {
+              "time": 3.1,
+              "name": "quanTX/135701/135701xh_07"
+            },
+            {
+              "time": 3.1333,
+              "name": "quanTX/135701/135701xh_08"
+            },
+            {
+              "time": 3.1667,
+              "name": "quanTX/135701/135701xh_09"
+            },
+            {
+              "time": 3.2,
+              "name": "quanTX/135701/135701xh_00"
+            },
+            {
+              "time": 3.2333,
+              "name": "quanTX/135701/135701xh_01"
+            },
+            {
+              "time": 3.2667,
+              "name": "quanTX/135701/135701xh_02"
+            },
+            {
+              "time": 3.3,
+              "name": "quanTX/135701/135701xh_03"
+            },
+            {
+              "time": 3.3333,
+              "name": "quanTX/135701/135701xh_04"
+            },
+            {
+              "time": 3.3667,
+              "name": "quanTX/135701/135701xh_05"
+            },
+            {
+              "time": 3.4,
+              "name": "quanTX/135701/135701xh_06"
+            },
+            {
+              "time": 3.4333,
+              "name": "quanTX/135701/135701xh_07"
+            },
+            {
+              "time": 3.4667,
+              "name": "quanTX/135701/135701xh_08"
+            },
+            {
+              "time": 3.5,
+              "name": "quanTX/135701/135701xh_09"
+            },
+            {
+              "time": 3.5333,
+              "name": "quanTX/135701/135701xh_00"
+            },
+            {
+              "time": 3.5667,
+              "name": "quanTX/135701/135701xh_01"
+            },
+            {
+              "time": 3.9333,
+              "name": "quanTX/135701/135701xh_01"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "135702": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 3.9333
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 3.9333
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 3.9333
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 3.9333
+            }
+          ]
+        },
+        "zhongxin": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 3.9333
+            }
+          ],
+          "translate": [
+            {
+              "x": 1743.48,
+              "curve": "stepped"
+            },
+            {
+              "time": 3.9333,
+              "x": 1743.48
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 3.9333
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 3.9333
+            }
+          ]
+        },
+        "atk1": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.5333,
+              "curve": "stepped"
+            },
+            {
+              "time": 3.9333
+            }
+          ],
+          "translate": [
+            {
+              "x": 339.81,
+              "y": 649.28,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.5333,
+              "x": 339.81,
+              "y": 649.28,
+              "curve": "stepped"
+            },
+            {
+              "time": 3.9333,
+              "x": 339.81,
+              "y": 649.28
+            }
+          ],
+          "scale": [
+            {
+              "x": 3,
+              "y": 3,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.5333,
+              "x": 3,
+              "y": 3,
+              "curve": "stepped"
+            },
+            {
+              "time": 3.9333,
+              "x": 3,
+              "y": 3
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.5333,
+              "curve": "stepped"
+            },
+            {
+              "time": 3.9333
+            }
+          ]
+        },
+        "sj1": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 3.4,
+              "curve": "stepped"
+            },
+            {
+              "time": 3.9333
+            }
+          ],
+          "translate": [
+            {
+              "x": 397.12,
+              "y": 724.14,
+              "curve": "stepped"
+            },
+            {
+              "time": 3.4,
+              "x": 397.12,
+              "y": 724.14,
+              "curve": "stepped"
+            },
+            {
+              "time": 3.9333,
+              "x": 397.12,
+              "y": 724.14
+            }
+          ],
+          "scale": [
+            {
+              "x": 3,
+              "y": 3,
+              "curve": "stepped"
+            },
+            {
+              "time": 3.4,
+              "x": 3,
+              "y": 3,
+              "curve": "stepped"
+            },
+            {
+              "time": 3.9333,
+              "x": 3,
+              "y": 3
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 3.4,
+              "curve": "stepped"
+            },
+            {
+              "time": 3.9333
+            }
+          ]
+        },
+        "root": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 3.9333
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 3.9333
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 3.9333
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 3.9333
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 3.9333
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "id": "66156054-6841-4a31-83f0-f058e85fc15e",
+  "bundle": "plants",
+  "source": "assets/assets/plants/import/66/66156054-6841-4a31-83f0-f058e85fc15e.json",
+  "original_resource_path": "water_shuiche/water_shuiche",
+  "title": "种植及家园动画",
+  "meaning": "家园、植物、虫害或种植操作的动画，保留原始资源名。",
+  "category": "04_家园种植及宠物",
+  "folder": "04_家园种植及宠物/种植及家园动画__water_shuiche_water_shuiche__plants__66156054",
+  "skeleton_file": "04_家园种植及宠物/种植及家园动画__water_shuiche_water_shuiche__plants__66156054/导入Spine.json",
+  "atlas_file": "04_家园种植及宠物/种植及家园动画__water_shuiche_water_shuiche__plants__66156054/图集.atlas",
+  "images_dir": "04_家园种植及宠物/种植及家园动画__water_shuiche_water_shuiche__plants__66156054/images",
+  "spine_version": "3.8.79",
+  "bones": 7,
+  "slots": 5,
+  "animations": [
+    "atk"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 6,
+  "images_created": 6,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "62bb43e5ec09280dced2de68b1f815648e85b887c66af2b69d355b5e067cfeb1",
+  "original_skeleton_sha256": "6e3741c9b90a3c95c46937638999c96abed9bb8f43037d76aced63f5af1625d9",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "JYshuiche_01",
+      "size": [
+        232,
+        157
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "JYshuiche_02",
+      "size": [
+        220,
+        217
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "JYshuiche_03",
+      "size": [
+        105,
+        245
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "JYshuiche_04",
+      "size": [
+        105,
+        245
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "JYshuiche_05",
+      "size": [
+        214,
+        216
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "JYshuiche_06",
+      "size": [
+        157,
+        158
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "d753ef54-bb26-4928-92f7-68b2ac3c7959",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/d7/d753ef54-bb26-4928-92f7-68b2ac3c7959.json",
+  "original_resource_path": "Qquanfeng/Qquanfeng",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qquanfeng_Qquanfeng__mpbattleres__d753ef54",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qquanfeng_Qquanfeng__mpbattleres__d753ef54/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qquanfeng_Qquanfeng__mpbattleres__d753ef54/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qquanfeng_Qquanfeng__mpbattleres__d753ef54/images",
+  "spine_version": "3.8.79",
+  "bones": 5,
+  "slots": 2,
+  "animations": [
+    "QquanfengA",
+    "QquanfengB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "jichuquan",
+      "attachment_size": [
+        210,
+        100
+      ],
+      "atlas_original": [
+        65,
+        31
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "d18506cfd4a244f26fe74b4fe4fce1faa9efe6e50178b53ca64eb7817a6bde97",
+  "original_skeleton_sha256": "1cc00d78b4dabdc176bd43e5006b39c2d36c2cde30b28411035d6274ca7764b2",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "jichuquan",
+      "size": [
+        65,
+        31
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        9
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

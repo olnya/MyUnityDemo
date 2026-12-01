@@ -1,0 +1,181 @@
+{
+  "id": "57f7021a-1948-4ae8-87e0-7fbe96310d06",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/57/57f7021a-1948-4ae8-87e0-7fbe96310d06.json",
+  "original_resource_path": "Tfeilun/Tfeilun",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Tfeilun_Tfeilun__mpbattleres__57f7021a",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Tfeilun_Tfeilun__mpbattleres__57f7021a/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Tfeilun_Tfeilun__mpbattleres__57f7021a/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Tfeilun_Tfeilun__mpbattleres__57f7021a/images",
+  "spine_version": "3.8.75",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "TfeilunA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 6,
+  "images_created": 6,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "flun00010001",
+      "attachment_size": [
+        263,
+        119
+      ],
+      "atlas_original": [
+        89,
+        40
+      ]
+    },
+    {
+      "attachment": "flun00010002",
+      "attachment_size": [
+        263,
+        119
+      ],
+      "atlas_original": [
+        89,
+        40
+      ]
+    },
+    {
+      "attachment": "flun00010003",
+      "attachment_size": [
+        263,
+        119
+      ],
+      "atlas_original": [
+        89,
+        40
+      ]
+    },
+    {
+      "attachment": "flun00010004",
+      "attachment_size": [
+        263,
+        119
+      ],
+      "atlas_original": [
+        89,
+        40
+      ]
+    },
+    {
+      "attachment": "flun00010005",
+      "attachment_size": [
+        263,
+        119
+      ],
+      "atlas_original": [
+        89,
+        40
+      ]
+    },
+    {
+      "attachment": "flun00010006",
+      "attachment_size": [
+        263,
+        119
+      ],
+      "atlas_original": [
+        89,
+        40
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "ebef0c522fba3da0872dc079d0e6b3a69c402b9e41b8ee133e254e3eeac4ecc7",
+  "original_skeleton_sha256": "c98b5290f2408f7ee8570a797336452f4f377aefaaa4bb92b5699e61d61e7414",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "flun00010001",
+      "size": [
+        89,
+        40
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "flun00010002",
+      "size": [
+        89,
+        40
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "flun00010003",
+      "size": [
+        89,
+        40
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "flun00010004",
+      "size": [
+        89,
+        40
+      ],
+      "rotation": 90,
+      "offset": [
+        4,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "flun00010005",
+      "size": [
+        89,
+        40
+      ],
+      "rotation": 90,
+      "offset": [
+        4,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "flun00010006",
+      "size": [
+        89,
+        40
+      ],
+      "rotation": 90,
+      "offset": [
+        4,
+        2
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

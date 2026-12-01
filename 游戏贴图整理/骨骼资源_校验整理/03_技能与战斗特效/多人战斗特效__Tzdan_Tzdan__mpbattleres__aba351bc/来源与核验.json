@@ -1,0 +1,85 @@
+{
+  "id": "aba351bc-5907-4fc5-b23d-9cabd0e86ebc",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/ab/aba351bc-5907-4fc5-b23d-9cabd0e86ebc.json",
+  "original_resource_path": "Tzdan/Tzdan",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Tzdan_Tzdan__mpbattleres__aba351bc",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Tzdan_Tzdan__mpbattleres__aba351bc/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Tzdan_Tzdan__mpbattleres__aba351bc/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Tzdan_Tzdan__mpbattleres__aba351bc/images",
+  "spine_version": "3.8.75",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "TzdanA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 2,
+  "images_created": 2,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "zidan0001",
+      "attachment_size": [
+        180,
+        20
+      ],
+      "atlas_original": [
+        61,
+        7
+      ]
+    },
+    {
+      "attachment": "zidan0002",
+      "attachment_size": [
+        180,
+        20
+      ],
+      "atlas_original": [
+        61,
+        7
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "fd0311a476f1e72ef4f37a682c4a92188e16bb94c752316b34f959601704b262",
+  "original_skeleton_sha256": "d569a3284f05c61eb1f2c3e3843568b9258b621a6eee28f16e748be622df40d2",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "zidan0001",
+      "size": [
+        61,
+        7
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zidan0002",
+      "size": [
+        61,
+        7
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

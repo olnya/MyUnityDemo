@@ -1,0 +1,167 @@
+{
+  "skeleton": {
+    "hash": "syyHynenl+4k/zCa99xTFxxgK9Q",
+    "spine": "3.8.75",
+    "x": -65,
+    "y": -65,
+    "width": 130,
+    "height": 130,
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root"
+    },
+    {
+      "name": "bone2",
+      "parent": "bone",
+      "length": 254,
+      "rotation": 90
+    }
+  ],
+  "slots": [
+    {
+      "name": "bz0001",
+      "bone": "bone2",
+      "attachment": "bz0009"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "bz0001": {
+          "bz0001": {
+            "rotation": -90,
+            "width": 130,
+            "height": 130
+          },
+          "bz0002": {
+            "rotation": -90,
+            "width": 130,
+            "height": 130
+          },
+          "bz0003": {
+            "rotation": -90,
+            "width": 130,
+            "height": 130
+          },
+          "bz0004": {
+            "rotation": -90,
+            "width": 130,
+            "height": 130
+          },
+          "bz0005": {
+            "rotation": -90,
+            "width": 130,
+            "height": 130
+          },
+          "bz0006": {
+            "rotation": -90,
+            "width": 130,
+            "height": 130
+          },
+          "bz0007": {
+            "rotation": -90,
+            "width": 130,
+            "height": 130
+          },
+          "bz0008": {
+            "rotation": -90,
+            "width": 130,
+            "height": 130
+          },
+          "bz0009": {
+            "rotation": -90,
+            "width": 130,
+            "height": 130
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "sfx_baozha_wav": {}
+  },
+  "animations": {
+    "SbaozhaA": {
+      "slots": {
+        "bz0001": {
+          "attachment": [
+            {
+              "name": "bz0001"
+            },
+            {
+              "time": 0.0667,
+              "name": "bz0002"
+            },
+            {
+              "time": 0.1333,
+              "name": "bz0003"
+            },
+            {
+              "time": 0.2,
+              "name": "bz0004"
+            },
+            {
+              "time": 0.2667,
+              "name": "bz0005"
+            },
+            {
+              "time": 0.3333,
+              "name": "bz0006"
+            },
+            {
+              "time": 0.4,
+              "name": "bz0007"
+            },
+            {
+              "time": 0.4667,
+              "name": "bz0008"
+            },
+            {
+              "time": 0.5333,
+              "name": "bz0009"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone2": {
+          "translate": [
+            {
+              "y": 172.99
+            }
+          ],
+          "scale": [
+            {
+              "x": 1.871,
+              "y": 1.871
+            },
+            {
+              "time": 0.1333,
+              "x": 1.672,
+              "y": 1.672
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.5333
+        }
+      ],
+      "events": [
+        {
+          "name": "sfx_baozha_wav"
+        }
+      ]
+    }
+  }
+}

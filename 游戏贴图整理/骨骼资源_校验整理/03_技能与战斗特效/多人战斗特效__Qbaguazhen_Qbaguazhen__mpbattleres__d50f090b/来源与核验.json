@@ -1,0 +1,301 @@
+{
+  "id": "d50f090b-679d-4f3c-b61e-b3af676d0bfe",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/d5/d50f090b-679d-4f3c-b61e-b3af676d0bfe.json",
+  "original_resource_path": "Qbaguazhen/Qbaguazhen",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qbaguazhen_Qbaguazhen__mpbattleres__d50f090b",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qbaguazhen_Qbaguazhen__mpbattleres__d50f090b/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qbaguazhen_Qbaguazhen__mpbattleres__d50f090b/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qbaguazhen_Qbaguazhen__mpbattleres__d50f090b/images",
+  "spine_version": "3.8.75",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "QbaguazhenA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 11,
+  "images_created": 11,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "fazhen_00",
+      "attachment_size": [
+        400,
+        300
+      ],
+      "atlas_original": [
+        124,
+        93
+      ]
+    },
+    {
+      "attachment": "fazhen_01",
+      "attachment_size": [
+        400,
+        300
+      ],
+      "atlas_original": [
+        124,
+        93
+      ]
+    },
+    {
+      "attachment": "fazhen_02",
+      "attachment_size": [
+        400,
+        300
+      ],
+      "atlas_original": [
+        124,
+        93
+      ]
+    },
+    {
+      "attachment": "fazhen_03",
+      "attachment_size": [
+        400,
+        300
+      ],
+      "atlas_original": [
+        124,
+        93
+      ]
+    },
+    {
+      "attachment": "fazhen_04",
+      "attachment_size": [
+        400,
+        300
+      ],
+      "atlas_original": [
+        124,
+        93
+      ]
+    },
+    {
+      "attachment": "fazhen_05",
+      "attachment_size": [
+        400,
+        300
+      ],
+      "atlas_original": [
+        124,
+        93
+      ]
+    },
+    {
+      "attachment": "fazhen_06",
+      "attachment_size": [
+        400,
+        300
+      ],
+      "atlas_original": [
+        124,
+        93
+      ]
+    },
+    {
+      "attachment": "fazhen_07",
+      "attachment_size": [
+        400,
+        300
+      ],
+      "atlas_original": [
+        124,
+        93
+      ]
+    },
+    {
+      "attachment": "fazhen_08",
+      "attachment_size": [
+        400,
+        300
+      ],
+      "atlas_original": [
+        124,
+        93
+      ]
+    },
+    {
+      "attachment": "fazhen_09",
+      "attachment_size": [
+        400,
+        300
+      ],
+      "atlas_original": [
+        124,
+        93
+      ]
+    },
+    {
+      "attachment": "fazhen_10",
+      "attachment_size": [
+        400,
+        300
+      ],
+      "atlas_original": [
+        124,
+        93
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "873f1c4ca7abec79a4b900df3a50f04e96b33a69a79106750f1c6ab91631f855",
+  "original_skeleton_sha256": "5bbf4af1743907044213493c34bb5b719d010e7cdc6ac095f171630aa8fc534c",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "fazhen_00",
+      "size": [
+        124,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        54,
+        36
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "fazhen_01",
+      "size": [
+        124,
+        93
+      ],
+      "rotation": 90,
+      "offset": [
+        47,
+        30
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "fazhen_02",
+      "size": [
+        124,
+        93
+      ],
+      "rotation": 90,
+      "offset": [
+        40,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "fazhen_03",
+      "size": [
+        124,
+        93
+      ],
+      "rotation": 90,
+      "offset": [
+        33,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "fazhen_04",
+      "size": [
+        124,
+        93
+      ],
+      "rotation": 90,
+      "offset": [
+        26,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "fazhen_05",
+      "size": [
+        124,
+        93
+      ],
+      "rotation": 90,
+      "offset": [
+        18,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "fazhen_06",
+      "size": [
+        124,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        18,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "fazhen_07",
+      "size": [
+        124,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        17,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "fazhen_08",
+      "size": [
+        124,
+        93
+      ],
+      "rotation": 90,
+      "offset": [
+        17,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "fazhen_09",
+      "size": [
+        124,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        16,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "fazhen_10",
+      "size": [
+        124,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        16,
+        6
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

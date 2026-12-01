@@ -1,0 +1,73 @@
+{
+  "skeleton": {
+    "hash": "s3BjCpoLZk86N70OO9c1VbkKj1c",
+    "spine": "3.8.79",
+    "images": "E:/暴走spine/动画/暴走新动画源文件/单人战斗新增骨骼文件/暗器琴/特效/暗器琴/1135atk/images/",
+    "audio": "E:/暴走spine/动画/暴走新动画源文件/单人战斗新增骨骼文件/暗器琴/特效/Anqijinghongtx1"
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "Anqijinghongtx1",
+      "parent": "root"
+    },
+    {
+      "name": "Anqijinghongtx1_dayan",
+      "parent": "Anqijinghongtx1"
+    }
+  ],
+  "slots": [
+    {
+      "name": "jinghong_dayan_00",
+      "bone": "Anqijinghongtx1_dayan"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "jinghong_dayan_00": {
+          "jinghong_dayan_00": {
+            "width": 256,
+            "height": 128
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "TjinghongA": {
+      "slots": {
+        "jinghong_dayan_00": {
+          "color": [
+            {
+              "color": "ffb5f3ff"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "jinghong_dayan_00"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "Anqijinghongtx1_dayan": {
+          "translate": [
+            {
+              "y": -22.89
+            }
+          ],
+          "scale": [
+            {
+              "x": 1.5,
+              "y": 1.5
+            }
+          ]
+        }
+      }
+    }
+  }
+}

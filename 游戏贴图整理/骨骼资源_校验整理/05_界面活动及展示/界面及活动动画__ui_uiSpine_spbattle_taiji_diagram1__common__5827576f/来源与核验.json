@@ -1,0 +1,49 @@
+{
+  "id": "5827576f-fd08-41ef-95b4-d34cfe02f361",
+  "bundle": "common",
+  "source": "assets/assets/common/import/58/5827576f-fd08-41ef-95b4-d34cfe02f361.json",
+  "original_resource_path": "ui/uiSpine/spbattle/taiji_diagram1",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_spbattle_taiji_diagram1__common__5827576f",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_spbattle_taiji_diagram1__common__5827576f/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_spbattle_taiji_diagram1__common__5827576f/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_spbattle_taiji_diagram1__common__5827576f/images",
+  "spine_version": "3.8.79",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "taiji_diagram1A"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "dc004f3d7a5695d3761bb01cb0c45adf7b46add3357cb28b996ace9b32336440",
+  "original_skeleton_sha256": "8f9b00f932f2b15f7363a6cea6779963ea8cf5ba94bdcd7d18c9b29c14a7c321",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "taiji_diagram_taiji_00",
+      "size": [
+        512,
+        512
+      ],
+      "rotation": 0,
+      "offset": [
+        19,
+        19
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

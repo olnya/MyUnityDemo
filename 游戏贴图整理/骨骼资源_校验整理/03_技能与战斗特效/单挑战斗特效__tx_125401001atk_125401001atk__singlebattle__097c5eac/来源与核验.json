@@ -1,0 +1,181 @@
+{
+  "id": "097c5eac-1d10-46e8-99e0-7fa56876c817",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/09/097c5eac-1d10-46e8-99e0-7fa56876c817.json",
+  "original_resource_path": "tx/125401001atk/125401001atk",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_125401001atk_125401001atk__singlebattle__097c5eac",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_125401001atk_125401001atk__singlebattle__097c5eac/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_125401001atk_125401001atk__singlebattle__097c5eac/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_125401001atk_125401001atk__singlebattle__097c5eac/images",
+  "spine_version": "3.8.79",
+  "bones": 5,
+  "slots": 3,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 6,
+  "images_created": 6,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "texiao/bian_canyin2g",
+      "attachment_size": [
+        917,
+        468
+      ],
+      "atlas_original": [
+        459,
+        234
+      ]
+    },
+    {
+      "attachment": "texiao/bian_pugong0101_00017",
+      "attachment_size": [
+        270,
+        160
+      ],
+      "atlas_original": [
+        135,
+        80
+      ]
+    },
+    {
+      "attachment": "texiao/bian_pugong0101_00019",
+      "attachment_size": [
+        270,
+        160
+      ],
+      "atlas_original": [
+        135,
+        80
+      ]
+    },
+    {
+      "attachment": "texiao/bian_pugong0101_00021",
+      "attachment_size": [
+        270,
+        160
+      ],
+      "atlas_original": [
+        135,
+        80
+      ]
+    },
+    {
+      "attachment": "texiao/bianzi_beiji0001",
+      "attachment_size": [
+        220,
+        220
+      ],
+      "atlas_original": [
+        110,
+        110
+      ]
+    },
+    {
+      "attachment": "texiao/bianzi_beiji0003",
+      "attachment_size": [
+        220,
+        220
+      ],
+      "atlas_original": [
+        110,
+        110
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "0e9d1bf321211cdaa72948320afe28b6c7528c4a26bfd1e73a4ca87ca4c3749b",
+  "original_skeleton_sha256": "44734fc2af852d77891dbcf7e11c2f33fe522533e5114b0d8bccaf970fcb20da",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "texiao/bian_canyin2g",
+      "size": [
+        459,
+        234
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/bian_pugong0101_00017",
+      "size": [
+        135,
+        80
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/bian_pugong0101_00019",
+      "size": [
+        135,
+        80
+      ],
+      "rotation": 0,
+      "offset": [
+        7,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/bian_pugong0101_00021",
+      "size": [
+        135,
+        80
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        25
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/bianzi_beiji0001",
+      "size": [
+        110,
+        110
+      ],
+      "rotation": 0,
+      "offset": [
+        26,
+        17
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/bianzi_beiji0003",
+      "size": [
+        110,
+        110
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

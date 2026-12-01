@@ -1,0 +1,180 @@
+{
+  "id": "55a4145c-cbd1-4562-aba7-beece1f779ed",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/55/55a4145c-cbd1-4562-aba7-beece1f779ed.json",
+  "original_resource_path": "daobiaorenpg01/daobiaorenpg01",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__daobiaorenpg01_daobiaorenpg01__mpbattleres__55a4145c",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__daobiaorenpg01_daobiaorenpg01__mpbattleres__55a4145c/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__daobiaorenpg01_daobiaorenpg01__mpbattleres__55a4145c/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__daobiaorenpg01_daobiaorenpg01__mpbattleres__55a4145c/images",
+  "spine_version": "3.8.79",
+  "bones": 4,
+  "slots": 2,
+  "animations": [
+    "daobiaorenpg01A",
+    "daobiaorenpg01B"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 11,
+  "images_created": 11,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "afffda21237d630fc7016dcf6098a869a75e9b3335a14838559d75855130edc5",
+  "original_skeleton_sha256": "8ff1b15bbb7bdd6692a3a60eeff06a35be54ced724f86478b1bb44556c439d1e",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "br_2594atk_dg1_00",
+      "size": [
+        280,
+        280
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "br_2594atk_dg1_01",
+      "size": [
+        280,
+        280
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "br_2594atk_dg1_02",
+      "size": [
+        280,
+        280
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "br_2594atk_dg1_03",
+      "size": [
+        280,
+        280
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "br_2594atk_dg1_04",
+      "size": [
+        280,
+        280
+      ],
+      "rotation": 0,
+      "offset": [
+        17,
+        35
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "br_hit1_00",
+      "size": [
+        180,
+        150
+      ],
+      "rotation": 90,
+      "offset": [
+        7,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "br_hit1_01",
+      "size": [
+        180,
+        150
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "br_hit1_02",
+      "size": [
+        180,
+        150
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "br_hit1_03",
+      "size": [
+        180,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "br_hit1_04",
+      "size": [
+        180,
+        150
+      ],
+      "rotation": 90,
+      "offset": [
+        27,
+        18
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "br_hit1_06",
+      "size": [
+        180,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        71,
+        43
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

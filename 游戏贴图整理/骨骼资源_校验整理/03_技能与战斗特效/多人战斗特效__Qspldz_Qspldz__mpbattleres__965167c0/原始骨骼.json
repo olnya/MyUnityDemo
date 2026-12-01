@@ -1,0 +1,416 @@
+{
+  "skeleton": {
+    "hash": "jL8hfE4MvaWpRMpBhguNRu2wmJg=",
+    "spine": "3.8.75",
+    "x": -192.5,
+    "y": -470,
+    "width": 442,
+    "height": 938,
+    "images": "",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root",
+      "x": 28.5,
+      "y": -1
+    },
+    {
+      "name": "yfydzan",
+      "parent": "bone",
+      "length": 356,
+      "rotation": 90,
+      "color": "9c9c9c00"
+    }
+  ],
+  "slots": [
+    {
+      "name": "yfydzan0001",
+      "bone": "yfydzan",
+      "attachment": "yfydzan0001"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "yfydzan0001": {
+          "yfydzan0001": {
+            "rotation": -90,
+            "width": 442,
+            "height": 938
+          },
+          "yfydzan0002": {
+            "rotation": -90,
+            "width": 442,
+            "height": 938
+          },
+          "yfydzan0003": {
+            "rotation": -90,
+            "width": 442,
+            "height": 938
+          },
+          "yfydzan0004": {
+            "rotation": -90,
+            "width": 442,
+            "height": 938
+          },
+          "yfydzan0005": {
+            "rotation": -90,
+            "width": 442,
+            "height": 938
+          },
+          "yfydzan0006": {
+            "rotation": -90,
+            "width": 442,
+            "height": 938
+          },
+          "yfydzan0007": {
+            "rotation": -90,
+            "width": 442,
+            "height": 938
+          },
+          "yfydzan0008": {
+            "rotation": -90,
+            "width": 442,
+            "height": 938
+          },
+          "yfydzan0009": {
+            "rotation": -90,
+            "width": 442,
+            "height": 938
+          },
+          "yfydzan0010": {
+            "rotation": -90,
+            "width": 442,
+            "height": 938
+          },
+          "yfydzan0011": {
+            "rotation": -90,
+            "width": 442,
+            "height": 938
+          },
+          "yfydzan0012": {
+            "rotation": -90,
+            "width": 442,
+            "height": 938
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "hit": {},
+    "sfx_blood_wav": {}
+  },
+  "animations": {
+    "QspldzA": {
+      "slots": {
+        "yfydzan0001": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "yfydzan0001"
+            },
+            {
+              "time": 0.0333,
+              "name": "yfydzan0002"
+            },
+            {
+              "time": 0.0667,
+              "name": "yfydzan0003"
+            },
+            {
+              "time": 0.1,
+              "name": "yfydzan0004"
+            },
+            {
+              "time": 0.1333,
+              "name": "yfydzan0005"
+            },
+            {
+              "time": 0.1667,
+              "name": "yfydzan0006"
+            },
+            {
+              "time": 0.2,
+              "name": "yfydzan0007"
+            },
+            {
+              "time": 0.2333,
+              "name": "yfydzan0008"
+            },
+            {
+              "time": 0.2667,
+              "name": "yfydzan0009"
+            },
+            {
+              "time": 0.3,
+              "name": "yfydzan0010"
+            },
+            {
+              "time": 0.3333,
+              "name": "yfydzan0011"
+            },
+            {
+              "time": 0.3667,
+              "name": "yfydzan0012"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "yfydzan": {
+          "rotate": [
+            {
+              "angle": -169.92
+            }
+          ],
+          "translate": [
+            {
+              "x": -170.02,
+              "y": -98.85
+            }
+          ],
+          "scale": [
+            {
+              "x": 2,
+              "y": 2
+            }
+          ],
+          "shear": [
+            {
+              "x": 154.52,
+              "y": 9.23
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.3667
+        }
+      ],
+      "events": [
+        {
+          "name": "sfx_blood_wav"
+        },
+        {
+          "time": 0.0667,
+          "name": "hit"
+        }
+      ]
+    },
+    "QspldzB": {
+      "slots": {
+        "yfydzan0001": {
+          "color": [
+            {
+              "color": "ffffffff"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "yfydzan0001"
+            },
+            {
+              "time": 0.0333,
+              "name": "yfydzan0002"
+            },
+            {
+              "time": 0.0667,
+              "name": "yfydzan0003"
+            },
+            {
+              "time": 0.1,
+              "name": "yfydzan0004"
+            },
+            {
+              "time": 0.1333,
+              "name": "yfydzan0005"
+            },
+            {
+              "time": 0.1667,
+              "name": "yfydzan0006"
+            },
+            {
+              "time": 0.2,
+              "name": "yfydzan0007"
+            },
+            {
+              "time": 0.2333,
+              "name": "yfydzan0008"
+            },
+            {
+              "time": 0.2667,
+              "name": "yfydzan0009"
+            },
+            {
+              "time": 0.3,
+              "name": "yfydzan0010"
+            },
+            {
+              "time": 0.3333,
+              "name": "yfydzan0011"
+            },
+            {
+              "time": 0.3667,
+              "name": "yfydzan0012"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "yfydzan": {
+          "rotate": [
+            {
+              "angle": -52.67
+            },
+            {
+              "time": 0.3,
+              "angle": -55.56
+            },
+            {
+              "time": 0.3333,
+              "angle": -56.76
+            },
+            {
+              "time": 0.3667,
+              "angle": -61.39
+            }
+          ],
+          "translate": [
+            {
+              "x": -363.77,
+              "y": -715.67
+            },
+            {
+              "time": 0.0333,
+              "x": -366.28,
+              "y": -698.06
+            },
+            {
+              "time": 0.0667,
+              "x": -353.38,
+              "y": -667.79
+            },
+            {
+              "time": 0.1,
+              "x": -374.74,
+              "y": -717.49
+            },
+            {
+              "time": 0.1333,
+              "x": -339.76,
+              "y": -679.2
+            },
+            {
+              "time": 0.1667,
+              "x": -375.39,
+              "y": -703.05
+            },
+            {
+              "time": 0.2,
+              "x": -350.39,
+              "y": -658.37
+            },
+            {
+              "time": 0.2333,
+              "x": -359.39,
+              "y": -642.94
+            },
+            {
+              "time": 0.2667,
+              "x": -331.82,
+              "y": -596.87
+            },
+            {
+              "time": 0.3,
+              "x": -289.75,
+              "y": -491.49
+            },
+            {
+              "time": 0.3333,
+              "x": -330.71,
+              "y": -585.79
+            },
+            {
+              "time": 0.3667,
+              "x": -268.87,
+              "y": -517.97
+            }
+          ],
+          "scale": [
+            {
+              "x": 2,
+              "y": 2,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3667,
+              "x": 2,
+              "y": 2
+            }
+          ],
+          "shear": [
+            {
+              "time": 0.3667
+            }
+          ]
+        },
+        "bone": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1
+            }
+          ],
+          "scale": [
+            {
+              "y": -1,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1,
+              "y": -1
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.3667
+        }
+      ],
+      "events": [
+        {
+          "name": "sfx_blood_wav"
+        },
+        {
+          "time": 0.0667,
+          "name": "hit"
+        }
+      ]
+    }
+  }
+}

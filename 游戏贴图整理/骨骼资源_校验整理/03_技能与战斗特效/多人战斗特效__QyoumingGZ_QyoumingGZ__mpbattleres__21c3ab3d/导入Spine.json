@@ -1,0 +1,198 @@
+{
+  "skeleton": {
+    "hash": "6Uudy6QUm1ugBsKmyTm7itpSQXE",
+    "spine": "3.8.79",
+    "x": 3856.48,
+    "y": 2051.03,
+    "width": 250,
+    "height": 350,
+    "images": "./images/",
+    "audio": "E:/暴走/幽冥骨爪"
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "Q_youmingGZA",
+      "parent": "root",
+      "x": 3981.48,
+      "y": 2226.03
+    }
+  ],
+  "slots": [
+    {
+      "name": "youmingguzhua",
+      "bone": "Q_youmingGZA",
+      "attachment": "youmingguzhua_04"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "youmingguzhua": {
+          "youmingguzhua_00": {
+            "width": 250,
+            "height": 350
+          },
+          "youmingguzhua_01": {
+            "width": 250,
+            "height": 350
+          },
+          "youmingguzhua_02": {
+            "width": 250,
+            "height": 350
+          },
+          "youmingguzhua_03": {
+            "width": 250,
+            "height": 350
+          },
+          "youmingguzhua_04": {
+            "width": 250,
+            "height": 350
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "hit": {}
+  },
+  "animations": {
+    "QyoumingGZA": {
+      "slots": {
+        "youmingguzhua": {
+          "color": [
+            {
+              "time": 0.1333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "youmingguzhua_00"
+            },
+            {
+              "time": 0.0333,
+              "name": "youmingguzhua_01"
+            },
+            {
+              "time": 0.0667,
+              "name": "youmingguzhua_02"
+            },
+            {
+              "time": 0.1,
+              "name": "youmingguzhua_03"
+            },
+            {
+              "time": 0.1333,
+              "name": "youmingguzhua_04"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "Q_youmingGZA": {
+          "rotate": [
+            {
+              "angle": 34.16
+            }
+          ],
+          "translate": [
+            {
+              "x": -3934.32,
+              "y": -1983.34
+            }
+          ],
+          "scale": [
+            {
+              "x": 2,
+              "y": 3
+            }
+          ],
+          "shear": [
+            {}
+          ]
+        }
+      },
+      "events": [
+        {
+          "time": 0.0333,
+          "name": "hit"
+        }
+      ]
+    },
+    "QyoumingGZB": {
+      "slots": {
+        "youmingguzhua": {
+          "color": [
+            {
+              "time": 0.1333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "youmingguzhua_00"
+            },
+            {
+              "time": 0.0333,
+              "name": "youmingguzhua_01"
+            },
+            {
+              "time": 0.0667,
+              "name": "youmingguzhua_02"
+            },
+            {
+              "time": 0.1,
+              "name": "youmingguzhua_03"
+            },
+            {
+              "time": 0.1333,
+              "name": "youmingguzhua_04"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "Q_youmingGZA": {
+          "rotate": [
+            {
+              "angle": -129.37
+            }
+          ],
+          "translate": [
+            {
+              "x": -3965.07,
+              "y": -1928.06
+            }
+          ],
+          "scale": [
+            {
+              "x": -2,
+              "y": -3
+            }
+          ],
+          "shear": [
+            {}
+          ]
+        }
+      },
+      "events": [
+        {
+          "time": 0.0333,
+          "name": "hit"
+        }
+      ]
+    }
+  }
+}

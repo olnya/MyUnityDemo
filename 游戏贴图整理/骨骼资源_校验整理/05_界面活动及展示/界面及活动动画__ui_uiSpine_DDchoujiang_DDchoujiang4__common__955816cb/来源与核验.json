@@ -1,0 +1,105 @@
+{
+  "id": "955816cb-d8e3-4536-9bfd-f3b6b1a79a83",
+  "bundle": "common",
+  "source": "assets/assets/common/import/95/955816cb-d8e3-4536-9bfd-f3b6b1a79a83.json",
+  "original_resource_path": "ui/uiSpine/DDchoujiang/DDchoujiang4",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_DDchoujiang_DDchoujiang4__common__955816cb",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_DDchoujiang_DDchoujiang4__common__955816cb/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_DDchoujiang_DDchoujiang4__common__955816cb/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_DDchoujiang_DDchoujiang4__common__955816cb/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "atk01",
+    "atk02",
+    "atk03",
+    "atk04",
+    "atk05"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 5,
+  "images_created": 5,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "f4cd413ffe20affc6ec8169862f7c77ecef5a3695dc47e21d5a7bf832c3e229c",
+  "original_skeleton_sha256": "f44da4d1ba09c2626f0f5052aa856f0235d7fa247b5ee621eae490b34af19f3f",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "extracticon1",
+      "size": [
+        64,
+        64
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "extracticon2",
+      "size": [
+        64,
+        64
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "extracticon3",
+      "size": [
+        64,
+        64
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "extracticon4",
+      "size": [
+        64,
+        64
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "extracticon5",
+      "size": [
+        64,
+        64
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

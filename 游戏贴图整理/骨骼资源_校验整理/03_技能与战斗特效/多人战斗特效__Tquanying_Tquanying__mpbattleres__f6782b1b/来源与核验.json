@@ -1,0 +1,157 @@
+{
+  "id": "f6782b1b-5b63-4962-bd8a-0cb20777ed5f",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/f6/f6782b1b-5b63-4962-bd8a-0cb20777ed5f.json",
+  "original_resource_path": "Tquanying/Tquanying",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Tquanying_Tquanying__mpbattleres__f6782b1b",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Tquanying_Tquanying__mpbattleres__f6782b1b/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Tquanying_Tquanying__mpbattleres__f6782b1b/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Tquanying_Tquanying__mpbattleres__f6782b1b/images",
+  "spine_version": "3.8.75",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "TquanyingA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 5,
+  "images_created": 5,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "qishangzongjue_00",
+      "attachment_size": [
+        180,
+        180
+      ],
+      "atlas_original": [
+        56,
+        56
+      ]
+    },
+    {
+      "attachment": "qishangzongjue_01",
+      "attachment_size": [
+        180,
+        180
+      ],
+      "atlas_original": [
+        56,
+        56
+      ]
+    },
+    {
+      "attachment": "qishangzongjue_02",
+      "attachment_size": [
+        180,
+        180
+      ],
+      "atlas_original": [
+        56,
+        56
+      ]
+    },
+    {
+      "attachment": "qishangzongjue_03",
+      "attachment_size": [
+        180,
+        180
+      ],
+      "atlas_original": [
+        56,
+        56
+      ]
+    },
+    {
+      "attachment": "qishangzongjue_04",
+      "attachment_size": [
+        180,
+        180
+      ],
+      "atlas_original": [
+        56,
+        56
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "45508c33392b44dde9595ed09edeb91f778694954a49a28e6c70368728b8fa37",
+  "original_skeleton_sha256": "1272eb1d7692236a42a7933ae2e59f66bab59ac04e4b01e56cc38e5f374f0078",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "qishangzongjue_00",
+      "size": [
+        56,
+        56
+      ],
+      "rotation": 90,
+      "offset": [
+        22,
+        19
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "qishangzongjue_01",
+      "size": [
+        56,
+        56
+      ],
+      "rotation": 90,
+      "offset": [
+        18,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "qishangzongjue_02",
+      "size": [
+        56,
+        56
+      ],
+      "rotation": 90,
+      "offset": [
+        12,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "qishangzongjue_03",
+      "size": [
+        56,
+        56
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "qishangzongjue_04",
+      "size": [
+        56,
+        56
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        1
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

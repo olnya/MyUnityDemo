@@ -1,0 +1,61 @@
+{
+  "id": "2696b1f4-8e84-4efc-b508-1971f23dd451",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/26/2696b1f4-8e84-4efc-b508-1971f23dd451.json",
+  "original_resource_path": "Tjgpg/Tjgpg",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Tjgpg_Tjgpg__mpbattleres__2696b1f4",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Tjgpg_Tjgpg__mpbattleres__2696b1f4/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Tjgpg_Tjgpg__mpbattleres__2696b1f4/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Tjgpg_Tjgpg__mpbattleres__2696b1f4/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "TjgpgA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "Tjgpg_tz_00",
+      "attachment_size": [
+        173,
+        50
+      ],
+      "atlas_original": [
+        54,
+        16
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "c445c77e994d7b5d87689c9192c0bc6ae8295bb47a1a94cc0432b32c643bb92e",
+  "original_skeleton_sha256": "9bbbab40f45a6ac4c1d9fda1871b2d36615e55da28aee5eecbd5ea24f5154a62",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "Tjgpg_tz_00",
+      "size": [
+        54,
+        16
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        3
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

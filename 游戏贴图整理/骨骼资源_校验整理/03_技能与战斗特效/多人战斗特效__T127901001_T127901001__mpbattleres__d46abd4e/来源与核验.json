@@ -1,0 +1,140 @@
+{
+  "id": "d46abd4e-3b62-46e3-8c42-de6425d3a2da",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/d4/d46abd4e-3b62-46e3-8c42-de6425d3a2da.json",
+  "original_resource_path": "T127901001/T127901001",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__T127901001_T127901001__mpbattleres__d46abd4e",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__T127901001_T127901001__mpbattleres__d46abd4e/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__T127901001_T127901001__mpbattleres__d46abd4e/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__T127901001_T127901001__mpbattleres__d46abd4e/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "T127901001A"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 8,
+  "images_created": 8,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "3553c7fb35cd221830b83e8b56956ddfeac57a2a70d1a869947738b1d17c09a4",
+  "original_skeleton_sha256": "701c317dbd4d0790b94748da7c4cc4519332f0cac193936eaa027a19113d66ab",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "xunhuan_xin0013",
+      "size": [
+        37,
+        46
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xunhuan_xin0014",
+      "size": [
+        37,
+        46
+      ],
+      "rotation": 0,
+      "offset": [
+        11,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xunhuan_xin0015",
+      "size": [
+        37,
+        46
+      ],
+      "rotation": 0,
+      "offset": [
+        11,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xunhuan_xin0016",
+      "size": [
+        37,
+        46
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xunhuan_xin0017",
+      "size": [
+        37,
+        46
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xunhuan_xin0018",
+      "size": [
+        37,
+        46
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xunhuan_xin0019",
+      "size": [
+        37,
+        46
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xunhuan_xin0020",
+      "size": [
+        37,
+        46
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        4
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

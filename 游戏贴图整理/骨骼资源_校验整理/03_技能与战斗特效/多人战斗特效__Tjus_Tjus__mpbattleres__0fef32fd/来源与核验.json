@@ -1,0 +1,61 @@
+{
+  "id": "0fef32fd-5dae-4732-a343-93d3d67ee51b",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/0f/0fef32fd-5dae-4732-a343-93d3d67ee51b.json",
+  "original_resource_path": "Tjus/Tjus",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Tjus_Tjus__mpbattleres__0fef32fd",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Tjus_Tjus__mpbattleres__0fef32fd/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Tjus_Tjus__mpbattleres__0fef32fd/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Tjus_Tjus__mpbattleres__0fef32fd/images",
+  "spine_version": "3.8.75",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "TjusA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "shit",
+      "attachment_size": [
+        250,
+        130
+      ],
+      "atlas_original": [
+        78,
+        40
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "7b1a57135090331ad8993bba8e717e4617064c7c6cd4158550caaa33ba06b71c",
+  "original_skeleton_sha256": "035b0443f4d820861ed8f3f0036bea138218cd89a3e596cc6b072b2dfb8366d1",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "shit",
+      "size": [
+        78,
+        40
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        7
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

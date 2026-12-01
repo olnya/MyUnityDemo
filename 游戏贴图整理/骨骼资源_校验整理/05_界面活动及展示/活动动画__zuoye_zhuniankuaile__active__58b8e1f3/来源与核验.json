@@ -1,0 +1,207 @@
+{
+  "id": "58b8e1f3-0a20-47ba-b20b-202f50ac66fb",
+  "bundle": "active",
+  "source": "assets/assets/active/import/58/58b8e1f3-0a20-47ba-b20b-202f50ac66fb.json",
+  "original_resource_path": "zuoye/zhuniankuaile",
+  "title": "活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/活动动画__zuoye_zhuniankuaile__active__58b8e1f3",
+  "skeleton_file": "05_界面活动及展示/活动动画__zuoye_zhuniankuaile__active__58b8e1f3/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/活动动画__zuoye_zhuniankuaile__active__58b8e1f3/图集.atlas",
+  "images_dir": "05_界面活动及展示/活动动画__zuoye_zhuniankuaile__active__58b8e1f3/images",
+  "spine_version": "3.8.79",
+  "bones": 15,
+  "slots": 11,
+  "animations": [
+    "cook_d",
+    "cook_x",
+    "cook_z"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 13,
+  "images_created": 13,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "7d9d5b20742fdf0f89caa4ac26ff7226a45eaa50ac90c98687653453de0490ea",
+  "original_skeleton_sha256": "d06c878446c31a6d386d6cec6dc77434c277ad9fc401d6e3256bd111e382ad79",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "zhuniankuaile_gai1",
+      "size": [
+        116,
+        45
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhuniankuaile_gai2",
+      "size": [
+        109,
+        46
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhuniankuaile_gai3",
+      "size": [
+        109,
+        48
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhuniankuaile_gai4",
+      "size": [
+        115,
+        47
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhuniankuaile_gai5",
+      "size": [
+        88,
+        59
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhuniankuaile_gai6",
+      "size": [
+        88,
+        59
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhuniankuaile_gai7",
+      "size": [
+        88,
+        59
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhuniankuaile_gai8",
+      "size": [
+        88,
+        59
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhuniankuaile_mao",
+      "size": [
+        70,
+        58
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhuniankuaile_tong1",
+      "size": [
+        480,
+        240
+      ],
+      "rotation": 90,
+      "offset": [
+        16,
+        35
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhuniankuaile_tong2",
+      "size": [
+        480,
+        240
+      ],
+      "rotation": 0,
+      "offset": [
+        75,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhuniankuaile_tong3",
+      "size": [
+        480,
+        240
+      ],
+      "rotation": 90,
+      "offset": [
+        55,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhuniankuaile_tong31",
+      "size": [
+        480,
+        240
+      ],
+      "rotation": 90,
+      "offset": [
+        55,
+        2
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

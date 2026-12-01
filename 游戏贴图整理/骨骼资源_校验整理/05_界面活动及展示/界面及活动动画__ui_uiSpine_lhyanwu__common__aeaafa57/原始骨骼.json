@@ -1,0 +1,200 @@
+{
+  "skeleton": {
+    "hash": "ZThYsPi7WBOSP7S3q73/RCc7JtU",
+    "spine": "3.8.79",
+    "x": -130,
+    "y": -130,
+    "width": 260,
+    "height": 260,
+    "images": "./images/",
+    "audio": "D:/暴走/奇遇烟雾扩散"
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root",
+      "scaleX": 2,
+      "scaleY": 2
+    }
+  ],
+  "slots": [
+    {
+      "name": "3013_sy_00",
+      "bone": "bone",
+      "attachment": "3013_sy_07"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "3013_sy_00": {
+          "3013_sy_00": {
+            "width": 130,
+            "height": 130
+          },
+          "3013_sy_01": {
+            "width": 130,
+            "height": 130
+          },
+          "3013_sy_02": {
+            "width": 130,
+            "height": 130
+          },
+          "3013_sy_03": {
+            "width": 130,
+            "height": 130
+          },
+          "3013_sy_04": {
+            "width": 130,
+            "height": 130
+          },
+          "3013_sy_05": {
+            "width": 130,
+            "height": 130
+          },
+          "3013_sy_06": {
+            "width": 130,
+            "height": 130
+          },
+          "3013_sy_07": {
+            "width": 130,
+            "height": 130
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "sfx_lhyanwubk_wav": {}
+  },
+  "animations": {
+    "lhyanwu": {
+      "slots": {
+        "3013_sy_00": {
+          "attachment": [
+            {
+              "name": "3013_sy_00"
+            },
+            {
+              "time": 0.0667,
+              "name": "3013_sy_01"
+            },
+            {
+              "time": 0.1333,
+              "name": "3013_sy_02"
+            },
+            {
+              "time": 0.2,
+              "name": "3013_sy_03"
+            },
+            {
+              "time": 0.2667,
+              "name": "3013_sy_04"
+            },
+            {
+              "time": 0.3333,
+              "name": "3013_sy_05"
+            },
+            {
+              "time": 0.4,
+              "name": "3013_sy_06"
+            },
+            {
+              "time": 0.4667,
+              "name": "3013_sy_07"
+            },
+            {
+              "time": 0.5333,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333
+            }
+          ]
+        },
+        "root": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.5333
+        }
+      ],
+      "events": [
+        {
+          "name": "sfx_lhyanwubk_wav"
+        }
+      ]
+    }
+  }
+}

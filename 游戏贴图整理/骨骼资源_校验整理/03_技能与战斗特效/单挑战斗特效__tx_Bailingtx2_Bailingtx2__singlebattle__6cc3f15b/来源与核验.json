@@ -1,0 +1,229 @@
+{
+  "id": "6cc3f15b-9fa3-4015-b2c3-9b850abbf010",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/6c/6cc3f15b-9fa3-4015-b2c3-9b850abbf010.json",
+  "original_resource_path": "tx/Bailingtx2/Bailingtx2",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_Bailingtx2_Bailingtx2__singlebattle__6cc3f15b",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_Bailingtx2_Bailingtx2__singlebattle__6cc3f15b/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_Bailingtx2_Bailingtx2__singlebattle__6cc3f15b/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_Bailingtx2_Bailingtx2__singlebattle__6cc3f15b/images",
+  "spine_version": "3.8.79",
+  "bones": 4,
+  "slots": 2,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 8,
+  "images_created": 8,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "texiao/bian_beijidimian0001",
+      "attachment_size": [
+        310,
+        180
+      ],
+      "atlas_original": [
+        124,
+        72
+      ]
+    },
+    {
+      "attachment": "texiao/bian_beijidimian0002",
+      "attachment_size": [
+        310,
+        180
+      ],
+      "atlas_original": [
+        124,
+        72
+      ]
+    },
+    {
+      "attachment": "texiao/bian_beijidimian0003",
+      "attachment_size": [
+        310,
+        180
+      ],
+      "atlas_original": [
+        124,
+        72
+      ]
+    },
+    {
+      "attachment": "texiao/bian_beijidimian0004",
+      "attachment_size": [
+        310,
+        180
+      ],
+      "atlas_original": [
+        124,
+        72
+      ]
+    },
+    {
+      "attachment": "texiao/bian_beijidimian0005",
+      "attachment_size": [
+        310,
+        180
+      ],
+      "atlas_original": [
+        124,
+        72
+      ]
+    },
+    {
+      "attachment": "texiao/bianbailingchou2_xuanzhuan01",
+      "attachment_size": [
+        354,
+        340
+      ],
+      "atlas_original": [
+        142,
+        136
+      ]
+    },
+    {
+      "attachment": "texiao/bianbailingchou2_xuanzhuan02",
+      "attachment_size": [
+        354,
+        340
+      ],
+      "atlas_original": [
+        142,
+        136
+      ]
+    },
+    {
+      "attachment": "texiao/bianbailingchou2_xuanzhuan03",
+      "attachment_size": [
+        354,
+        340
+      ],
+      "atlas_original": [
+        142,
+        136
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "0be6d6f19bef6d956d9611eb89faad86508f7298178f45a2779352e92733e5ac",
+  "original_skeleton_sha256": "62bff9aa0c316928d171c9a9bd7604fe5c2530a5fc5b2ebc1a669079bb63a10c",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "texiao/bian_beijidimian0001",
+      "size": [
+        124,
+        72
+      ],
+      "rotation": 0,
+      "offset": [
+        64,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/bian_beijidimian0002",
+      "size": [
+        124,
+        72
+      ],
+      "rotation": 90,
+      "offset": [
+        21,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/bian_beijidimian0003",
+      "size": [
+        124,
+        72
+      ],
+      "rotation": 0,
+      "offset": [
+        7,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/bian_beijidimian0004",
+      "size": [
+        124,
+        72
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/bian_beijidimian0005",
+      "size": [
+        124,
+        72
+      ],
+      "rotation": 90,
+      "offset": [
+        21,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/bianbailingchou2_xuanzhuan01",
+      "size": [
+        142,
+        136
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/bianbailingchou2_xuanzhuan02",
+      "size": [
+        142,
+        136
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/bianbailingchou2_xuanzhuan03",
+      "size": [
+        142,
+        136
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

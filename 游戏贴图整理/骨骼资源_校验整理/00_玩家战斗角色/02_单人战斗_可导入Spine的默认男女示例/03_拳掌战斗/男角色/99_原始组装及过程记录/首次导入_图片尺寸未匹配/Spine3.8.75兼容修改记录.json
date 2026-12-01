@@ -1,0 +1,49 @@
+{
+  "original_json": "角色骨架.json",
+  "changes": [
+    {
+      "type": "ambiguous_draw_order_collision_repair",
+      "animation": "Liumai_atk01",
+      "frame": 1,
+      "time": 0.0333,
+      "slot": "xiaobi1_1",
+      "collides_with": "yousx",
+      "old_offset": 8,
+      "new_offset": 6,
+      "old_destination": 48,
+      "new_destination": 46,
+      "visual_review_required": true,
+      "policy": "Keep all other explicit destinations; nearest unoccupied position, prefer higher position on a tie. No claim of original intended layering."
+    },
+    {
+      "type": "ambiguous_draw_order_collision_repair",
+      "animation": "Liumai_atk03",
+      "frame": 1,
+      "time": 0.0333,
+      "slot": "xiaobi1_1",
+      "collides_with": "yousx",
+      "old_offset": 6,
+      "new_offset": 4,
+      "old_destination": 46,
+      "new_destination": 44,
+      "visual_review_required": true,
+      "policy": "Keep all other explicit destinations; nearest unoccupied position, prefer higher position on a tie. No claim of original intended layering."
+    },
+    {
+      "type": "ambiguous_draw_order_collision_repair",
+      "animation": "Liumai_atk05",
+      "frame": 0,
+      "time": 0,
+      "slot": "wuqi/wuqi_1",
+      "collides_with": "lm_xiaobi1_2",
+      "old_offset": -40,
+      "new_offset": -41,
+      "old_destination": 37,
+      "new_destination": 36,
+      "visual_review_required": true,
+      "policy": "Keep all other explicit destinations; nearest unoccupied position, prefer higher position on a tie. No claim of original intended layering."
+    }
+  ],
+  "animation_transforms_unchanged": true,
+  "images": "./images/"
+}

@@ -1,0 +1,114 @@
+{
+  "id": "60c09a1e-67ad-424a-b1d7-83cc4aeea6e7",
+  "bundle": "common",
+  "source": "assets/assets/common/import/60/60c09a1e-67ad-424a-b1d7-83cc4aeea6e7.json",
+  "original_resource_path": "ui/uiSpine/sim/caiji",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_sim_caiji__common__60c09a1e",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_sim_caiji__common__60c09a1e/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_sim_caiji__common__60c09a1e/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_sim_caiji__common__60c09a1e/images",
+  "spine_version": "3.8.79",
+  "bones": 16,
+  "slots": 6,
+  "animations": [
+    "caiji"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 6,
+  "images_created": 6,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "ff2e4cc6dfddf3f5257746fad64285e41962c4bbae07e7a61449ea2b9a454e35",
+  "original_skeleton_sha256": "d2a6fa795ecf85017cd036fd51cacbf71f9cbfd361670b9e10fd6e57ebc45461",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "shou0",
+      "size": [
+        42,
+        46
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shou1",
+      "size": [
+        58,
+        35
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shou2",
+      "size": [
+        18,
+        47
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shou3",
+      "size": [
+        25,
+        46
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shou4",
+      "size": [
+        25,
+        44
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shou5",
+      "size": [
+        24,
+        30
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

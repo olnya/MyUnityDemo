@@ -1,0 +1,301 @@
+{
+  "id": "0258e9a8-428b-4ffa-b586-b58cffc82201",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/02/0258e9a8-428b-4ffa-b586-b58cffc82201.json",
+  "original_resource_path": "Shunxi/Shunxi",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Shunxi_Shunxi__mpbattleres__0258e9a8",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Shunxi_Shunxi__mpbattleres__0258e9a8/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Shunxi_Shunxi__mpbattleres__0258e9a8/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Shunxi_Shunxi__mpbattleres__0258e9a8/images",
+  "spine_version": "3.8.75",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "ShunxiA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 11,
+  "images_created": 11,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "shouji_00",
+      "attachment_size": [
+        150,
+        150
+      ],
+      "atlas_original": [
+        47,
+        47
+      ]
+    },
+    {
+      "attachment": "shouji_01",
+      "attachment_size": [
+        150,
+        150
+      ],
+      "atlas_original": [
+        47,
+        47
+      ]
+    },
+    {
+      "attachment": "shouji_02",
+      "attachment_size": [
+        150,
+        150
+      ],
+      "atlas_original": [
+        47,
+        47
+      ]
+    },
+    {
+      "attachment": "shouji_03",
+      "attachment_size": [
+        150,
+        150
+      ],
+      "atlas_original": [
+        47,
+        47
+      ]
+    },
+    {
+      "attachment": "shouji_04",
+      "attachment_size": [
+        150,
+        150
+      ],
+      "atlas_original": [
+        47,
+        47
+      ]
+    },
+    {
+      "attachment": "shouji_05",
+      "attachment_size": [
+        150,
+        150
+      ],
+      "atlas_original": [
+        47,
+        47
+      ]
+    },
+    {
+      "attachment": "shouji_06",
+      "attachment_size": [
+        150,
+        150
+      ],
+      "atlas_original": [
+        47,
+        47
+      ]
+    },
+    {
+      "attachment": "shouji_07",
+      "attachment_size": [
+        150,
+        150
+      ],
+      "atlas_original": [
+        47,
+        47
+      ]
+    },
+    {
+      "attachment": "shouji_08",
+      "attachment_size": [
+        150,
+        150
+      ],
+      "atlas_original": [
+        47,
+        47
+      ]
+    },
+    {
+      "attachment": "shouji_09",
+      "attachment_size": [
+        150,
+        150
+      ],
+      "atlas_original": [
+        47,
+        47
+      ]
+    },
+    {
+      "attachment": "shouji_10",
+      "attachment_size": [
+        150,
+        150
+      ],
+      "atlas_original": [
+        47,
+        47
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "8f4c56aa4a302a05efc00a1cf4014a1ad89419ed1584b88a44cf2eea1594e179",
+  "original_skeleton_sha256": "f1e0bb01b8c0245c31e706b5260ad9fb8afa1bfcace6cc9ff2a55cf50e28076b",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "shouji_00",
+      "size": [
+        47,
+        47
+      ],
+      "rotation": 90,
+      "offset": [
+        12,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shouji_01",
+      "size": [
+        47,
+        47
+      ],
+      "rotation": 90,
+      "offset": [
+        12,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shouji_02",
+      "size": [
+        47,
+        47
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shouji_03",
+      "size": [
+        47,
+        47
+      ],
+      "rotation": 90,
+      "offset": [
+        13,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shouji_04",
+      "size": [
+        47,
+        47
+      ],
+      "rotation": 90,
+      "offset": [
+        16,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shouji_05",
+      "size": [
+        47,
+        47
+      ],
+      "rotation": 90,
+      "offset": [
+        15,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shouji_06",
+      "size": [
+        47,
+        47
+      ],
+      "rotation": 90,
+      "offset": [
+        13,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shouji_07",
+      "size": [
+        47,
+        47
+      ],
+      "rotation": 90,
+      "offset": [
+        9,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shouji_08",
+      "size": [
+        47,
+        47
+      ],
+      "rotation": 90,
+      "offset": [
+        9,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shouji_09",
+      "size": [
+        47,
+        47
+      ],
+      "rotation": 90,
+      "offset": [
+        11,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shouji_10",
+      "size": [
+        47,
+        47
+      ],
+      "rotation": 90,
+      "offset": [
+        11,
+        2
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

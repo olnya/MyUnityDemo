@@ -1,0 +1,155 @@
+{
+  "id": "8485479f-0a5e-4b78-b4b6-ec93f96cfddb",
+  "bundle": "common",
+  "source": "assets/assets/common/import/84/8485479f-0a5e-4b78-b4b6-ec93f96cfddb.json",
+  "original_resource_path": "ui/uiSpine/menpai/paoxiuqiu",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_menpai_paoxiuqiu__common__8485479f",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_menpai_paoxiuqiu__common__8485479f/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_menpai_paoxiuqiu__common__8485479f/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_menpai_paoxiuqiu__common__8485479f/images",
+  "spine_version": "3.8.79",
+  "bones": 7,
+  "slots": 4,
+  "animations": [
+    "liqiu",
+    "liqiu1",
+    "liqiu2"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 9,
+  "images_created": 9,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "f7203a9de81dc4b09f4145846409a77e6b9564573337d2b27c28585202c20b49",
+  "original_skeleton_sha256": "5351e6890f07f2ef7ec5f35ef7f8f7d106d40501577074958079cca301547eed",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "fire_light_00",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "piaodai",
+      "size": [
+        24,
+        79
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "piaodai_fire_01",
+      "size": [
+        80,
+        80
+      ],
+      "rotation": 90,
+      "offset": [
+        11,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "piaodai_fire_03",
+      "size": [
+        80,
+        80
+      ],
+      "rotation": 90,
+      "offset": [
+        11,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "piaodai_fire_05",
+      "size": [
+        80,
+        80
+      ],
+      "rotation": 90,
+      "offset": [
+        11,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "piaodai_fire_07",
+      "size": [
+        80,
+        80
+      ],
+      "rotation": 0,
+      "offset": [
+        11,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "piaodai_fire_09",
+      "size": [
+        80,
+        80
+      ],
+      "rotation": 90,
+      "offset": [
+        11,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "piaodai_kong1",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "piaodai_kong3",
+      "size": [
+        49,
+        20
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

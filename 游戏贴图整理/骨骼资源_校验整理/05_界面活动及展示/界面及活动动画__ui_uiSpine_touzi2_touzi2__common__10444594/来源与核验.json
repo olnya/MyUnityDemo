@@ -1,0 +1,160 @@
+{
+  "id": "10444594-0e60-40c3-ab67-da61889af6a0",
+  "bundle": "common",
+  "source": "assets/assets/common/import/10/10444594-0e60-40c3-ab67-da61889af6a0.json",
+  "original_resource_path": "ui/uiSpine/touzi2/touzi2",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_touzi2_touzi2__common__10444594",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_touzi2_touzi2__common__10444594/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_touzi2_touzi2__common__10444594/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_touzi2_touzi2__common__10444594/images",
+  "spine_version": "3.8.79",
+  "bones": 5,
+  "slots": 6,
+  "animations": [
+    "group1",
+    "group2",
+    "group3",
+    "group4",
+    "group5",
+    "group6",
+    "group7",
+    "group8"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 9,
+  "images_created": 9,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "a04dc7eb67817b66e16cfc5b202949c8c2fa7571defa64f8a30730c63aad6faf",
+  "original_skeleton_sha256": "3132e978e67982d6eb28eca05fb5785e3695f47eff93fd8e15d0b5d1ac709738",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "K1",
+      "size": [
+        49,
+        58
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "K2",
+      "size": [
+        49,
+        58
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "K3",
+      "size": [
+        49,
+        58
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "N1",
+      "size": [
+        56,
+        66
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "N2",
+      "size": [
+        56,
+        64
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "N3",
+      "size": [
+        56,
+        66
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "N4",
+      "size": [
+        56,
+        66
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "N5",
+      "size": [
+        56,
+        64
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "N6",
+      "size": [
+        56,
+        65
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

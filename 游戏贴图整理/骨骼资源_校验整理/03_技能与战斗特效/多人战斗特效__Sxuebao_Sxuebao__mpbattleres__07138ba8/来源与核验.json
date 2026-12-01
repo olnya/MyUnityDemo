@@ -1,0 +1,181 @@
+{
+  "id": "07138ba8-e72e-478c-8140-34e6c94cd909",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/07/07138ba8-e72e-478c-8140-34e6c94cd909.json",
+  "original_resource_path": "Sxuebao/Sxuebao",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Sxuebao_Sxuebao__mpbattleres__07138ba8",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Sxuebao_Sxuebao__mpbattleres__07138ba8/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Sxuebao_Sxuebao__mpbattleres__07138ba8/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Sxuebao_Sxuebao__mpbattleres__07138ba8/images",
+  "spine_version": "3.8.75",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "SxuebaoA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 6,
+  "images_created": 6,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "dabiaoxue_00",
+      "attachment_size": [
+        234,
+        209
+      ],
+      "atlas_original": [
+        73,
+        65
+      ]
+    },
+    {
+      "attachment": "dabiaoxue_01",
+      "attachment_size": [
+        234,
+        209
+      ],
+      "atlas_original": [
+        73,
+        65
+      ]
+    },
+    {
+      "attachment": "dabiaoxue_02",
+      "attachment_size": [
+        234,
+        209
+      ],
+      "atlas_original": [
+        73,
+        65
+      ]
+    },
+    {
+      "attachment": "dabiaoxue_03",
+      "attachment_size": [
+        234,
+        209
+      ],
+      "atlas_original": [
+        73,
+        65
+      ]
+    },
+    {
+      "attachment": "dabiaoxue_04",
+      "attachment_size": [
+        234,
+        209
+      ],
+      "atlas_original": [
+        73,
+        65
+      ]
+    },
+    {
+      "attachment": "dabiaoxue_05",
+      "attachment_size": [
+        234,
+        209
+      ],
+      "atlas_original": [
+        73,
+        65
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "76d3ca81cd5427de5d15dbc9c128beddb30bd9e741440a4657c9dd5d0f547774",
+  "original_skeleton_sha256": "63528c6be2f628350058aebee857d60e0959e724897a793bdecd614833e6118f",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "dabiaoxue_00",
+      "size": [
+        73,
+        65
+      ],
+      "rotation": 90,
+      "offset": [
+        9,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dabiaoxue_01",
+      "size": [
+        73,
+        65
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dabiaoxue_02",
+      "size": [
+        73,
+        65
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dabiaoxue_03",
+      "size": [
+        73,
+        65
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dabiaoxue_04",
+      "size": [
+        73,
+        65
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dabiaoxue_05",
+      "size": [
+        73,
+        65
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        5
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

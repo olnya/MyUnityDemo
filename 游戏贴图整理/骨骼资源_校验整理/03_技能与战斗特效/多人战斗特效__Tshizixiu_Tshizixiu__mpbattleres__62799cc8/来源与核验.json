@@ -1,0 +1,62 @@
+{
+  "id": "62799cc8-6d49-41b3-918f-7acf48d0a4da",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/62/62799cc8-6d49-41b3-918f-7acf48d0a4da.json",
+  "original_resource_path": "Tshizixiu/Tshizixiu",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Tshizixiu_Tshizixiu__mpbattleres__62799cc8",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Tshizixiu_Tshizixiu__mpbattleres__62799cc8/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Tshizixiu_Tshizixiu__mpbattleres__62799cc8/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Tshizixiu_Tshizixiu__mpbattleres__62799cc8/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "TshizixiuA",
+    "TshizixiuB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "zhenSSS",
+      "attachment_size": [
+        112,
+        31
+      ],
+      "atlas_original": [
+        56,
+        16
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "0fa658adcd8de6f58fc3c48a0b93a6b02f6f875ef0637ce6734c326348d6acb4",
+  "original_skeleton_sha256": "51a87a36220d9c00848ecb2a824bca2e51631ca0d4cda3e7c89293a8fc416380",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "zhenSSS",
+      "size": [
+        56,
+        16
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        1
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,426 @@
+{
+  "id": "a939ef1a-c94a-483e-8ab7-57dd82ca1836",
+  "bundle": "common",
+  "source": "assets/assets/common/import/a9/a939ef1a-c94a-483e-8ab7-57dd82ca1836.json",
+  "original_resource_path": "ui/uiSpine/yingqin/yingqin",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_yingqin_yingqin__common__a939ef1a",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_yingqin_yingqin__common__a939ef1a/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_yingqin_yingqin__common__a939ef1a/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_yingqin_yingqin__common__a939ef1a/images",
+  "spine_version": "3.8.79",
+  "bones": 20,
+  "slots": 20,
+  "animations": [
+    "walk"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 13,
+  "images_created": 13,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "YH_bai0",
+      "attachment_size": [
+        207,
+        31
+      ],
+      "atlas_original": [
+        104,
+        16
+      ]
+    },
+    {
+      "attachment": "YH_gebo",
+      "attachment_size": [
+        50,
+        74
+      ],
+      "atlas_original": [
+        25,
+        37
+      ]
+    },
+    {
+      "attachment": "YH_jiao",
+      "attachment_size": [
+        26,
+        45
+      ],
+      "atlas_original": [
+        13,
+        23
+      ]
+    },
+    {
+      "attachment": "YH_jiao",
+      "attachment_size": [
+        26,
+        45
+      ],
+      "atlas_original": [
+        13,
+        23
+      ]
+    },
+    {
+      "attachment": "YH_jiao",
+      "attachment_size": [
+        26,
+        45
+      ],
+      "atlas_original": [
+        13,
+        23
+      ]
+    },
+    {
+      "attachment": "YH_jiao",
+      "attachment_size": [
+        26,
+        45
+      ],
+      "atlas_original": [
+        13,
+        23
+      ]
+    },
+    {
+      "attachment": "YH_jiao",
+      "attachment_size": [
+        26,
+        45
+      ],
+      "atlas_original": [
+        13,
+        23
+      ]
+    },
+    {
+      "attachment": "YH_jiao",
+      "attachment_size": [
+        26,
+        45
+      ],
+      "atlas_original": [
+        13,
+        23
+      ]
+    },
+    {
+      "attachment": "YH_jiaozi",
+      "attachment_size": [
+        336,
+        364
+      ],
+      "atlas_original": [
+        168,
+        182
+      ]
+    },
+    {
+      "attachment": "YH_bai01",
+      "attachment_size": [
+        6,
+        22
+      ],
+      "atlas_original": [
+        3,
+        11
+      ]
+    },
+    {
+      "attachment": "YH_bai02",
+      "attachment_size": [
+        11,
+        22
+      ],
+      "atlas_original": [
+        6,
+        11
+      ]
+    },
+    {
+      "attachment": "YH_bai01",
+      "attachment_size": [
+        6,
+        22
+      ],
+      "atlas_original": [
+        3,
+        11
+      ]
+    },
+    {
+      "attachment": "YH_bai02",
+      "attachment_size": [
+        11,
+        22
+      ],
+      "atlas_original": [
+        6,
+        11
+      ]
+    },
+    {
+      "attachment": "YH_laba",
+      "attachment_size": [
+        128,
+        82
+      ],
+      "atlas_original": [
+        64,
+        41
+      ]
+    },
+    {
+      "attachment": "YH_ren1",
+      "attachment_size": [
+        84,
+        142
+      ],
+      "atlas_original": [
+        42,
+        71
+      ]
+    },
+    {
+      "attachment": "YH_ren2",
+      "attachment_size": [
+        91,
+        154
+      ],
+      "atlas_original": [
+        46,
+        77
+      ]
+    },
+    {
+      "attachment": "YH_shen",
+      "attachment_size": [
+        75,
+        147
+      ],
+      "atlas_original": [
+        38,
+        74
+      ]
+    },
+    {
+      "attachment": "YH_tou",
+      "attachment_size": [
+        75,
+        140
+      ],
+      "atlas_original": [
+        38,
+        70
+      ]
+    },
+    {
+      "attachment": "YH_xiong",
+      "attachment_size": [
+        25,
+        36
+      ],
+      "atlas_original": [
+        13,
+        18
+      ]
+    },
+    {
+      "attachment": "YH_yingzi",
+      "attachment_size": [
+        478,
+        12
+      ],
+      "atlas_original": [
+        239,
+        6
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "5b7563ab425668dd8368be4d26bffc866fccfb016676c57f7aa4d47712b0844c",
+  "original_skeleton_sha256": "caf46e416d7566ff45c7c3c3cb27a49a2ae2ab1ce3e263f147e438801ec85a48",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "YH_bai0",
+      "size": [
+        104,
+        16
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "YH_bai01",
+      "size": [
+        3,
+        11
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "YH_bai02",
+      "size": [
+        6,
+        11
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "YH_gebo",
+      "size": [
+        25,
+        37
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "YH_jiao",
+      "size": [
+        13,
+        23
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "YH_jiaozi",
+      "size": [
+        168,
+        182
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "YH_laba",
+      "size": [
+        64,
+        41
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "YH_ren1",
+      "size": [
+        42,
+        71
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "YH_ren2",
+      "size": [
+        46,
+        77
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "YH_shen",
+      "size": [
+        38,
+        74
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "YH_tou",
+      "size": [
+        38,
+        70
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "YH_xiong",
+      "size": [
+        13,
+        18
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "YH_yingzi",
+      "size": [
+        239,
+        6
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

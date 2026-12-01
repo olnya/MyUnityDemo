@@ -1,0 +1,86 @@
+{
+  "id": "d975e68d-25df-49ba-93ee-0b418c128c0f",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/d9/d975e68d-25df-49ba-93ee-0b418c128c0f.json",
+  "original_resource_path": "Qsxzl/Qsxzl",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qsxzl_Qsxzl__mpbattleres__d975e68d",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qsxzl_Qsxzl__mpbattleres__d975e68d/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qsxzl_Qsxzl__mpbattleres__d975e68d/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qsxzl_Qsxzl__mpbattleres__d975e68d/images",
+  "spine_version": "3.8.79",
+  "bones": 3,
+  "slots": 2,
+  "animations": [
+    "QsxzlA",
+    "QsxzlB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 2,
+  "images_created": 2,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "daxiang1",
+      "attachment_size": [
+        314,
+        299
+      ],
+      "atlas_original": [
+        97,
+        93
+      ]
+    },
+    {
+      "attachment": "zhenmang",
+      "attachment_size": [
+        200,
+        200
+      ],
+      "atlas_original": [
+        62,
+        62
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "ab38194467f1564215a7a6b29594c2544764f78bc4d1cf4b58fb42b7fbc6880d",
+  "original_skeleton_sha256": "034fac2f5967a9e0cdb03170a5327268bb37be54fe1c61c26701090eced04afd",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "daxiang1",
+      "size": [
+        97,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhenmang",
+      "size": [
+        62,
+        62
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        2
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

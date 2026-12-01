@@ -1,0 +1,234 @@
+{
+  "id": "60d2c118-1f46-41b9-9787-ff3bc5a09fbb",
+  "bundle": "skillGrasp",
+  "source": "assets/assets/skillGrasp/import/60/60d2c118-1f46-41b9-9787-ff3bc5a09fbb.json",
+  "original_resource_path": "resources/skillKnackLottery/uiSpine/mid1/xiangzi_mid",
+  "title": "武学领悟界面动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/武学领悟界面动画__resources_skillKnackLottery_uiSpine_mid1_xiangzi_mid__skillGrasp__60d2c118",
+  "skeleton_file": "05_界面活动及展示/武学领悟界面动画__resources_skillKnackLottery_uiSpine_mid1_xiangzi_mid__skillGrasp__60d2c118/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/武学领悟界面动画__resources_skillKnackLottery_uiSpine_mid1_xiangzi_mid__skillGrasp__60d2c118/图集.atlas",
+  "images_dir": "05_界面活动及展示/武学领悟界面动画__resources_skillKnackLottery_uiSpine_mid1_xiangzi_mid__skillGrasp__60d2c118/images",
+  "spine_version": "3.8.79",
+  "bones": 22,
+  "slots": 20,
+  "animations": [
+    "xiangzi_mid_dan_chou_first",
+    "xiangzi_mid_dan_chou_last",
+    "xiangzi_mid_shi_lian_chou_first",
+    "xiangzi_mid_shi_lian_chou_last"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 15,
+  "images_created": 15,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "e122b97d7308b61a3063cec29859b20a8373a6f85372ad2f166306c1c5268c21",
+  "original_skeleton_sha256": "36cd233651a2f2c5e92c551c88ec8c4505b2ac43437273423501c73e884b6145",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "image/koujue_A1",
+      "size": [
+        113,
+        84
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/koujue_A2",
+      "size": [
+        142,
+        111
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/koujue_A3",
+      "size": [
+        154,
+        120
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/koujue_A4",
+      "size": [
+        154,
+        130
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/koujue_A5",
+      "size": [
+        154,
+        130
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/koujue_B1",
+      "size": [
+        123,
+        98
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/koujue_B2",
+      "size": [
+        147,
+        120
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/koujue_B3",
+      "size": [
+        166,
+        136
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/koujue_B4",
+      "size": [
+        166,
+        136
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/koujue_B5",
+      "size": [
+        166,
+        136
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/koujue_C1",
+      "size": [
+        129,
+        80
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/koujue_C2",
+      "size": [
+        148,
+        96
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/koujue_C3",
+      "size": [
+        156,
+        101
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/koujue_C4",
+      "size": [
+        160,
+        104
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/koujue_C5",
+      "size": [
+        160,
+        104
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

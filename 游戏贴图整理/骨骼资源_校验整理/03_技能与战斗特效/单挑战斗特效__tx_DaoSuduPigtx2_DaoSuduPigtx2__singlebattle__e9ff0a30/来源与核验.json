@@ -1,0 +1,325 @@
+{
+  "id": "e9ff0a30-df18-49ae-83b6-46615087c249",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/e9/e9ff0a30-df18-49ae-83b6-46615087c249.json",
+  "original_resource_path": "tx/DaoSuduPigtx2/DaoSuduPigtx2",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_DaoSuduPigtx2_DaoSuduPigtx2__singlebattle__e9ff0a30",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_DaoSuduPigtx2_DaoSuduPigtx2__singlebattle__e9ff0a30/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_DaoSuduPigtx2_DaoSuduPigtx2__singlebattle__e9ff0a30/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_DaoSuduPigtx2_DaoSuduPigtx2__singlebattle__e9ff0a30/images",
+  "spine_version": "3.8.79",
+  "bones": 4,
+  "slots": 2,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 12,
+  "images_created": 12,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "texiao/daotx_shazhudao0001",
+      "attachment_size": [
+        400,
+        200
+      ],
+      "atlas_original": [
+        320,
+        160
+      ]
+    },
+    {
+      "attachment": "texiao/daotx_shazhudao0002",
+      "attachment_size": [
+        400,
+        200
+      ],
+      "atlas_original": [
+        320,
+        160
+      ]
+    },
+    {
+      "attachment": "texiao/daotx_shazhudao0003",
+      "attachment_size": [
+        400,
+        200
+      ],
+      "atlas_original": [
+        320,
+        160
+      ]
+    },
+    {
+      "attachment": "texiao/daotx_shazhudao0004",
+      "attachment_size": [
+        400,
+        200
+      ],
+      "atlas_original": [
+        320,
+        160
+      ]
+    },
+    {
+      "attachment": "texiao/daotx_shazhudao0005",
+      "attachment_size": [
+        400,
+        200
+      ],
+      "atlas_original": [
+        320,
+        160
+      ]
+    },
+    {
+      "attachment": "texiao/daotx_shazhudao0006",
+      "attachment_size": [
+        400,
+        200
+      ],
+      "atlas_original": [
+        320,
+        160
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_00",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_01",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_02",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_03",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_04",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_05",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "491840771949e806992c745a3bd8983a0200a7375c3e5e072e8aa6fdd7c047f4",
+  "original_skeleton_sha256": "aa172bd17aaf068986f3230d0a3cd4ff7f6b76d2420a081d9066e761a3480482",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "texiao/daotx_shazhudao0001",
+      "size": [
+        320,
+        160
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        114
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/daotx_shazhudao0002",
+      "size": [
+        320,
+        160
+      ],
+      "rotation": 0,
+      "offset": [
+        47,
+        134
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/daotx_shazhudao0003",
+      "size": [
+        320,
+        160
+      ],
+      "rotation": 90,
+      "offset": [
+        137,
+        88
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/daotx_shazhudao0004",
+      "size": [
+        320,
+        160
+      ],
+      "rotation": 0,
+      "offset": [
+        115,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/daotx_shazhudao0005",
+      "size": [
+        320,
+        160
+      ],
+      "rotation": 0,
+      "offset": [
+        115,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/daotx_shazhudao0006",
+      "size": [
+        320,
+        160
+      ],
+      "rotation": 0,
+      "offset": [
+        86,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xuejian_00",
+      "size": [
+        256,
+        102
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xuejian_01",
+      "size": [
+        256,
+        102
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xuejian_02",
+      "size": [
+        256,
+        102
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xuejian_03",
+      "size": [
+        256,
+        102
+      ],
+      "rotation": 0,
+      "offset": [
+        16,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xuejian_04",
+      "size": [
+        256,
+        102
+      ],
+      "rotation": 0,
+      "offset": [
+        15,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xuejian_05",
+      "size": [
+        256,
+        102
+      ],
+      "rotation": 0,
+      "offset": [
+        16,
+        8
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

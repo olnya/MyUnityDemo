@@ -1,0 +1,88 @@
+{
+  "id": "8dee0182-e745-4e78-b2f0-a71c10161841",
+  "bundle": "plants",
+  "source": "assets/assets/plants/import/8d/8dee0182-e745-4e78-b2f0-a71c10161841.json",
+  "original_resource_path": "shengzhang_9543/shengzhang_9543",
+  "title": "种植及家园动画",
+  "meaning": "家园、植物、虫害或种植操作的动画，保留原始资源名。",
+  "category": "04_家园种植及宠物",
+  "folder": "04_家园种植及宠物/种植及家园动画__shengzhang_9543_shengzhang_9543__plants__8dee0182",
+  "skeleton_file": "04_家园种植及宠物/种植及家园动画__shengzhang_9543_shengzhang_9543__plants__8dee0182/导入Spine.json",
+  "atlas_file": "04_家园种植及宠物/种植及家园动画__shengzhang_9543_shengzhang_9543__plants__8dee0182/图集.atlas",
+  "images_dir": "04_家园种植及宠物/种植及家园动画__shengzhang_9543_shengzhang_9543__plants__8dee0182/images",
+  "spine_version": "3.8.79",
+  "bones": 7,
+  "slots": 6,
+  "animations": [
+    "atk"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 4,
+  "images_created": 4,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "cdbf3a61cbd4bb719afb203a09e1ce22490f1636698778534778bc8581cc97d4",
+  "original_skeleton_sha256": "12f54387f518b1fcf247984529a4eb7c59be9b8378810cb2944b1bd703a4fafc",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "chengshu_dot_00",
+      "size": [
+        20,
+        20
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shengzhang_9543",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        33,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shengzhang_9543_gaung",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shengzhang_9543_guangdian",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        29,
+        14
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,349 @@
+{
+  "id": "6ba8f33d-881d-4daf-8924-6e439cd45017",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/6b/6ba8f33d-881d-4daf-8924-6e439cd45017.json",
+  "original_resource_path": "Sheiwsj/Sheiwsj",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Sheiwsj_Sheiwsj__mpbattleres__6ba8f33d",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Sheiwsj_Sheiwsj__mpbattleres__6ba8f33d/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Sheiwsj_Sheiwsj__mpbattleres__6ba8f33d/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Sheiwsj_Sheiwsj__mpbattleres__6ba8f33d/images",
+  "spine_version": "3.8.75",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "SheiwsjA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 13,
+  "images_created": 13,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "hwsj0001",
+      "attachment_size": [
+        240,
+        240
+      ],
+      "atlas_original": [
+        74,
+        74
+      ]
+    },
+    {
+      "attachment": "hwsj0002",
+      "attachment_size": [
+        240,
+        240
+      ],
+      "atlas_original": [
+        74,
+        74
+      ]
+    },
+    {
+      "attachment": "hwsj0003",
+      "attachment_size": [
+        240,
+        240
+      ],
+      "atlas_original": [
+        74,
+        74
+      ]
+    },
+    {
+      "attachment": "hwsj0004",
+      "attachment_size": [
+        240,
+        240
+      ],
+      "atlas_original": [
+        74,
+        74
+      ]
+    },
+    {
+      "attachment": "hwsj0005",
+      "attachment_size": [
+        240,
+        240
+      ],
+      "atlas_original": [
+        74,
+        74
+      ]
+    },
+    {
+      "attachment": "hwsj0006",
+      "attachment_size": [
+        240,
+        240
+      ],
+      "atlas_original": [
+        74,
+        74
+      ]
+    },
+    {
+      "attachment": "hwsj0007",
+      "attachment_size": [
+        240,
+        240
+      ],
+      "atlas_original": [
+        74,
+        74
+      ]
+    },
+    {
+      "attachment": "hwsj0008",
+      "attachment_size": [
+        240,
+        240
+      ],
+      "atlas_original": [
+        74,
+        74
+      ]
+    },
+    {
+      "attachment": "hwsj0009",
+      "attachment_size": [
+        240,
+        240
+      ],
+      "atlas_original": [
+        74,
+        74
+      ]
+    },
+    {
+      "attachment": "hwsj0010",
+      "attachment_size": [
+        240,
+        240
+      ],
+      "atlas_original": [
+        74,
+        74
+      ]
+    },
+    {
+      "attachment": "hwsj0011",
+      "attachment_size": [
+        240,
+        240
+      ],
+      "atlas_original": [
+        74,
+        74
+      ]
+    },
+    {
+      "attachment": "hwsj0012",
+      "attachment_size": [
+        240,
+        240
+      ],
+      "atlas_original": [
+        74,
+        74
+      ]
+    },
+    {
+      "attachment": "hwsj0013",
+      "attachment_size": [
+        240,
+        240
+      ],
+      "atlas_original": [
+        74,
+        74
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "e1917a8292b1f539380714dd7589d4c0aa4198343262d80ad14dbf843f711c91",
+  "original_skeleton_sha256": "dadb95e2a0e9cbf05ffafc6c6ae09944ed9ea7f1a04244ee9cb584c12125d78c",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "hwsj0001",
+      "size": [
+        74,
+        74
+      ],
+      "rotation": 0,
+      "offset": [
+        25,
+        29
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hwsj0002",
+      "size": [
+        74,
+        74
+      ],
+      "rotation": 0,
+      "offset": [
+        19,
+        25
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hwsj0003",
+      "size": [
+        74,
+        74
+      ],
+      "rotation": 0,
+      "offset": [
+        16,
+        15
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hwsj0004",
+      "size": [
+        74,
+        74
+      ],
+      "rotation": 0,
+      "offset": [
+        15,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hwsj0005",
+      "size": [
+        74,
+        74
+      ],
+      "rotation": 90,
+      "offset": [
+        14,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hwsj0006",
+      "size": [
+        74,
+        74
+      ],
+      "rotation": 90,
+      "offset": [
+        14,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hwsj0007",
+      "size": [
+        74,
+        74
+      ],
+      "rotation": 90,
+      "offset": [
+        13,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hwsj0008",
+      "size": [
+        74,
+        74
+      ],
+      "rotation": 90,
+      "offset": [
+        13,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hwsj0009",
+      "size": [
+        74,
+        74
+      ],
+      "rotation": 90,
+      "offset": [
+        12,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hwsj0010",
+      "size": [
+        74,
+        74
+      ],
+      "rotation": 90,
+      "offset": [
+        13,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hwsj0011",
+      "size": [
+        74,
+        74
+      ],
+      "rotation": 90,
+      "offset": [
+        14,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hwsj0012",
+      "size": [
+        74,
+        74
+      ],
+      "rotation": 90,
+      "offset": [
+        15,
+        15
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hwsj0013",
+      "size": [
+        74,
+        74
+      ],
+      "rotation": 90,
+      "offset": [
+        16,
+        17
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "id": "8777b1f9-f14f-4284-8bb6-4d1e607d1cca",
+  "bundle": "common",
+  "source": "assets/assets/common/import/87/8777b1f9-f14f-4284-8bb6-4d1e607d1cca.json",
+  "original_resource_path": "ui/uiSpine/YCQmuzhuang/YCQmuzhuang",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_YCQmuzhuang_YCQmuzhuang__common__8777b1f9",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_YCQmuzhuang_YCQmuzhuang__common__8777b1f9/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_YCQmuzhuang_YCQmuzhuang__common__8777b1f9/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_YCQmuzhuang_YCQmuzhuang__common__8777b1f9/images",
+  "spine_version": "3.8.79",
+  "bones": 4,
+  "slots": 3,
+  "animations": [
+    "Animation1",
+    "muzhuang01",
+    "muzhuang01_1",
+    "muzhuang01_2",
+    "muzhuang01_3",
+    "muzhuang01_4",
+    "muzhuang01_5",
+    "muzhuang01_6",
+    "muzhuang02",
+    "muzhuang02_1",
+    "muzhuang02_2",
+    "muzhuang02_3",
+    "muzhuang02_4",
+    "muzhuang02_5",
+    "muzhuang02_6"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 14,
+  "images_created": 14,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "dba2ff029219b41dbaf3116aa2d6a88bacdcc56bca80ccfc80181a006e4f2db8",
+  "original_skeleton_sha256": "d5c41008db266a42ce8a040a9f28c3fc3337b1c87ab8e54f13a8042542f72845",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "YCQ_mu1",
+      "size": [
+        294,
+        476
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "YCQ_mu2",
+      "size": [
+        294,
+        476
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "YCQ_mu3",
+      "size": [
+        294,
+        457
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "YCQ_mu4",
+      "size": [
+        294,
+        457
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "YCQ_room",
+      "size": [
+        720,
+        480
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "YCQ_shuangquan",
+      "size": [
+        515,
+        125
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "YCQ_shuangzhang",
+      "size": [
+        299,
+        156
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "YCQ_youdan",
+      "size": [
+        354,
+        229
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "YCQ_youshuang",
+      "size": [
+        348,
+        218
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "YCQ_zuodan",
+      "size": [
+        347,
+        233
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "YCQ_zuodang",
+      "size": [
+        348,
+        337
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "YCQ_zuoquan",
+      "size": [
+        367,
+        209
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "YCQ_zuoshuang",
+      "size": [
+        361,
+        226
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "YCQ_zuozhang",
+      "size": [
+        19,
+        16
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        13
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

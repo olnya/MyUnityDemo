@@ -1,0 +1,509 @@
+{
+  "id": "06ed8167-43e9-4bff-a81d-2d6105b1a9f2",
+  "bundle": "common",
+  "source": "assets/assets/common/import/06/06ed8167-43e9-4bff-a81d-2d6105b1a9f2.json",
+  "original_resource_path": "ui/uiSpine/Gemfusion/Gemfusion2",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_Gemfusion_Gemfusion2__common__06ed8167",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_Gemfusion_Gemfusion2__common__06ed8167/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_Gemfusion_Gemfusion2__common__06ed8167/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_Gemfusion_Gemfusion2__common__06ed8167/images",
+  "spine_version": "3.8.79",
+  "bones": 42,
+  "slots": 38,
+  "animations": [
+    "knock1",
+    "knock2",
+    "knock3",
+    "knock4",
+    "knock5",
+    "stop"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 36,
+  "images_created": 36,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "aa12be6688fd400e218206924a688179525670758e6bdf69ee5ac5c4093b7b8c",
+  "original_skeleton_sha256": "6058c8c1d0cc339a9270b2a6b39b0d51e0e5e49789e7327be744d7e7738a2209",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "Gemfusion_01",
+      "size": [
+        17,
+        32
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Gemfusion_02",
+      "size": [
+        38,
+        28
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Gemfusion_03",
+      "size": [
+        17,
+        32
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Gemfusion_04",
+      "size": [
+        27,
+        34
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Gemfusion_05",
+      "size": [
+        23,
+        28
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Gemfusion_06",
+      "size": [
+        47,
+        34
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Gemfusion_07",
+      "size": [
+        28,
+        30
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Gemfusion_08",
+      "size": [
+        50,
+        20
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Gemfusion_09",
+      "size": [
+        36,
+        60
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Gemfusion_10",
+      "size": [
+        74,
+        22
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Gemfusion_11",
+      "size": [
+        17,
+        26
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Gemfusion_12",
+      "size": [
+        34,
+        24
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Gemfusion_13",
+      "size": [
+        64,
+        27
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Gemfusion_14",
+      "size": [
+        54,
+        26
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Gemfusion_15",
+      "size": [
+        138,
+        133
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Gemfusion_28black",
+      "size": [
+        10,
+        10
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Gemfusion_wuqi_chui",
+      "size": [
+        334,
+        270
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guang/GF_red00",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guang/Gemfusion_bjguan",
+      "size": [
+        264,
+        200
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guang/Gemfusion_suiguang",
+      "size": [
+        144,
+        344
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guang/Gemfusion_tx_guang",
+      "size": [
+        30,
+        30
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guang/Gemfusion_tx_guang03",
+      "size": [
+        74,
+        50
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guang/Gf_guang05",
+      "size": [
+        23,
+        100
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guang/Gf_guang06",
+      "size": [
+        80,
+        25
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guang/Gf_guang15",
+      "size": [
+        138,
+        133
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guang/guang2_00061",
+      "size": [
+        264,
+        200
+      ],
+      "rotation": 0,
+      "offset": [
+        11,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tx/1_00017",
+      "size": [
+        288,
+        189
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tx/1_00019",
+      "size": [
+        288,
+        189
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tx/1_00021",
+      "size": [
+        288,
+        189
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tx/1_00023",
+      "size": [
+        288,
+        189
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tx/1_00025",
+      "size": [
+        288,
+        189
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tx/1_00027",
+      "size": [
+        288,
+        189
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tx/1_00029",
+      "size": [
+        288,
+        189
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tx/1_00031",
+      "size": [
+        288,
+        189
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tx/1_00033",
+      "size": [
+        288,
+        189
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tx/1_00035",
+      "size": [
+        288,
+        189
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

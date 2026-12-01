@@ -1,0 +1,364 @@
+{
+  "id": "d25d76c8-1e03-49b6-9b51-75f80fe59bd1",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/d2/d25d76c8-1e03-49b6-9b51-75f80fe59bd1.json",
+  "original_resource_path": "Q104101001/Q104101001",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Q104101001_Q104101001__mpbattleres__d25d76c8",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Q104101001_Q104101001__mpbattleres__d25d76c8/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Q104101001_Q104101001__mpbattleres__d25d76c8/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Q104101001_Q104101001__mpbattleres__d25d76c8/images",
+  "spine_version": "3.8.79",
+  "bones": 5,
+  "slots": 4,
+  "animations": [
+    "Q104101001A",
+    "Q104101001B"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 9,
+  "images_created": 9,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "sanhty_jg0001",
+      "attachment_size": [
+        600,
+        150
+      ],
+      "atlas_original": [
+        300,
+        75
+      ]
+    },
+    {
+      "attachment": "sanhty_jg0002",
+      "attachment_size": [
+        600,
+        150
+      ],
+      "atlas_original": [
+        300,
+        75
+      ]
+    },
+    {
+      "attachment": "sanhty_jg0003",
+      "attachment_size": [
+        600,
+        150
+      ],
+      "atlas_original": [
+        300,
+        75
+      ]
+    },
+    {
+      "attachment": "sanhty_jg0004",
+      "attachment_size": [
+        600,
+        150
+      ],
+      "atlas_original": [
+        300,
+        75
+      ]
+    },
+    {
+      "attachment": "sanhty_jg0005",
+      "attachment_size": [
+        600,
+        150
+      ],
+      "atlas_original": [
+        300,
+        75
+      ]
+    },
+    {
+      "attachment": "sanhty_jg0001",
+      "attachment_size": [
+        600,
+        150
+      ],
+      "atlas_original": [
+        300,
+        75
+      ]
+    },
+    {
+      "attachment": "sanhty_jg0002",
+      "attachment_size": [
+        600,
+        150
+      ],
+      "atlas_original": [
+        300,
+        75
+      ]
+    },
+    {
+      "attachment": "sanhty_jg0003",
+      "attachment_size": [
+        600,
+        150
+      ],
+      "atlas_original": [
+        300,
+        75
+      ]
+    },
+    {
+      "attachment": "sanhty_jg0004",
+      "attachment_size": [
+        600,
+        150
+      ],
+      "atlas_original": [
+        300,
+        75
+      ]
+    },
+    {
+      "attachment": "sanhty_jg0005",
+      "attachment_size": [
+        600,
+        150
+      ],
+      "atlas_original": [
+        300,
+        75
+      ]
+    },
+    {
+      "attachment": "sanhty_jg0001",
+      "attachment_size": [
+        600,
+        150
+      ],
+      "atlas_original": [
+        300,
+        75
+      ]
+    },
+    {
+      "attachment": "sanhty_jg0002",
+      "attachment_size": [
+        600,
+        150
+      ],
+      "atlas_original": [
+        300,
+        75
+      ]
+    },
+    {
+      "attachment": "sanhty_jg0003",
+      "attachment_size": [
+        600,
+        150
+      ],
+      "atlas_original": [
+        300,
+        75
+      ]
+    },
+    {
+      "attachment": "sanhty_jg0004",
+      "attachment_size": [
+        600,
+        150
+      ],
+      "atlas_original": [
+        300,
+        75
+      ]
+    },
+    {
+      "attachment": "sanhty_jg0005",
+      "attachment_size": [
+        600,
+        150
+      ],
+      "atlas_original": [
+        300,
+        75
+      ]
+    },
+    {
+      "attachment": "sanhty_jq1",
+      "attachment_size": [
+        270,
+        91
+      ],
+      "atlas_original": [
+        135,
+        46
+      ]
+    },
+    {
+      "attachment": "sanhty_jq2",
+      "attachment_size": [
+        270,
+        91
+      ],
+      "atlas_original": [
+        135,
+        46
+      ]
+    },
+    {
+      "attachment": "sanhty_jq3",
+      "attachment_size": [
+        270,
+        91
+      ],
+      "atlas_original": [
+        135,
+        46
+      ]
+    },
+    {
+      "attachment": "sanhty_jq4",
+      "attachment_size": [
+        270,
+        91
+      ],
+      "atlas_original": [
+        135,
+        46
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "feaa8923869a09fdbf302505ba0d2f6e5e00e4fdaa70f4ed4bef39768f79fcc1",
+  "original_skeleton_sha256": "13d8d2502e8e386aa5ea90e53bb535d403a78b00e04b44a6b95fa34f57315f65",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "sanhty_jg0001",
+      "size": [
+        300,
+        75
+      ],
+      "rotation": 0,
+      "offset": [
+        153,
+        15
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sanhty_jg0002",
+      "size": [
+        300,
+        75
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sanhty_jg0003",
+      "size": [
+        300,
+        75
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sanhty_jg0004",
+      "size": [
+        300,
+        75
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        32
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sanhty_jg0005",
+      "size": [
+        300,
+        75
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        32
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sanhty_jq1",
+      "size": [
+        135,
+        46
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sanhty_jq2",
+      "size": [
+        135,
+        46
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sanhty_jq3",
+      "size": [
+        135,
+        46
+      ],
+      "rotation": 0,
+      "offset": [
+        26,
+        17
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sanhty_jq4",
+      "size": [
+        135,
+        46
+      ],
+      "rotation": 0,
+      "offset": [
+        33,
+        21
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

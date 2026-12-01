@@ -1,0 +1,350 @@
+{
+  "id": "c61f37ce-1403-4d67-98ad-6ac1e7ed3b87",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/c6/c61f37ce-1403-4d67-98ad-6ac1e7ed3b87.json",
+  "original_resource_path": "Qbmbian/Qbmbian",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qbmbian_Qbmbian__mpbattleres__c61f37ce",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qbmbian_Qbmbian__mpbattleres__c61f37ce/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qbmbian_Qbmbian__mpbattleres__c61f37ce/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qbmbian_Qbmbian__mpbattleres__c61f37ce/images",
+  "spine_version": "3.8.79",
+  "bones": 4,
+  "slots": 3,
+  "animations": [
+    "QbmbianA",
+    "QbmbianB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 13,
+  "images_created": 13,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "texiao/bmbian2_08",
+      "attachment_size": [
+        850,
+        680
+      ],
+      "atlas_original": [
+        425,
+        340
+      ]
+    },
+    {
+      "attachment": "texiao/bmbian2_09",
+      "attachment_size": [
+        850,
+        680
+      ],
+      "atlas_original": [
+        425,
+        340
+      ]
+    },
+    {
+      "attachment": "texiao/bmbian2_10",
+      "attachment_size": [
+        850,
+        680
+      ],
+      "atlas_original": [
+        425,
+        340
+      ]
+    },
+    {
+      "attachment": "texiao/bmbian2_11",
+      "attachment_size": [
+        850,
+        680
+      ],
+      "atlas_original": [
+        425,
+        340
+      ]
+    },
+    {
+      "attachment": "texiao/bmbian_00",
+      "attachment_size": [
+        700,
+        550
+      ],
+      "atlas_original": [
+        350,
+        275
+      ]
+    },
+    {
+      "attachment": "texiao/bmbian_01",
+      "attachment_size": [
+        700,
+        550
+      ],
+      "atlas_original": [
+        350,
+        275
+      ]
+    },
+    {
+      "attachment": "texiao/bmbian_02",
+      "attachment_size": [
+        700,
+        550
+      ],
+      "atlas_original": [
+        350,
+        275
+      ]
+    },
+    {
+      "attachment": "texiao/bmbian_03",
+      "attachment_size": [
+        700,
+        550
+      ],
+      "atlas_original": [
+        350,
+        275
+      ]
+    },
+    {
+      "attachment": "texiao/zk_00",
+      "attachment_size": [
+        102,
+        256
+      ],
+      "atlas_original": [
+        51,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/zk_01",
+      "attachment_size": [
+        102,
+        256
+      ],
+      "atlas_original": [
+        51,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/zk_02",
+      "attachment_size": [
+        102,
+        256
+      ],
+      "atlas_original": [
+        51,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/zk_03",
+      "attachment_size": [
+        102,
+        256
+      ],
+      "atlas_original": [
+        51,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/zk_04",
+      "attachment_size": [
+        102,
+        256
+      ],
+      "atlas_original": [
+        51,
+        128
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "5861803377db912453ab2d946fefbdcd54e709ad2adcc85fb5c42b5dc310fabc",
+  "original_skeleton_sha256": "a221bd1329f7eab075d20e59296f7d24dd3f4cf707bdd42c7520e8b9ae7c3b4c",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "texiao/bmbian2_08",
+      "size": [
+        425,
+        340
+      ],
+      "rotation": 90,
+      "offset": [
+        73,
+        61
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/bmbian2_09",
+      "size": [
+        425,
+        340
+      ],
+      "rotation": 0,
+      "offset": [
+        52,
+        33
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/bmbian2_10",
+      "size": [
+        425,
+        340
+      ],
+      "rotation": 0,
+      "offset": [
+        22,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/bmbian2_11",
+      "size": [
+        425,
+        340
+      ],
+      "rotation": 0,
+      "offset": [
+        98,
+        15
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/bmbian_00",
+      "size": [
+        350,
+        275
+      ],
+      "rotation": 90,
+      "offset": [
+        62,
+        31
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/bmbian_01",
+      "size": [
+        350,
+        275
+      ],
+      "rotation": 0,
+      "offset": [
+        25,
+        19
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/bmbian_02",
+      "size": [
+        350,
+        275
+      ],
+      "rotation": 0,
+      "offset": [
+        15,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/bmbian_03",
+      "size": [
+        350,
+        275
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        32
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/zk_00",
+      "size": [
+        51,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        14,
+        25
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/zk_01",
+      "size": [
+        51,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/zk_02",
+      "size": [
+        51,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/zk_03",
+      "size": [
+        51,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/zk_04",
+      "size": [
+        51,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        2
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

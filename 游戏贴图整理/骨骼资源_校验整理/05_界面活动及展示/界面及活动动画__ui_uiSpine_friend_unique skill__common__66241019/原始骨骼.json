@@ -1,0 +1,1151 @@
+{
+  "skeleton": {
+    "hash": "Kim5/mP8aIEE3dWBpecSMleiNFg",
+    "spine": "3.8.79",
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "role",
+      "parent": "root"
+    },
+    {
+      "name": "txt",
+      "parent": "root"
+    },
+    {
+      "name": "Main",
+      "parent": "root"
+    },
+    {
+      "name": "speedline3",
+      "parent": "Main",
+      "scaleX": 2,
+      "scaleY": 2
+    },
+    {
+      "name": "di",
+      "parent": "Main"
+    },
+    {
+      "name": "mojibian1",
+      "parent": "Main"
+    },
+    {
+      "name": "mojibian2",
+      "parent": "Main"
+    },
+    {
+      "name": "lizi1",
+      "parent": "Main"
+    },
+    {
+      "name": "line1",
+      "parent": "Main"
+    },
+    {
+      "name": "smoke1",
+      "parent": "Main"
+    },
+    {
+      "name": "line2",
+      "parent": "Main"
+    },
+    {
+      "name": "lizi2",
+      "parent": "Main",
+      "x": -24.87,
+      "y": -15.92
+    },
+    {
+      "name": "glow1",
+      "parent": "Main"
+    }
+  ],
+  "slots": [
+    {
+      "name": "Speedlinedi_00",
+      "bone": "speedline3"
+    },
+    {
+      "name": "di",
+      "bone": "di"
+    },
+    {
+      "name": "Speedlined_glow_00",
+      "bone": "glow1",
+      "blend": "additive"
+    },
+    {
+      "name": "moji2",
+      "bone": "mojibian2"
+    },
+    {
+      "name": "moji1",
+      "bone": "mojibian1"
+    },
+    {
+      "name": "lizi1",
+      "bone": "lizi1"
+    },
+    {
+      "name": "lizi2",
+      "bone": "lizi2"
+    },
+    {
+      "name": "Speedlined_smoke_00",
+      "bone": "smoke1",
+      "blend": "additive"
+    },
+    {
+      "name": "Speedlined_smoke_0",
+      "bone": "smoke1",
+      "blend": "additive"
+    },
+    {
+      "name": "line1_00",
+      "bone": "line1",
+      "blend": "additive"
+    },
+    {
+      "name": "line1_0",
+      "bone": "line2"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "Speedlined_glow_00": {
+          "Speedlined_glow_00": {
+            "width": 64,
+            "height": 64
+          }
+        },
+        "Speedlined_smoke_0": {
+          "Speedlined_smoke_00": {
+            "y": 0.5,
+            "width": 136,
+            "height": 97
+          },
+          "Speedlined_smoke_01": {
+            "y": 0.5,
+            "width": 136,
+            "height": 97
+          },
+          "Speedlined_smoke_02": {
+            "y": 0.5,
+            "width": 136,
+            "height": 97
+          },
+          "Speedlined_smoke_03": {
+            "y": 0.5,
+            "width": 136,
+            "height": 97
+          },
+          "Speedlined_smoke_04": {
+            "y": 0.5,
+            "width": 136,
+            "height": 97
+          },
+          "Speedlined_smoke_05": {
+            "y": 0.5,
+            "width": 136,
+            "height": 97
+          },
+          "Speedlined_smoke_06": {
+            "y": 0.5,
+            "width": 136,
+            "height": 97
+          },
+          "Speedlined_smoke_07": {
+            "y": 0.5,
+            "width": 136,
+            "height": 97
+          },
+          "Speedlined_smoke_08": {
+            "y": 0.5,
+            "width": 136,
+            "height": 97
+          },
+          "Speedlined_smoke_09": {
+            "y": 0.5,
+            "width": 136,
+            "height": 97
+          },
+          "Speedlined_smoke_10": {
+            "y": 0.5,
+            "width": 136,
+            "height": 97
+          },
+          "Speedlined_smoke_11": {
+            "y": 0.5,
+            "width": 136,
+            "height": 97
+          },
+          "Speedlined_smoke_12": {
+            "y": 0.5,
+            "width": 136,
+            "height": 97
+          },
+          "Speedlined_smoke_13": {
+            "y": 0.5,
+            "width": 136,
+            "height": 97
+          },
+          "Speedlined_smoke_14": {
+            "y": 0.5,
+            "width": 136,
+            "height": 97
+          }
+        },
+        "Speedlined_smoke_00": {
+          "Speedlined_smoke_00": {
+            "y": 0.5,
+            "width": 136,
+            "height": 97
+          },
+          "Speedlined_smoke_01": {
+            "y": 0.5,
+            "width": 136,
+            "height": 97
+          },
+          "Speedlined_smoke_02": {
+            "y": 0.5,
+            "width": 136,
+            "height": 97
+          },
+          "Speedlined_smoke_03": {
+            "y": 0.5,
+            "width": 136,
+            "height": 97
+          },
+          "Speedlined_smoke_04": {
+            "y": 0.5,
+            "width": 136,
+            "height": 97
+          },
+          "Speedlined_smoke_05": {
+            "y": 0.5,
+            "width": 136,
+            "height": 97
+          },
+          "Speedlined_smoke_06": {
+            "y": 0.5,
+            "width": 136,
+            "height": 97
+          },
+          "Speedlined_smoke_07": {
+            "y": 0.5,
+            "width": 136,
+            "height": 97
+          },
+          "Speedlined_smoke_08": {
+            "y": 0.5,
+            "width": 136,
+            "height": 97
+          },
+          "Speedlined_smoke_09": {
+            "y": 0.5,
+            "width": 136,
+            "height": 97
+          },
+          "Speedlined_smoke_10": {
+            "y": 0.5,
+            "width": 136,
+            "height": 97
+          },
+          "Speedlined_smoke_11": {
+            "y": 0.5,
+            "width": 136,
+            "height": 97
+          },
+          "Speedlined_smoke_12": {
+            "y": 0.5,
+            "width": 136,
+            "height": 97
+          },
+          "Speedlined_smoke_13": {
+            "y": 0.5,
+            "width": 136,
+            "height": 97
+          },
+          "Speedlined_smoke_14": {
+            "y": 0.5,
+            "width": 136,
+            "height": 97
+          }
+        },
+        "Speedlinedi_00": {
+          "Speedlinedi_01": {
+            "width": 360,
+            "height": 128
+          },
+          "Speedlinedi_03": {
+            "width": 360,
+            "height": 128
+          },
+          "Speedlinedi_05": {
+            "width": 360,
+            "height": 128
+          },
+          "Speedlinedi_07": {
+            "width": 360,
+            "height": 128
+          },
+          "Speedlinedi_09": {
+            "width": 360,
+            "height": 128
+          },
+          "Speedlinedi_11": {
+            "width": 360,
+            "height": 128
+          },
+          "Speedlinedi_13": {
+            "width": 360,
+            "height": 128
+          },
+          "Speedlinedi_15": {
+            "width": 360,
+            "height": 128
+          },
+          "Speedlinedi_17": {
+            "width": 360,
+            "height": 128
+          }
+        },
+        "di": {
+          "di": {
+            "width": 720,
+            "height": 220
+          }
+        },
+        "line1_0": {
+          "line2_00": {
+            "width": 256,
+            "height": 32
+          }
+        },
+        "line1_00": {
+          "line1_00": {
+            "width": 524,
+            "height": 32
+          }
+        },
+        "lizi1": {
+          "lizi1": {
+            "y": 0.5,
+            "width": 562,
+            "height": 135
+          }
+        },
+        "lizi2": {
+          "lizi2": {
+            "y": 0.5,
+            "width": 473,
+            "height": 183
+          }
+        },
+        "moji1": {
+          "moji1_00": {
+            "width": 720,
+            "height": 80
+          }
+        },
+        "moji2": {
+          "moji2": {
+            "width": 720,
+            "height": 126
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "unique skill": {
+      "slots": {
+        "Speedlined_glow_00": {
+          "color": [
+            {
+              "time": 0.1667,
+              "color": "ff451900",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333,
+              "color": "ff451900",
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 0.7333,
+              "color": "ff451996",
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 1.1,
+              "color": "ff451800",
+              "curve": "stepped"
+            },
+            {
+              "time": 1.3,
+              "color": "ff451800"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 0.1667,
+              "name": "Speedlined_glow_00"
+            }
+          ]
+        },
+        "Speedlined_smoke_0": {
+          "color": [
+            {
+              "time": 0.1667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.3,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 1,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.1667,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "Speedlined_smoke_00": {
+          "color": [
+            {
+              "time": 0.1667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.3,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 1,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.1667,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 0.1667,
+              "name": "Speedlined_smoke_00"
+            },
+            {
+              "time": 0.2333,
+              "name": "Speedlined_smoke_01"
+            },
+            {
+              "time": 0.3,
+              "name": "Speedlined_smoke_02"
+            },
+            {
+              "time": 0.3667,
+              "name": "Speedlined_smoke_03"
+            },
+            {
+              "time": 0.4333,
+              "name": "Speedlined_smoke_04"
+            },
+            {
+              "time": 0.5,
+              "name": "Speedlined_smoke_05"
+            },
+            {
+              "time": 0.5667,
+              "name": "Speedlined_smoke_06"
+            },
+            {
+              "time": 0.6333,
+              "name": "Speedlined_smoke_07"
+            },
+            {
+              "time": 0.7,
+              "name": "Speedlined_smoke_08"
+            },
+            {
+              "time": 0.7667,
+              "name": "Speedlined_smoke_09"
+            },
+            {
+              "time": 0.8333,
+              "name": "Speedlined_smoke_10"
+            },
+            {
+              "time": 0.9,
+              "name": "Speedlined_smoke_11"
+            },
+            {
+              "time": 0.9667,
+              "name": "Speedlined_smoke_12"
+            },
+            {
+              "time": 1.0333,
+              "name": "Speedlined_smoke_13"
+            },
+            {
+              "time": 1.1,
+              "name": "Speedlined_smoke_14"
+            },
+            {
+              "time": 1.1667,
+              "name": "Speedlined_smoke_00"
+            },
+            {
+              "time": 1.2333,
+              "name": "Speedlined_smoke_01"
+            },
+            {
+              "time": 1.3,
+              "name": null
+            }
+          ]
+        },
+        "Speedlinedi_00": {
+          "attachment": [
+            {
+              "time": 0.0333,
+              "name": "Speedlinedi_01"
+            },
+            {
+              "time": 0.1,
+              "name": "Speedlinedi_03"
+            },
+            {
+              "time": 0.1667,
+              "name": "Speedlinedi_05"
+            },
+            {
+              "time": 0.2333,
+              "name": "Speedlinedi_07"
+            },
+            {
+              "time": 0.3,
+              "name": "Speedlinedi_09"
+            },
+            {
+              "time": 0.3667,
+              "name": "Speedlinedi_11"
+            },
+            {
+              "time": 0.4333,
+              "name": "Speedlinedi_13"
+            },
+            {
+              "time": 0.5,
+              "name": "Speedlinedi_15"
+            },
+            {
+              "time": 0.5667,
+              "name": "Speedlinedi_17"
+            },
+            {
+              "time": 0.6667,
+              "name": "Speedlinedi_01"
+            },
+            {
+              "time": 0.7333,
+              "name": "Speedlinedi_03"
+            },
+            {
+              "time": 0.8,
+              "name": "Speedlinedi_05"
+            },
+            {
+              "time": 0.8667,
+              "name": "Speedlinedi_07"
+            },
+            {
+              "time": 0.9333,
+              "name": "Speedlinedi_09"
+            },
+            {
+              "time": 1,
+              "name": "Speedlinedi_11"
+            },
+            {
+              "time": 1.0667,
+              "name": "Speedlinedi_13"
+            },
+            {
+              "time": 1.1333,
+              "name": "Speedlinedi_15"
+            },
+            {
+              "time": 1.2,
+              "name": "Speedlinedi_17"
+            },
+            {
+              "time": 1.2667,
+              "name": null
+            }
+          ]
+        },
+        "di": {
+          "attachment": [
+            {
+              "name": "di"
+            },
+            {
+              "time": 1.3,
+              "name": null
+            }
+          ]
+        },
+        "line1_0": {
+          "attachment": [
+            {
+              "time": 0.2,
+              "name": "line2_00"
+            },
+            {
+              "time": 0.4333,
+              "name": null
+            },
+            {
+              "time": 0.4667,
+              "name": "line2_00"
+            },
+            {
+              "time": 0.7,
+              "name": null
+            },
+            {
+              "time": 0.7333,
+              "name": "line2_00"
+            },
+            {
+              "time": 0.9,
+              "name": null
+            }
+          ]
+        },
+        "line1_00": {
+          "attachment": [
+            {
+              "time": 0.1667,
+              "name": "line1_00"
+            },
+            {
+              "time": 0.4,
+              "name": null
+            },
+            {
+              "time": 0.4333,
+              "name": "line1_00"
+            },
+            {
+              "time": 0.6667,
+              "name": null
+            },
+            {
+              "time": 0.7,
+              "name": "line1_00"
+            },
+            {
+              "time": 0.8667,
+              "name": null
+            }
+          ]
+        },
+        "lizi1": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 1,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.1667,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "lizi1"
+            }
+          ]
+        },
+        "lizi2": {
+          "color": [
+            {
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 1,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.1667,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "lizi2"
+            }
+          ]
+        },
+        "moji1": {
+          "attachment": [
+            {
+              "name": "moji1_00"
+            }
+          ]
+        },
+        "moji2": {
+          "attachment": [
+            {
+              "name": "moji2"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "txt": {
+          "rotate": [
+            {
+              "angle": 3.5
+            }
+          ],
+          "translate": [
+            {
+              "x": 1124.66,
+              "y": 30.72,
+              "curve": 0.25,
+              "c3": 0.966,
+              "c4": 0.86
+            },
+            {
+              "time": 0.1667,
+              "x": 206.4,
+              "y": -25.45
+            },
+            {
+              "time": 1.1667,
+              "x": 198.95,
+              "y": -25.9
+            },
+            {
+              "time": 1.3333,
+              "x": 1517.2,
+              "y": 54.72
+            }
+          ],
+          "scale": [
+            {}
+          ],
+          "shear": [
+            {}
+          ]
+        },
+        "role": {
+          "translate": [
+            {
+              "x": -808.35,
+              "y": -18,
+              "curve": 0.25,
+              "c4": 0.81
+            },
+            {
+              "time": 0.1667,
+              "x": -38.49,
+              "y": -18
+            },
+            {
+              "time": 1.1667,
+              "x": -16.5,
+              "y": -18
+            },
+            {
+              "time": 1.3333,
+              "x": -1130.96,
+              "y": -18
+            }
+          ],
+          "scale": [
+            {
+              "x": 1.49,
+              "y": 1.49
+            }
+          ]
+        },
+        "Main": {
+          "translate": [
+            {}
+          ]
+        },
+        "di": {
+          "scale": [
+            {
+              "y": 0,
+              "curve": 0.25,
+              "c4": 0.9
+            },
+            {
+              "time": 0.1667,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 1.2667,
+              "y": -0.017
+            }
+          ]
+        },
+        "mojibian2": {
+          "translate": [
+            {
+              "x": 834.07,
+              "y": 175.36,
+              "curve": 0.25,
+              "c4": 0.84
+            },
+            {
+              "time": 0.1667,
+              "x": 50.35,
+              "y": 69.9
+            },
+            {
+              "time": 1.1667,
+              "x": 34.14,
+              "y": 68.15,
+              "curve": 0,
+              "c2": 0.19,
+              "c3": 0.75
+            },
+            {
+              "time": 1.3333,
+              "x": 999.3,
+              "y": 204.59
+            }
+          ],
+          "scale": [
+            {
+              "x": 1.1,
+              "y": 1.1
+            }
+          ]
+        },
+        "mojibian1": {
+          "translate": [
+            {
+              "x": -818.87,
+              "y": -115.64,
+              "curve": 0.25,
+              "c4": 0.81
+            },
+            {
+              "time": 0.1667,
+              "x": 8.87,
+              "y": -72.44
+            },
+            {
+              "time": 1.2,
+              "x": 16.76,
+              "y": -72.44,
+              "curve": 0,
+              "c2": 0.2,
+              "c3": 0.75
+            },
+            {
+              "time": 1.3333,
+              "x": -1040.5,
+              "y": -125.49
+            }
+          ],
+          "scale": [
+            {
+              "x": 1.1,
+              "y": 1.1
+            }
+          ]
+        },
+        "lizi1": {
+          "translate": [
+            {
+              "x": 979.6,
+              "y": 86.9
+            },
+            {
+              "time": 0.1667,
+              "x": 18.96
+            },
+            {
+              "time": 1.1667,
+              "x": 11.06
+            }
+          ]
+        },
+        "line1": {
+          "rotate": [
+            {
+              "time": 0.1667,
+              "angle": 5.31,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4333,
+              "angle": 5.31,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.7,
+              "angle": 6.4
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.1667,
+              "x": -549.48,
+              "y": -98.35
+            },
+            {
+              "time": 0.4,
+              "x": 850.69,
+              "y": 31.72,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4333,
+              "x": -524.83,
+              "y": -28.05
+            },
+            {
+              "time": 0.6667,
+              "x": 873.54,
+              "y": 101.85
+            },
+            {
+              "time": 0.7,
+              "x": -513.25,
+              "y": -60.23
+            },
+            {
+              "time": 0.8667,
+              "x": 793.1,
+              "y": 86.25
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.1667,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4333,
+              "x": 0.699,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.7,
+              "x": 0.699
+            }
+          ],
+          "shear": [
+            {
+              "time": 0.1667
+            }
+          ]
+        },
+        "smoke1": {
+          "rotate": [
+            {
+              "time": 0.1667,
+              "angle": 90
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.1667,
+              "x": -30.44,
+              "y": -19.79
+            },
+            {
+              "time": 1,
+              "x": -12.18,
+              "y": -19.79
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.1667,
+              "x": 1.635,
+              "y": 3.312
+            }
+          ]
+        },
+        "line2": {
+          "rotate": [
+            {
+              "time": 0.2,
+              "angle": 5.31,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4667,
+              "angle": 5.31,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.7333,
+              "angle": 6.4
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.2,
+              "x": -413.83,
+              "y": -40.37
+            },
+            {
+              "time": 0.4333,
+              "x": 798.28,
+              "y": 72.23
+            },
+            {
+              "time": 0.4667,
+              "x": -518.8,
+              "y": -92.95
+            },
+            {
+              "time": 0.7,
+              "x": 662.95,
+              "y": 16.83
+            },
+            {
+              "time": 0.7333,
+              "x": -517.19,
+              "y": -25.04
+            },
+            {
+              "time": 0.9,
+              "x": 712.63,
+              "y": 112.86
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.2,
+              "x": 1.763,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.4667,
+              "x": 1.429,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.7333,
+              "x": 1.676
+            }
+          ],
+          "shear": [
+            {
+              "time": 0.2
+            }
+          ]
+        },
+        "lizi2": {
+          "translate": [
+            {
+              "x": -839.89,
+              "y": -48.58
+            },
+            {
+              "time": 0.1667,
+              "x": -18.85,
+              "y": -3.98
+            },
+            {
+              "time": 1.1667,
+              "x": 8.02,
+              "y": -1.99
+            }
+          ]
+        },
+        "glow1": {
+          "rotate": [
+            {
+              "time": 0.1667,
+              "angle": 4.07
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.1667,
+              "x": -38.3,
+              "y": -82.02
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.1667,
+              "x": 4.951,
+              "y": 4.951
+            }
+          ]
+        },
+        "speedline3": {
+          "translate": [
+            {
+              "y": 1.75,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "y": 1.75
+            }
+          ],
+          "scale": [
+            {
+              "y": -0.005,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 0.1667,
+              "y": 0.719,
+              "curve": "stepped"
+            },
+            {
+              "time": 1,
+              "y": 0.719
+            },
+            {
+              "time": 1.2333,
+              "y": -0.005
+            }
+          ]
+        }
+      }
+    }
+  }
+}

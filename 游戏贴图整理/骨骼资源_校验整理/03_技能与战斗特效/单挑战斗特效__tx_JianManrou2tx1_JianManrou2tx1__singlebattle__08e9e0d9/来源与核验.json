@@ -1,0 +1,253 @@
+{
+  "id": "08e9e0d9-67e0-4aae-926c-db01cbc6de9a",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/08/08e9e0d9-67e0-4aae-926c-db01cbc6de9a.json",
+  "original_resource_path": "tx/JianManrou2tx1/JianManrou2tx1",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_JianManrou2tx1_JianManrou2tx1__singlebattle__08e9e0d9",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_JianManrou2tx1_JianManrou2tx1__singlebattle__08e9e0d9/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_JianManrou2tx1_JianManrou2tx1__singlebattle__08e9e0d9/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_JianManrou2tx1_JianManrou2tx1__singlebattle__08e9e0d9/images",
+  "spine_version": "3.8.79",
+  "bones": 5,
+  "slots": 3,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 9,
+  "images_created": 9,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "manrou1_00",
+      "attachment_size": [
+        500,
+        160
+      ],
+      "atlas_original": [
+        150,
+        48
+      ]
+    },
+    {
+      "attachment": "manrou1_01",
+      "attachment_size": [
+        500,
+        160
+      ],
+      "atlas_original": [
+        150,
+        48
+      ]
+    },
+    {
+      "attachment": "manrou1_02",
+      "attachment_size": [
+        500,
+        160
+      ],
+      "atlas_original": [
+        150,
+        48
+      ]
+    },
+    {
+      "attachment": "manrou1_03",
+      "attachment_size": [
+        500,
+        160
+      ],
+      "atlas_original": [
+        150,
+        48
+      ]
+    },
+    {
+      "attachment": "manrou1_04",
+      "attachment_size": [
+        500,
+        160
+      ],
+      "atlas_original": [
+        150,
+        48
+      ]
+    },
+    {
+      "attachment": "manrou1_05",
+      "attachment_size": [
+        500,
+        160
+      ],
+      "atlas_original": [
+        150,
+        48
+      ]
+    },
+    {
+      "attachment": "manrou1_06",
+      "attachment_size": [
+        500,
+        160
+      ],
+      "atlas_original": [
+        150,
+        48
+      ]
+    },
+    {
+      "attachment": "manrouj2tj_00",
+      "attachment_size": [
+        200,
+        200
+      ],
+      "atlas_original": [
+        60,
+        60
+      ]
+    },
+    {
+      "attachment": "manroujquan1_00",
+      "attachment_size": [
+        128,
+        128
+      ],
+      "atlas_original": [
+        38,
+        38
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "f60fe22dcc5de088204b009321a13d183203d1e55613547a62215798c903f022",
+  "original_skeleton_sha256": "c121f43406e431bd1fa21d83d28e7d971038e83ed1f1751a3a4fd848f9eceee2",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "manrou1_00",
+      "size": [
+        150,
+        48
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "manrou1_01",
+      "size": [
+        150,
+        48
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "manrou1_02",
+      "size": [
+        150,
+        48
+      ],
+      "rotation": 90,
+      "offset": [
+        12,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "manrou1_03",
+      "size": [
+        150,
+        48
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "manrou1_04",
+      "size": [
+        150,
+        48
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "manrou1_05",
+      "size": [
+        150,
+        48
+      ],
+      "rotation": 90,
+      "offset": [
+        14,
+        19
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "manrou1_06",
+      "size": [
+        150,
+        48
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        21
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "manrouj2tj_00",
+      "size": [
+        60,
+        60
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "manroujquan1_00",
+      "size": [
+        38,
+        38
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        2
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

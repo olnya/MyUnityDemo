@@ -1,0 +1,147 @@
+{
+  "skeleton": {
+    "hash": "atOx3SDfGINksZ03V4M4yuXUTM4",
+    "spine": "3.8.75",
+    "x": -87.03,
+    "y": -102.55,
+    "width": 167,
+    "height": 200,
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root",
+      "x": -4.03,
+      "y": -2.55
+    }
+  ],
+  "slots": [
+    {
+      "name": "zhan",
+      "bone": "bone",
+      "attachment": "zhan_06"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "zhan": {
+          "zhan_00": {
+            "x": 0.5,
+            "width": 250,
+            "height": 250
+          },
+          "zhan_01": {
+            "x": 0.5,
+            "width": 250,
+            "height": 250
+          },
+          "zhan_02": {
+            "x": 0.5,
+            "width": 250,
+            "height": 250
+          },
+          "zhan_03": {
+            "x": 0.5,
+            "width": 250,
+            "height": 250
+          },
+          "zhan_04": {
+            "x": 0.5,
+            "width": 250,
+            "height": 250
+          },
+          "zhan_05": {
+            "x": 0.5,
+            "width": 250,
+            "height": 250
+          },
+          "zhan_06": {
+            "x": 0.5,
+            "width": 167,
+            "height": 200
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "sfx_blood_wav": {}
+  },
+  "animations": {
+    "SzhanA": {
+      "slots": {
+        "zhan": {
+          "color": [
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "zhan_00"
+            },
+            {
+              "time": 0.0333,
+              "name": "zhan_01"
+            },
+            {
+              "time": 0.0667,
+              "name": "zhan_02"
+            },
+            {
+              "time": 0.1,
+              "name": "zhan_03"
+            },
+            {
+              "time": 0.1333,
+              "name": "zhan_04"
+            },
+            {
+              "time": 0.1667,
+              "name": "zhan_05"
+            },
+            {
+              "time": 0.2,
+              "name": "zhan_06"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone": {
+          "rotate": [
+            {}
+          ],
+          "translate": [
+            {
+              "y": 219.5
+            }
+          ],
+          "scale": [
+            {
+              "x": 2,
+              "y": 2
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "name": "sfx_blood_wav"
+        }
+      ]
+    }
+  }
+}

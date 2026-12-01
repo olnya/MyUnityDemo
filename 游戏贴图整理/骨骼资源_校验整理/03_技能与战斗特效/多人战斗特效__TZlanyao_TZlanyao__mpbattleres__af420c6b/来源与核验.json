@@ -1,0 +1,397 @@
+{
+  "id": "af420c6b-776b-484d-9a6d-53dc0c2ee566",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/af/af420c6b-776b-484d-9a6d-53dc0c2ee566.json",
+  "original_resource_path": "TZlanyao/TZlanyao",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__TZlanyao_TZlanyao__mpbattleres__af420c6b",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__TZlanyao_TZlanyao__mpbattleres__af420c6b/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__TZlanyao_TZlanyao__mpbattleres__af420c6b/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__TZlanyao_TZlanyao__mpbattleres__af420c6b/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "TZlanyaoA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 15,
+  "images_created": 15,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "hongping_00",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        60,
+        60
+      ]
+    },
+    {
+      "attachment": "hongping_01",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        60,
+        60
+      ]
+    },
+    {
+      "attachment": "hongping_02",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        60,
+        60
+      ]
+    },
+    {
+      "attachment": "hongping_03",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        60,
+        60
+      ]
+    },
+    {
+      "attachment": "hongping_04",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        60,
+        60
+      ]
+    },
+    {
+      "attachment": "hongping_05",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        60,
+        60
+      ]
+    },
+    {
+      "attachment": "hongping_06",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        60,
+        60
+      ]
+    },
+    {
+      "attachment": "hongping_07",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        60,
+        60
+      ]
+    },
+    {
+      "attachment": "hongping_08",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        60,
+        60
+      ]
+    },
+    {
+      "attachment": "hongping_09",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        60,
+        60
+      ]
+    },
+    {
+      "attachment": "hongping_10",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        60,
+        60
+      ]
+    },
+    {
+      "attachment": "hongping_11",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        60,
+        60
+      ]
+    },
+    {
+      "attachment": "hongping_12",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        60,
+        60
+      ]
+    },
+    {
+      "attachment": "hongping_13",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        60,
+        60
+      ]
+    },
+    {
+      "attachment": "hongping_14",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        60,
+        60
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "4f7ead2afa7891b550f325f93e70d2911ea6c92babf13678e380d5338107f44e",
+  "original_skeleton_sha256": "8048f70dee118e7b9523b5b92c22bccda59ee7cd74c0d7f1c542a51cadc1450f",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "hongping_00",
+      "size": [
+        60,
+        60
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hongping_01",
+      "size": [
+        60,
+        60
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hongping_02",
+      "size": [
+        60,
+        60
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hongping_03",
+      "size": [
+        60,
+        60
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hongping_04",
+      "size": [
+        60,
+        60
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hongping_05",
+      "size": [
+        60,
+        60
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hongping_06",
+      "size": [
+        60,
+        60
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hongping_07",
+      "size": [
+        60,
+        60
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hongping_08",
+      "size": [
+        60,
+        60
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hongping_09",
+      "size": [
+        60,
+        60
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hongping_10",
+      "size": [
+        60,
+        60
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hongping_11",
+      "size": [
+        60,
+        60
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hongping_12",
+      "size": [
+        60,
+        60
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hongping_13",
+      "size": [
+        60,
+        60
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hongping_14",
+      "size": [
+        60,
+        60
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        8
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

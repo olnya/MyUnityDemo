@@ -1,0 +1,205 @@
+{
+  "id": "fd1b414e-4efb-42ab-8d01-480ab61cc195",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/fd/fd1b414e-4efb-42ab-8d01-480ab61cc195.json",
+  "original_resource_path": "tx/1047atk/1047atk",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_1047atk_1047atk__singlebattle__fd1b414e",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_1047atk_1047atk__singlebattle__fd1b414e/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_1047atk_1047atk__singlebattle__fd1b414e/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_1047atk_1047atk__singlebattle__fd1b414e/images",
+  "spine_version": "3.8.79",
+  "bones": 5,
+  "slots": 1,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 7,
+  "images_created": 7,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "texiao/1026/yingdun_00",
+      "attachment_size": [
+        350,
+        300
+      ],
+      "atlas_original": [
+        210,
+        180
+      ]
+    },
+    {
+      "attachment": "texiao/1026/yingdun_01",
+      "attachment_size": [
+        350,
+        300
+      ],
+      "atlas_original": [
+        210,
+        180
+      ]
+    },
+    {
+      "attachment": "texiao/1026/yingdun_02",
+      "attachment_size": [
+        350,
+        300
+      ],
+      "atlas_original": [
+        210,
+        180
+      ]
+    },
+    {
+      "attachment": "texiao/1026/yingdun_03",
+      "attachment_size": [
+        350,
+        300
+      ],
+      "atlas_original": [
+        210,
+        180
+      ]
+    },
+    {
+      "attachment": "texiao/1026/yingdun_04",
+      "attachment_size": [
+        350,
+        300
+      ],
+      "atlas_original": [
+        210,
+        180
+      ]
+    },
+    {
+      "attachment": "texiao/1026/yingdun_05",
+      "attachment_size": [
+        350,
+        300
+      ],
+      "atlas_original": [
+        210,
+        180
+      ]
+    },
+    {
+      "attachment": "texiao/1026/yingdun_06",
+      "attachment_size": [
+        350,
+        300
+      ],
+      "atlas_original": [
+        210,
+        180
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "456e5c97a2e640a8f36f3f17c87d53e5191d6ca9a46ddee9807d2085d9ff31c7",
+  "original_skeleton_sha256": "a75c3f65f68dda50aab2f19ca830eaa8665674c9e682b7445c0114a68f5a868c",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "texiao/1026/yingdun_00",
+      "size": [
+        210,
+        180
+      ],
+      "rotation": 90,
+      "offset": [
+        39,
+        19
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1026/yingdun_01",
+      "size": [
+        210,
+        180
+      ],
+      "rotation": 90,
+      "offset": [
+        23,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1026/yingdun_02",
+      "size": [
+        210,
+        180
+      ],
+      "rotation": 90,
+      "offset": [
+        15,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1026/yingdun_03",
+      "size": [
+        210,
+        180
+      ],
+      "rotation": 90,
+      "offset": [
+        12,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1026/yingdun_04",
+      "size": [
+        210,
+        180
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1026/yingdun_05",
+      "size": [
+        210,
+        180
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        21
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1026/yingdun_06",
+      "size": [
+        210,
+        180
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        33
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

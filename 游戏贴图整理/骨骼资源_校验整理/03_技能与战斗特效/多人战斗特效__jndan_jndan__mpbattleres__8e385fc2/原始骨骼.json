@@ -1,0 +1,119 @@
+{
+  "skeleton": {
+    "hash": "VDalIXKkPBDNz24f26rLU2a0fcE",
+    "spine": "3.8.79",
+    "x": -100,
+    "y": -100,
+    "width": 200,
+    "height": 200,
+    "images": "",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone2",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "images/jnd",
+      "bone": "bone2",
+      "attachment": "images/jnd"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "images/jnd": {
+          "images/jnd": {
+            "width": 200,
+            "height": 200
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "jndanA": {
+      "slots": {
+        "images/jnd": {
+          "attachment": [
+            {
+              "name": "images/jnd"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone2": {
+          "rotate": [
+            {},
+            {
+              "time": 0.2333,
+              "angle": 180
+            },
+            {
+              "time": 0.5,
+              "angle": -0.76
+            }
+          ],
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {
+              "x": 0.8,
+              "y": 0.8
+            }
+          ],
+          "shear": [
+            {}
+          ]
+        }
+      }
+    },
+    "jndanB": {
+      "slots": {
+        "images/jnd": {
+          "attachment": [
+            {
+              "name": "images/jnd"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone2": {
+          "rotate": [
+            {},
+            {
+              "time": 0.2333,
+              "angle": 180
+            },
+            {
+              "time": 0.5,
+              "angle": -0.76
+            }
+          ],
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {
+              "x": 0.8,
+              "y": 0.8
+            }
+          ],
+          "shear": [
+            {}
+          ]
+        }
+      }
+    }
+  }
+}

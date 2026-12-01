@@ -1,0 +1,459 @@
+{
+  "skeleton": {
+    "hash": "6hJdp8b/3dVR6/erMvkPMGa6kNU=",
+    "spine": "3.8.75",
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root",
+      "x": 46.41,
+      "y": 1.26
+    },
+    {
+      "name": "tx",
+      "parent": "bone",
+      "length": 332,
+      "rotation": 0.29,
+      "x": -46.41,
+      "y": -1.26
+    }
+  ],
+  "slots": [
+    {
+      "name": "mantsy0001",
+      "bone": "tx"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "mantsy0001": {
+          "mantsy0001": {
+            "rotation": -0.29,
+            "width": 480,
+            "height": 780
+          },
+          "mantsy0002": {
+            "width": 480,
+            "height": 780
+          },
+          "mantsy0003": {
+            "width": 480,
+            "height": 780
+          },
+          "mantsy0004": {
+            "width": 480,
+            "height": 780
+          },
+          "mantsy0005": {
+            "width": 480,
+            "height": 780
+          },
+          "mantsy0006": {
+            "width": 480,
+            "height": 780
+          },
+          "mantsy0007": {
+            "width": 480,
+            "height": 780
+          },
+          "mantsy0008": {
+            "width": 480,
+            "height": 780
+          },
+          "mantsy0009": {
+            "width": 480,
+            "height": 780
+          },
+          "mantsy0010": {
+            "width": 480,
+            "height": 780
+          },
+          "mantsy0011": {
+            "width": 480,
+            "height": 780
+          },
+          "mantsy0012": {
+            "width": 480,
+            "height": 780
+          },
+          "mantsy0013": {
+            "width": 480,
+            "height": 780
+          },
+          "mantsy0014": {
+            "width": 480,
+            "height": 780
+          },
+          "mantsy0015": {
+            "width": 480,
+            "height": 780
+          },
+          "mantsy0016": {
+            "width": 480,
+            "height": 780
+          },
+          "mantsy0017": {
+            "width": 480,
+            "height": 780
+          },
+          "mantsy0018": {
+            "width": 480,
+            "height": 780
+          },
+          "mantsy0019": {
+            "width": 480,
+            "height": 780
+          },
+          "mantsy0020": {
+            "width": 480,
+            "height": 780
+          },
+          "mantsy0021": {
+            "width": 480,
+            "height": 780
+          },
+          "mantsy0022": {
+            "width": 480,
+            "height": 780
+          },
+          "mantsy0023": {
+            "width": 480,
+            "height": 780
+          },
+          "mantsy0024": {
+            "width": 480,
+            "height": 780
+          },
+          "mantsy0025": {
+            "width": 480,
+            "height": 780
+          },
+          "mantsy0026": {
+            "width": 480,
+            "height": 780
+          },
+          "mantsy0027": {
+            "width": 480,
+            "height": 780
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "hit": {},
+    "sfx_blood_wav": {}
+  },
+  "animations": {
+    "QmtsyA": {
+      "slots": {
+        "mantsy0001": {
+          "attachment": [
+            {
+              "name": "mantsy0001"
+            },
+            {
+              "time": 0.0333,
+              "name": "mantsy0002"
+            },
+            {
+              "time": 0.0667,
+              "name": "mantsy0003"
+            },
+            {
+              "time": 0.1,
+              "name": "mantsy0004"
+            },
+            {
+              "time": 0.1333,
+              "name": "mantsy0005"
+            },
+            {
+              "time": 0.1667,
+              "name": "mantsy0006"
+            },
+            {
+              "time": 0.2,
+              "name": "mantsy0007"
+            },
+            {
+              "time": 0.2333,
+              "name": "mantsy0008"
+            },
+            {
+              "time": 0.2667,
+              "name": "mantsy0009"
+            },
+            {
+              "time": 0.3,
+              "name": "mantsy0010"
+            },
+            {
+              "time": 0.3333,
+              "name": "mantsy0011"
+            },
+            {
+              "time": 0.3667,
+              "name": "mantsy0012"
+            },
+            {
+              "time": 0.4,
+              "name": "mantsy0013"
+            },
+            {
+              "time": 0.4333,
+              "name": "mantsy0014"
+            },
+            {
+              "time": 0.4667,
+              "name": "mantsy0015"
+            },
+            {
+              "time": 0.5,
+              "name": "mantsy0016"
+            },
+            {
+              "time": 0.5333,
+              "name": "mantsy0017"
+            },
+            {
+              "time": 0.5667,
+              "name": "mantsy0018"
+            },
+            {
+              "time": 0.6,
+              "name": "mantsy0019"
+            },
+            {
+              "time": 0.6333,
+              "name": "mantsy0020"
+            },
+            {
+              "time": 0.6667,
+              "name": "mantsy0021"
+            },
+            {
+              "time": 0.7,
+              "name": "mantsy0022"
+            },
+            {
+              "time": 0.7333,
+              "name": "mantsy0023"
+            },
+            {
+              "time": 0.7667,
+              "name": "mantsy0024"
+            },
+            {
+              "time": 0.8,
+              "name": "mantsy0025"
+            },
+            {
+              "time": 0.8333,
+              "name": "mantsy0026"
+            },
+            {
+              "time": 0.8667,
+              "name": "mantsy0027"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "tx": {
+          "rotate": [
+            {
+              "angle": -24.04
+            }
+          ],
+          "translate": [
+            {
+              "x": -543.18,
+              "y": -419.23
+            }
+          ],
+          "scale": [
+            {
+              "x": 4,
+              "y": 4
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.9
+        }
+      ],
+      "events": [
+        {
+          "name": "sfx_blood_wav"
+        },
+        {
+          "time": 0.2667,
+          "name": "hit"
+        }
+      ]
+    },
+    "QmtsyB": {
+      "slots": {
+        "mantsy0001": {
+          "attachment": [
+            {
+              "name": "mantsy0001"
+            },
+            {
+              "time": 0.0333,
+              "name": "mantsy0002"
+            },
+            {
+              "time": 0.0667,
+              "name": "mantsy0003"
+            },
+            {
+              "time": 0.1,
+              "name": "mantsy0004"
+            },
+            {
+              "time": 0.1333,
+              "name": "mantsy0005"
+            },
+            {
+              "time": 0.1667,
+              "name": "mantsy0006"
+            },
+            {
+              "time": 0.2,
+              "name": "mantsy0007"
+            },
+            {
+              "time": 0.2333,
+              "name": "mantsy0008"
+            },
+            {
+              "time": 0.2667,
+              "name": "mantsy0009"
+            },
+            {
+              "time": 0.3,
+              "name": "mantsy0010"
+            },
+            {
+              "time": 0.3333,
+              "name": "mantsy0011"
+            },
+            {
+              "time": 0.3667,
+              "name": "mantsy0012"
+            },
+            {
+              "time": 0.4,
+              "name": "mantsy0013"
+            },
+            {
+              "time": 0.4333,
+              "name": "mantsy0014"
+            },
+            {
+              "time": 0.4667,
+              "name": "mantsy0015"
+            },
+            {
+              "time": 0.5,
+              "name": "mantsy0016"
+            },
+            {
+              "time": 0.5333,
+              "name": "mantsy0017"
+            },
+            {
+              "time": 0.5667,
+              "name": "mantsy0018"
+            },
+            {
+              "time": 0.6,
+              "name": "mantsy0019"
+            },
+            {
+              "time": 0.6333,
+              "name": "mantsy0020"
+            },
+            {
+              "time": 0.6667,
+              "name": "mantsy0021"
+            },
+            {
+              "time": 0.7,
+              "name": "mantsy0022"
+            },
+            {
+              "time": 0.7333,
+              "name": "mantsy0023"
+            },
+            {
+              "time": 0.7667,
+              "name": "mantsy0024"
+            },
+            {
+              "time": 0.8,
+              "name": "mantsy0025"
+            },
+            {
+              "time": 0.8333,
+              "name": "mantsy0026"
+            },
+            {
+              "time": 0.8667,
+              "name": "mantsy0027"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "tx": {
+          "rotate": [
+            {
+              "angle": -151.31
+            }
+          ],
+          "translate": [
+            {
+              "x": -413.52,
+              "y": 890.7
+            }
+          ],
+          "scale": [
+            {
+              "x": -3.5,
+              "y": 3.5
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.9
+        }
+      ],
+      "events": [
+        {
+          "name": "sfx_blood_wav"
+        },
+        {
+          "time": 0.2667,
+          "name": "hit"
+        }
+      ]
+    }
+  }
+}

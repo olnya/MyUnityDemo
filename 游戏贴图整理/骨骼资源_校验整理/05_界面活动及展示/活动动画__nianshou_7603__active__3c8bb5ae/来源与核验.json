@@ -1,0 +1,232 @@
+{
+  "id": "3c8bb5ae-6f04-4e47-b42f-fa45b41c030b",
+  "bundle": "active",
+  "source": "assets/assets/active/import/3c/3c8bb5ae-6f04-4e47-b42f-fa45b41c030b.json",
+  "original_resource_path": "nianshou/7603",
+  "title": "活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/活动动画__nianshou_7603__active__3c8bb5ae",
+  "skeleton_file": "05_界面活动及展示/活动动画__nianshou_7603__active__3c8bb5ae/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/活动动画__nianshou_7603__active__3c8bb5ae/图集.atlas",
+  "images_dir": "05_界面活动及展示/活动动画__nianshou_7603__active__3c8bb5ae/images",
+  "spine_version": "3.8.79",
+  "bones": 6,
+  "slots": 5,
+  "animations": [
+    "baozha",
+    "standby"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 15,
+  "images_created": 15,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "602f0ce2228aebb33e0c605229832a3ff52b3f699e887b693f1a49897337fa95",
+  "original_skeleton_sha256": "44dcf6bcc408c890657ea5f66bab1e1ebab9bd24c59176d77e737247ac3ade90",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "paozhang",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ranshao_00",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 90,
+      "offset": [
+        14,
+        17
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ranshao_01",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        19
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ranshao_02",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 90,
+      "offset": [
+        12,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ranshao_03",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        11,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ranshao_04",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ranshao_05",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 90,
+      "offset": [
+        7,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhakai_00",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        27,
+        21
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhakai_01",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 90,
+      "offset": [
+        21,
+        18
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhakai_02",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 90,
+      "offset": [
+        17,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhakai_03",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 90,
+      "offset": [
+        9,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhakai_04",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhakai_05",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhakai_06",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhakai_07",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

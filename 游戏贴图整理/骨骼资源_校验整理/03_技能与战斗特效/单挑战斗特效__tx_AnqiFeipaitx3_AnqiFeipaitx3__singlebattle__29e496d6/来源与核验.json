@@ -1,0 +1,349 @@
+{
+  "id": "29e496d6-342c-47ac-b6c5-498f886157ea",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/29/29e496d6-342c-47ac-b6c5-498f886157ea.json",
+  "original_resource_path": "tx/AnqiFeipaitx3/AnqiFeipaitx3",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_AnqiFeipaitx3_AnqiFeipaitx3__singlebattle__29e496d6",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_AnqiFeipaitx3_AnqiFeipaitx3__singlebattle__29e496d6/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_AnqiFeipaitx3_AnqiFeipaitx3__singlebattle__29e496d6/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_AnqiFeipaitx3_AnqiFeipaitx3__singlebattle__29e496d6/images",
+  "spine_version": "3.8.79",
+  "bones": 4,
+  "slots": 1,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 13,
+  "images_created": 13,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "texiao/anqifeipai_00",
+      "attachment_size": [
+        950,
+        350
+      ],
+      "atlas_original": [
+        285,
+        105
+      ]
+    },
+    {
+      "attachment": "texiao/anqifeipai_01",
+      "attachment_size": [
+        950,
+        350
+      ],
+      "atlas_original": [
+        285,
+        105
+      ]
+    },
+    {
+      "attachment": "texiao/anqifeipai_02",
+      "attachment_size": [
+        950,
+        350
+      ],
+      "atlas_original": [
+        285,
+        105
+      ]
+    },
+    {
+      "attachment": "texiao/anqifeipai_03",
+      "attachment_size": [
+        950,
+        350
+      ],
+      "atlas_original": [
+        285,
+        105
+      ]
+    },
+    {
+      "attachment": "texiao/anqifeipai_04",
+      "attachment_size": [
+        950,
+        350
+      ],
+      "atlas_original": [
+        285,
+        105
+      ]
+    },
+    {
+      "attachment": "texiao/anqifeipai_05",
+      "attachment_size": [
+        950,
+        350
+      ],
+      "atlas_original": [
+        285,
+        105
+      ]
+    },
+    {
+      "attachment": "texiao/anqifeipai_06",
+      "attachment_size": [
+        950,
+        350
+      ],
+      "atlas_original": [
+        285,
+        105
+      ]
+    },
+    {
+      "attachment": "texiao/anqifeipai_07",
+      "attachment_size": [
+        950,
+        350
+      ],
+      "atlas_original": [
+        285,
+        105
+      ]
+    },
+    {
+      "attachment": "texiao/anqifeipai_08",
+      "attachment_size": [
+        950,
+        350
+      ],
+      "atlas_original": [
+        285,
+        105
+      ]
+    },
+    {
+      "attachment": "texiao/anqifeipai_09",
+      "attachment_size": [
+        950,
+        350
+      ],
+      "atlas_original": [
+        285,
+        105
+      ]
+    },
+    {
+      "attachment": "texiao/anqifeipai_10",
+      "attachment_size": [
+        950,
+        350
+      ],
+      "atlas_original": [
+        285,
+        105
+      ]
+    },
+    {
+      "attachment": "texiao/anqifeipai_11",
+      "attachment_size": [
+        630,
+        192
+      ],
+      "atlas_original": [
+        189,
+        58
+      ]
+    },
+    {
+      "attachment": "texiao/anqifeipai_12",
+      "attachment_size": [
+        630,
+        192
+      ],
+      "atlas_original": [
+        189,
+        58
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "21dadd591bce960478e34bbb80743404517f14e8d76557de630bc4d40392fd49",
+  "original_skeleton_sha256": "437a76c4cdbf118f4cc320a847ca5e326c165f5666419d686e2036d4ade76e55",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "texiao/anqifeipai_00",
+      "size": [
+        285,
+        105
+      ],
+      "rotation": 0,
+      "offset": [
+        22,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/anqifeipai_01",
+      "size": [
+        285,
+        105
+      ],
+      "rotation": 90,
+      "offset": [
+        22,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/anqifeipai_02",
+      "size": [
+        285,
+        105
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/anqifeipai_03",
+      "size": [
+        285,
+        105
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/anqifeipai_04",
+      "size": [
+        285,
+        105
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/anqifeipai_05",
+      "size": [
+        285,
+        105
+      ],
+      "rotation": 90,
+      "offset": [
+        13,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/anqifeipai_06",
+      "size": [
+        285,
+        105
+      ],
+      "rotation": 90,
+      "offset": [
+        14,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/anqifeipai_07",
+      "size": [
+        285,
+        105
+      ],
+      "rotation": 90,
+      "offset": [
+        14,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/anqifeipai_08",
+      "size": [
+        285,
+        105
+      ],
+      "rotation": 0,
+      "offset": [
+        37,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/anqifeipai_09",
+      "size": [
+        285,
+        105
+      ],
+      "rotation": 0,
+      "offset": [
+        37,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/anqifeipai_10",
+      "size": [
+        285,
+        105
+      ],
+      "rotation": 90,
+      "offset": [
+        37,
+        15
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/anqifeipai_11",
+      "size": [
+        189,
+        58
+      ],
+      "rotation": 0,
+      "offset": [
+        102,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/anqifeipai_12",
+      "size": [
+        189,
+        58
+      ],
+      "rotation": 0,
+      "offset": [
+        109,
+        2
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

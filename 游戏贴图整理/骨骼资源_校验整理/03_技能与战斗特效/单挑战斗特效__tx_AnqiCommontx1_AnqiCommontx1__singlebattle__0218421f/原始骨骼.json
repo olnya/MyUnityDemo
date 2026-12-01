@@ -1,0 +1,401 @@
+{
+  "skeleton": {
+    "hash": "1h32BHm5PS7AGGL+cUss7SNOdcE",
+    "spine": "3.8.79",
+    "images": "../../images/",
+    "audio": "D:/暴走/动画/暴走新动画源文件/暗器琴"
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.5,
+      "scaleY": 0.5
+    },
+    {
+      "name": "zhongxin",
+      "parent": "root"
+    },
+    {
+      "name": "tonyongdai_anqi2",
+      "parent": "zhongxin"
+    },
+    {
+      "name": "tongyonganai_yandai",
+      "parent": "zhongxin"
+    },
+    {
+      "name": "AnqiCommon_atk",
+      "parent": "zhongxin"
+    },
+    {
+      "name": "4",
+      "parent": "AnqiCommon_atk"
+    }
+  ],
+  "slots": [
+    {
+      "name": "tonyongdai_anqi2",
+      "bone": "tonyongdai_anqi2"
+    },
+    {
+      "name": "anqiyandai",
+      "bone": "tongyonganai_yandai"
+    },
+    {
+      "name": "texiao/commonline1_14",
+      "bone": "4"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "anqiyandai": {
+          "texiao/tongyongyan_yan_08_00088": {
+            "x": 0.07,
+            "y": -2.75,
+            "rotation": -90,
+            "width": 363,
+            "height": 248
+          },
+          "texiao/tongyongyan_yan_08_00089": {
+            "x": 0.07,
+            "y": -2.75,
+            "rotation": -90,
+            "width": 363,
+            "height": 248
+          },
+          "texiao/tongyongyan_yan_08_00090": {
+            "x": 0.07,
+            "y": -2.75,
+            "rotation": -90,
+            "width": 363,
+            "height": 248
+          },
+          "texiao/tongyongyan_yan_08_00091": {
+            "x": 0.07,
+            "y": -2.75,
+            "rotation": -90,
+            "width": 363,
+            "height": 248
+          },
+          "texiao/tongyongyan_yan_08_00092": {
+            "x": 0.07,
+            "y": -2.75,
+            "rotation": -90,
+            "width": 363,
+            "height": 248
+          }
+        },
+        "texiao/commonline1_14": {
+          "texiao/commonline1_14": {
+            "width": 530,
+            "height": 128
+          },
+          "texiao/commonline1_15": {
+            "width": 530,
+            "height": 128
+          },
+          "texiao/commonline1_16": {
+            "width": 530,
+            "height": 128
+          },
+          "texiao/commonline1_17": {
+            "width": 530,
+            "height": 128
+          },
+          "texiao/commonline1_18": {
+            "width": 530,
+            "height": 128
+          }
+        },
+        "tonyongdai_anqi2": {
+          "texiao/dawqwangza_00068_00027": {
+            "width": 352,
+            "height": 128
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "1": {
+      "slots": {
+        "anqiyandai": {
+          "color": [
+            {
+              "color": "000000ff"
+            }
+          ],
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 0.3667,
+              "name": "texiao/tongyongyan_yan_08_00088"
+            },
+            {
+              "time": 0.4,
+              "name": "texiao/tongyongyan_yan_08_00089"
+            },
+            {
+              "time": 0.4333,
+              "name": "texiao/tongyongyan_yan_08_00090"
+            },
+            {
+              "time": 0.4667,
+              "name": "texiao/tongyongyan_yan_08_00091"
+            },
+            {
+              "time": 0.5,
+              "name": "texiao/tongyongyan_yan_08_00092"
+            },
+            {
+              "time": 0.5333,
+              "name": null
+            },
+            {
+              "time": 0.8333,
+              "name": null
+            }
+          ]
+        },
+        "texiao/commonline1_14": {
+          "attachment": [
+            {
+              "time": 0.3667,
+              "name": "texiao/commonline1_14"
+            },
+            {
+              "time": 0.4,
+              "name": "texiao/commonline1_15"
+            },
+            {
+              "time": 0.4333,
+              "name": "texiao/commonline1_16"
+            },
+            {
+              "time": 0.4667,
+              "name": "texiao/commonline1_17"
+            },
+            {
+              "time": 0.5,
+              "name": "texiao/commonline1_18"
+            },
+            {
+              "time": 0.5333,
+              "name": null
+            }
+          ]
+        },
+        "tonyongdai_anqi2": {
+          "color": [
+            {
+              "time": 0.3667,
+              "color": "000000ff"
+            },
+            {
+              "time": 0.5,
+              "color": "00000000"
+            }
+          ],
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 0.3667,
+              "name": "texiao/dawqwangza_00068_00027"
+            },
+            {
+              "time": 0.8333,
+              "name": "texiao/dawqwangza_00068_00027"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "4": {
+          "rotate": [
+            {
+              "time": 0.3667
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.3667,
+              "x": 1658.1,
+              "y": 596.92
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.3667,
+              "x": 8,
+              "y": 3.201
+            }
+          ],
+          "shear": [
+            {
+              "time": 0.3667
+            }
+          ]
+        },
+        "tonyongdai_anqi2": {
+          "rotate": [
+            {},
+            {
+              "time": 0.3667,
+              "angle": -0.3,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333,
+              "angle": -0.3
+            }
+          ],
+          "translate": [
+            {},
+            {
+              "time": 0.3667,
+              "x": 471.33,
+              "y": 598.7
+            },
+            {
+              "time": 0.4333,
+              "x": 926.98,
+              "y": 608.43
+            },
+            {
+              "time": 0.4667,
+              "x": 1613.03,
+              "y": 608.43,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333,
+              "x": 1613.03,
+              "y": 608.43
+            }
+          ],
+          "scale": [
+            {},
+            {
+              "time": 0.3667,
+              "x": 2.83
+            },
+            {
+              "time": 0.4333,
+              "x": 8.02,
+              "y": 1.448,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333,
+              "x": 8.02,
+              "y": 1.448
+            }
+          ]
+        },
+        "tongyonganai_yandai": {
+          "rotate": [
+            {
+              "angle": -1.28,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333,
+              "angle": -1.28
+            }
+          ],
+          "translate": [
+            {
+              "x": 357.41,
+              "y": 749.82,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333,
+              "x": 357.41,
+              "y": 749.82
+            }
+          ],
+          "scale": [
+            {
+              "x": -9.711,
+              "y": 1.888,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333,
+              "x": -9.711,
+              "y": 1.888
+            }
+          ]
+        },
+        "root": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333
+            }
+          ]
+        },
+        "zhongxin": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8333
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.0333
+        },
+        {
+          "time": 0.8333
+        }
+      ]
+    }
+  }
+}

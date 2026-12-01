@@ -1,0 +1,140 @@
+{
+  "id": "aeaafa57-ae00-48a0-b659-e70eb8c7f3ff",
+  "bundle": "common",
+  "source": "assets/assets/common/import/ae/aeaafa57-ae00-48a0-b659-e70eb8c7f3ff.json",
+  "original_resource_path": "ui/uiSpine/lhyanwu",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_lhyanwu__common__aeaafa57",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_lhyanwu__common__aeaafa57/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_lhyanwu__common__aeaafa57/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_lhyanwu__common__aeaafa57/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "lhyanwu"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 8,
+  "images_created": 8,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "9a2c667bfc5ad3c2f085f91d15ab9a80e968728dae906c94d2846d089fe2ef84",
+  "original_skeleton_sha256": "bbc02256ebf73af109a129d209c36daae45d6662f9447c61dc234eb90737b5fd",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "3013_sy_00",
+      "size": [
+        130,
+        130
+      ],
+      "rotation": 0,
+      "offset": [
+        44,
+        45
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "3013_sy_01",
+      "size": [
+        130,
+        130
+      ],
+      "rotation": 0,
+      "offset": [
+        23,
+        23
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "3013_sy_02",
+      "size": [
+        130,
+        130
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "3013_sy_03",
+      "size": [
+        130,
+        130
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "3013_sy_04",
+      "size": [
+        130,
+        130
+      ],
+      "rotation": 90,
+      "offset": [
+        7,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "3013_sy_05",
+      "size": [
+        130,
+        130
+      ],
+      "rotation": 90,
+      "offset": [
+        10,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "3013_sy_06",
+      "size": [
+        130,
+        130
+      ],
+      "rotation": 90,
+      "offset": [
+        13,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "3013_sy_07",
+      "size": [
+        130,
+        130
+      ],
+      "rotation": 90,
+      "offset": [
+        15,
+        16
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

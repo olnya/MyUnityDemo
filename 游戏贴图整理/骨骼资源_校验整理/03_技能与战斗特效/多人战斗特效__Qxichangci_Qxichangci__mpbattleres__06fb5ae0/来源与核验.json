@@ -1,0 +1,84 @@
+{
+  "id": "06fb5ae0-6d29-43fd-9eae-c435fc031c25",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/06/06fb5ae0-6d29-43fd-9eae-c435fc031c25.json",
+  "original_resource_path": "Qxichangci/Qxichangci",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qxichangci_Qxichangci__mpbattleres__06fb5ae0",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qxichangci_Qxichangci__mpbattleres__06fb5ae0/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qxichangci_Qxichangci__mpbattleres__06fb5ae0/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qxichangci_Qxichangci__mpbattleres__06fb5ae0/images",
+  "spine_version": "3.8.75",
+  "bones": 5,
+  "slots": 3,
+  "animations": [
+    "QxichangciA",
+    "QxichangciB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "changci_00_00",
+      "attachment_size": [
+        128,
+        64
+      ],
+      "atlas_original": [
+        40,
+        20
+      ]
+    },
+    {
+      "attachment": "changci_00_00",
+      "attachment_size": [
+        128,
+        64
+      ],
+      "atlas_original": [
+        40,
+        20
+      ]
+    },
+    {
+      "attachment": "changci_00_00",
+      "attachment_size": [
+        128,
+        64
+      ],
+      "atlas_original": [
+        40,
+        20
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "a4d96e6b89d39afedeb59c8ace7e58a17eb079cd249f4c8721ef1d32f5649159",
+  "original_skeleton_sha256": "951ef7b80cbf9eebbd3c09c57ada0671406a83c54fefd39af35e5a878dd02433",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "changci_00_00",
+      "size": [
+        40,
+        20
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        5
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

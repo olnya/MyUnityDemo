@@ -1,0 +1,49 @@
+{
+  "id": "9b224f67-2154-40a8-9df5-5c638dcbac8d",
+  "bundle": "plants",
+  "source": "assets/assets/plants/import/9b/9b224f67-2154-40a8-9df5-5c638dcbac8d.json",
+  "original_resource_path": "mogu_zz/mogu_zz",
+  "title": "种植及家园动画",
+  "meaning": "家园、植物、虫害或种植操作的动画，保留原始资源名。",
+  "category": "04_家园种植及宠物",
+  "folder": "04_家园种植及宠物/种植及家园动画__mogu_zz_mogu_zz__plants__9b224f67",
+  "skeleton_file": "04_家园种植及宠物/种植及家园动画__mogu_zz_mogu_zz__plants__9b224f67/导入Spine.json",
+  "atlas_file": "04_家园种植及宠物/种植及家园动画__mogu_zz_mogu_zz__plants__9b224f67/图集.atlas",
+  "images_dir": "04_家园种植及宠物/种植及家园动画__mogu_zz_mogu_zz__plants__9b224f67/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "atk"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "5680cf1b6da0cebf191ae03ad416fe0fdea4df212e6ca53cc157316d237f0927",
+  "original_skeleton_sha256": "5d0a81d8f8b22741d5403ff094431bd917c88ec82f5b5e58aa4ed7a342811c91",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "mgzongzi",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        47,
+        5
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

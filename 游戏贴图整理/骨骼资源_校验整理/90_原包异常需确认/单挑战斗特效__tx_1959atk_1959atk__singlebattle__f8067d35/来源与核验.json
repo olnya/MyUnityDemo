@@ -1,0 +1,2488 @@
+{
+  "id": "f8067d35-b542-4b08-b916-430f8f53cf15",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/f8/f8067d35-b542-4b08-b916-430f8f53cf15.json",
+  "original_resource_path": "tx/1959atk/1959atk",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "90_原包异常需确认/单挑战斗特效__tx_1959atk_1959atk__singlebattle__f8067d35",
+  "skeleton_file": "90_原包异常需确认/单挑战斗特效__tx_1959atk_1959atk__singlebattle__f8067d35/导入Spine.json",
+  "atlas_file": "90_原包异常需确认/单挑战斗特效__tx_1959atk_1959atk__singlebattle__f8067d35/图集.atlas",
+  "images_dir": "90_原包异常需确认/单挑战斗特效__tx_1959atk_1959atk__singlebattle__f8067d35/images",
+  "spine_version": "3.8.79",
+  "bones": 29,
+  "slots": 25,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 56,
+  "images_created": 56,
+  "status": "有异常",
+  "warnings": [
+    {
+      "type": "missing_atlas_regions",
+      "names": [
+        "1059atk_qiege_07"
+      ]
+    }
+  ],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "1059atk_qiege_01",
+      "attachment_size": [
+        512,
+        86
+      ],
+      "atlas_original": [
+        410,
+        69
+      ]
+    },
+    {
+      "attachment": "1059atk_qiege_02",
+      "attachment_size": [
+        512,
+        86
+      ],
+      "atlas_original": [
+        410,
+        69
+      ]
+    },
+    {
+      "attachment": "1059atk_qiege_03",
+      "attachment_size": [
+        512,
+        86
+      ],
+      "atlas_original": [
+        410,
+        69
+      ]
+    },
+    {
+      "attachment": "1059atk_qiege_04",
+      "attachment_size": [
+        512,
+        86
+      ],
+      "atlas_original": [
+        410,
+        69
+      ]
+    },
+    {
+      "attachment": "1059atk_qiege_05",
+      "attachment_size": [
+        512,
+        86
+      ],
+      "atlas_original": [
+        410,
+        69
+      ]
+    },
+    {
+      "attachment": "1059atk_qiege_06",
+      "attachment_size": [
+        512,
+        86
+      ],
+      "atlas_original": [
+        410,
+        69
+      ]
+    },
+    {
+      "attachment": "1140jian_01",
+      "attachment_size": [
+        500,
+        100
+      ],
+      "atlas_original": [
+        400,
+        80
+      ]
+    },
+    {
+      "attachment": "1140jian_02",
+      "attachment_size": [
+        500,
+        100
+      ],
+      "atlas_original": [
+        400,
+        80
+      ]
+    },
+    {
+      "attachment": "1140jian_03",
+      "attachment_size": [
+        500,
+        100
+      ],
+      "atlas_original": [
+        400,
+        80
+      ]
+    },
+    {
+      "attachment": "1140jian_04",
+      "attachment_size": [
+        500,
+        100
+      ],
+      "atlas_original": [
+        400,
+        80
+      ]
+    },
+    {
+      "attachment": "1140jian_05",
+      "attachment_size": [
+        500,
+        100
+      ],
+      "atlas_original": [
+        400,
+        80
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_01",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_02",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_03",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_04",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_05",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_06",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_07",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_08",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_09",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_10",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_01",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_02",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_03",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_04",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_05",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_06",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_07",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_08",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_09",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_10",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_01",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_02",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_03",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_04",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_05",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_06",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_07",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_08",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_09",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_10",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_01",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_02",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_03",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_04",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_05",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_06",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_07",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_08",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_09",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_10",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_01",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_02",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_03",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_04",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_05",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_06",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_07",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_08",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_09",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_10",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_01",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_02",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_03",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_04",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_05",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_06",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_07",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_08",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_09",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_10",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_01",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_02",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_03",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_04",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_05",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_06",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_07",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_08",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_09",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_cr1_10",
+      "attachment_size": [
+        95,
+        59
+      ],
+      "atlas_original": [
+        76,
+        47
+      ]
+    },
+    {
+      "attachment": "1959atk_xuedi_01",
+      "attachment_size": [
+        32,
+        128
+      ],
+      "atlas_original": [
+        26,
+        102
+      ]
+    },
+    {
+      "attachment": "laolq_00047",
+      "attachment_size": [
+        318,
+        256
+      ],
+      "atlas_original": [
+        254,
+        205
+      ]
+    },
+    {
+      "attachment": "laolq_00048",
+      "attachment_size": [
+        318,
+        256
+      ],
+      "atlas_original": [
+        254,
+        205
+      ]
+    },
+    {
+      "attachment": "huahua_01",
+      "attachment_size": [
+        52,
+        53
+      ],
+      "atlas_original": [
+        42,
+        42
+      ]
+    },
+    {
+      "attachment": "huahua_02",
+      "attachment_size": [
+        52,
+        53
+      ],
+      "atlas_original": [
+        42,
+        42
+      ]
+    },
+    {
+      "attachment": "huahua_03",
+      "attachment_size": [
+        52,
+        53
+      ],
+      "atlas_original": [
+        42,
+        42
+      ]
+    },
+    {
+      "attachment": "huahua_04",
+      "attachment_size": [
+        52,
+        53
+      ],
+      "atlas_original": [
+        42,
+        42
+      ]
+    },
+    {
+      "attachment": "huahua_05",
+      "attachment_size": [
+        52,
+        53
+      ],
+      "atlas_original": [
+        42,
+        42
+      ]
+    },
+    {
+      "attachment": "lieguang_03",
+      "attachment_size": [
+        53,
+        180
+      ],
+      "atlas_original": [
+        42,
+        144
+      ]
+    },
+    {
+      "attachment": "lieguang_04",
+      "attachment_size": [
+        53,
+        180
+      ],
+      "atlas_original": [
+        42,
+        144
+      ]
+    },
+    {
+      "attachment": "lieguang_05",
+      "attachment_size": [
+        53,
+        180
+      ],
+      "atlas_original": [
+        42,
+        144
+      ]
+    },
+    {
+      "attachment": "lieguang_06",
+      "attachment_size": [
+        53,
+        180
+      ],
+      "atlas_original": [
+        42,
+        144
+      ]
+    },
+    {
+      "attachment": "lieguang_07",
+      "attachment_size": [
+        53,
+        180
+      ],
+      "atlas_original": [
+        42,
+        144
+      ]
+    },
+    {
+      "attachment": "lieguang_08",
+      "attachment_size": [
+        53,
+        180
+      ],
+      "atlas_original": [
+        42,
+        144
+      ]
+    },
+    {
+      "attachment": "szd_daog_01",
+      "attachment_size": [
+        512,
+        512
+      ],
+      "atlas_original": [
+        410,
+        410
+      ]
+    },
+    {
+      "attachment": "szd_daog_02",
+      "attachment_size": [
+        512,
+        512
+      ],
+      "atlas_original": [
+        410,
+        410
+      ]
+    },
+    {
+      "attachment": "szd_daog_03",
+      "attachment_size": [
+        512,
+        512
+      ],
+      "atlas_original": [
+        410,
+        410
+      ]
+    },
+    {
+      "attachment": "szd_daog_04",
+      "attachment_size": [
+        512,
+        512
+      ],
+      "atlas_original": [
+        410,
+        410
+      ]
+    },
+    {
+      "attachment": "szd_daog_05",
+      "attachment_size": [
+        512,
+        512
+      ],
+      "atlas_original": [
+        410,
+        410
+      ]
+    },
+    {
+      "attachment": "jianxhci_00",
+      "attachment_size": [
+        150,
+        225
+      ],
+      "atlas_original": [
+        120,
+        180
+      ]
+    },
+    {
+      "attachment": "jianxhci_01",
+      "attachment_size": [
+        150,
+        225
+      ],
+      "atlas_original": [
+        120,
+        180
+      ]
+    },
+    {
+      "attachment": "jianxhci_02",
+      "attachment_size": [
+        150,
+        225
+      ],
+      "atlas_original": [
+        120,
+        180
+      ]
+    },
+    {
+      "attachment": "jianxhci_03",
+      "attachment_size": [
+        150,
+        225
+      ],
+      "atlas_original": [
+        120,
+        180
+      ]
+    },
+    {
+      "attachment": "jianxhci_00",
+      "attachment_size": [
+        150,
+        225
+      ],
+      "atlas_original": [
+        120,
+        180
+      ]
+    },
+    {
+      "attachment": "jianxhci_01",
+      "attachment_size": [
+        150,
+        225
+      ],
+      "atlas_original": [
+        120,
+        180
+      ]
+    },
+    {
+      "attachment": "jianxhci_02",
+      "attachment_size": [
+        150,
+        225
+      ],
+      "atlas_original": [
+        120,
+        180
+      ]
+    },
+    {
+      "attachment": "jianxhci_03",
+      "attachment_size": [
+        150,
+        225
+      ],
+      "atlas_original": [
+        120,
+        180
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_01",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_02",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_03",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_04",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_05",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_00",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_01",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_02",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_03",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_04",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_05",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_00",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_01",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_02",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_03",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_04",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_05",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_01",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_02",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_03",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_04",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_05",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_01",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_02",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_03",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_04",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_05",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_01",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_02",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_03",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_04",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_05",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_01",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_02",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_03",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_04",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_05",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_01",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_02",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_03",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_04",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "texiao/xuejian_05",
+      "attachment_size": [
+        320,
+        128
+      ],
+      "atlas_original": [
+        256,
+        102
+      ]
+    },
+    {
+      "attachment": "zhakai_gedang_tex2_01",
+      "attachment_size": [
+        300,
+        256
+      ],
+      "atlas_original": [
+        240,
+        205
+      ]
+    },
+    {
+      "attachment": "zhakai_gedang_tex2_02",
+      "attachment_size": [
+        300,
+        256
+      ],
+      "atlas_original": [
+        240,
+        205
+      ]
+    },
+    {
+      "attachment": "zhakai_gedang_tex2_03",
+      "attachment_size": [
+        300,
+        256
+      ],
+      "atlas_original": [
+        240,
+        205
+      ]
+    },
+    {
+      "attachment": "zhakai_gedang_tex2_04",
+      "attachment_size": [
+        300,
+        256
+      ],
+      "atlas_original": [
+        240,
+        205
+      ]
+    },
+    {
+      "attachment": "zhakai_gedang_tex2_05",
+      "attachment_size": [
+        300,
+        256
+      ],
+      "atlas_original": [
+        240,
+        205
+      ]
+    },
+    {
+      "attachment": "zhakai_gedang_tex2_06",
+      "attachment_size": [
+        300,
+        256
+      ],
+      "atlas_original": [
+        240,
+        205
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "c8256866bdf16ca06c5986bc3725a24f02ead2179e4537c6458749511b445790",
+  "original_skeleton_sha256": "a4cc7a3646619240c639d243584365926d9878421914754d1c9f2a50240b771f",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "1059atk_qiege_01",
+      "size": [
+        410,
+        69
+      ],
+      "rotation": 90,
+      "offset": [
+        47,
+        18
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1059atk_qiege_02",
+      "size": [
+        410,
+        69
+      ],
+      "rotation": 0,
+      "offset": [
+        16,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1059atk_qiege_03",
+      "size": [
+        410,
+        69
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1059atk_qiege_04",
+      "size": [
+        410,
+        69
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        21
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1059atk_qiege_05",
+      "size": [
+        410,
+        69
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        30
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1059atk_qiege_06",
+      "size": [
+        410,
+        69
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        30
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1140jian_01",
+      "size": [
+        400,
+        80
+      ],
+      "rotation": 0,
+      "offset": [
+        19,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1140jian_02",
+      "size": [
+        400,
+        80
+      ],
+      "rotation": 0,
+      "offset": [
+        30,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1140jian_03",
+      "size": [
+        400,
+        80
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1140jian_04",
+      "size": [
+        400,
+        80
+      ],
+      "rotation": 90,
+      "offset": [
+        20,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1140jian_05",
+      "size": [
+        400,
+        80
+      ],
+      "rotation": 0,
+      "offset": [
+        48,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1959atk_cr1_01",
+      "size": [
+        76,
+        47
+      ],
+      "rotation": 0,
+      "offset": [
+        18,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1959atk_cr1_02",
+      "size": [
+        76,
+        47
+      ],
+      "rotation": 0,
+      "offset": [
+        14,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1959atk_cr1_03",
+      "size": [
+        76,
+        47
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1959atk_cr1_04",
+      "size": [
+        76,
+        47
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1959atk_cr1_05",
+      "size": [
+        76,
+        47
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1959atk_cr1_06",
+      "size": [
+        76,
+        47
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1959atk_cr1_07",
+      "size": [
+        76,
+        47
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1959atk_cr1_08",
+      "size": [
+        76,
+        47
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1959atk_cr1_09",
+      "size": [
+        76,
+        47
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1959atk_cr1_10",
+      "size": [
+        76,
+        47
+      ],
+      "rotation": 0,
+      "offset": [
+        11,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1959atk_xuedi_01",
+      "size": [
+        26,
+        102
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "huahua_01",
+      "size": [
+        42,
+        42
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "huahua_02",
+      "size": [
+        42,
+        42
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "huahua_03",
+      "size": [
+        42,
+        42
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "huahua_04",
+      "size": [
+        42,
+        42
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "huahua_05",
+      "size": [
+        42,
+        42
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jianxhci_00",
+      "size": [
+        120,
+        180
+      ],
+      "rotation": 0,
+      "offset": [
+        32,
+        20
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jianxhci_01",
+      "size": [
+        120,
+        180
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jianxhci_02",
+      "size": [
+        120,
+        180
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jianxhci_03",
+      "size": [
+        120,
+        180
+      ],
+      "rotation": 90,
+      "offset": [
+        7,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "laolq_00047",
+      "size": [
+        254,
+        205
+      ],
+      "rotation": 0,
+      "offset": [
+        51,
+        85
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "laolq_00048",
+      "size": [
+        254,
+        205
+      ],
+      "rotation": 90,
+      "offset": [
+        53,
+        86
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "lieguang_03",
+      "size": [
+        42,
+        144
+      ],
+      "rotation": 0,
+      "offset": [
+        18,
+        22
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "lieguang_04",
+      "size": [
+        42,
+        144
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        29
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "lieguang_05",
+      "size": [
+        42,
+        144
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "lieguang_06",
+      "size": [
+        42,
+        144
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "lieguang_07",
+      "size": [
+        42,
+        144
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "lieguang_08",
+      "size": [
+        42,
+        144
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        47
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "szd_daog_01",
+      "size": [
+        410,
+        410
+      ],
+      "rotation": 0,
+      "offset": [
+        29,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "szd_daog_02",
+      "size": [
+        410,
+        410
+      ],
+      "rotation": 0,
+      "offset": [
+        24,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "szd_daog_03",
+      "size": [
+        410,
+        410
+      ],
+      "rotation": 0,
+      "offset": [
+        147,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "szd_daog_04",
+      "size": [
+        410,
+        410
+      ],
+      "rotation": 0,
+      "offset": [
+        213,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "szd_daog_05",
+      "size": [
+        410,
+        410
+      ],
+      "rotation": 0,
+      "offset": [
+        266,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xuejian_00",
+      "size": [
+        256,
+        102
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xuejian_01",
+      "size": [
+        256,
+        102
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xuejian_02",
+      "size": [
+        256,
+        102
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xuejian_03",
+      "size": [
+        256,
+        102
+      ],
+      "rotation": 0,
+      "offset": [
+        16,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xuejian_04",
+      "size": [
+        256,
+        102
+      ],
+      "rotation": 90,
+      "offset": [
+        15,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xuejian_05",
+      "size": [
+        256,
+        102
+      ],
+      "rotation": 90,
+      "offset": [
+        16,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhakai_gedang_tex2_01",
+      "size": [
+        240,
+        205
+      ],
+      "rotation": 0,
+      "offset": [
+        69,
+        58
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhakai_gedang_tex2_02",
+      "size": [
+        240,
+        205
+      ],
+      "rotation": 0,
+      "offset": [
+        60,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhakai_gedang_tex2_03",
+      "size": [
+        240,
+        205
+      ],
+      "rotation": 90,
+      "offset": [
+        36,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhakai_gedang_tex2_04",
+      "size": [
+        240,
+        205
+      ],
+      "rotation": 90,
+      "offset": [
+        10,
+        18
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhakai_gedang_tex2_05",
+      "size": [
+        240,
+        205
+      ],
+      "rotation": 0,
+      "offset": [
+        53,
+        22
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhakai_gedang_tex2_06",
+      "size": [
+        240,
+        205
+      ],
+      "rotation": 90,
+      "offset": [
+        64,
+        25
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

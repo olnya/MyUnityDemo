@@ -1,0 +1,193 @@
+{
+  "id": "d557cfe6-9ea1-4ec1-9db6-b20176376f39",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/d5/d557cfe6-9ea1-4ec1-9db6-b20176376f39.json",
+  "original_resource_path": "Qpotianzhan/Qpotianzhan",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qpotianzhan_Qpotianzhan__mpbattleres__d557cfe6",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qpotianzhan_Qpotianzhan__mpbattleres__d557cfe6/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qpotianzhan_Qpotianzhan__mpbattleres__d557cfe6/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qpotianzhan_Qpotianzhan__mpbattleres__d557cfe6/images",
+  "spine_version": "3.8.79",
+  "bones": 6,
+  "slots": 2,
+  "animations": [
+    "QpotianzhanA",
+    "QpotianzhanB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 12,
+  "images_created": 12,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "11423ed2792fc04a7a540037afee15b83414d7e060f5d01462f744cf70d85ff8",
+  "original_skeleton_sha256": "982fd226569a95bac50d658d1fbe3ae1866bb63db28c2c54c19b9fc8b070fd95",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "1_00033",
+      "size": [
+        288,
+        218
+      ],
+      "rotation": 0,
+      "offset": [
+        60,
+        40
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1_00034",
+      "size": [
+        288,
+        218
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1_00036",
+      "size": [
+        288,
+        218
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        28
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1_00038",
+      "size": [
+        288,
+        218
+      ],
+      "rotation": 0,
+      "offset": [
+        87,
+        34
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1_00039",
+      "size": [
+        288,
+        218
+      ],
+      "rotation": 0,
+      "offset": [
+        92,
+        35
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "acg_00050",
+      "size": [
+        512,
+        512
+      ],
+      "rotation": 0,
+      "offset": [
+        101,
+        98
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "acg_00051",
+      "size": [
+        512,
+        512
+      ],
+      "rotation": 0,
+      "offset": [
+        51,
+        42
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "acg_00052",
+      "size": [
+        512,
+        512
+      ],
+      "rotation": 0,
+      "offset": [
+        28,
+        33
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "acg_00053",
+      "size": [
+        512,
+        512
+      ],
+      "rotation": 0,
+      "offset": [
+        46,
+        33
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "acg_00054",
+      "size": [
+        512,
+        512
+      ],
+      "rotation": 90,
+      "offset": [
+        54,
+        45
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "acg_00055",
+      "size": [
+        512,
+        512
+      ],
+      "rotation": 0,
+      "offset": [
+        87,
+        60
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "acg_00056",
+      "size": [
+        512,
+        512
+      ],
+      "rotation": 0,
+      "offset": [
+        86,
+        35
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

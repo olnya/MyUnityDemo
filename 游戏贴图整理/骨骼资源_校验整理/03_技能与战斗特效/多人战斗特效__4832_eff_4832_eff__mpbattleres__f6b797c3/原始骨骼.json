@@ -1,0 +1,78 @@
+{
+  "skeleton": {
+    "hash": "jbqcFdhsHh2UYcJmUhIGldRxHZg",
+    "spine": "3.8.79",
+    "x": -158,
+    "y": -158,
+    "width": 318,
+    "height": 318,
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "taiji",
+      "parent": "root",
+      "scaleX": 2,
+      "scaleY": 2
+    }
+  ],
+  "slots": [
+    {
+      "name": "quan_00015",
+      "bone": "taiji",
+      "attachment": "quan_00015"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "quan_00015": {
+          "quan_00015": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 159,
+            "height": 159
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "1": {
+      "slots": {
+        "quan_00015": {
+          "attachment": [
+            {
+              "name": "quan_00015"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "taiji": {
+          "rotate": [
+            {},
+            {
+              "time": 2,
+              "angle": 180
+            },
+            {
+              "time": 4
+            }
+          ],
+          "translate": [
+            {
+              "x": -130,
+              "y": 150
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "id": "d2999b5f-695d-40c3-9cf1-e626f363d967",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/d2/d2999b5f-695d-40c3-9cf1-e626f363d967.json",
+  "original_resource_path": "Tyanmu/Tyanmu",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Tyanmu_Tyanmu__mpbattleres__d2999b5f",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Tyanmu_Tyanmu__mpbattleres__d2999b5f/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Tyanmu_Tyanmu__mpbattleres__d2999b5f/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Tyanmu_Tyanmu__mpbattleres__d2999b5f/images",
+  "spine_version": "3.8.75",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "TyanmuA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 4,
+  "images_created": 4,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "shouji0001",
+      "attachment_size": [
+        180,
+        100
+      ],
+      "atlas_original": [
+        56,
+        31
+      ]
+    },
+    {
+      "attachment": "shouji0002",
+      "attachment_size": [
+        180,
+        100
+      ],
+      "atlas_original": [
+        56,
+        31
+      ]
+    },
+    {
+      "attachment": "shouji0003",
+      "attachment_size": [
+        180,
+        100
+      ],
+      "atlas_original": [
+        56,
+        31
+      ]
+    },
+    {
+      "attachment": "shouji0004",
+      "attachment_size": [
+        180,
+        100
+      ],
+      "atlas_original": [
+        56,
+        31
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "3adbe02ad748251ec502b7e51bffd05e8d31a79f6c7f06de81dd98b79ba3b1d4",
+  "original_skeleton_sha256": "c06df2592beacd7658b828bcae434d3c6cff2ecf19b5852ec10d954d8b4f30d7",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "shouji0001",
+      "size": [
+        56,
+        31
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shouji0002",
+      "size": [
+        56,
+        31
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shouji0003",
+      "size": [
+        56,
+        31
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shouji0004",
+      "size": [
+        56,
+        31
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        7
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

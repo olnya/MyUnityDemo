@@ -1,0 +1,112 @@
+{
+  "skeleton": {
+    "hash": "Q5+wQideXs7VTX3ElgcTjPJFRBQ=",
+    "spine": "3.8.75",
+    "x": -54,
+    "y": -54.5,
+    "width": 110,
+    "height": 127,
+    "images": "",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root"
+    },
+    {
+      "name": "bone2",
+      "parent": "bone",
+      "length": 145,
+      "rotation": 90
+    }
+  ],
+  "slots": [
+    {
+      "name": "jiutanzi2",
+      "bone": "bone2",
+      "attachment": "jiutanzi"
+    },
+    {
+      "name": "jiutanzi",
+      "bone": "root"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "jiutanzi2": {
+          "jiutanzi": {
+            "x": 9,
+            "y": -1,
+            "rotation": -90,
+            "width": 110,
+            "height": 127
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "TjiutanzA": {
+      "slots": {
+        "jiutanzi": {
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 0.3333,
+              "name": null
+            }
+          ]
+        },
+        "jiutanzi2": {
+          "attachment": [
+            {
+              "name": "jiutanzi"
+            },
+            {
+              "time": 0.3333,
+              "name": "jiutanzi"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone2": {
+          "rotate": [
+            {},
+            {
+              "time": 0.1667,
+              "angle": -180.93
+            },
+            {
+              "time": 0.3333,
+              "angle": -4.27
+            }
+          ],
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {}
+          ],
+          "shear": [
+            {}
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.3333
+        }
+      ]
+    }
+  }
+}

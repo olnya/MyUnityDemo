@@ -1,0 +1,349 @@
+{
+  "id": "a111c001-37ed-490b-98ac-8dc3ed12ba51",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/a1/a111c001-37ed-490b-98ac-8dc3ed12ba51.json",
+  "original_resource_path": "tx/115301001atk/115301001atk",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_115301001atk_115301001atk__singlebattle__a111c001",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_115301001atk_115301001atk__singlebattle__a111c001/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_115301001atk_115301001atk__singlebattle__a111c001/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_115301001atk_115301001atk__singlebattle__a111c001/images",
+  "spine_version": "3.8.79",
+  "bones": 3,
+  "slots": 2,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 13,
+  "images_created": 13,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "1153_gd2_18",
+      "attachment_size": [
+        570,
+        380
+      ],
+      "atlas_original": [
+        342,
+        228
+      ]
+    },
+    {
+      "attachment": "1153_gd2_19",
+      "attachment_size": [
+        570,
+        380
+      ],
+      "atlas_original": [
+        342,
+        228
+      ]
+    },
+    {
+      "attachment": "1153_gd2_20",
+      "attachment_size": [
+        570,
+        380
+      ],
+      "atlas_original": [
+        342,
+        228
+      ]
+    },
+    {
+      "attachment": "1153_gd2_21",
+      "attachment_size": [
+        570,
+        380
+      ],
+      "atlas_original": [
+        342,
+        228
+      ]
+    },
+    {
+      "attachment": "1153_gd2_22",
+      "attachment_size": [
+        570,
+        380
+      ],
+      "atlas_original": [
+        342,
+        228
+      ]
+    },
+    {
+      "attachment": "1153_gd2_23",
+      "attachment_size": [
+        570,
+        380
+      ],
+      "atlas_original": [
+        342,
+        228
+      ]
+    },
+    {
+      "attachment": "1153_gd2_24",
+      "attachment_size": [
+        570,
+        380
+      ],
+      "atlas_original": [
+        342,
+        228
+      ]
+    },
+    {
+      "attachment": "1153_gd_01",
+      "attachment_size": [
+        450,
+        413
+      ],
+      "atlas_original": [
+        270,
+        248
+      ]
+    },
+    {
+      "attachment": "1153_gd_02",
+      "attachment_size": [
+        450,
+        413
+      ],
+      "atlas_original": [
+        270,
+        248
+      ]
+    },
+    {
+      "attachment": "1153_gd_04",
+      "attachment_size": [
+        450,
+        413
+      ],
+      "atlas_original": [
+        270,
+        248
+      ]
+    },
+    {
+      "attachment": "1153_gd_05",
+      "attachment_size": [
+        450,
+        413
+      ],
+      "atlas_original": [
+        270,
+        248
+      ]
+    },
+    {
+      "attachment": "1153_gd_07",
+      "attachment_size": [
+        450,
+        413
+      ],
+      "atlas_original": [
+        270,
+        248
+      ]
+    },
+    {
+      "attachment": "1153_gd_08",
+      "attachment_size": [
+        450,
+        413
+      ],
+      "atlas_original": [
+        270,
+        248
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "5c5431bdce5112242d58c01a174894fbd174bef3da7d6b6ad904df8a8eacd6b8",
+  "original_skeleton_sha256": "9ddb3a41f3f3b552e39e4a95601af9d47ee4efe8ce8f576f8634aca07e35b671",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "1153_gd2_18",
+      "size": [
+        342,
+        228
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1153_gd2_19",
+      "size": [
+        342,
+        228
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1153_gd2_20",
+      "size": [
+        342,
+        228
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1153_gd2_21",
+      "size": [
+        342,
+        228
+      ],
+      "rotation": 0,
+      "offset": [
+        30,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1153_gd2_22",
+      "size": [
+        342,
+        228
+      ],
+      "rotation": 0,
+      "offset": [
+        109,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1153_gd2_23",
+      "size": [
+        342,
+        228
+      ],
+      "rotation": 0,
+      "offset": [
+        117,
+        25
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1153_gd2_24",
+      "size": [
+        342,
+        228
+      ],
+      "rotation": 0,
+      "offset": [
+        124,
+        25
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1153_gd_01",
+      "size": [
+        270,
+        248
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1153_gd_02",
+      "size": [
+        270,
+        248
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1153_gd_04",
+      "size": [
+        270,
+        248
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1153_gd_05",
+      "size": [
+        270,
+        248
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1153_gd_07",
+      "size": [
+        270,
+        248
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "1153_gd_08",
+      "size": [
+        270,
+        248
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        7
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "726c4c6b-27e2-48b4-9729-d08fcb8c175e",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/72/726c4c6b-27e2-48b4-9729-d08fcb8c175e.json",
+  "original_resource_path": "Tfeizhen/Tfeizhen",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Tfeizhen_Tfeizhen__mpbattleres__726c4c6b",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Tfeizhen_Tfeizhen__mpbattleres__726c4c6b/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Tfeizhen_Tfeizhen__mpbattleres__726c4c6b/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Tfeizhen_Tfeizhen__mpbattleres__726c4c6b/images",
+  "spine_version": "3.8.75",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "TfeizhenA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "ffz",
+      "attachment_size": [
+        30,
+        65
+      ],
+      "atlas_original": [
+        10,
+        22
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "55d6229e66ef0312d45226835961b7524470e94609ef9301fca83db8b2041360",
+  "original_skeleton_sha256": "0cadf84eb5789f736417efc6b7bbcc300a8363b45bb1fd0152fe8349bc15cb1d",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "ffz",
+      "size": [
+        10,
+        22
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

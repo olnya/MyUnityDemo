@@ -1,0 +1,493 @@
+{
+  "id": "4dca5bc2-f18f-41f1-8168-4f6d412abab7",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/4d/4dca5bc2-f18f-41f1-8168-4f6d412abab7.json",
+  "original_resource_path": "tx/Pidaitx3/Pidaitx3",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_Pidaitx3_Pidaitx3__singlebattle__4dca5bc2",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_Pidaitx3_Pidaitx3__singlebattle__4dca5bc2/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_Pidaitx3_Pidaitx3__singlebattle__4dca5bc2/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_Pidaitx3_Pidaitx3__singlebattle__4dca5bc2/images",
+  "spine_version": "3.8.79",
+  "bones": 8,
+  "slots": 5,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 19,
+  "images_created": 19,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "bian_canyin2g",
+      "attachment_size": [
+        459,
+        234
+      ],
+      "atlas_original": [
+        184,
+        94
+      ]
+    },
+    {
+      "attachment": "bian_common2_00",
+      "attachment_size": [
+        342,
+        512
+      ],
+      "atlas_original": [
+        137,
+        205
+      ]
+    },
+    {
+      "attachment": "bian_common2_01",
+      "attachment_size": [
+        342,
+        512
+      ],
+      "atlas_original": [
+        137,
+        205
+      ]
+    },
+    {
+      "attachment": "bian_common2_02",
+      "attachment_size": [
+        342,
+        512
+      ],
+      "atlas_original": [
+        137,
+        205
+      ]
+    },
+    {
+      "attachment": "bian_common2_03",
+      "attachment_size": [
+        342,
+        512
+      ],
+      "atlas_original": [
+        137,
+        205
+      ]
+    },
+    {
+      "attachment": "bian_common2_04",
+      "attachment_size": [
+        342,
+        512
+      ],
+      "atlas_original": [
+        137,
+        205
+      ]
+    },
+    {
+      "attachment": "bian_common2_05",
+      "attachment_size": [
+        342,
+        512
+      ],
+      "atlas_original": [
+        137,
+        205
+      ]
+    },
+    {
+      "attachment": "bian_pugong0101_00017",
+      "attachment_size": [
+        270,
+        160
+      ],
+      "atlas_original": [
+        108,
+        64
+      ]
+    },
+    {
+      "attachment": "bian_pugong0101_00019",
+      "attachment_size": [
+        270,
+        160
+      ],
+      "atlas_original": [
+        108,
+        64
+      ]
+    },
+    {
+      "attachment": "bian_pugong0101_00021",
+      "attachment_size": [
+        270,
+        160
+      ],
+      "atlas_original": [
+        108,
+        64
+      ]
+    },
+    {
+      "attachment": "bianfx_yan0001",
+      "attachment_size": [
+        210,
+        120
+      ],
+      "atlas_original": [
+        84,
+        48
+      ]
+    },
+    {
+      "attachment": "bianfx_yan0002",
+      "attachment_size": [
+        210,
+        120
+      ],
+      "atlas_original": [
+        84,
+        48
+      ]
+    },
+    {
+      "attachment": "bianfx_yan0003",
+      "attachment_size": [
+        210,
+        120
+      ],
+      "atlas_original": [
+        84,
+        48
+      ]
+    },
+    {
+      "attachment": "bianfx_yan0004",
+      "attachment_size": [
+        210,
+        120
+      ],
+      "atlas_original": [
+        84,
+        48
+      ]
+    },
+    {
+      "attachment": "bianfx_yan0005",
+      "attachment_size": [
+        210,
+        120
+      ],
+      "atlas_original": [
+        84,
+        48
+      ]
+    },
+    {
+      "attachment": "bianfx_yan0006",
+      "attachment_size": [
+        210,
+        120
+      ],
+      "atlas_original": [
+        84,
+        48
+      ]
+    },
+    {
+      "attachment": "bianlzzz_00009",
+      "attachment_size": [
+        512,
+        228
+      ],
+      "atlas_original": [
+        205,
+        91
+      ]
+    },
+    {
+      "attachment": "bianlzzz_00010",
+      "attachment_size": [
+        512,
+        228
+      ],
+      "atlas_original": [
+        205,
+        91
+      ]
+    },
+    {
+      "attachment": "bianlzzz_00011",
+      "attachment_size": [
+        512,
+        228
+      ],
+      "atlas_original": [
+        205,
+        91
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "227da01afaa70a1b29cdef959ac9523c40d37bf319d34327ba6b1c99ee4147c8",
+  "original_skeleton_sha256": "85567804a714b26e56c0a6c0b42686e987383f288ca10538e02063381d089080",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "bian_canyin2g",
+      "size": [
+        184,
+        94
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bian_common2_00",
+      "size": [
+        137,
+        205
+      ],
+      "rotation": 90,
+      "offset": [
+        28,
+        46
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bian_common2_01",
+      "size": [
+        137,
+        205
+      ],
+      "rotation": 90,
+      "offset": [
+        18,
+        27
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bian_common2_02",
+      "size": [
+        137,
+        205
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bian_common2_03",
+      "size": [
+        137,
+        205
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bian_common2_04",
+      "size": [
+        137,
+        205
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bian_common2_05",
+      "size": [
+        137,
+        205
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bian_pugong0101_00017",
+      "size": [
+        108,
+        64
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bian_pugong0101_00019",
+      "size": [
+        108,
+        64
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bian_pugong0101_00021",
+      "size": [
+        108,
+        64
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        20
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bianfx_yan0001",
+      "size": [
+        84,
+        48
+      ],
+      "rotation": 90,
+      "offset": [
+        27,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bianfx_yan0002",
+      "size": [
+        84,
+        48
+      ],
+      "rotation": 90,
+      "offset": [
+        16,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bianfx_yan0003",
+      "size": [
+        84,
+        48
+      ],
+      "rotation": 0,
+      "offset": [
+        18,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bianfx_yan0004",
+      "size": [
+        84,
+        48
+      ],
+      "rotation": 90,
+      "offset": [
+        18,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bianfx_yan0005",
+      "size": [
+        84,
+        48
+      ],
+      "rotation": 90,
+      "offset": [
+        14,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bianfx_yan0006",
+      "size": [
+        84,
+        48
+      ],
+      "rotation": 90,
+      "offset": [
+        11,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bianlzzz_00009",
+      "size": [
+        205,
+        91
+      ],
+      "rotation": 90,
+      "offset": [
+        25,
+        15
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bianlzzz_00010",
+      "size": [
+        205,
+        91
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "bianlzzz_00011",
+      "size": [
+        205,
+        91
+      ],
+      "rotation": 90,
+      "offset": [
+        4,
+        10
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

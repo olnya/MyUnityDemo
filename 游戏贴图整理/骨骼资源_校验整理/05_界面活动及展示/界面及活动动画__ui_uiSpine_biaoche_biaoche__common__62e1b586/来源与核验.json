@@ -1,0 +1,787 @@
+{
+  "id": "62e1b586-e2ed-4c4f-b75f-27a45de46edd",
+  "bundle": "common",
+  "source": "assets/assets/common/import/62/62e1b586-e2ed-4c4f-b75f-27a45de46edd.json",
+  "original_resource_path": "ui/uiSpine/biaoche/biaoche",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_biaoche_biaoche__common__62e1b586",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_biaoche_biaoche__common__62e1b586/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_biaoche_biaoche__common__62e1b586/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_biaoche_biaoche__common__62e1b586/images",
+  "spine_version": "3.8.79",
+  "bones": 16,
+  "slots": 14,
+  "animations": [
+    "b_running",
+    "b_standing",
+    "c_running",
+    "c_standing",
+    "z_running",
+    "z_standing"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 26,
+  "images_created": 26,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "B_biaoche",
+      "attachment_size": [
+        342,
+        525
+      ],
+      "atlas_original": [
+        103,
+        158
+      ]
+    },
+    {
+      "attachment": "B_biaoma",
+      "attachment_size": [
+        170,
+        291
+      ],
+      "atlas_original": [
+        51,
+        87
+      ]
+    },
+    {
+      "attachment": "Z_biaoma1",
+      "attachment_size": [
+        233,
+        407
+      ],
+      "atlas_original": [
+        70,
+        122
+      ]
+    },
+    {
+      "attachment": "Z_biaoma2",
+      "attachment_size": [
+        301,
+        366
+      ],
+      "atlas_original": [
+        90,
+        110
+      ]
+    },
+    {
+      "attachment": "biaoche",
+      "attachment_size": [
+        480,
+        412
+      ],
+      "atlas_original": [
+        144,
+        124
+      ]
+    },
+    {
+      "attachment": "biaochelun",
+      "attachment_size": [
+        185,
+        185
+      ],
+      "atlas_original": [
+        56,
+        56
+      ]
+    },
+    {
+      "attachment": "biaochema1",
+      "attachment_size": [
+        372,
+        439
+      ],
+      "atlas_original": [
+        112,
+        132
+      ]
+    },
+    {
+      "attachment": "biaochema2",
+      "attachment_size": [
+        440,
+        329
+      ],
+      "atlas_original": [
+        132,
+        99
+      ]
+    },
+    {
+      "attachment": "biaochema3",
+      "attachment_size": [
+        97,
+        47
+      ],
+      "atlas_original": [
+        29,
+        14
+      ]
+    },
+    {
+      "attachment": "biaochema4",
+      "attachment_size": [
+        66,
+        45
+      ],
+      "atlas_original": [
+        20,
+        14
+      ]
+    },
+    {
+      "attachment": "biaocmati1",
+      "attachment_size": [
+        63,
+        94
+      ],
+      "atlas_original": [
+        19,
+        28
+      ]
+    },
+    {
+      "attachment": "biaocmati2",
+      "attachment_size": [
+        104,
+        46
+      ],
+      "atlas_original": [
+        31,
+        14
+      ]
+    },
+    {
+      "attachment": "matixian1",
+      "attachment_size": [
+        318,
+        119
+      ],
+      "atlas_original": [
+        95,
+        36
+      ]
+    },
+    {
+      "attachment": "matixian2",
+      "attachment_size": [
+        318,
+        119
+      ],
+      "atlas_original": [
+        95,
+        36
+      ]
+    },
+    {
+      "attachment": "matiyanchen",
+      "attachment_size": [
+        256,
+        256
+      ],
+      "atlas_original": [
+        77,
+        77
+      ]
+    },
+    {
+      "attachment": "piao_000",
+      "attachment_size": [
+        254,
+        191
+      ],
+      "atlas_original": [
+        76,
+        57
+      ]
+    },
+    {
+      "attachment": "piao_005",
+      "attachment_size": [
+        254,
+        191
+      ],
+      "atlas_original": [
+        76,
+        57
+      ]
+    },
+    {
+      "attachment": "piao_010",
+      "attachment_size": [
+        254,
+        191
+      ],
+      "atlas_original": [
+        76,
+        57
+      ]
+    },
+    {
+      "attachment": "piao_015",
+      "attachment_size": [
+        254,
+        191
+      ],
+      "atlas_original": [
+        76,
+        57
+      ]
+    },
+    {
+      "attachment": "piao_020",
+      "attachment_size": [
+        254,
+        191
+      ],
+      "atlas_original": [
+        76,
+        57
+      ]
+    },
+    {
+      "attachment": "piao_025",
+      "attachment_size": [
+        254,
+        191
+      ],
+      "atlas_original": [
+        76,
+        57
+      ]
+    },
+    {
+      "attachment": "piao_030",
+      "attachment_size": [
+        254,
+        191
+      ],
+      "atlas_original": [
+        76,
+        57
+      ]
+    },
+    {
+      "attachment": "piao_035",
+      "attachment_size": [
+        254,
+        191
+      ],
+      "atlas_original": [
+        76,
+        57
+      ]
+    },
+    {
+      "attachment": "piao_040",
+      "attachment_size": [
+        254,
+        191
+      ],
+      "atlas_original": [
+        76,
+        57
+      ]
+    },
+    {
+      "attachment": "piao_045",
+      "attachment_size": [
+        254,
+        191
+      ],
+      "atlas_original": [
+        76,
+        57
+      ]
+    },
+    {
+      "attachment": "piao_050",
+      "attachment_size": [
+        254,
+        191
+      ],
+      "atlas_original": [
+        76,
+        57
+      ]
+    },
+    {
+      "attachment": "piao_000",
+      "attachment_size": [
+        254,
+        191
+      ],
+      "atlas_original": [
+        76,
+        57
+      ]
+    },
+    {
+      "attachment": "piao_005",
+      "attachment_size": [
+        254,
+        191
+      ],
+      "atlas_original": [
+        76,
+        57
+      ]
+    },
+    {
+      "attachment": "piao_010",
+      "attachment_size": [
+        254,
+        191
+      ],
+      "atlas_original": [
+        76,
+        57
+      ]
+    },
+    {
+      "attachment": "piao_015",
+      "attachment_size": [
+        254,
+        191
+      ],
+      "atlas_original": [
+        76,
+        57
+      ]
+    },
+    {
+      "attachment": "piao_020",
+      "attachment_size": [
+        254,
+        191
+      ],
+      "atlas_original": [
+        76,
+        57
+      ]
+    },
+    {
+      "attachment": "piao_025",
+      "attachment_size": [
+        254,
+        191
+      ],
+      "atlas_original": [
+        76,
+        57
+      ]
+    },
+    {
+      "attachment": "piao_030",
+      "attachment_size": [
+        254,
+        191
+      ],
+      "atlas_original": [
+        76,
+        57
+      ]
+    },
+    {
+      "attachment": "piao_035",
+      "attachment_size": [
+        254,
+        191
+      ],
+      "atlas_original": [
+        76,
+        57
+      ]
+    },
+    {
+      "attachment": "piao_040",
+      "attachment_size": [
+        254,
+        191
+      ],
+      "atlas_original": [
+        76,
+        57
+      ]
+    },
+    {
+      "attachment": "piao_045",
+      "attachment_size": [
+        254,
+        191
+      ],
+      "atlas_original": [
+        76,
+        57
+      ]
+    },
+    {
+      "attachment": "piao_050",
+      "attachment_size": [
+        254,
+        191
+      ],
+      "atlas_original": [
+        76,
+        57
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "3bcbad1b6c32e3b15918c85f0fb9bbdaa0e0df0fa35a1d05f2811860a82ac397",
+  "original_skeleton_sha256": "d92cf0b975cbdf05f1476cc157391bfc313d89873b045267106a7f17139a23b9",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "B_biaoche",
+      "size": [
+        103,
+        158
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "B_biaoma",
+      "size": [
+        51,
+        87
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Z_biaoma1",
+      "size": [
+        70,
+        122
+      ],
+      "rotation": 90,
+      "offset": [
+        14,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Z_biaoma2",
+      "size": [
+        90,
+        110
+      ],
+      "rotation": 90,
+      "offset": [
+        14,
+        15
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "biaoche",
+      "size": [
+        144,
+        124
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "biaochelun",
+      "size": [
+        56,
+        56
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "biaochema1",
+      "size": [
+        112,
+        132
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "biaochema2",
+      "size": [
+        132,
+        99
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "biaochema3",
+      "size": [
+        29,
+        14
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "biaochema4",
+      "size": [
+        20,
+        14
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "biaocmati1",
+      "size": [
+        19,
+        28
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "biaocmati2",
+      "size": [
+        31,
+        14
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "matixian1",
+      "size": [
+        95,
+        36
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "matixian2",
+      "size": [
+        95,
+        36
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "matiyanchen",
+      "size": [
+        77,
+        77
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "piao_000",
+      "size": [
+        76,
+        57
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "piao_005",
+      "size": [
+        76,
+        57
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "piao_010",
+      "size": [
+        76,
+        57
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "piao_015",
+      "size": [
+        76,
+        57
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "piao_020",
+      "size": [
+        76,
+        57
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "piao_025",
+      "size": [
+        76,
+        57
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "piao_030",
+      "size": [
+        76,
+        57
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "piao_035",
+      "size": [
+        76,
+        57
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "piao_040",
+      "size": [
+        76,
+        57
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "piao_045",
+      "size": [
+        76,
+        57
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "piao_050",
+      "size": [
+        76,
+        57
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

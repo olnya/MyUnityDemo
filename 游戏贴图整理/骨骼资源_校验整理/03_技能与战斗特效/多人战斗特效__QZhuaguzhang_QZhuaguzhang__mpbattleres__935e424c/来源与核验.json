@@ -1,0 +1,110 @@
+{
+  "id": "935e424c-f28d-4f42-afb5-72e02d5d7953",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/93/935e424c-f28d-4f42-afb5-72e02d5d7953.json",
+  "original_resource_path": "QZhuaguzhang/QZhuaguzhang",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__QZhuaguzhang_QZhuaguzhang__mpbattleres__935e424c",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__QZhuaguzhang_QZhuaguzhang__mpbattleres__935e424c/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__QZhuaguzhang_QZhuaguzhang__mpbattleres__935e424c/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__QZhuaguzhang_QZhuaguzhang__mpbattleres__935e424c/images",
+  "spine_version": "3.8.75",
+  "bones": 9,
+  "slots": 3,
+  "animations": [
+    "QZhuaguzhangA",
+    "QZhuaguzhangB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 3,
+  "images_created": 3,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "Sanzhang_01",
+      "attachment_size": [
+        117,
+        54
+      ],
+      "atlas_original": [
+        36,
+        17
+      ]
+    },
+    {
+      "attachment": "Sanzhang_02",
+      "attachment_size": [
+        46,
+        52
+      ],
+      "atlas_original": [
+        14,
+        16
+      ]
+    },
+    {
+      "attachment": "Sanzhang_03",
+      "attachment_size": [
+        102,
+        114
+      ],
+      "atlas_original": [
+        32,
+        35
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "820ab0368f6ee2d234f06392b9a813437445fe79fbd7664f19c37ccc1c1cf78d",
+  "original_skeleton_sha256": "65f07107f242cbcd9ec8c01608e0caa260c7681c574f0441265abc0d41ec4fc8",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "Sanzhang_01",
+      "size": [
+        36,
+        17
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Sanzhang_02",
+      "size": [
+        14,
+        16
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Sanzhang_03",
+      "size": [
+        32,
+        35
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

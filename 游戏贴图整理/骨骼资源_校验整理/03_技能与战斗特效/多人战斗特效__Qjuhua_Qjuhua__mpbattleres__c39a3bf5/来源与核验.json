@@ -1,0 +1,186 @@
+{
+  "id": "c39a3bf5-32a1-451c-957b-bb050c59247d",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/c3/c39a3bf5-32a1-451c-957b-bb050c59247d.json",
+  "original_resource_path": "Qjuhua/Qjuhua",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qjuhua_Qjuhua__mpbattleres__c39a3bf5",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qjuhua_Qjuhua__mpbattleres__c39a3bf5/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qjuhua_Qjuhua__mpbattleres__c39a3bf5/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qjuhua_Qjuhua__mpbattleres__c39a3bf5/images",
+  "spine_version": "3.8.75",
+  "bones": 14,
+  "slots": 10,
+  "animations": [
+    "QjuhuaA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 3,
+  "images_created": 3,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "xiaohua_00000",
+      "attachment_size": [
+        200,
+        200
+      ],
+      "atlas_original": [
+        62,
+        62
+      ]
+    },
+    {
+      "attachment": "huaban_00000",
+      "attachment_size": [
+        180,
+        150
+      ],
+      "atlas_original": [
+        56,
+        47
+      ]
+    },
+    {
+      "attachment": "huaban_00000",
+      "attachment_size": [
+        180,
+        150
+      ],
+      "atlas_original": [
+        56,
+        47
+      ]
+    },
+    {
+      "attachment": "huaban_00000",
+      "attachment_size": [
+        180,
+        150
+      ],
+      "atlas_original": [
+        56,
+        47
+      ]
+    },
+    {
+      "attachment": "huaban_00000",
+      "attachment_size": [
+        180,
+        150
+      ],
+      "atlas_original": [
+        56,
+        47
+      ]
+    },
+    {
+      "attachment": "huaban_00000",
+      "attachment_size": [
+        180,
+        150
+      ],
+      "atlas_original": [
+        56,
+        47
+      ]
+    },
+    {
+      "attachment": "huaban_00000",
+      "attachment_size": [
+        180,
+        150
+      ],
+      "atlas_original": [
+        56,
+        47
+      ]
+    },
+    {
+      "attachment": "huaban_00000",
+      "attachment_size": [
+        180,
+        150
+      ],
+      "atlas_original": [
+        56,
+        47
+      ]
+    },
+    {
+      "attachment": "xiaohua_00000",
+      "attachment_size": [
+        200,
+        200
+      ],
+      "atlas_original": [
+        62,
+        62
+      ]
+    },
+    {
+      "attachment": "juhua2_00000",
+      "attachment_size": [
+        800,
+        800
+      ],
+      "atlas_original": [
+        248,
+        248
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "9eee682e96c4caae63d5d29f00938a2470974bad7cb155a779246f0f3df81425",
+  "original_skeleton_sha256": "2691b246922d597bcce70dde951060613105a7e4b33610f89566b9206b7f5ccd",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "huaban_00000",
+      "size": [
+        56,
+        47
+      ],
+      "rotation": 90,
+      "offset": [
+        7,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "juhua2_00000",
+      "size": [
+        248,
+        248
+      ],
+      "rotation": 90,
+      "offset": [
+        13,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xiaohua_00000",
+      "size": [
+        62,
+        62
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        8
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

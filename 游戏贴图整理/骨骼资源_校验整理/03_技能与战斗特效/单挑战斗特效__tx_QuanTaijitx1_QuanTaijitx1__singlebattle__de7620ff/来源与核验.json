@@ -1,0 +1,229 @@
+{
+  "id": "de7620ff-8f2f-42fa-8921-1d81aa925692",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/de/de7620ff-8f2f-42fa-8921-1d81aa925692.json",
+  "original_resource_path": "tx/QuanTaijitx1/QuanTaijitx1",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_QuanTaijitx1_QuanTaijitx1__singlebattle__de7620ff",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_QuanTaijitx1_QuanTaijitx1__singlebattle__de7620ff/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_QuanTaijitx1_QuanTaijitx1__singlebattle__de7620ff/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_QuanTaijitx1_QuanTaijitx1__singlebattle__de7620ff/images",
+  "spine_version": "3.8.79",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 8,
+  "images_created": 8,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "quanTX/guputongtongy_00011",
+      "attachment_size": [
+        263,
+        252
+      ],
+      "atlas_original": [
+        79,
+        76
+      ]
+    },
+    {
+      "attachment": "quanTX/guputongtongy_00012",
+      "attachment_size": [
+        263,
+        252
+      ],
+      "atlas_original": [
+        79,
+        76
+      ]
+    },
+    {
+      "attachment": "quanTX/guputongtongy_00013",
+      "attachment_size": [
+        263,
+        252
+      ],
+      "atlas_original": [
+        79,
+        76
+      ]
+    },
+    {
+      "attachment": "quanTX/guputongtongy_00014",
+      "attachment_size": [
+        263,
+        252
+      ],
+      "atlas_original": [
+        79,
+        76
+      ]
+    },
+    {
+      "attachment": "quanTX/guputongtongy_00015",
+      "attachment_size": [
+        263,
+        252
+      ],
+      "atlas_original": [
+        79,
+        76
+      ]
+    },
+    {
+      "attachment": "quanTX/guputongtongy_00016",
+      "attachment_size": [
+        263,
+        252
+      ],
+      "atlas_original": [
+        79,
+        76
+      ]
+    },
+    {
+      "attachment": "quanTX/guputongtongy_00017",
+      "attachment_size": [
+        263,
+        252
+      ],
+      "atlas_original": [
+        79,
+        76
+      ]
+    },
+    {
+      "attachment": "quanTX/guputongtongy_00018",
+      "attachment_size": [
+        263,
+        252
+      ],
+      "atlas_original": [
+        79,
+        76
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "a56b5aaecd64e1f834169d0ffc288d49918687fcd5fe177c5aae4e94eb4f7bee",
+  "original_skeleton_sha256": "31614d216a5ecd9d04e4a5c236c936ed287e12794b0734a961eb3c3601ea2487",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "quanTX/guputongtongy_00011",
+      "size": [
+        79,
+        76
+      ],
+      "rotation": 0,
+      "offset": [
+        19,
+        18
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/guputongtongy_00012",
+      "size": [
+        79,
+        76
+      ],
+      "rotation": 90,
+      "offset": [
+        13,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/guputongtongy_00013",
+      "size": [
+        79,
+        76
+      ],
+      "rotation": 90,
+      "offset": [
+        10,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/guputongtongy_00014",
+      "size": [
+        79,
+        76
+      ],
+      "rotation": 90,
+      "offset": [
+        12,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/guputongtongy_00015",
+      "size": [
+        79,
+        76
+      ],
+      "rotation": 0,
+      "offset": [
+        14,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/guputongtongy_00016",
+      "size": [
+        79,
+        76
+      ],
+      "rotation": 0,
+      "offset": [
+        16,
+        26
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/guputongtongy_00017",
+      "size": [
+        79,
+        76
+      ],
+      "rotation": 90,
+      "offset": [
+        14,
+        18
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/guputongtongy_00018",
+      "size": [
+        79,
+        76
+      ],
+      "rotation": 90,
+      "offset": [
+        16,
+        34
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

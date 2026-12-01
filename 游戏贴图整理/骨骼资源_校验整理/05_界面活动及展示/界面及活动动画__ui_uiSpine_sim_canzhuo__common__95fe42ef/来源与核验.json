@@ -1,0 +1,166 @@
+{
+  "id": "95fe42ef-ba69-4604-b1e8-e84862ec4a2d",
+  "bundle": "common",
+  "source": "assets/assets/common/import/95/95fe42ef-ba69-4604-b1e8-e84862ec4a2d.json",
+  "original_resource_path": "ui/uiSpine/sim/canzhuo",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_sim_canzhuo__common__95fe42ef",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_sim_canzhuo__common__95fe42ef/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_sim_canzhuo__common__95fe42ef/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_sim_canzhuo__common__95fe42ef/images",
+  "spine_version": "3.8.79",
+  "bones": 13,
+  "slots": 10,
+  "animations": [
+    "sim_tablerepaire"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 10,
+  "images_created": 10,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "abc711c0bcedcb431785ee898d70c330a6f2db704a2921d3a9da745a8bdcd82f",
+  "original_skeleton_sha256": "2c3329b880d30dbcf52df01c5a4c32d6fea408fc1b71ec81e6b47276ea3759de",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "muban",
+      "size": [
+        35,
+        10
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xiaoyanwu_01",
+      "size": [
+        23,
+        21
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xiaoyanwu_02",
+      "size": [
+        21,
+        21
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yanjian",
+      "size": [
+        83,
+        19
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yanwu_A_01",
+      "size": [
+        199,
+        177
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yanwu_A_02",
+      "size": [
+        203,
+        162
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yanwu_A_03",
+      "size": [
+        199,
+        172
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yanwu_A_04",
+      "size": [
+        195,
+        165
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zgchuizi",
+      "size": [
+        87,
+        80
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zgjuzi",
+      "size": [
+        93,
+        99
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

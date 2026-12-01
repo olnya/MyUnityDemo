@@ -1,0 +1,229 @@
+{
+  "id": "b802f552-4697-4423-8bc8-cf8c09dd507f",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/b8/b802f552-4697-4423-8bc8-cf8c09dd507f.json",
+  "original_resource_path": "Tbiaoxunhuan/Tbiaoxunhuan",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Tbiaoxunhuan_Tbiaoxunhuan__mpbattleres__b802f552",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Tbiaoxunhuan_Tbiaoxunhuan__mpbattleres__b802f552/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Tbiaoxunhuan_Tbiaoxunhuan__mpbattleres__b802f552/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Tbiaoxunhuan_Tbiaoxunhuan__mpbattleres__b802f552/images",
+  "spine_version": "3.8.79",
+  "bones": 3,
+  "slots": 2,
+  "animations": [
+    "Tbiaoxunhuan"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 8,
+  "images_created": 8,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "biao_00",
+      "attachment_size": [
+        200,
+        200
+      ],
+      "atlas_original": [
+        62,
+        62
+      ]
+    },
+    {
+      "attachment": "ying_00",
+      "attachment_size": [
+        800,
+        100
+      ],
+      "atlas_original": [
+        248,
+        31
+      ]
+    },
+    {
+      "attachment": "ying_01",
+      "attachment_size": [
+        800,
+        100
+      ],
+      "atlas_original": [
+        248,
+        31
+      ]
+    },
+    {
+      "attachment": "ying_02",
+      "attachment_size": [
+        800,
+        100
+      ],
+      "atlas_original": [
+        248,
+        31
+      ]
+    },
+    {
+      "attachment": "ying_03",
+      "attachment_size": [
+        800,
+        100
+      ],
+      "atlas_original": [
+        248,
+        31
+      ]
+    },
+    {
+      "attachment": "ying_04",
+      "attachment_size": [
+        800,
+        100
+      ],
+      "atlas_original": [
+        248,
+        31
+      ]
+    },
+    {
+      "attachment": "ying_05",
+      "attachment_size": [
+        800,
+        100
+      ],
+      "atlas_original": [
+        248,
+        31
+      ]
+    },
+    {
+      "attachment": "ying_06",
+      "attachment_size": [
+        800,
+        100
+      ],
+      "atlas_original": [
+        248,
+        31
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "64d4988d6b58eb2286978a8ad1a4651f1bd9f13964b9f86e7dc55a7729880550",
+  "original_skeleton_sha256": "bcfe89685d36f963861b56c49cd1e478cf7aad1726bded70dd9b1eb6c938497a",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "biao_00",
+      "size": [
+        62,
+        62
+      ],
+      "rotation": 0,
+      "offset": [
+        11,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ying_00",
+      "size": [
+        248,
+        31
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ying_01",
+      "size": [
+        248,
+        31
+      ],
+      "rotation": 0,
+      "offset": [
+        22,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ying_02",
+      "size": [
+        248,
+        31
+      ],
+      "rotation": 0,
+      "offset": [
+        89,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ying_03",
+      "size": [
+        248,
+        31
+      ],
+      "rotation": 0,
+      "offset": [
+        121,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ying_04",
+      "size": [
+        248,
+        31
+      ],
+      "rotation": 0,
+      "offset": [
+        141,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ying_05",
+      "size": [
+        248,
+        31
+      ],
+      "rotation": 0,
+      "offset": [
+        163,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ying_06",
+      "size": [
+        248,
+        31
+      ],
+      "rotation": 0,
+      "offset": [
+        182,
+        11
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

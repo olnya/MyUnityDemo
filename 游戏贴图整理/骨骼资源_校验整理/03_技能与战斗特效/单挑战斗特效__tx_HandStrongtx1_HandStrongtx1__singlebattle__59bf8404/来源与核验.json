@@ -1,0 +1,229 @@
+{
+  "id": "59bf8404-4c9e-4b32-8f8b-735df46439d1",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/59/59bf8404-4c9e-4b32-8f8b-735df46439d1.json",
+  "original_resource_path": "tx/HandStrongtx1/HandStrongtx1",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_HandStrongtx1_HandStrongtx1__singlebattle__59bf8404",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_HandStrongtx1_HandStrongtx1__singlebattle__59bf8404/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_HandStrongtx1_HandStrongtx1__singlebattle__59bf8404/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_HandStrongtx1_HandStrongtx1__singlebattle__59bf8404/images",
+  "spine_version": "3.8.79",
+  "bones": 4,
+  "slots": 2,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 8,
+  "images_created": 8,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "quanTX/YYzhi1bo_03_00001",
+      "attachment_size": [
+        512,
+        295
+      ],
+      "atlas_original": [
+        154,
+        89
+      ]
+    },
+    {
+      "attachment": "quanTX/7061gangmengzhang_00010_14",
+      "attachment_size": [
+        632,
+        366
+      ],
+      "atlas_original": [
+        190,
+        110
+      ]
+    },
+    {
+      "attachment": "quanTX/7061gangmengzhang_00010_15",
+      "attachment_size": [
+        632,
+        366
+      ],
+      "atlas_original": [
+        190,
+        110
+      ]
+    },
+    {
+      "attachment": "quanTX/7061gangmengzhang_00010_16",
+      "attachment_size": [
+        632,
+        366
+      ],
+      "atlas_original": [
+        190,
+        110
+      ]
+    },
+    {
+      "attachment": "quanTX/7061gangmengzhang_00010_17",
+      "attachment_size": [
+        632,
+        366
+      ],
+      "atlas_original": [
+        190,
+        110
+      ]
+    },
+    {
+      "attachment": "quanTX/7061gangmengzhang_00010_18",
+      "attachment_size": [
+        632,
+        366
+      ],
+      "atlas_original": [
+        190,
+        110
+      ]
+    },
+    {
+      "attachment": "quanTX/7061gangmengzhang_00010_19",
+      "attachment_size": [
+        632,
+        366
+      ],
+      "atlas_original": [
+        190,
+        110
+      ]
+    },
+    {
+      "attachment": "quanTX/7061gangmengzhang_00010_20",
+      "attachment_size": [
+        632,
+        366
+      ],
+      "atlas_original": [
+        190,
+        110
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "23497f0216cc61fafbb531e8354fd3de4b5b5a63738ac69ce041f7922b553e5f",
+  "original_skeleton_sha256": "23a42d1c689d7a015739d3838db85f6033f00965ff87e47fd07aed2bd0b17c4a",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "quanTX/7061gangmengzhang_00010_14",
+      "size": [
+        190,
+        110
+      ],
+      "rotation": 0,
+      "offset": [
+        39,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/7061gangmengzhang_00010_15",
+      "size": [
+        190,
+        110
+      ],
+      "rotation": 0,
+      "offset": [
+        29,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/7061gangmengzhang_00010_16",
+      "size": [
+        190,
+        110
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        15
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/7061gangmengzhang_00010_17",
+      "size": [
+        190,
+        110
+      ],
+      "rotation": 0,
+      "offset": [
+        14,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/7061gangmengzhang_00010_18",
+      "size": [
+        190,
+        110
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/7061gangmengzhang_00010_19",
+      "size": [
+        190,
+        110
+      ],
+      "rotation": 0,
+      "offset": [
+        79,
+        23
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/7061gangmengzhang_00010_20",
+      "size": [
+        190,
+        110
+      ],
+      "rotation": 90,
+      "offset": [
+        68,
+        21
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/YYzhi1bo_03_00001",
+      "size": [
+        154,
+        89
+      ],
+      "rotation": 90,
+      "offset": [
+        4,
+        8
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "id": "3ceb6a7f-2a92-40e6-800e-54f034fa2888",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/3c/3ceb6a7f-2a92-40e6-800e-54f034fa2888.json",
+  "original_resource_path": "tx/neijinhit/neijinhit",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_neijinhit_neijinhit__singlebattle__3ceb6a7f",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_neijinhit_neijinhit__singlebattle__3ceb6a7f/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_neijinhit_neijinhit__singlebattle__3ceb6a7f/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_neijinhit_neijinhit__singlebattle__3ceb6a7f/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 7,
+  "images_created": 7,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "neijin_tx_00",
+      "attachment_size": [
+        246,
+        226
+      ],
+      "atlas_original": [
+        98,
+        90
+      ]
+    },
+    {
+      "attachment": "neijin_tx_01",
+      "attachment_size": [
+        246,
+        226
+      ],
+      "atlas_original": [
+        98,
+        90
+      ]
+    },
+    {
+      "attachment": "neijin_tx_02",
+      "attachment_size": [
+        246,
+        226
+      ],
+      "atlas_original": [
+        98,
+        90
+      ]
+    },
+    {
+      "attachment": "neijin_tx_03",
+      "attachment_size": [
+        246,
+        226
+      ],
+      "atlas_original": [
+        98,
+        90
+      ]
+    },
+    {
+      "attachment": "neijin_tx_04",
+      "attachment_size": [
+        246,
+        226
+      ],
+      "atlas_original": [
+        98,
+        90
+      ]
+    },
+    {
+      "attachment": "neijin_tx_05",
+      "attachment_size": [
+        246,
+        226
+      ],
+      "atlas_original": [
+        98,
+        90
+      ]
+    },
+    {
+      "attachment": "neijin_tx_06",
+      "attachment_size": [
+        246,
+        226
+      ],
+      "atlas_original": [
+        98,
+        90
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "449c96f0180f4129192407d3f32aa71937ffeeabe9f8b421202af7bb667444a5",
+  "original_skeleton_sha256": "e2ed449d01568c83e72f735b8e8707ee02336ceac503768201bf1c16dc147cf0",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "neijin_tx_00",
+      "size": [
+        98,
+        90
+      ],
+      "rotation": 90,
+      "offset": [
+        11,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "neijin_tx_01",
+      "size": [
+        98,
+        90
+      ],
+      "rotation": 0,
+      "offset": [
+        7,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "neijin_tx_02",
+      "size": [
+        98,
+        90
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "neijin_tx_03",
+      "size": [
+        98,
+        90
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "neijin_tx_04",
+      "size": [
+        98,
+        90
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "neijin_tx_05",
+      "size": [
+        98,
+        90
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "neijin_tx_06",
+      "size": [
+        98,
+        90
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        2
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

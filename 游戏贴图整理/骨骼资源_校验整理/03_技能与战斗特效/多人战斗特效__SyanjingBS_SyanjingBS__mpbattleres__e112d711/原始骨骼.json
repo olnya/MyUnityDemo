@@ -1,0 +1,181 @@
+{
+  "skeleton": {
+    "hash": "X8NqkpBa8inoOJF3Edbz4oHgROs",
+    "spine": "3.8.75",
+    "x": -115.5,
+    "y": -114,
+    "width": 230,
+    "height": 230,
+    "images": "./images1/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root",
+      "x": -0.5,
+      "y": 1
+    }
+  ],
+  "slots": [
+    {
+      "name": "baoshan 1_00",
+      "bone": "bone",
+      "attachment": "baoshan 1_11"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "baoshan 1_00": {
+          "baoshan 1_00": {
+            "width": 230,
+            "height": 230
+          },
+          "baoshan 1_01": {
+            "width": 230,
+            "height": 230
+          },
+          "baoshan 1_02": {
+            "width": 230,
+            "height": 230
+          },
+          "baoshan 1_03": {
+            "width": 230,
+            "height": 230
+          },
+          "baoshan 1_04": {
+            "width": 230,
+            "height": 230
+          },
+          "baoshan 1_05": {
+            "width": 230,
+            "height": 230
+          },
+          "baoshan 1_06": {
+            "width": 230,
+            "height": 230
+          },
+          "baoshan 1_07": {
+            "width": 230,
+            "height": 230
+          },
+          "baoshan 1_08": {
+            "width": 230,
+            "height": 230
+          },
+          "baoshan 1_09": {
+            "width": 230,
+            "height": 230
+          },
+          "baoshan 1_10": {
+            "width": 230,
+            "height": 230
+          },
+          "baoshan 1_11": {
+            "width": 230,
+            "height": 230
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "sfx_wuqihit2_wav": {}
+  },
+  "animations": {
+    "SyanjingBSA": {
+      "slots": {
+        "baoshan 1_00": {
+          "color": [
+            {
+              "time": 0.3667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.4,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "baoshan 1_00"
+            },
+            {
+              "time": 0.0333,
+              "name": "baoshan 1_01"
+            },
+            {
+              "time": 0.0667,
+              "name": "baoshan 1_02"
+            },
+            {
+              "time": 0.1,
+              "name": "baoshan 1_03"
+            },
+            {
+              "time": 0.1333,
+              "name": "baoshan 1_04"
+            },
+            {
+              "time": 0.1667,
+              "name": "baoshan 1_05"
+            },
+            {
+              "time": 0.2,
+              "name": "baoshan 1_06"
+            },
+            {
+              "time": 0.2333,
+              "name": "baoshan 1_07"
+            },
+            {
+              "time": 0.2667,
+              "name": "baoshan 1_08"
+            },
+            {
+              "time": 0.3,
+              "name": "baoshan 1_09"
+            },
+            {
+              "time": 0.3333,
+              "name": "baoshan 1_10"
+            },
+            {
+              "time": 0.3667,
+              "name": "baoshan 1_11"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone": {
+          "rotate": [
+            {}
+          ],
+          "translate": [
+            {
+              "x": 32.87,
+              "y": 259.96
+            }
+          ],
+          "scale": [
+            {
+              "x": 2,
+              "y": 2
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "name": "sfx_wuqihit2_wav"
+        }
+      ]
+    }
+  }
+}

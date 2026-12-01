@@ -1,0 +1,275 @@
+{
+  "id": "12b39cc4-5039-4ec7-ad5d-041644913b8c",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/12/12b39cc4-5039-4ec7-ad5d-041644913b8c.json",
+  "original_resource_path": "Tjiany/Tjiany",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Tjiany_Tjiany__mpbattleres__12b39cc4",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Tjiany_Tjiany__mpbattleres__12b39cc4/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Tjiany_Tjiany__mpbattleres__12b39cc4/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Tjiany_Tjiany__mpbattleres__12b39cc4/images",
+  "spine_version": "3.8.75",
+  "bones": 5,
+  "slots": 4,
+  "animations": [
+    "Tjiany"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 9,
+  "images_created": 9,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "Adaogung_00",
+      "attachment_size": [
+        130,
+        130
+      ],
+      "atlas_original": [
+        40,
+        40
+      ]
+    },
+    {
+      "attachment": "Adaogung_01",
+      "attachment_size": [
+        130,
+        130
+      ],
+      "atlas_original": [
+        40,
+        40
+      ]
+    },
+    {
+      "attachment": "Adaogung_02",
+      "attachment_size": [
+        130,
+        130
+      ],
+      "atlas_original": [
+        40,
+        40
+      ]
+    },
+    {
+      "attachment": "Adaogung_03",
+      "attachment_size": [
+        130,
+        130
+      ],
+      "atlas_original": [
+        40,
+        40
+      ]
+    },
+    {
+      "attachment": "Adaogung_04",
+      "attachment_size": [
+        130,
+        130
+      ],
+      "atlas_original": [
+        40,
+        40
+      ]
+    },
+    {
+      "attachment": "Adaogung_05",
+      "attachment_size": [
+        130,
+        130
+      ],
+      "atlas_original": [
+        40,
+        40
+      ]
+    },
+    {
+      "attachment": "Adaogung_06",
+      "attachment_size": [
+        130,
+        130
+      ],
+      "atlas_original": [
+        40,
+        40
+      ]
+    },
+    {
+      "attachment": "Adaogung_07",
+      "attachment_size": [
+        130,
+        130
+      ],
+      "atlas_original": [
+        40,
+        40
+      ]
+    },
+    {
+      "attachment": "jian9_00",
+      "attachment_size": [
+        40,
+        190
+      ],
+      "atlas_original": [
+        12,
+        59
+      ]
+    },
+    {
+      "attachment": "jian9_00",
+      "attachment_size": [
+        40,
+        190
+      ],
+      "atlas_original": [
+        12,
+        59
+      ]
+    },
+    {
+      "attachment": "jian9_00",
+      "attachment_size": [
+        40,
+        190
+      ],
+      "atlas_original": [
+        12,
+        59
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "3f6af20e9ae546e2f10dc537ded165b8abb7771c76bd579d2a9cb6aad8d56245",
+  "original_skeleton_sha256": "5c404a866786355c6e5c4ec0522100f430b6b72b80ff189339f5c4aeb29d8575",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "Adaogung_00",
+      "size": [
+        40,
+        40
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Adaogung_01",
+      "size": [
+        40,
+        40
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Adaogung_02",
+      "size": [
+        40,
+        40
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Adaogung_03",
+      "size": [
+        40,
+        40
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Adaogung_04",
+      "size": [
+        40,
+        40
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Adaogung_05",
+      "size": [
+        40,
+        40
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Adaogung_06",
+      "size": [
+        40,
+        40
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Adaogung_07",
+      "size": [
+        40,
+        40
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jian9_00",
+      "size": [
+        12,
+        59
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

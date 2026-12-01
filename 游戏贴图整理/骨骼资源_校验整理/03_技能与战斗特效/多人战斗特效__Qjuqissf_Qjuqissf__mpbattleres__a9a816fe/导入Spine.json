@@ -1,0 +1,329 @@
+{
+  "skeleton": {
+    "hash": "NsY9Qux6BLEpTTTSOTz22jjoRUE=",
+    "spine": "3.8.75",
+    "x": -88.82,
+    "y": -125,
+    "width": 260,
+    "height": 250,
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root"
+    },
+    {
+      "name": "juqi",
+      "parent": "root"
+    },
+    {
+      "name": "bone3",
+      "parent": "juqi",
+      "length": 599.04,
+      "x": 41.18
+    }
+  ],
+  "slots": [
+    {
+      "name": "tongyongjuqi0001",
+      "bone": "bone3",
+      "attachment": "tongyongjuqi0016"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "tongyongjuqi0001": {
+          "tongyongjuqi0001": {
+            "width": 260,
+            "height": 250
+          },
+          "tongyongjuqi0002": {
+            "width": 260,
+            "height": 250
+          },
+          "tongyongjuqi0003": {
+            "width": 260,
+            "height": 250
+          },
+          "tongyongjuqi0004": {
+            "width": 260,
+            "height": 250
+          },
+          "tongyongjuqi0005": {
+            "width": 260,
+            "height": 250
+          },
+          "tongyongjuqi0006": {
+            "width": 260,
+            "height": 250
+          },
+          "tongyongjuqi0007": {
+            "width": 260,
+            "height": 250
+          },
+          "tongyongjuqi0008": {
+            "width": 260,
+            "height": 250
+          },
+          "tongyongjuqi0009": {
+            "width": 260,
+            "height": 250
+          },
+          "tongyongjuqi0010": {
+            "width": 260,
+            "height": 250
+          },
+          "tongyongjuqi0011": {
+            "width": 260,
+            "height": 250
+          },
+          "tongyongjuqi0012": {
+            "width": 260,
+            "height": 250
+          },
+          "tongyongjuqi0013": {
+            "width": 260,
+            "height": 250
+          },
+          "tongyongjuqi0014": {
+            "width": 260,
+            "height": 250
+          },
+          "tongyongjuqi0015": {
+            "width": 260,
+            "height": 250
+          },
+          "tongyongjuqi0016": {
+            "width": 260,
+            "height": 250
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "hit": {},
+    "sfx_buff_wav": {}
+  },
+  "animations": {
+    "QjuqissfA": {
+      "slots": {
+        "tongyongjuqi0001": {
+          "attachment": [
+            {
+              "name": "tongyongjuqi0001"
+            },
+            {
+              "time": 0.0667,
+              "name": "tongyongjuqi0002"
+            },
+            {
+              "time": 0.1333,
+              "name": "tongyongjuqi0003"
+            },
+            {
+              "time": 0.2,
+              "name": "tongyongjuqi0004"
+            },
+            {
+              "time": 0.2667,
+              "name": "tongyongjuqi0005"
+            },
+            {
+              "time": 0.3,
+              "name": "tongyongjuqi0006"
+            },
+            {
+              "time": 0.3333,
+              "name": "tongyongjuqi0007"
+            },
+            {
+              "time": 0.3667,
+              "name": "tongyongjuqi0008"
+            },
+            {
+              "time": 0.4,
+              "name": "tongyongjuqi0009"
+            },
+            {
+              "time": 0.4333,
+              "name": "tongyongjuqi0010"
+            },
+            {
+              "time": 0.4667,
+              "name": "tongyongjuqi0011"
+            },
+            {
+              "time": 0.5,
+              "name": "tongyongjuqi0012"
+            },
+            {
+              "time": 0.5333,
+              "name": "tongyongjuqi0013"
+            },
+            {
+              "time": 0.5667,
+              "name": "tongyongjuqi0014"
+            },
+            {
+              "time": 0.6,
+              "name": "tongyongjuqi0015"
+            },
+            {
+              "time": 0.6333,
+              "name": "tongyongjuqi0016"
+            },
+            {
+              "time": 0.6667,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone3": {
+          "translate": [
+            {
+              "x": 9.77,
+              "y": 170.94
+            }
+          ],
+          "scale": [
+            {
+              "x": 2.5,
+              "y": 2.5
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.7
+        }
+      ],
+      "events": [
+        {
+          "name": "sfx_buff_wav"
+        },
+        {
+          "time": 0.6,
+          "name": "hit"
+        }
+      ]
+    },
+    "QjuqissfB": {
+      "slots": {
+        "tongyongjuqi0001": {
+          "attachment": [
+            {
+              "name": "tongyongjuqi0001"
+            },
+            {
+              "time": 0.0667,
+              "name": "tongyongjuqi0002"
+            },
+            {
+              "time": 0.1333,
+              "name": "tongyongjuqi0003"
+            },
+            {
+              "time": 0.2,
+              "name": "tongyongjuqi0004"
+            },
+            {
+              "time": 0.2667,
+              "name": "tongyongjuqi0005"
+            },
+            {
+              "time": 0.3,
+              "name": "tongyongjuqi0006"
+            },
+            {
+              "time": 0.3333,
+              "name": "tongyongjuqi0007"
+            },
+            {
+              "time": 0.3667,
+              "name": "tongyongjuqi0008"
+            },
+            {
+              "time": 0.4,
+              "name": "tongyongjuqi0009"
+            },
+            {
+              "time": 0.4333,
+              "name": "tongyongjuqi0010"
+            },
+            {
+              "time": 0.4667,
+              "name": "tongyongjuqi0011"
+            },
+            {
+              "time": 0.5,
+              "name": "tongyongjuqi0012"
+            },
+            {
+              "time": 0.5333,
+              "name": "tongyongjuqi0013"
+            },
+            {
+              "time": 0.5667,
+              "name": "tongyongjuqi0014"
+            },
+            {
+              "time": 0.6,
+              "name": "tongyongjuqi0015"
+            },
+            {
+              "time": 0.6333,
+              "name": "tongyongjuqi0016"
+            },
+            {
+              "time": 0.6667,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone3": {
+          "translate": [
+            {
+              "x": 9.77,
+              "y": 170.94
+            }
+          ],
+          "scale": [
+            {
+              "x": 2.5,
+              "y": 2.5
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.7
+        }
+      ],
+      "events": [
+        {
+          "name": "sfx_buff_wav"
+        },
+        {
+          "time": 0.6,
+          "name": "hit"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,611 @@
+{
+  "id": "ab88adb0-7df2-4116-bf09-8fd69e98c266",
+  "bundle": "skillGrasp",
+  "source": "assets/assets/skillGrasp/import/ab/ab88adb0-7df2-4116-bf09-8fd69e98c266.json",
+  "original_resource_path": "resources/skillKnackLottery/uiSpine/ud/xiangzi_under",
+  "title": "武学领悟界面动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/武学领悟界面动画__resources_skillKnackLottery_uiSpine_ud_xiangzi_under__skillGrasp__ab88adb0",
+  "skeleton_file": "05_界面活动及展示/武学领悟界面动画__resources_skillKnackLottery_uiSpine_ud_xiangzi_under__skillGrasp__ab88adb0/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/武学领悟界面动画__resources_skillKnackLottery_uiSpine_ud_xiangzi_under__skillGrasp__ab88adb0/图集.atlas",
+  "images_dir": "05_界面活动及展示/武学领悟界面动画__resources_skillKnackLottery_uiSpine_ud_xiangzi_under__skillGrasp__ab88adb0/images",
+  "spine_version": "3.8.79",
+  "bones": 253,
+  "slots": 168,
+  "animations": [
+    "xiangzi_under_dan_chou_first",
+    "xiangzi_under_dan_chou_last",
+    "xiangzi_under_shi_lian_chou_first",
+    "xiangzi_under_shi_lian_chou_last"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 44,
+  "images_created": 44,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "2ab052ae9264b5deda46dba651fbce7d7d76f68039557add89d2a2cf70a5c7b6",
+  "original_skeleton_sha256": "b0e1b6c14017e7b6a09a06f9acba39190e29d2261d5294d7c157a552e980d8df",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "image/bei",
+      "size": [
+        150,
+        188
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/ce1",
+      "size": [
+        150,
+        188
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/ce2",
+      "size": [
+        150,
+        188
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/di",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/ding",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/mohuBG",
+      "size": [
+        300,
+        548
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/mohuBG_danchou",
+      "size": [
+        300,
+        548
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/name_frame",
+      "size": [
+        192,
+        31
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/ol1",
+      "size": [
+        130,
+        117
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/ol10",
+      "size": [
+        132,
+        99
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/ol10_2",
+      "size": [
+        168,
+        125
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/ol10_3",
+      "size": [
+        132,
+        99
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/ol1_2",
+      "size": [
+        190,
+        171
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/ol1_3",
+      "size": [
+        130,
+        117
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/ol2",
+      "size": [
+        141,
+        111
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/ol2_2",
+      "size": [
+        165,
+        129
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/ol2_3",
+      "size": [
+        141,
+        111
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/ol3",
+      "size": [
+        141,
+        102
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/ol3_2",
+      "size": [
+        159,
+        116
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/ol3_3",
+      "size": [
+        141,
+        102
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/ol4",
+      "size": [
+        140,
+        116
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/ol4_2",
+      "size": [
+        158,
+        132
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/ol4_3",
+      "size": [
+        140,
+        116
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/ol5",
+      "size": [
+        140,
+        124
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/ol5_2",
+      "size": [
+        180,
+        158
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/ol5_3",
+      "size": [
+        140,
+        124
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/ol6",
+      "size": [
+        118,
+        94
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/ol6_2",
+      "size": [
+        166,
+        132
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/ol6_3",
+      "size": [
+        118,
+        94
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/ol7",
+      "size": [
+        113,
+        107
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/ol7_2",
+      "size": [
+        113,
+        107
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/ol7_3",
+      "size": [
+        113,
+        107
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/ol8_1",
+      "size": [
+        108,
+        116
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/ol8_2",
+      "size": [
+        156,
+        166
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/ol8_3",
+      "size": [
+        108,
+        116
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/ol9",
+      "size": [
+        159,
+        105
+      ],
+      "rotation": 90,
+      "offset": [
+        4,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/ol9_2",
+      "size": [
+        197,
+        131
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/ol9_3",
+      "size": [
+        159,
+        105
+      ],
+      "rotation": 90,
+      "offset": [
+        4,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/shinny",
+      "size": [
+        50,
+        50
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/shinny_2",
+      "size": [
+        50,
+        96
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/tuan",
+      "size": [
+        200,
+        250
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/xiangziyuan",
+      "size": [
+        200,
+        250
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/zheng",
+      "size": [
+        150,
+        188
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "image/zhengli",
+      "size": [
+        150,
+        188
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

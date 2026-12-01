@@ -1,0 +1,157 @@
+{
+  "id": "636237d5-dc12-4b23-8e4f-967e6ede4e64",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/63/636237d5-dc12-4b23-8e4f-967e6ede4e64.json",
+  "original_resource_path": "T105801001/T105801001",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__T105801001_T105801001__mpbattleres__636237d5",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__T105801001_T105801001__mpbattleres__636237d5/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__T105801001_T105801001__mpbattleres__636237d5/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__T105801001_T105801001__mpbattleres__636237d5/images",
+  "spine_version": "3.8.79",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "T105801001A"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 5,
+  "images_created": 5,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "goudaopo_1_00000",
+      "attachment_size": [
+        383,
+        180
+      ],
+      "atlas_original": [
+        192,
+        90
+      ]
+    },
+    {
+      "attachment": "goudaopo_1_00001",
+      "attachment_size": [
+        383,
+        180
+      ],
+      "atlas_original": [
+        192,
+        90
+      ]
+    },
+    {
+      "attachment": "goudaopo_1_00002",
+      "attachment_size": [
+        383,
+        180
+      ],
+      "atlas_original": [
+        192,
+        90
+      ]
+    },
+    {
+      "attachment": "goudaopo_1_00003",
+      "attachment_size": [
+        383,
+        180
+      ],
+      "atlas_original": [
+        192,
+        90
+      ]
+    },
+    {
+      "attachment": "goudaopo_1_00004",
+      "attachment_size": [
+        383,
+        180
+      ],
+      "atlas_original": [
+        192,
+        90
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "0d597fa9e70cb4569c09d2248ebe1f34ee50c0b721a2a037f93dea42383399ef",
+  "original_skeleton_sha256": "26786fa1e4a46387965fa80d89e66011f896267773588dbb515a3a6452691719",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "goudaopo_1_00000",
+      "size": [
+        192,
+        90
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "goudaopo_1_00001",
+      "size": [
+        192,
+        90
+      ],
+      "rotation": 0,
+      "offset": [
+        41,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "goudaopo_1_00002",
+      "size": [
+        192,
+        90
+      ],
+      "rotation": 90,
+      "offset": [
+        45,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "goudaopo_1_00003",
+      "size": [
+        192,
+        90
+      ],
+      "rotation": 0,
+      "offset": [
+        48,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "goudaopo_1_00004",
+      "size": [
+        192,
+        90
+      ],
+      "rotation": 0,
+      "offset": [
+        49,
+        9
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

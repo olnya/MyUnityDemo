@@ -1,0 +1,50 @@
+{
+  "id": "379d022d-433a-4f0b-8157-65c6f9f258f9",
+  "bundle": "common",
+  "source": "assets/assets/common/import/37/379d022d-433a-4f0b-8157-65c6f9f258f9.json",
+  "original_resource_path": "ui/uiSpine/spbattle/red_sector",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_spbattle_red_sector__common__379d022d",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_spbattle_red_sector__common__379d022d/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_spbattle_red_sector__common__379d022d/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_spbattle_red_sector__common__379d022d/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "red_sectorA",
+    "red_sectorB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "f333b4252e678033744592e63a91ce1402d0178b054126e02ae918741efe1791",
+  "original_skeleton_sha256": "46d3f7feb3b411c7b1c34cccf1f8f90df05c994abe10b9f671aa0279018de943",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "shan_red",
+      "size": [
+        297,
+        147
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

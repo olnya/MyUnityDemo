@@ -1,0 +1,230 @@
+{
+  "id": "d221b69a-967a-4f4e-a55d-7279255afe18",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/d2/d221b69a-967a-4f4e-a55d-7279255afe18.json",
+  "original_resource_path": "QhenpaiDG2/QheipaiDG2",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__QhenpaiDG2_QheipaiDG2__mpbattleres__d221b69a",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__QhenpaiDG2_QheipaiDG2__mpbattleres__d221b69a/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__QhenpaiDG2_QheipaiDG2__mpbattleres__d221b69a/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__QhenpaiDG2_QheipaiDG2__mpbattleres__d221b69a/images",
+  "spine_version": "3.8.75",
+  "bones": 3,
+  "slots": 2,
+  "animations": [
+    "QhengpaiDG2A",
+    "QhengpaiDG2B"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 8,
+  "images_created": 8,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "daogaung_19",
+      "attachment_size": [
+        350,
+        300
+      ],
+      "atlas_original": [
+        109,
+        93
+      ]
+    },
+    {
+      "attachment": "daogaung_20",
+      "attachment_size": [
+        350,
+        300
+      ],
+      "atlas_original": [
+        109,
+        93
+      ]
+    },
+    {
+      "attachment": "daogaung_21",
+      "attachment_size": [
+        350,
+        300
+      ],
+      "atlas_original": [
+        109,
+        93
+      ]
+    },
+    {
+      "attachment": "daogaung_22",
+      "attachment_size": [
+        350,
+        300
+      ],
+      "atlas_original": [
+        109,
+        93
+      ]
+    },
+    {
+      "attachment": "daoguang2_19",
+      "attachment_size": [
+        350,
+        300
+      ],
+      "atlas_original": [
+        109,
+        93
+      ]
+    },
+    {
+      "attachment": "daoguang2_20",
+      "attachment_size": [
+        350,
+        300
+      ],
+      "atlas_original": [
+        109,
+        93
+      ]
+    },
+    {
+      "attachment": "daoguang2_21",
+      "attachment_size": [
+        350,
+        300
+      ],
+      "atlas_original": [
+        109,
+        93
+      ]
+    },
+    {
+      "attachment": "daoguang2_22",
+      "attachment_size": [
+        350,
+        300
+      ],
+      "atlas_original": [
+        109,
+        93
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "09f209b362d43ec53ca43724d199f9b752c25a2b1641adc214ee081b77d7ca24",
+  "original_skeleton_sha256": "d7e4a4d5ff70219e513cf396732af9a8143ae49ee0400d349c58f3ef57dd4e8d",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "daogaung_19",
+      "size": [
+        109,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        19,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "daogaung_20",
+      "size": [
+        109,
+        93
+      ],
+      "rotation": 90,
+      "offset": [
+        16,
+        15
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "daogaung_21",
+      "size": [
+        109,
+        93
+      ],
+      "rotation": 90,
+      "offset": [
+        19,
+        32
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "daogaung_22",
+      "size": [
+        109,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        29,
+        50
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "daoguang2_19",
+      "size": [
+        109,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "daoguang2_20",
+      "size": [
+        109,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "daoguang2_21",
+      "size": [
+        109,
+        93
+      ],
+      "rotation": 90,
+      "offset": [
+        21,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "daoguang2_22",
+      "size": [
+        109,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        21,
+        12
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

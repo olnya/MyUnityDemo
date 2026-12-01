@@ -1,0 +1,374 @@
+{
+  "skeleton": {
+    "hash": "ymV3UNfYKUo9tZSrD4oF+OVAq50",
+    "spine": "3.8.79",
+    "x": -311.16,
+    "y": -88.74,
+    "width": 635.59,
+    "height": 178.35,
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "lhsz2",
+      "parent": "root",
+      "scaleX": 1.5,
+      "scaleY": 1.5
+    },
+    {
+      "name": "hit2",
+      "parent": "lhsz2",
+      "rotation": 90,
+      "x": -100,
+      "scaleX": 2,
+      "scaleY": 2
+    },
+    {
+      "name": "hit5",
+      "parent": "lhsz2",
+      "rotation": 90,
+      "x": -100,
+      "scaleX": 2,
+      "scaleY": 2
+    },
+    {
+      "name": "TX",
+      "parent": "lhsz2",
+      "scaleX": 2,
+      "scaleY": 2
+    },
+    {
+      "name": "diyan",
+      "parent": "lhsz2"
+    },
+    {
+      "name": "1905atk_chuanci2",
+      "parent": "lhsz2",
+      "rotation": 90,
+      "x": -18,
+      "scaleX": 0.58,
+      "scaleY": 1.48
+    }
+  ],
+  "slots": [
+    {
+      "name": "Tangmen_atk_line_0",
+      "bone": "TX",
+      "color": "1e0060ff",
+      "attachment": "Tangmen_atk_line_00"
+    },
+    {
+      "name": "Tangmen_hit2_00",
+      "bone": "hit2"
+    },
+    {
+      "name": "Tangmen_hit2_2",
+      "bone": "hit5"
+    },
+    {
+      "name": "1905atk_chuanci_00",
+      "bone": "diyan",
+      "attachment": "1905atk_chuanci_02"
+    },
+    {
+      "name": "1905atk_chuanci2_00",
+      "bone": "1905atk_chuanci2",
+      "attachment": "1905atk_chuanci2_09"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "1905atk_chuanci2_00": {
+          "1905atk_chuanci2_00": {
+            "x": 0.5,
+            "width": 205,
+            "height": 256
+          },
+          "1905atk_chuanci2_01": {
+            "x": 0.5,
+            "width": 205,
+            "height": 256
+          },
+          "1905atk_chuanci2_02": {
+            "x": 0.5,
+            "width": 205,
+            "height": 256
+          },
+          "1905atk_chuanci2_03": {
+            "x": 0.5,
+            "width": 205,
+            "height": 256
+          },
+          "1905atk_chuanci2_04": {
+            "x": 0.5,
+            "width": 205,
+            "height": 256
+          },
+          "1905atk_chuanci2_05": {
+            "x": 0.5,
+            "width": 205,
+            "height": 256
+          },
+          "1905atk_chuanci2_06": {
+            "x": 0.5,
+            "width": 205,
+            "height": 256
+          },
+          "1905atk_chuanci2_07": {
+            "x": 0.5,
+            "width": 205,
+            "height": 256
+          },
+          "1905atk_chuanci2_08": {
+            "x": 0.5,
+            "width": 205,
+            "height": 256
+          },
+          "1905atk_chuanci2_09": {
+            "x": 0.5,
+            "width": 205,
+            "height": 256
+          }
+        },
+        "1905atk_chuanci_00": {
+          "1905atk_chuanci_00": {
+            "width": 512,
+            "height": 86
+          },
+          "1905atk_chuanci_01": {
+            "width": 512,
+            "height": 86
+          },
+          "1905atk_chuanci_02": {
+            "scaleX": 0.6,
+            "width": 512,
+            "height": 86
+          },
+          "1905atk_chuanci_03": {
+            "width": 512,
+            "height": 86
+          },
+          "1905atk_chuanci_04": {
+            "width": 512,
+            "height": 86
+          },
+          "1905atk_chuanci_05": {
+            "width": 512,
+            "height": 86
+          }
+        },
+        "Tangmen_atk_line_0": {
+          "Tangmen_atk_line_00": {
+            "x": 44.14,
+            "width": 128,
+            "height": 32
+          }
+        },
+        "Tangmen_hit2_00": {
+          "Tangmen_hit2_00": {
+            "width": 86,
+            "height": 256
+          },
+          "Tangmen_hit2_01": {
+            "width": 86,
+            "height": 256
+          },
+          "Tangmen_hit2_02": {
+            "width": 86,
+            "height": 256
+          },
+          "Tangmen_hit2_03": {
+            "width": 86,
+            "height": 256
+          },
+          "Tangmen_hit2_04": {
+            "width": 86,
+            "height": 256
+          },
+          "Tangmen_hit2_05": {
+            "width": 86,
+            "height": 256
+          }
+        },
+        "Tangmen_hit2_2": {
+          "Tangmen_hit2_00": {
+            "width": 86,
+            "height": 256
+          },
+          "Tangmen_hit2_01": {
+            "width": 86,
+            "height": 256
+          },
+          "Tangmen_hit2_02": {
+            "width": 86,
+            "height": 256
+          },
+          "Tangmen_hit2_03": {
+            "width": 86,
+            "height": 256
+          },
+          "Tangmen_hit2_04": {
+            "width": 86,
+            "height": 256
+          },
+          "Tangmen_hit2_05": {
+            "width": 86,
+            "height": 256
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "TluohoushenzhenA": {
+      "slots": {
+        "1905atk_chuanci2_00": {
+          "attachment": [
+            {
+              "name": "1905atk_chuanci2_00"
+            },
+            {
+              "time": 0.0333,
+              "name": "1905atk_chuanci2_01"
+            },
+            {
+              "time": 0.0667,
+              "name": "1905atk_chuanci2_02"
+            },
+            {
+              "time": 0.1,
+              "name": "1905atk_chuanci2_03"
+            },
+            {
+              "time": 0.1333,
+              "name": "1905atk_chuanci2_04"
+            },
+            {
+              "time": 0.1667,
+              "name": "1905atk_chuanci2_05"
+            },
+            {
+              "time": 0.2,
+              "name": "1905atk_chuanci2_06"
+            },
+            {
+              "time": 0.2333,
+              "name": "1905atk_chuanci2_07"
+            },
+            {
+              "time": 0.2667,
+              "name": "1905atk_chuanci2_08"
+            },
+            {
+              "time": 0.3,
+              "name": "1905atk_chuanci2_09"
+            },
+            {
+              "time": 0.3333,
+              "name": null
+            }
+          ]
+        },
+        "1905atk_chuanci_00": {
+          "attachment": [
+            {
+              "name": "1905atk_chuanci_00"
+            },
+            {
+              "time": 0.0667,
+              "name": "1905atk_chuanci_01"
+            },
+            {
+              "time": 0.1333,
+              "name": "1905atk_chuanci_02"
+            },
+            {
+              "time": 0.2,
+              "name": "1905atk_chuanci_03"
+            },
+            {
+              "time": 0.2667,
+              "name": "1905atk_chuanci_04"
+            },
+            {
+              "time": 0.3333,
+              "name": "1905atk_chuanci_05"
+            },
+            {
+              "time": 0.4,
+              "name": null
+            }
+          ]
+        },
+        "Tangmen_hit2_00": {
+          "attachment": [
+            {
+              "name": "Tangmen_hit2_00"
+            },
+            {
+              "time": 0.0667,
+              "name": "Tangmen_hit2_01"
+            },
+            {
+              "time": 0.1333,
+              "name": "Tangmen_hit2_02"
+            },
+            {
+              "time": 0.2,
+              "name": "Tangmen_hit2_03"
+            },
+            {
+              "time": 0.2667,
+              "name": "Tangmen_hit2_04"
+            },
+            {
+              "time": 0.3333,
+              "name": "Tangmen_hit2_05"
+            },
+            {
+              "time": 0.4,
+              "name": null
+            }
+          ]
+        },
+        "Tangmen_hit2_2": {
+          "attachment": [
+            {
+              "name": "Tangmen_hit2_04"
+            },
+            {
+              "time": 0.0667,
+              "name": "Tangmen_hit2_05"
+            },
+            {
+              "time": 0.1333,
+              "name": null
+            },
+            {
+              "time": 0.2,
+              "name": "Tangmen_hit2_00"
+            },
+            {
+              "time": 0.2667,
+              "name": "Tangmen_hit2_01"
+            },
+            {
+              "time": 0.3333,
+              "name": "Tangmen_hit2_02"
+            },
+            {
+              "time": 0.4,
+              "name": "Tangmen_hit2_03"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

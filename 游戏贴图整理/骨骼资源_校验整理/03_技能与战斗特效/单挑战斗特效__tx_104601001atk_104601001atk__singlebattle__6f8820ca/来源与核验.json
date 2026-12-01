@@ -1,0 +1,231 @@
+{
+  "id": "6f8820ca-591f-4a76-8c48-2e6d1987416f",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/6f/6f8820ca-591f-4a76-8c48-2e6d1987416f.json",
+  "original_resource_path": "tx/104601001atk/104601001atk",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_104601001atk_104601001atk__singlebattle__6f8820ca",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_104601001atk_104601001atk__singlebattle__6f8820ca/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_104601001atk_104601001atk__singlebattle__6f8820ca/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_104601001atk_104601001atk__singlebattle__6f8820ca/images",
+  "spine_version": "3.8.79",
+  "bones": 4,
+  "slots": 3,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 15,
+  "images_created": 15,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "fe7642edd23571b4e5a84bee090110f113fd71b7bf92aea048327d2dc88a27fc",
+  "original_skeleton_sha256": "a18380a2aa0b9693b659ea7d83355c17dc333c571a9e8f7d3bbfc929769381fc",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "heiqiraoshen_00",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        53,
+        54
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "heiqiraoshen_01",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        51,
+        52
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "heiqiraoshen_02",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        43,
+        46
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "heiqiraoshen_03",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        24,
+        32
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "heiqiraoshen_04",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        18
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "heiqiraoshen_05",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "heiqiraoshen_06",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "heiqiraoshen_07",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "heiqiraoshen_08",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "heiqiraoshen_09",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "heiqiraoshen_10",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        21,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "heiqiraoshen_11",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        21,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "heiqiraoshen_12",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 90,
+      "offset": [
+        22,
+        18
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "heiqiraoshen_13",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        22,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "qinaying_01",
+      "size": [
+        246,
+        117
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        10
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

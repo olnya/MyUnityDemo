@@ -1,0 +1,75 @@
+{
+  "id": "966a9b36-e091-4a2c-9562-e457d7ef25ad",
+  "bundle": "monolopBundle",
+  "source": "assets/assets/monolopBundle/import/96/966a9b36-e091-4a2c-9562-e457d7ef25ad.json",
+  "original_resource_path": "dafuweng/dituguan_tagx",
+  "title": "大富翁动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/大富翁动画__dafuweng_dituguan_tagx__monolopBundle__966a9b36",
+  "skeleton_file": "05_界面活动及展示/大富翁动画__dafuweng_dituguan_tagx__monolopBundle__966a9b36/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/大富翁动画__dafuweng_dituguan_tagx__monolopBundle__966a9b36/图集.atlas",
+  "images_dir": "05_界面活动及展示/大富翁动画__dafuweng_dituguan_tagx__monolopBundle__966a9b36/images",
+  "spine_version": "3.8.79",
+  "bones": 4,
+  "slots": 3,
+  "animations": [
+    "dituguan_tagx"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 3,
+  "images_created": 3,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "4cd329e956cfb6f702a4aec5fcc0e34f8e5e845eff2138a8bb684662f465c014",
+  "original_skeleton_sha256": "758774204f4ede3e723b0f3370d95853201200afc675825a3bc5041e9fbde20f",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "dituguan_1",
+      "size": [
+        55,
+        43
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dituguan_2",
+      "size": [
+        43,
+        52
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dituguan_3",
+      "size": [
+        32,
+        65
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

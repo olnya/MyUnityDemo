@@ -1,0 +1,244 @@
+{
+  "skeleton": {
+    "hash": "RGi5f4fU/f+nO60daPrdwPb9R8E",
+    "spine": "3.8.79",
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "images/rsdan_00",
+      "bone": "bone"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "images/rsdan_00": {
+          "images/rsdan_00": {
+            "width": 110,
+            "height": 128
+          },
+          "images/rsdan_01": {
+            "width": 110,
+            "height": 128
+          },
+          "images/rsdan_02": {
+            "width": 110,
+            "height": 128
+          },
+          "images/rsdan_04": {
+            "width": 110,
+            "height": 128
+          },
+          "images/rsdan_05": {
+            "width": 110,
+            "height": 128
+          },
+          "images/rsdan_06": {
+            "width": 110,
+            "height": 128
+          },
+          "images/rsdan_07": {
+            "width": 110,
+            "height": 128
+          },
+          "images/rsdan_08": {
+            "width": 110,
+            "height": 128
+          },
+          "images/rsdan_09": {
+            "width": 110,
+            "height": 128
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "rsdanA": {
+      "slots": {
+        "images/rsdan_00": {
+          "attachment": [
+            {
+              "name": "images/rsdan_00"
+            },
+            {
+              "time": 0.0333,
+              "name": "images/rsdan_01"
+            },
+            {
+              "time": 0.0667,
+              "name": "images/rsdan_02"
+            },
+            {
+              "time": 0.1,
+              "name": "images/rsdan_04"
+            },
+            {
+              "time": 0.1333,
+              "name": "images/rsdan_05"
+            },
+            {
+              "time": 0.1667,
+              "name": "images/rsdan_06"
+            },
+            {
+              "time": 0.2,
+              "name": "images/rsdan_07"
+            },
+            {
+              "time": 0.2333,
+              "name": "images/rsdan_08"
+            },
+            {
+              "time": 0.2667,
+              "name": "images/rsdan_09"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone": {
+          "rotate": [
+            {
+              "angle": -90,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3,
+              "angle": -90
+            }
+          ],
+          "translate": [
+            {
+              "x": 3.87,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3,
+              "x": 3.87
+            }
+          ],
+          "scale": [
+            {
+              "x": 1.3,
+              "y": 1.3,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3,
+              "x": 1.3,
+              "y": 1.3
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3
+            }
+          ]
+        }
+      }
+    },
+    "rsdanB": {
+      "slots": {
+        "images/rsdan_00": {
+          "attachment": [
+            {
+              "name": "images/rsdan_00"
+            },
+            {
+              "time": 0.0333,
+              "name": "images/rsdan_01"
+            },
+            {
+              "time": 0.0667,
+              "name": "images/rsdan_02"
+            },
+            {
+              "time": 0.1,
+              "name": "images/rsdan_04"
+            },
+            {
+              "time": 0.1333,
+              "name": "images/rsdan_05"
+            },
+            {
+              "time": 0.1667,
+              "name": "images/rsdan_06"
+            },
+            {
+              "time": 0.2,
+              "name": "images/rsdan_07"
+            },
+            {
+              "time": 0.2333,
+              "name": "images/rsdan_08"
+            },
+            {
+              "time": 0.2667,
+              "name": "images/rsdan_09"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone": {
+          "rotate": [
+            {
+              "angle": -90,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3,
+              "angle": -90
+            }
+          ],
+          "translate": [
+            {
+              "x": 3.87,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3,
+              "x": 3.87
+            }
+          ],
+          "scale": [
+            {
+              "x": 1.3,
+              "y": 1.3,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3,
+              "x": 1.3,
+              "y": 1.3
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3
+            }
+          ]
+        }
+      }
+    }
+  }
+}

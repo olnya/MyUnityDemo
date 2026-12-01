@@ -1,0 +1,84 @@
+{
+  "skeleton": {
+    "hash": "DC9KaNIcjEQHNRKITW3wrZN2+9w",
+    "spine": "3.8.79",
+    "x": -80,
+    "y": -28.14,
+    "width": 160,
+    "height": 240,
+    "images": "./images/",
+    "audio": "F:/何利萍工作/何利萍工作/暴走/spine/多人战斗/Cboy_男"
+  },
+  "bones": [
+    {
+      "name": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "water_11473",
+      "bone": "root",
+      "attachment": "water_11473"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "water_11473": {
+          "water_11473": {
+            "y": 91.86,
+            "width": 160,
+            "height": 240
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "atk": {
+      "bones": {
+        "root": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 2
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 2
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 2
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 2
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 2
+        }
+      ]
+    }
+  }
+}

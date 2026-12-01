@@ -1,0 +1,582 @@
+{
+  "id": "5715dec0-7f21-453c-80fc-dead54249a8f",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/57/5715dec0-7f21-453c-80fc-dead54249a8f.json",
+  "original_resource_path": "tx/142501001atk/142501001atk",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_142501001atk_142501001atk__singlebattle__5715dec0",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_142501001atk_142501001atk__singlebattle__5715dec0/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_142501001atk_142501001atk__singlebattle__5715dec0/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_142501001atk_142501001atk__singlebattle__5715dec0/images",
+  "spine_version": "3.8.79",
+  "bones": 14,
+  "slots": 12,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 42,
+  "images_created": 42,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "bc6e3766b8d8948195413f1ffd98229834f3eea30cd2c8f40563c09941e45b3a",
+  "original_skeleton_sha256": "4ad17210fcba272b4e2fb3e7e1e48db74f7df3689e301570938238f9bcf5a8d1",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "quanTX/1066/1066sj_00",
+      "size": [
+        275,
+        325
+      ],
+      "rotation": 0,
+      "offset": [
+        130,
+        87
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/1066sj_01",
+      "size": [
+        275,
+        325
+      ],
+      "rotation": 90,
+      "offset": [
+        47,
+        35
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/1066sj_02",
+      "size": [
+        275,
+        325
+      ],
+      "rotation": 0,
+      "offset": [
+        26,
+        23
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/1066sj_03",
+      "size": [
+        275,
+        325
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/1066sj_04",
+      "size": [
+        275,
+        325
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/1066sj_05",
+      "size": [
+        275,
+        325
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/1066sj_06",
+      "size": [
+        275,
+        325
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/1066sj_07",
+      "size": [
+        275,
+        325
+      ],
+      "rotation": 0,
+      "offset": [
+        15,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/7061gangmeng_00011",
+      "size": [
+        256,
+        256
+      ],
+      "rotation": 0,
+      "offset": [
+        47,
+        34
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/7061gangmeng_00012",
+      "size": [
+        256,
+        256
+      ],
+      "rotation": 0,
+      "offset": [
+        27,
+        34
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/7061gangmeng_00013",
+      "size": [
+        256,
+        256
+      ],
+      "rotation": 0,
+      "offset": [
+        23,
+        34
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/7061gangmeng_00014",
+      "size": [
+        256,
+        256
+      ],
+      "rotation": 0,
+      "offset": [
+        20,
+        34
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/7061gangmeng_00015",
+      "size": [
+        256,
+        256
+      ],
+      "rotation": 0,
+      "offset": [
+        19,
+        34
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/7061gangmeng_00016",
+      "size": [
+        256,
+        256
+      ],
+      "rotation": 0,
+      "offset": [
+        18,
+        46
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/caihongq_00",
+      "size": [
+        256,
+        256
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/jingang_00",
+      "size": [
+        275,
+        250
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/jingangb_00",
+      "size": [
+        377,
+        192
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/jingangc_00",
+      "size": [
+        342,
+        192
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/quangedang_sj_01",
+      "size": [
+        200,
+        175
+      ],
+      "rotation": 0,
+      "offset": [
+        15,
+        31
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/quangedang_sj_02",
+      "size": [
+        200,
+        175
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        24
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/quangedang_sj_03",
+      "size": [
+        200,
+        175
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/quangedang_sj_04",
+      "size": [
+        200,
+        175
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/quangedang_sj_05",
+      "size": [
+        200,
+        175
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/quangedang_sj_06",
+      "size": [
+        200,
+        175
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/yan_00",
+      "size": [
+        250,
+        400
+      ],
+      "rotation": 0,
+      "offset": [
+        45,
+        24
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/yan_01",
+      "size": [
+        250,
+        400
+      ],
+      "rotation": 90,
+      "offset": [
+        46,
+        21
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/yan_02",
+      "size": [
+        250,
+        400
+      ],
+      "rotation": 90,
+      "offset": [
+        47,
+        22
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/yan_03",
+      "size": [
+        250,
+        400
+      ],
+      "rotation": 90,
+      "offset": [
+        50,
+        27
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/yan_04",
+      "size": [
+        250,
+        400
+      ],
+      "rotation": 90,
+      "offset": [
+        49,
+        36
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/yan_05",
+      "size": [
+        250,
+        400
+      ],
+      "rotation": 90,
+      "offset": [
+        46,
+        28
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/yan_06",
+      "size": [
+        250,
+        400
+      ],
+      "rotation": 90,
+      "offset": [
+        45,
+        27
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/yan_07",
+      "size": [
+        250,
+        400
+      ],
+      "rotation": 90,
+      "offset": [
+        45,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/yan_08",
+      "size": [
+        250,
+        400
+      ],
+      "rotation": 90,
+      "offset": [
+        49,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/yan_09",
+      "size": [
+        250,
+        400
+      ],
+      "rotation": 90,
+      "offset": [
+        50,
+        19
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/yanchen0012",
+      "size": [
+        600,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        57,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/yanchen0014",
+      "size": [
+        600,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        82,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/yanchen0016",
+      "size": [
+        600,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        42,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/yanchen0018",
+      "size": [
+        600,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        20,
+        15
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/yanchen0020",
+      "size": [
+        600,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        42,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/yanchen0022",
+      "size": [
+        600,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        70,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/yanchen0024",
+      "size": [
+        600,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        255,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/1066/zhenmang",
+      "size": [
+        200,
+        200
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        4
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

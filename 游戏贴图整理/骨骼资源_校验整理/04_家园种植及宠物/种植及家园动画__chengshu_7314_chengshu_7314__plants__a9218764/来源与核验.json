@@ -1,0 +1,49 @@
+{
+  "id": "a9218764-a1bc-4e29-bfa7-13992a114f24",
+  "bundle": "plants",
+  "source": "assets/assets/plants/import/a9/a9218764-a1bc-4e29-bfa7-13992a114f24.json",
+  "original_resource_path": "chengshu_7314/chengshu_7314",
+  "title": "种植及家园动画",
+  "meaning": "家园、植物、虫害或种植操作的动画，保留原始资源名。",
+  "category": "04_家园种植及宠物",
+  "folder": "04_家园种植及宠物/种植及家园动画__chengshu_7314_chengshu_7314__plants__a9218764",
+  "skeleton_file": "04_家园种植及宠物/种植及家园动画__chengshu_7314_chengshu_7314__plants__a9218764/导入Spine.json",
+  "atlas_file": "04_家园种植及宠物/种植及家园动画__chengshu_7314_chengshu_7314__plants__a9218764/图集.atlas",
+  "images_dir": "04_家园种植及宠物/种植及家园动画__chengshu_7314_chengshu_7314__plants__a9218764/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "atk"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "4c925b9d98eae276fbba60fa9d228d4bafbfd9c8d6c4dcd50bb4838231250b90",
+  "original_skeleton_sha256": "8141996a9408938f1ccd448f58fdf4bb40c8d26cc9c9a4af3fcb042deceefed7",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "chengshu_7314",
+      "size": [
+        128,
+        256
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        120
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

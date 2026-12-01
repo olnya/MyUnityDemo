@@ -1,0 +1,1088 @@
+{
+  "id": "8f051c9c-9e8c-495b-acd7-cedb7609f485",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/8f/8f051c9c-9e8c-495b-acd7-cedb7609f485.json",
+  "original_resource_path": "Qbawangxiejia/Qbawangxiejia",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qbawangxiejia_Qbawangxiejia__mpbattleres__8f051c9c",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qbawangxiejia_Qbawangxiejia__mpbattleres__8f051c9c/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qbawangxiejia_Qbawangxiejia__mpbattleres__8f051c9c/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qbawangxiejia_Qbawangxiejia__mpbattleres__8f051c9c/images",
+  "spine_version": "3.8.79",
+  "bones": 24,
+  "slots": 22,
+  "animations": [
+    "QbawangxiejiaA",
+    "QbawangxiejiaB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 41,
+  "images_created": 41,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "Electricity010001",
+      "attachment_size": [
+        279,
+        715
+      ],
+      "atlas_original": [
+        140,
+        358
+      ]
+    },
+    {
+      "attachment": "Electricity010002",
+      "attachment_size": [
+        279,
+        715
+      ],
+      "atlas_original": [
+        140,
+        358
+      ]
+    },
+    {
+      "attachment": "Electricity010003",
+      "attachment_size": [
+        279,
+        715
+      ],
+      "atlas_original": [
+        140,
+        358
+      ]
+    },
+    {
+      "attachment": "Electricity010004",
+      "attachment_size": [
+        279,
+        715
+      ],
+      "atlas_original": [
+        140,
+        358
+      ]
+    },
+    {
+      "attachment": "Electricity010005",
+      "attachment_size": [
+        279,
+        715
+      ],
+      "atlas_original": [
+        140,
+        358
+      ]
+    },
+    {
+      "attachment": "Electricity010006",
+      "attachment_size": [
+        279,
+        715
+      ],
+      "atlas_original": [
+        140,
+        358
+      ]
+    },
+    {
+      "attachment": "Light_030001",
+      "attachment_size": [
+        372,
+        524
+      ],
+      "atlas_original": [
+        186,
+        262
+      ]
+    },
+    {
+      "attachment": "Light_030002",
+      "attachment_size": [
+        228,
+        1016
+      ],
+      "atlas_original": [
+        114,
+        508
+      ]
+    },
+    {
+      "attachment": "Light_030003",
+      "attachment_size": [
+        163,
+        414
+      ],
+      "atlas_original": [
+        82,
+        207
+      ]
+    },
+    {
+      "attachment": "Light_030004",
+      "attachment_size": [
+        657,
+        1016
+      ],
+      "atlas_original": [
+        329,
+        508
+      ]
+    },
+    {
+      "attachment": "Light_040001",
+      "attachment_size": [
+        252,
+        346
+      ],
+      "atlas_original": [
+        126,
+        173
+      ]
+    },
+    {
+      "attachment": "Light_040002",
+      "attachment_size": [
+        252,
+        346
+      ],
+      "atlas_original": [
+        126,
+        173
+      ]
+    },
+    {
+      "attachment": "Light_040003",
+      "attachment_size": [
+        252,
+        346
+      ],
+      "atlas_original": [
+        126,
+        173
+      ]
+    },
+    {
+      "attachment": "Light070001",
+      "attachment_size": [
+        113,
+        459
+      ],
+      "atlas_original": [
+        57,
+        230
+      ]
+    },
+    {
+      "attachment": "Light070002",
+      "attachment_size": [
+        113,
+        459
+      ],
+      "atlas_original": [
+        57,
+        230
+      ]
+    },
+    {
+      "attachment": "Light070003",
+      "attachment_size": [
+        113,
+        459
+      ],
+      "atlas_original": [
+        57,
+        230
+      ]
+    },
+    {
+      "attachment": "Light070004",
+      "attachment_size": [
+        113,
+        459
+      ],
+      "atlas_original": [
+        57,
+        230
+      ]
+    },
+    {
+      "attachment": "Light070005",
+      "attachment_size": [
+        113,
+        459
+      ],
+      "atlas_original": [
+        57,
+        230
+      ]
+    },
+    {
+      "attachment": "Rock_010001",
+      "attachment_size": [
+        331,
+        47
+      ],
+      "atlas_original": [
+        166,
+        24
+      ]
+    },
+    {
+      "attachment": "Rock_010002",
+      "attachment_size": [
+        331,
+        47
+      ],
+      "atlas_original": [
+        166,
+        24
+      ]
+    },
+    {
+      "attachment": "Rock_020001",
+      "attachment_size": [
+        16,
+        18
+      ],
+      "atlas_original": [
+        8,
+        9
+      ]
+    },
+    {
+      "attachment": "Rock_020002",
+      "attachment_size": [
+        22,
+        35
+      ],
+      "atlas_original": [
+        11,
+        18
+      ]
+    },
+    {
+      "attachment": "Rock_020003",
+      "attachment_size": [
+        29,
+        31
+      ],
+      "atlas_original": [
+        15,
+        16
+      ]
+    },
+    {
+      "attachment": "Rock_020004",
+      "attachment_size": [
+        40,
+        23
+      ],
+      "atlas_original": [
+        20,
+        12
+      ]
+    },
+    {
+      "attachment": "Rock_020005",
+      "attachment_size": [
+        29,
+        37
+      ],
+      "atlas_original": [
+        15,
+        19
+      ]
+    },
+    {
+      "attachment": "Rock_020006",
+      "attachment_size": [
+        34,
+        30
+      ],
+      "atlas_original": [
+        17,
+        15
+      ]
+    },
+    {
+      "attachment": "Rock_020007",
+      "attachment_size": [
+        40,
+        39
+      ],
+      "atlas_original": [
+        20,
+        20
+      ]
+    },
+    {
+      "attachment": "Rock_020008",
+      "attachment_size": [
+        21,
+        25
+      ],
+      "atlas_original": [
+        11,
+        13
+      ]
+    },
+    {
+      "attachment": "Rock_030001",
+      "attachment_size": [
+        73,
+        76
+      ],
+      "atlas_original": [
+        37,
+        38
+      ]
+    },
+    {
+      "attachment": "Rock_030002",
+      "attachment_size": [
+        121,
+        145
+      ],
+      "atlas_original": [
+        61,
+        73
+      ]
+    },
+    {
+      "attachment": "Rock_030003",
+      "attachment_size": [
+        235,
+        213
+      ],
+      "atlas_original": [
+        118,
+        107
+      ]
+    },
+    {
+      "attachment": "Rock_030004",
+      "attachment_size": [
+        98,
+        100
+      ],
+      "atlas_original": [
+        49,
+        50
+      ]
+    },
+    {
+      "attachment": "Rock_030005",
+      "attachment_size": [
+        133,
+        128
+      ],
+      "atlas_original": [
+        67,
+        64
+      ]
+    },
+    {
+      "attachment": "Rock_030006",
+      "attachment_size": [
+        154,
+        142
+      ],
+      "atlas_original": [
+        77,
+        71
+      ]
+    },
+    {
+      "attachment": "Rock_030007",
+      "attachment_size": [
+        123,
+        161
+      ],
+      "atlas_original": [
+        62,
+        81
+      ]
+    },
+    {
+      "attachment": "Smoke_010001",
+      "attachment_size": [
+        161,
+        150
+      ],
+      "atlas_original": [
+        81,
+        75
+      ]
+    },
+    {
+      "attachment": "Smoke_010002",
+      "attachment_size": [
+        121,
+        154
+      ],
+      "atlas_original": [
+        61,
+        77
+      ]
+    },
+    {
+      "attachment": "Smoke_010003",
+      "attachment_size": [
+        109,
+        138
+      ],
+      "atlas_original": [
+        55,
+        69
+      ]
+    },
+    {
+      "attachment": "Smoke_010004",
+      "attachment_size": [
+        99,
+        147
+      ],
+      "atlas_original": [
+        50,
+        74
+      ]
+    },
+    {
+      "attachment": "Smoke_010005",
+      "attachment_size": [
+        97,
+        138
+      ],
+      "atlas_original": [
+        49,
+        69
+      ]
+    },
+    {
+      "attachment": "Smoke_010006",
+      "attachment_size": [
+        89,
+        122
+      ],
+      "atlas_original": [
+        45,
+        61
+      ]
+    },
+    {
+      "attachment": "Smoke_010001",
+      "attachment_size": [
+        161,
+        150
+      ],
+      "atlas_original": [
+        81,
+        75
+      ]
+    },
+    {
+      "attachment": "Smoke_010002",
+      "attachment_size": [
+        121,
+        154
+      ],
+      "atlas_original": [
+        61,
+        77
+      ]
+    },
+    {
+      "attachment": "Smoke_010003",
+      "attachment_size": [
+        109,
+        138
+      ],
+      "atlas_original": [
+        55,
+        69
+      ]
+    },
+    {
+      "attachment": "Smoke_010004",
+      "attachment_size": [
+        99,
+        147
+      ],
+      "atlas_original": [
+        50,
+        74
+      ]
+    },
+    {
+      "attachment": "Smoke_010005",
+      "attachment_size": [
+        97,
+        138
+      ],
+      "atlas_original": [
+        49,
+        69
+      ]
+    },
+    {
+      "attachment": "Smoke_010006",
+      "attachment_size": [
+        89,
+        122
+      ],
+      "atlas_original": [
+        45,
+        61
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "c59c3c0a27879fdfb06dac25c95aa9e331a3dad08a2925bf1b07c02d98fca466",
+  "original_skeleton_sha256": "9175f38149bf721e6b60154131010a5ef485833329a7b965c9c335ea1543ce6e",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "Electricity010001",
+      "size": [
+        140,
+        358
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Electricity010002",
+      "size": [
+        140,
+        358
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Electricity010003",
+      "size": [
+        140,
+        358
+      ],
+      "rotation": 90,
+      "offset": [
+        18,
+        20
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Electricity010004",
+      "size": [
+        140,
+        358
+      ],
+      "rotation": 0,
+      "offset": [
+        50,
+        28
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Electricity010005",
+      "size": [
+        140,
+        358
+      ],
+      "rotation": 90,
+      "offset": [
+        48,
+        28
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Electricity010006",
+      "size": [
+        140,
+        358
+      ],
+      "rotation": 0,
+      "offset": [
+        57,
+        44
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Light070001",
+      "size": [
+        57,
+        230
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        15
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Light070002",
+      "size": [
+        57,
+        230
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Light070003",
+      "size": [
+        57,
+        230
+      ],
+      "rotation": 0,
+      "offset": [
+        23,
+        18
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Light070004",
+      "size": [
+        57,
+        230
+      ],
+      "rotation": 0,
+      "offset": [
+        23,
+        54
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Light070005",
+      "size": [
+        57,
+        230
+      ],
+      "rotation": 0,
+      "offset": [
+        23,
+        54
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Light_030001",
+      "size": [
+        186,
+        262
+      ],
+      "rotation": 90,
+      "offset": [
+        24,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Light_030002",
+      "size": [
+        114,
+        508
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        26
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Light_030003",
+      "size": [
+        82,
+        207
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Light_030004",
+      "size": [
+        329,
+        508
+      ],
+      "rotation": 0,
+      "offset": [
+        295,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Light_040001",
+      "size": [
+        126,
+        173
+      ],
+      "rotation": 90,
+      "offset": [
+        10,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Light_040002",
+      "size": [
+        126,
+        173
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        42
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Light_040003",
+      "size": [
+        126,
+        173
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        78
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Rock_010001",
+      "size": [
+        166,
+        24
+      ],
+      "rotation": 90,
+      "offset": [
+        29,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Rock_010002",
+      "size": [
+        166,
+        24
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Rock_020001",
+      "size": [
+        8,
+        9
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Rock_020002",
+      "size": [
+        11,
+        18
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Rock_020003",
+      "size": [
+        15,
+        16
+      ],
+      "rotation": 0,
+      "offset": [
+        7,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Rock_020004",
+      "size": [
+        20,
+        12
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Rock_020005",
+      "size": [
+        15,
+        19
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Rock_020006",
+      "size": [
+        17,
+        15
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Rock_020007",
+      "size": [
+        20,
+        20
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Rock_020008",
+      "size": [
+        11,
+        13
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Rock_030001",
+      "size": [
+        37,
+        38
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Rock_030002",
+      "size": [
+        61,
+        73
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Rock_030003",
+      "size": [
+        118,
+        107
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Rock_030004",
+      "size": [
+        49,
+        50
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Rock_030005",
+      "size": [
+        67,
+        64
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Rock_030006",
+      "size": [
+        77,
+        71
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Rock_030007",
+      "size": [
+        62,
+        81
+      ],
+      "rotation": 180,
+      "offset": [
+        14,
+        18
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Smoke_010001",
+      "size": [
+        81,
+        75
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Smoke_010002",
+      "size": [
+        61,
+        77
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Smoke_010003",
+      "size": [
+        55,
+        69
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Smoke_010004",
+      "size": [
+        50,
+        74
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Smoke_010005",
+      "size": [
+        49,
+        69
+      ],
+      "rotation": 90,
+      "offset": [
+        7,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Smoke_010006",
+      "size": [
+        45,
+        61
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        6
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

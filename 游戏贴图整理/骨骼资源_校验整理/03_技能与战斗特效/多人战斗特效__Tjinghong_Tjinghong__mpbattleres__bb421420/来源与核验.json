@@ -1,0 +1,49 @@
+{
+  "id": "bb421420-1a64-4553-a189-6899bd1c9baa",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/bb/bb421420-1a64-4553-a189-6899bd1c9baa.json",
+  "original_resource_path": "Tjinghong/Tjinghong",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Tjinghong_Tjinghong__mpbattleres__bb421420",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Tjinghong_Tjinghong__mpbattleres__bb421420/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Tjinghong_Tjinghong__mpbattleres__bb421420/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Tjinghong_Tjinghong__mpbattleres__bb421420/images",
+  "spine_version": "3.8.79",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "TjinghongA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "c0bb4b8b5325ec1fac327a84d0dfd29e801342cf9b911dd7481d2f134c5dd98d",
+  "original_skeleton_sha256": "a4c841556f48ef10542bc56f952546777a350485d29facf86b805f32034d1d17",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "jinghong_dayan_00",
+      "size": [
+        256,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        4
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

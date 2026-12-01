@@ -1,0 +1,1406 @@
+{
+  "id": "f9d0fc9d-3985-4aa6-a537-ffe193787c37",
+  "bundle": "delegateBundle",
+  "source": "assets/assets/delegateBundle/import/f9/f9d0fc9d-3985-4aa6-a537-ffe193787c37.json",
+  "original_resource_path": "resource/uiSpine/blackRes/helper_8",
+  "title": "派遣帮手",
+  "meaning": "派遣系统的帮手或相关动画，依据原资源路径归类。",
+  "category": "02_NPC及怪物",
+  "folder": "02_NPC及怪物/派遣帮手__resource_uiSpine_blackRes_helper_8__delegateBundle__f9d0fc9d",
+  "skeleton_file": "02_NPC及怪物/派遣帮手__resource_uiSpine_blackRes_helper_8__delegateBundle__f9d0fc9d/导入Spine.json",
+  "atlas_file": "02_NPC及怪物/派遣帮手__resource_uiSpine_blackRes_helper_8__delegateBundle__f9d0fc9d/图集.atlas",
+  "images_dir": "02_NPC及怪物/派遣帮手__resource_uiSpine_blackRes_helper_8__delegateBundle__f9d0fc9d/images",
+  "spine_version": "3.8.79",
+  "bones": 199,
+  "slots": 94,
+  "animations": [
+    "act1",
+    "act2",
+    "finish",
+    "move",
+    "stand",
+    "work"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 105,
+  "images_created": 105,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "1a27eac1c9555184808dc43efc82031922fcc271a4d71b8613e3d00ace28351b",
+  "original_skeleton_sha256": "7dbbf0ab9ec2a456a182dd1524de3fe58d3394cefead5dbca419ace45ec5bd62",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "ZCMbi",
+      "size": [
+        12,
+        62
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMdamao01",
+      "size": [
+        368,
+        450
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMdamao02",
+      "size": [
+        91,
+        81
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMdamao03",
+      "size": [
+        78,
+        48
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMiconqian_00",
+      "size": [
+        64,
+        64
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMjinshi",
+      "size": [
+        24,
+        23
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMjinyezi",
+      "size": [
+        22,
+        35
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMjuanzhou",
+      "size": [
+        78,
+        172
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrenbao",
+      "size": [
+        76,
+        124
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrenbizi",
+      "size": [
+        17,
+        19
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrendabi1_R",
+      "size": [
+        37,
+        54
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrendabi2_R",
+      "size": [
+        33,
+        45
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrendabi_L",
+      "size": [
+        33,
+        45
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrendatui_L",
+      "size": [
+        35,
+        104
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrendatui_R",
+      "size": [
+        42,
+        104
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrenfa2",
+      "size": [
+        45,
+        142
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrenfa3",
+      "size": [
+        96,
+        181
+      ],
+      "rotation": 270,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrenfa4",
+      "size": [
+        68,
+        173
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrenguajian",
+      "size": [
+        22,
+        75
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrenjiao_L",
+      "size": [
+        42,
+        21
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrenjiao_R",
+      "size": [
+        40,
+        24
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrenlingdang_L",
+      "size": [
+        13,
+        22
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrenlingdang_R",
+      "size": [
+        14,
+        23
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrenmeimaoL",
+      "size": [
+        11,
+        4
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrenmeimaoR",
+      "size": [
+        12,
+        5
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrenpijian",
+      "size": [
+        78,
+        84
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrenqianfa",
+      "size": [
+        149,
+        162
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrenqun",
+      "size": [
+        149,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrenshenti",
+      "size": [
+        74,
+        77
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrenshou1_L",
+      "size": [
+        30,
+        23
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrenshou1_R",
+      "size": [
+        25,
+        21
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrenshoubadibg_L",
+      "size": [
+        22,
+        36
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrenshoudong_R",
+      "size": [
+        30,
+        27
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrenshoumao_L",
+      "size": [
+        24,
+        23
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrenshoumao_R",
+      "size": [
+        31,
+        24
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrenshounabi_L",
+      "size": [
+        27,
+        29
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrenshoushu_R",
+      "size": [
+        27,
+        27
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrentou",
+      "size": [
+        105,
+        119
+      ],
+      "rotation": 270,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrenxiaobi1_R",
+      "size": [
+        55,
+        59
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrenxiaobi2_R",
+      "size": [
+        51,
+        43
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrenxiaobi_L",
+      "size": [
+        47,
+        54
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrenxiaotui_L",
+      "size": [
+        34,
+        89
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrenxiaotui_R",
+      "size": [
+        47,
+        91
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrenyan1L",
+      "size": [
+        26,
+        22
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrenyan1R",
+      "size": [
+        26,
+        26
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrenyan2L",
+      "size": [
+        20,
+        23
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrenyan2R",
+      "size": [
+        21,
+        24
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrenzui",
+      "size": [
+        19,
+        19
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMrenzui2",
+      "size": [
+        24,
+        9
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMshikuai",
+      "size": [
+        24,
+        23
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMxiaomaobaoshenti",
+      "size": [
+        100,
+        132
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMxiaomaobaoshou01",
+      "size": [
+        42,
+        46
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMxiaomaobaoshou02",
+      "size": [
+        35,
+        40
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMxiaomaobaoweiba",
+      "size": [
+        29,
+        53
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMxiaomaoshenti",
+      "size": [
+        110,
+        91
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMxiaomaotou",
+      "size": [
+        87,
+        71
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMxiaomaoweiba",
+      "size": [
+        36,
+        46
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMxiaomaoweibo",
+      "size": [
+        80,
+        61
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMxiaomaozhua01",
+      "size": [
+        27,
+        46
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMxiaomaozhua02",
+      "size": [
+        23,
+        43
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMxiaomaozhua03",
+      "size": [
+        32,
+        45
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMxiaomaozhua04",
+      "size": [
+        26,
+        39
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMxiaomaozuo01",
+      "size": [
+        60,
+        40
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMxiaomaozuo02",
+      "size": [
+        91,
+        65
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ZCMzhangben",
+      "size": [
+        38,
+        54
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/ZCMsmoke2_00",
+      "size": [
+        160,
+        140
+      ],
+      "rotation": 90,
+      "offset": [
+        35,
+        17
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/ZCMsmoke2_01",
+      "size": [
+        160,
+        140
+      ],
+      "rotation": 0,
+      "offset": [
+        14,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/ZCMsmoke2_02",
+      "size": [
+        160,
+        140
+      ],
+      "rotation": 90,
+      "offset": [
+        4,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/ZCMsmoke2_03",
+      "size": [
+        160,
+        140
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/ZCMsmoke2_04",
+      "size": [
+        160,
+        140
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/ZCMsmoke2_05",
+      "size": [
+        160,
+        140
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/ZCMsmoke2_06",
+      "size": [
+        160,
+        140
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        68
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/ZCMsmoke_00",
+      "size": [
+        120,
+        80
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/ZCMsmoke_01",
+      "size": [
+        120,
+        80
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/ZCMsmoke_02",
+      "size": [
+        120,
+        80
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/ZCMsmoke_03",
+      "size": [
+        120,
+        80
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/ZCMsmoke_04",
+      "size": [
+        120,
+        80
+      ],
+      "rotation": 0,
+      "offset": [
+        40,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/ZCMsmoke_05",
+      "size": [
+        120,
+        80
+      ],
+      "rotation": 0,
+      "offset": [
+        83,
+        22
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/ZCMsmoke_06",
+      "size": [
+        120,
+        80
+      ],
+      "rotation": 0,
+      "offset": [
+        102,
+        22
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/guang1",
+      "size": [
+        144,
+        344
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/guang2_00061",
+      "size": [
+        264,
+        200
+      ],
+      "rotation": 90,
+      "offset": [
+        11,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/guang3_00000",
+      "size": [
+        96,
+        208
+      ],
+      "rotation": 90,
+      "offset": [
+        9,
+        17
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/guanjiajintan",
+      "size": [
+        119,
+        117
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/penshez_07",
+      "size": [
+        170,
+        167
+      ],
+      "rotation": 90,
+      "offset": [
+        49,
+        40
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/penshez_10",
+      "size": [
+        170,
+        167
+      ],
+      "rotation": 0,
+      "offset": [
+        46,
+        41
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/penshez_13",
+      "size": [
+        170,
+        167
+      ],
+      "rotation": 0,
+      "offset": [
+        45,
+        39
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/penshez_16",
+      "size": [
+        170,
+        167
+      ],
+      "rotation": 0,
+      "offset": [
+        42,
+        36
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/penshez_19",
+      "size": [
+        170,
+        167
+      ],
+      "rotation": 0,
+      "offset": [
+        38,
+        30
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/penshez_22",
+      "size": [
+        170,
+        167
+      ],
+      "rotation": 0,
+      "offset": [
+        34,
+        22
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/penshez_25",
+      "size": [
+        170,
+        167
+      ],
+      "rotation": 0,
+      "offset": [
+        33,
+        26
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/penshez_28",
+      "size": [
+        170,
+        167
+      ],
+      "rotation": 0,
+      "offset": [
+        32,
+        21
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/penshez_31",
+      "size": [
+        170,
+        167
+      ],
+      "rotation": 0,
+      "offset": [
+        31,
+        15
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/quan2_00004",
+      "size": [
+        216,
+        200
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/xulitiao/1_00001",
+      "size": [
+        138,
+        125
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        84
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/xulitiao/1_00002",
+      "size": [
+        138,
+        125
+      ],
+      "rotation": 0,
+      "offset": [
+        7,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/xulitiao/1_00003",
+      "size": [
+        138,
+        125
+      ],
+      "rotation": 0,
+      "offset": [
+        31,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/xulitiao/1_00004",
+      "size": [
+        138,
+        125
+      ],
+      "rotation": 90,
+      "offset": [
+        45,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/xulitiao/1_00005",
+      "size": [
+        138,
+        125
+      ],
+      "rotation": 90,
+      "offset": [
+        62,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/xulitiao/1_00006",
+      "size": [
+        138,
+        125
+      ],
+      "rotation": 90,
+      "offset": [
+        75,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/xulitiao/1_00007",
+      "size": [
+        138,
+        125
+      ],
+      "rotation": 90,
+      "offset": [
+        85,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/xulitiao2_00001",
+      "size": [
+        176,
+        56
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/zhongxin/1_00000",
+      "size": [
+        184,
+        208
+      ],
+      "rotation": 90,
+      "offset": [
+        47,
+        72
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/zhongxin/1_00001",
+      "size": [
+        184,
+        208
+      ],
+      "rotation": 0,
+      "offset": [
+        16,
+        62
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/zhongxin/1_00002",
+      "size": [
+        184,
+        208
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "effect/skill2/chuneng/zhongxin/1_00003",
+      "size": [
+        184,
+        208
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        38
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

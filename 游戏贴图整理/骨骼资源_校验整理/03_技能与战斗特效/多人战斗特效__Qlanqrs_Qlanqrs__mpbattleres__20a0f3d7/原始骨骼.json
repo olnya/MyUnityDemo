@@ -1,0 +1,333 @@
+{
+  "skeleton": {
+    "hash": "i+xkYFKnZZyo1jTwVSl+n2T9yjI=",
+    "spine": "3.8.75",
+    "x": -103,
+    "y": -96,
+    "width": 207,
+    "height": 192,
+    "images": "",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root"
+    },
+    {
+      "name": "tx",
+      "parent": "bone",
+      "length": 282
+    }
+  ],
+  "slots": [
+    {
+      "name": "hy0001",
+      "bone": "tx",
+      "attachment": "hy0028"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "hy0001": {
+          "hy0001": {
+            "x": 0.5,
+            "width": 207,
+            "height": 192
+          },
+          "hy0002": {
+            "x": 0.5,
+            "width": 207,
+            "height": 192
+          },
+          "hy0003": {
+            "x": 0.5,
+            "width": 207,
+            "height": 192
+          },
+          "hy0004": {
+            "x": 0.5,
+            "width": 207,
+            "height": 192
+          },
+          "hy0005": {
+            "x": 0.5,
+            "width": 207,
+            "height": 192
+          },
+          "hy0006": {
+            "x": 0.5,
+            "width": 207,
+            "height": 192
+          },
+          "hy0007": {
+            "x": 0.5,
+            "width": 207,
+            "height": 192
+          },
+          "hy0008": {
+            "x": 0.5,
+            "width": 207,
+            "height": 192
+          },
+          "hy0009": {
+            "x": 0.5,
+            "width": 207,
+            "height": 192
+          },
+          "hy0010": {
+            "x": 0.5,
+            "width": 207,
+            "height": 192
+          },
+          "hy0011": {
+            "x": 0.5,
+            "width": 207,
+            "height": 192
+          },
+          "hy0012": {
+            "x": 0.5,
+            "width": 207,
+            "height": 192
+          },
+          "hy0013": {
+            "x": 0.5,
+            "width": 207,
+            "height": 192
+          },
+          "hy0014": {
+            "x": 0.5,
+            "width": 207,
+            "height": 192
+          },
+          "hy0015": {
+            "x": 0.5,
+            "width": 207,
+            "height": 192
+          },
+          "hy0016": {
+            "x": 0.5,
+            "width": 207,
+            "height": 192
+          },
+          "hy0017": {
+            "x": 0.5,
+            "width": 207,
+            "height": 192
+          },
+          "hy0018": {
+            "x": 0.5,
+            "width": 207,
+            "height": 192
+          },
+          "hy0019": {
+            "x": 0.5,
+            "width": 207,
+            "height": 192
+          },
+          "hy0020": {
+            "x": 0.5,
+            "width": 207,
+            "height": 192
+          },
+          "hy0021": {
+            "x": 0.5,
+            "width": 207,
+            "height": 192
+          },
+          "hy0022": {
+            "x": 0.5,
+            "width": 207,
+            "height": 192
+          },
+          "hy0023": {
+            "x": 0.5,
+            "width": 207,
+            "height": 192
+          },
+          "hy0024": {
+            "x": 0.5,
+            "width": 207,
+            "height": 192
+          },
+          "hy0025": {
+            "x": 0.5,
+            "width": 207,
+            "height": 192
+          },
+          "hy0026": {
+            "x": 0.5,
+            "width": 207,
+            "height": 192
+          },
+          "hy0027": {
+            "x": 0.5,
+            "width": 207,
+            "height": 192
+          },
+          "hy0028": {
+            "x": 0.5,
+            "width": 207,
+            "height": 192
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "sfx_buff_wav": {}
+  },
+  "animations": {
+    "QlanqrsA": {
+      "slots": {
+        "hy0001": {
+          "attachment": [
+            {
+              "name": "hy0001"
+            },
+            {
+              "time": 0.0333,
+              "name": "hy0002"
+            },
+            {
+              "time": 0.0667,
+              "name": "hy0003"
+            },
+            {
+              "time": 0.1,
+              "name": "hy0004"
+            },
+            {
+              "time": 0.1333,
+              "name": "hy0005"
+            },
+            {
+              "time": 0.1667,
+              "name": "hy0006"
+            },
+            {
+              "time": 0.2,
+              "name": "hy0007"
+            },
+            {
+              "time": 0.2333,
+              "name": "hy0008"
+            },
+            {
+              "time": 0.2667,
+              "name": "hy0009"
+            },
+            {
+              "time": 0.3,
+              "name": "hy0010"
+            },
+            {
+              "time": 0.3333,
+              "name": "hy0011"
+            },
+            {
+              "time": 0.3667,
+              "name": "hy0012"
+            },
+            {
+              "time": 0.4,
+              "name": "hy0013"
+            },
+            {
+              "time": 0.4333,
+              "name": "hy0014"
+            },
+            {
+              "time": 0.4667,
+              "name": "hy0015"
+            },
+            {
+              "time": 0.5,
+              "name": "hy0016"
+            },
+            {
+              "time": 0.5333,
+              "name": "hy0017"
+            },
+            {
+              "time": 0.5667,
+              "name": "hy0018"
+            },
+            {
+              "time": 0.6,
+              "name": "hy0019"
+            },
+            {
+              "time": 0.6333,
+              "name": "hy0020"
+            },
+            {
+              "time": 0.6667,
+              "name": "hy0021"
+            },
+            {
+              "time": 0.7,
+              "name": "hy0022"
+            },
+            {
+              "time": 0.7333,
+              "name": "hy0023"
+            },
+            {
+              "time": 0.7667,
+              "name": "hy0024"
+            },
+            {
+              "time": 0.8,
+              "name": "hy0025"
+            },
+            {
+              "time": 0.8333,
+              "name": "hy0026"
+            },
+            {
+              "time": 0.8667,
+              "name": "hy0027"
+            },
+            {
+              "time": 0.9,
+              "name": "hy0028"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "tx": {
+          "translate": [
+            {
+              "x": -9.29,
+              "y": 176.6
+            }
+          ],
+          "scale": [
+            {
+              "x": 3,
+              "y": 3
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.9
+        }
+      ],
+      "events": [
+        {
+          "name": "sfx_buff_wav"
+        }
+      ]
+    }
+  }
+}

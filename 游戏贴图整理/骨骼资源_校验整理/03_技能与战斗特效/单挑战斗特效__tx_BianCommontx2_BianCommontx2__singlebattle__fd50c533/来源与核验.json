@@ -1,0 +1,229 @@
+{
+  "id": "fd50c533-5b81-4747-9e4d-2a1908dc952b",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/fd/fd50c533-5b81-4747-9e4d-2a1908dc952b.json",
+  "original_resource_path": "tx/BianCommontx2/BianCommontx2",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_BianCommontx2_BianCommontx2__singlebattle__fd50c533",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_BianCommontx2_BianCommontx2__singlebattle__fd50c533/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_BianCommontx2_BianCommontx2__singlebattle__fd50c533/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_BianCommontx2_BianCommontx2__singlebattle__fd50c533/images",
+  "spine_version": "3.8.79",
+  "bones": 4,
+  "slots": 2,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 8,
+  "images_created": 8,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "texiao/bian_beijidimian0001",
+      "attachment_size": [
+        310,
+        180
+      ],
+      "atlas_original": [
+        155,
+        90
+      ]
+    },
+    {
+      "attachment": "texiao/bian_beijidimian0002",
+      "attachment_size": [
+        310,
+        180
+      ],
+      "atlas_original": [
+        155,
+        90
+      ]
+    },
+    {
+      "attachment": "texiao/bian_beijidimian0003",
+      "attachment_size": [
+        310,
+        180
+      ],
+      "atlas_original": [
+        155,
+        90
+      ]
+    },
+    {
+      "attachment": "texiao/bian_beijidimian0004",
+      "attachment_size": [
+        310,
+        180
+      ],
+      "atlas_original": [
+        155,
+        90
+      ]
+    },
+    {
+      "attachment": "texiao/bian_beijidimian0005",
+      "attachment_size": [
+        310,
+        180
+      ],
+      "atlas_original": [
+        155,
+        90
+      ]
+    },
+    {
+      "attachment": "texiao/bian_feng0002",
+      "attachment_size": [
+        350,
+        180
+      ],
+      "atlas_original": [
+        175,
+        90
+      ]
+    },
+    {
+      "attachment": "texiao/bian_feng0003",
+      "attachment_size": [
+        350,
+        180
+      ],
+      "atlas_original": [
+        175,
+        90
+      ]
+    },
+    {
+      "attachment": "texiao/bian_feng0004",
+      "attachment_size": [
+        350,
+        180
+      ],
+      "atlas_original": [
+        175,
+        90
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "9c33a42cdc0c1fb8a117f165bea0c35c3924c42618e2c4e35ff7c530cacb9bf5",
+  "original_skeleton_sha256": "cabde2ffcc9945a8abfd0aa9da009a3b7b58180bf60150fb1cbeefb64108cfb0",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "texiao/bian_beijidimian0001",
+      "size": [
+        155,
+        90
+      ],
+      "rotation": 0,
+      "offset": [
+        80,
+        18
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/bian_beijidimian0002",
+      "size": [
+        155,
+        90
+      ],
+      "rotation": 0,
+      "offset": [
+        27,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/bian_beijidimian0003",
+      "size": [
+        155,
+        90
+      ],
+      "rotation": 90,
+      "offset": [
+        9,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/bian_beijidimian0004",
+      "size": [
+        155,
+        90
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/bian_beijidimian0005",
+      "size": [
+        155,
+        90
+      ],
+      "rotation": 90,
+      "offset": [
+        27,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/bian_feng0002",
+      "size": [
+        175,
+        90
+      ],
+      "rotation": 0,
+      "offset": [
+        18,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/bian_feng0003",
+      "size": [
+        175,
+        90
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/bian_feng0004",
+      "size": [
+        175,
+        90
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        5
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

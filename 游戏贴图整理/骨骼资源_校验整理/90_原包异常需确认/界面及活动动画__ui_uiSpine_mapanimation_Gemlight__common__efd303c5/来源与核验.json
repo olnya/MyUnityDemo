@@ -1,0 +1,105 @@
+{
+  "id": "efd303c5-7491-4da2-adce-78f551cb7320",
+  "bundle": "common",
+  "source": "assets/assets/common/import/ef/efd303c5-7491-4da2-adce-78f551cb7320.json",
+  "original_resource_path": "ui/uiSpine/mapanimation/Gemlight",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "90_原包异常需确认/界面及活动动画__ui_uiSpine_mapanimation_Gemlight__common__efd303c5",
+  "skeleton_file": "90_原包异常需确认/界面及活动动画__ui_uiSpine_mapanimation_Gemlight__common__efd303c5/导入Spine.json",
+  "atlas_file": "90_原包异常需确认/界面及活动动画__ui_uiSpine_mapanimation_Gemlight__common__efd303c5/图集.atlas",
+  "images_dir": "90_原包异常需确认/界面及活动动画__ui_uiSpine_mapanimation_Gemlight__common__efd303c5/images",
+  "spine_version": "3.8.79",
+  "bones": 12,
+  "slots": 11,
+  "animations": [
+    "light1",
+    "light2",
+    "light3",
+    "light4",
+    "light5"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 4,
+  "images_created": 4,
+  "status": "有异常",
+  "warnings": [
+    {
+      "type": "page_size_mismatch",
+      "page": "Gemlight.png",
+      "declared": [
+        250,
+        250
+      ],
+      "actual": [
+        512,
+        512
+      ]
+    }
+  ],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "d1d71f7cc596b2163d408396d9fae9eb4d086906e38bb6d08cc798172f36cb72",
+  "original_skeleton_sha256": "1e4a485c65a88e9d93ff310bb6e9460ea56ccd0c0c5e2aa03d7b0c6c2bfcd489",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "guang/Gemfusion_bjguan",
+      "size": [
+        264,
+        200
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guang/Gemfusion_tx_guang03",
+      "size": [
+        74,
+        50
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guang/Gf_guang05",
+      "size": [
+        23,
+        100
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "guang/Gf_guang06",
+      "size": [
+        80,
+        25
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        2
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

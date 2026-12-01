@@ -1,0 +1,81 @@
+{
+  "skeleton": {
+    "hash": "NrR6L0XoWobIhd6CgHtWYaHvk2U",
+    "spine": "3.8.79",
+    "images": "./images/",
+    "audio": "D:/暴走/暴走多人/幽影谷副本/状态效果/safe_ring"
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "quan1",
+      "parent": "root"
+    },
+    {
+      "name": "q1",
+      "parent": "quan1"
+    }
+  ],
+  "slots": [
+    {
+      "name": "safe_ringgl_00",
+      "bone": "q1"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "safe_ringgl_00": {
+          "safe_ringgl_00": {
+            "width": 386,
+            "height": 386
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "safe_ring_blackA": {
+      "slots": {
+        "safe_ringgl_00": {
+          "color": [
+            {
+              "color": "000000ff"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "safe_ringgl_00"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "q1": {
+          "rotate": [
+            {},
+            {
+              "time": 1.6667,
+              "angle": -178.69
+            },
+            {
+              "time": 3.3333,
+              "angle": 2.06
+            }
+          ]
+        },
+        "quan1": {
+          "scale": [
+            {
+              "x": 0.758,
+              "y": 0.367
+            }
+          ]
+        }
+      }
+    }
+  }
+}

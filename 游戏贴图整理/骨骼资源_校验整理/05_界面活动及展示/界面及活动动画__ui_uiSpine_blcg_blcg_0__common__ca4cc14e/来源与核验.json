@@ -1,0 +1,153 @@
+{
+  "id": "ca4cc14e-ed41-49c0-999c-1420b825a327",
+  "bundle": "common",
+  "source": "assets/assets/common/import/ca/ca4cc14e-ed41-49c0-999c-1420b825a327.json",
+  "original_resource_path": "ui/uiSpine/blcg/blcg_0",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_blcg_blcg_0__common__ca4cc14e",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_blcg_blcg_0__common__ca4cc14e/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_blcg_blcg_0__common__ca4cc14e/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_blcg_blcg_0__common__ca4cc14e/images",
+  "spine_version": "3.8.79",
+  "bones": 8,
+  "slots": 7,
+  "animations": [
+    "atk"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 9,
+  "images_created": 9,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "b2c5c3f0db91090e1f37b55d0accac6d0232fdf2c028f9f31ce603850a57574f",
+  "original_skeleton_sha256": "67d5dbf19a3eafb9379d31c82aff82bcbdfedf7d358e8a2ceb3feafc3f3a89b2",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "blcg_0",
+      "size": [
+        261,
+        412
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "blcg_shou",
+      "size": [
+        127,
+        160
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "huo001",
+      "size": [
+        540,
+        453
+      ],
+      "rotation": 0,
+      "offset": [
+        75,
+        25
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "huo002",
+      "size": [
+        540,
+        453
+      ],
+      "rotation": 0,
+      "offset": [
+        85,
+        27
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "huo003",
+      "size": [
+        540,
+        453
+      ],
+      "rotation": 0,
+      "offset": [
+        79,
+        28
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "huo004",
+      "size": [
+        540,
+        453
+      ],
+      "rotation": 0,
+      "offset": [
+        51,
+        38
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "huo005",
+      "size": [
+        540,
+        453
+      ],
+      "rotation": 0,
+      "offset": [
+        37,
+        38
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "huo006",
+      "size": [
+        540,
+        453
+      ],
+      "rotation": 0,
+      "offset": [
+        19,
+        24
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "huo007",
+      "size": [
+        540,
+        453
+      ],
+      "rotation": 0,
+      "offset": [
+        68,
+        33
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

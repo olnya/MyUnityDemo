@@ -1,0 +1,61 @@
+{
+  "id": "1f926003-c5af-452c-9250-aaf78f1b3a09",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/1f/1f926003-c5af-452c-9250-aaf78f1b3a09.json",
+  "original_resource_path": "Tcguizftz/Tcguizftz",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Tcguizftz_Tcguizftz__mpbattleres__1f926003",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Tcguizftz_Tcguizftz__mpbattleres__1f926003/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Tcguizftz_Tcguizftz__mpbattleres__1f926003/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Tcguizftz_Tcguizftz__mpbattleres__1f926003/images",
+  "spine_version": "3.8.75",
+  "bones": 3,
+  "slots": 2,
+  "animations": [
+    "TcguizftzA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "liumaishenjian",
+      "attachment_size": [
+        253,
+        51
+      ],
+      "atlas_original": [
+        78,
+        16
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "13e819df35a7e6877739eb5119448d27359741ee4e553bdae8cefb4e7154fdfa",
+  "original_skeleton_sha256": "6b724383075d2a77c6f6050238e403d227f3f76c23f1e472235f5d6ea788b82c",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "liumaishenjian",
+      "size": [
+        78,
+        16
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        5
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

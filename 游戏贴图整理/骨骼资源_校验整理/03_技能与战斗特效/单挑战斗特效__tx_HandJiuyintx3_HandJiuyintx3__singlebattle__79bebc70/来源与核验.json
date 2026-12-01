@@ -1,0 +1,325 @@
+{
+  "id": "79bebc70-d605-41bb-8889-5d6c14a66532",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/79/79bebc70-d605-41bb-8889-5d6c14a66532.json",
+  "original_resource_path": "tx/HandJiuyintx3/HandJiuyintx3",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_HandJiuyintx3_HandJiuyintx3__singlebattle__79bebc70",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_HandJiuyintx3_HandJiuyintx3__singlebattle__79bebc70/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_HandJiuyintx3_HandJiuyintx3__singlebattle__79bebc70/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_HandJiuyintx3_HandJiuyintx3__singlebattle__79bebc70/images",
+  "spine_version": "3.8.79",
+  "bones": 4,
+  "slots": 2,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 12,
+  "images_created": 12,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "quanTX/jiuyinbaiguzhua_004_00024_00070",
+      "attachment_size": [
+        307,
+        173
+      ],
+      "atlas_original": [
+        92,
+        52
+      ]
+    },
+    {
+      "attachment": "quanTX/jiuyinbaiguzhua_004_00024_00071",
+      "attachment_size": [
+        307,
+        173
+      ],
+      "atlas_original": [
+        92,
+        52
+      ]
+    },
+    {
+      "attachment": "quanTX/jiuyinbaiguzhua_004_00024_00072",
+      "attachment_size": [
+        307,
+        173
+      ],
+      "atlas_original": [
+        92,
+        52
+      ]
+    },
+    {
+      "attachment": "quanTX/jiuyinbaiguzhua_004_00024_00077",
+      "attachment_size": [
+        307,
+        173
+      ],
+      "atlas_original": [
+        92,
+        52
+      ]
+    },
+    {
+      "attachment": "quanTX/jiuyinbaiguzhua_002_00024",
+      "attachment_size": [
+        300,
+        164
+      ],
+      "atlas_original": [
+        90,
+        49
+      ]
+    },
+    {
+      "attachment": "quanTX/jiuyinbaiguzhua_002_00025",
+      "attachment_size": [
+        300,
+        164
+      ],
+      "atlas_original": [
+        90,
+        49
+      ]
+    },
+    {
+      "attachment": "quanTX/jiuyinbaiguzhua_002_00026",
+      "attachment_size": [
+        300,
+        164
+      ],
+      "atlas_original": [
+        90,
+        49
+      ]
+    },
+    {
+      "attachment": "quanTX/jiuyinbaiguzhua_002_00027",
+      "attachment_size": [
+        300,
+        164
+      ],
+      "atlas_original": [
+        90,
+        49
+      ]
+    },
+    {
+      "attachment": "quanTX/jiuyinbaiguzhua_002_00028",
+      "attachment_size": [
+        300,
+        164
+      ],
+      "atlas_original": [
+        90,
+        49
+      ]
+    },
+    {
+      "attachment": "quanTX/jiuyinbaiguzhua_002_00029",
+      "attachment_size": [
+        300,
+        164
+      ],
+      "atlas_original": [
+        90,
+        49
+      ]
+    },
+    {
+      "attachment": "quanTX/jiuyinbaiguzhua_002_00030",
+      "attachment_size": [
+        300,
+        164
+      ],
+      "atlas_original": [
+        90,
+        49
+      ]
+    },
+    {
+      "attachment": "quanTX/jiuyinbaiguzhua_002_00031",
+      "attachment_size": [
+        300,
+        164
+      ],
+      "atlas_original": [
+        90,
+        49
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "813ad9c045683c43c3b1cb4b55ab628cca26d3044ead4ea20fdbb0ef1306220e",
+  "original_skeleton_sha256": "7c36724aa2833f63a8c3cf623cadbc242b44f5ef35391e751d1af66ef4a1f9dd",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "quanTX/jiuyinbaiguzhua_002_00024",
+      "size": [
+        90,
+        49
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/jiuyinbaiguzhua_002_00025",
+      "size": [
+        90,
+        49
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/jiuyinbaiguzhua_002_00026",
+      "size": [
+        90,
+        49
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/jiuyinbaiguzhua_002_00027",
+      "size": [
+        90,
+        49
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/jiuyinbaiguzhua_002_00028",
+      "size": [
+        90,
+        49
+      ],
+      "rotation": 0,
+      "offset": [
+        7,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/jiuyinbaiguzhua_002_00029",
+      "size": [
+        90,
+        49
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/jiuyinbaiguzhua_002_00030",
+      "size": [
+        90,
+        49
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/jiuyinbaiguzhua_002_00031",
+      "size": [
+        90,
+        49
+      ],
+      "rotation": 0,
+      "offset": [
+        7,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/jiuyinbaiguzhua_004_00024_00070",
+      "size": [
+        92,
+        52
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/jiuyinbaiguzhua_004_00024_00071",
+      "size": [
+        92,
+        52
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/jiuyinbaiguzhua_004_00024_00072",
+      "size": [
+        92,
+        52
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "quanTX/jiuyinbaiguzhua_004_00024_00077",
+      "size": [
+        92,
+        52
+      ],
+      "rotation": 0,
+      "offset": [
+        7,
+        3
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

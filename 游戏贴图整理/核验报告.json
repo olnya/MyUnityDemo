@@ -1,0 +1,39 @@
+{
+  "images_verified": 50908,
+  "counts": {
+    "精灵切图": 8622,
+    "骨骼切图": 35481,
+    "原始贴图": 6805
+  },
+  "original_images_byte_verified": 6805,
+  "headers_restored": 6298,
+  "skeletons": 1606,
+  "expected_asset_counts": {
+    "SpriteFrame": 8622,
+    "SkeletonData": 1606
+  },
+  "source_image_extensions": {
+    ".png": 6654,
+    ".jpg": 45,
+    ".gif": 106
+  },
+  "extraction_issues": [
+    {
+      "source": "assets/assets/plants/import/85/856700a7-7ab2-4ffb-968e-c28df948aa11.json",
+      "error": "ValueError('crop out of bounds [2, 2, 141, 104], (128, 256)')"
+    },
+    {
+      "source": "assets/assets/plants/import/ac/ac1c9c7e-2f50-4658-9617-1bb005770432.json",
+      "error": "ValueError('crop out of bounds [2, 2, 109, 134], (96, 116)')"
+    },
+    {
+      "source": "assets/assets/plants/import/ad/ad37318f-1db8-482b-b3f2-6809d440b450.json",
+      "error": "ValueError('crop out of bounds [2, 2, 239, 234], (240, 240)')"
+    },
+    {
+      "source": "assets/assets/plants/import/cf/cf91544f-e452-4f47-8d6a-88c70ddd1dab.json",
+      "error": "ValueError('crop out of bounds [2, 2, 135, 82], (128, 256)')"
+    }
+  ],
+  "verification_failures": []
+}

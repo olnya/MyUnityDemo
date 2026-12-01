@@ -1,0 +1,62 @@
+{
+  "id": "36e6ff90-d542-428c-ae6f-108bb327caff",
+  "bundle": "common",
+  "source": "assets/assets/common/import/36/36e6ff90-d542-428c-ae6f-108bb327caff.json",
+  "original_resource_path": "ui/uiSpine/farewell/farewell",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_farewell_farewell__common__36e6ff90",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_farewell_farewell__common__36e6ff90/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_farewell_farewell__common__36e6ff90/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_farewell_farewell__common__36e6ff90/images",
+  "spine_version": "3.8.79",
+  "bones": 7,
+  "slots": 7,
+  "animations": [
+    "farewell"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 2,
+  "images_created": 2,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "0224653b403adde029e53bb76864e54dcc28848e068e5921d1b9ca2acc5e0dff",
+  "original_skeleton_sha256": "be422069c37c93bb0c54c18b7c99e7a54a8221afe9b6b255ddccdd81f7ab1881",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "farewell_1",
+      "size": [
+        582,
+        304
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "farewell_2",
+      "size": [
+        52,
+        136
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

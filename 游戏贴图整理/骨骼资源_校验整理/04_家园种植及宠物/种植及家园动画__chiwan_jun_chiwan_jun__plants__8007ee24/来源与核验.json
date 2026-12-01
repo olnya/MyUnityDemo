@@ -1,0 +1,49 @@
+{
+  "id": "8007ee24-7f6c-4886-ab6a-160f73d5cc55",
+  "bundle": "plants",
+  "source": "assets/assets/plants/import/80/8007ee24-7f6c-4886-ab6a-160f73d5cc55.json",
+  "original_resource_path": "chiwan_jun/chiwan_jun",
+  "title": "种植及家园动画",
+  "meaning": "家园、植物、虫害或种植操作的动画，保留原始资源名。",
+  "category": "04_家园种植及宠物",
+  "folder": "04_家园种植及宠物/种植及家园动画__chiwan_jun_chiwan_jun__plants__8007ee24",
+  "skeleton_file": "04_家园种植及宠物/种植及家园动画__chiwan_jun_chiwan_jun__plants__8007ee24/导入Spine.json",
+  "atlas_file": "04_家园种植及宠物/种植及家园动画__chiwan_jun_chiwan_jun__plants__8007ee24/图集.atlas",
+  "images_dir": "04_家园种植及宠物/种植及家园动画__chiwan_jun_chiwan_jun__plants__8007ee24/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "atk"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "22d18d88af6a5927ecafde6a0e68e8b9d2fa185a903ed4a8ba6d9677f41eed1c",
+  "original_skeleton_sha256": "5925fb74fd982322b906a427da85a521f633a11b3bad1a04e297d87f79dcdd08",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "moguwan",
+      "size": [
+        166,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        4
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,394 @@
+{
+  "id": "4d988ae5-2eef-457f-8806-1779e01a7684",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/4d/4d988ae5-2eef-457f-8806-1779e01a7684.json",
+  "original_resource_path": "S_npc_13013/S_npc_13013",
+  "title": "NPC或怪物战斗",
+  "meaning": "具有角色战斗动作的 NPC/怪物骨骼；不是玩家通用换装骨架。",
+  "category": "02_NPC及怪物",
+  "folder": "02_NPC及怪物/NPC或怪物战斗__S_npc_13013_S_npc_13013__mpbattleres__4d988ae5",
+  "skeleton_file": "02_NPC及怪物/NPC或怪物战斗__S_npc_13013_S_npc_13013__mpbattleres__4d988ae5/导入Spine.json",
+  "atlas_file": "02_NPC及怪物/NPC或怪物战斗__S_npc_13013_S_npc_13013__mpbattleres__4d988ae5/图集.atlas",
+  "images_dir": "02_NPC及怪物/NPC或怪物战斗__S_npc_13013_S_npc_13013__mpbattleres__4d988ae5/images",
+  "spine_version": "3.8.79",
+  "bones": 7,
+  "slots": 5,
+  "animations": [
+    "boss_atk1A",
+    "hitA",
+    "juqiA",
+    "standA",
+    "taopaoA",
+    "tj_atk1A",
+    "tj_atk2A",
+    "tj_atk3A"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 27,
+  "images_created": 27,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "097693f9844739e05d782dce9c3a85e8337482ec00f169bfe972a63c6c8bb441",
+  "original_skeleton_sha256": "5ea6c10d548651030376ea5978bf32cfa8cd395c44ebbb3692f5ffaf1cb92174",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "hailang1",
+      "size": [
+        255,
+        255
+      ],
+      "rotation": 0,
+      "offset": [
+        176,
+        17
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang1_1",
+      "size": [
+        255,
+        255
+      ],
+      "rotation": 90,
+      "offset": [
+        28,
+        17
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang1_2",
+      "size": [
+        255,
+        255
+      ],
+      "rotation": 90,
+      "offset": [
+        21,
+        26
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang1_3",
+      "size": [
+        255,
+        255
+      ],
+      "rotation": 90,
+      "offset": [
+        30,
+        33
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang1_4",
+      "size": [
+        255,
+        255
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        19
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang1_5",
+      "size": [
+        255,
+        255
+      ],
+      "rotation": 90,
+      "offset": [
+        4,
+        22
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang1_6",
+      "size": [
+        255,
+        255
+      ],
+      "rotation": 90,
+      "offset": [
+        7,
+        18
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang1_7",
+      "size": [
+        255,
+        255
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang1_8",
+      "size": [
+        255,
+        255
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang2",
+      "size": [
+        255,
+        255
+      ],
+      "rotation": 90,
+      "offset": [
+        157,
+        28
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang3",
+      "size": [
+        255,
+        255
+      ],
+      "rotation": 0,
+      "offset": [
+        149,
+        33
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang4",
+      "size": [
+        255,
+        255
+      ],
+      "rotation": 90,
+      "offset": [
+        106,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang5",
+      "size": [
+        255,
+        255
+      ],
+      "rotation": 90,
+      "offset": [
+        158,
+        23
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang6",
+      "size": [
+        255,
+        255
+      ],
+      "rotation": 90,
+      "offset": [
+        159,
+        20
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang7",
+      "size": [
+        255,
+        255
+      ],
+      "rotation": 90,
+      "offset": [
+        168,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hailang8",
+      "size": [
+        255,
+        255
+      ],
+      "rotation": 90,
+      "offset": [
+        181,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sl_kaipao_00",
+      "size": [
+        180,
+        180
+      ],
+      "rotation": 0,
+      "offset": [
+        56,
+        62
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sl_kaipao_01",
+      "size": [
+        180,
+        180
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        54
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sl_kaipao_02",
+      "size": [
+        180,
+        180
+      ],
+      "rotation": 0,
+      "offset": [
+        21,
+        34
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sl_kaipao_03",
+      "size": [
+        180,
+        180
+      ],
+      "rotation": 0,
+      "offset": [
+        20,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sl_kaipao_04",
+      "size": [
+        180,
+        180
+      ],
+      "rotation": 90,
+      "offset": [
+        26,
+        76
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sl_zj_00",
+      "size": [
+        104,
+        155
+      ],
+      "rotation": 0,
+      "offset": [
+        22,
+        35
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sl_zj_01",
+      "size": [
+        104,
+        155
+      ],
+      "rotation": 0,
+      "offset": [
+        14,
+        21
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sl_zj_02",
+      "size": [
+        104,
+        155
+      ],
+      "rotation": 0,
+      "offset": [
+        7,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sl_zj_03",
+      "size": [
+        104,
+        155
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sl_zj_04",
+      "size": [
+        104,
+        155
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "tiejia",
+      "size": [
+        200,
+        200
+      ],
+      "rotation": 0,
+      "offset": [
+        17,
+        4
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

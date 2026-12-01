@@ -1,0 +1,157 @@
+{
+  "id": "a8867c51-6331-4704-9674-9694569a99f0",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/a8/a8867c51-6331-4704-9674-9694569a99f0.json",
+  "original_resource_path": "Theiwdtz/Theiwdtz",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Theiwdtz_Theiwdtz__mpbattleres__a8867c51",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Theiwdtz_Theiwdtz__mpbattleres__a8867c51/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Theiwdtz_Theiwdtz__mpbattleres__a8867c51/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Theiwdtz_Theiwdtz__mpbattleres__a8867c51/images",
+  "spine_version": "3.8.75",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "Theiwdtz"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 5,
+  "images_created": 5,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "anqi-hewutouzhi0001",
+      "attachment_size": [
+        90,
+        130
+      ],
+      "atlas_original": [
+        28,
+        40
+      ]
+    },
+    {
+      "attachment": "anqi-hewutouzhi0002",
+      "attachment_size": [
+        90,
+        130
+      ],
+      "atlas_original": [
+        28,
+        40
+      ]
+    },
+    {
+      "attachment": "anqi-hewutouzhi0003",
+      "attachment_size": [
+        90,
+        130
+      ],
+      "atlas_original": [
+        28,
+        40
+      ]
+    },
+    {
+      "attachment": "anqi-hewutouzhi0004",
+      "attachment_size": [
+        90,
+        130
+      ],
+      "atlas_original": [
+        28,
+        40
+      ]
+    },
+    {
+      "attachment": "anqi-hewutouzhi0005",
+      "attachment_size": [
+        90,
+        130
+      ],
+      "atlas_original": [
+        28,
+        40
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "f47f7bd62d1222970b66d055a02a656edc867eeb4088f08afa80fe03836d3331",
+  "original_skeleton_sha256": "fad04a9b9a85cb85c5d2a750c70abef8f77ef7031cc49414898182542301e9c1",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "anqi-hewutouzhi0001",
+      "size": [
+        28,
+        40
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "anqi-hewutouzhi0002",
+      "size": [
+        28,
+        40
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "anqi-hewutouzhi0003",
+      "size": [
+        28,
+        40
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "anqi-hewutouzhi0004",
+      "size": [
+        28,
+        40
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "anqi-hewutouzhi0005",
+      "size": [
+        28,
+        40
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        2
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

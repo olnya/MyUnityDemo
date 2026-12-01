@@ -1,0 +1,238 @@
+{
+  "id": "02e5e3a7-5ee2-42b5-88ba-0399f182e42c",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/02/02e5e3a7-5ee2-42b5-88ba-0399f182e42c.json",
+  "original_resource_path": "tx/133001001atk/133001001atk",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_133001001atk_133001001atk__singlebattle__02e5e3a7",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_133001001atk_133001001atk__singlebattle__02e5e3a7/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_133001001atk_133001001atk__singlebattle__02e5e3a7/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_133001001atk_133001001atk__singlebattle__02e5e3a7/images",
+  "spine_version": "3.8.79",
+  "bones": 36,
+  "slots": 10,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 7,
+  "images_created": 7,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "texiao/bianfx_xiannv_1",
+      "attachment_size": [
+        418,
+        174
+      ],
+      "atlas_original": [
+        209,
+        87
+      ]
+    },
+    {
+      "attachment": "texiao/bianfx_xiannv_2",
+      "attachment_size": [
+        698,
+        746
+      ],
+      "atlas_original": [
+        349,
+        373
+      ]
+    },
+    {
+      "attachment": "texiao/bianfx_xiannv_3",
+      "attachment_size": [
+        570,
+        374
+      ],
+      "atlas_original": [
+        285,
+        187
+      ]
+    },
+    {
+      "attachment": "texiao/bianfx_xiannv_4",
+      "attachment_size": [
+        577,
+        461
+      ],
+      "atlas_original": [
+        289,
+        231
+      ]
+    },
+    {
+      "attachment": "texiao/bianfx_xiannv_5",
+      "attachment_size": [
+        418,
+        185
+      ],
+      "atlas_original": [
+        209,
+        93
+      ]
+    },
+    {
+      "attachment": "texiao/bianfx_xiannv_00",
+      "attachment_size": [
+        235,
+        178
+      ],
+      "atlas_original": [
+        118,
+        89
+      ]
+    },
+    {
+      "attachment": "texiao/xiannv_yinghuaA",
+      "attachment_size": [
+        67,
+        64
+      ],
+      "atlas_original": [
+        34,
+        32
+      ]
+    },
+    {
+      "attachment": "texiao/xiannv_yinghuaA",
+      "attachment_size": [
+        67,
+        64
+      ],
+      "atlas_original": [
+        34,
+        32
+      ]
+    },
+    {
+      "attachment": "texiao/xiannv_yinghuaA",
+      "attachment_size": [
+        67,
+        64
+      ],
+      "atlas_original": [
+        34,
+        32
+      ]
+    },
+    {
+      "attachment": "texiao/xiannv_yinghuaA",
+      "attachment_size": [
+        67,
+        64
+      ],
+      "atlas_original": [
+        34,
+        32
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "68b58bddc16241cc80f62c45e34cd683785c6215033dc11a4887259e1e3fa671",
+  "original_skeleton_sha256": "55d64647b1559e0e561329134040f6ef686a2aa934aec1ab6fecabd94c5022af",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "texiao/bianfx_xiannv_00",
+      "size": [
+        118,
+        89
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/bianfx_xiannv_1",
+      "size": [
+        209,
+        87
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/bianfx_xiannv_2",
+      "size": [
+        349,
+        373
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/bianfx_xiannv_3",
+      "size": [
+        285,
+        187
+      ],
+      "rotation": 270,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/bianfx_xiannv_4",
+      "size": [
+        289,
+        231
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/bianfx_xiannv_5",
+      "size": [
+        209,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/xiannv_yinghuaA",
+      "size": [
+        34,
+        32
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

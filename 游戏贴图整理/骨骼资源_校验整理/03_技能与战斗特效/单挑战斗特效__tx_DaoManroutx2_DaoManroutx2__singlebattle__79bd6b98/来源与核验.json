@@ -1,0 +1,325 @@
+{
+  "id": "79bd6b98-ca00-4036-ad98-acc47593d699",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/79/79bd6b98-ca00-4036-ad98-acc47593d699.json",
+  "original_resource_path": "tx/DaoManroutx2/DaoManroutx2",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_DaoManroutx2_DaoManroutx2__singlebattle__79bd6b98",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_DaoManroutx2_DaoManroutx2__singlebattle__79bd6b98/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_DaoManroutx2_DaoManroutx2__singlebattle__79bd6b98/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_DaoManroutx2_DaoManroutx2__singlebattle__79bd6b98/images",
+  "spine_version": "3.8.79",
+  "bones": 4,
+  "slots": 2,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 12,
+  "images_created": 12,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "texiao/manroudao/agq_00096",
+      "attachment_size": [
+        256,
+        256
+      ],
+      "atlas_original": [
+        128,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/manroudao/agq_00097",
+      "attachment_size": [
+        256,
+        256
+      ],
+      "atlas_original": [
+        128,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/manroudao/agq_00098",
+      "attachment_size": [
+        256,
+        256
+      ],
+      "atlas_original": [
+        128,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/manroudao/agq_00099",
+      "attachment_size": [
+        256,
+        256
+      ],
+      "atlas_original": [
+        128,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/manroudao/agq_00100",
+      "attachment_size": [
+        256,
+        256
+      ],
+      "atlas_original": [
+        128,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/manroudao/agq_00101",
+      "attachment_size": [
+        256,
+        256
+      ],
+      "atlas_original": [
+        128,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/manroudao/agq_00102",
+      "attachment_size": [
+        256,
+        256
+      ],
+      "atlas_original": [
+        128,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/gdfj_zhang_00",
+      "attachment_size": [
+        256,
+        200
+      ],
+      "atlas_original": [
+        128,
+        100
+      ]
+    },
+    {
+      "attachment": "texiao/gdfj_zhang_01",
+      "attachment_size": [
+        256,
+        200
+      ],
+      "atlas_original": [
+        128,
+        100
+      ]
+    },
+    {
+      "attachment": "texiao/gdfj_zhang_02",
+      "attachment_size": [
+        256,
+        200
+      ],
+      "atlas_original": [
+        128,
+        100
+      ]
+    },
+    {
+      "attachment": "texiao/gdfj_zhang_03",
+      "attachment_size": [
+        256,
+        200
+      ],
+      "atlas_original": [
+        128,
+        100
+      ]
+    },
+    {
+      "attachment": "texiao/gdfj_zhang_04",
+      "attachment_size": [
+        256,
+        200
+      ],
+      "atlas_original": [
+        128,
+        100
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "84045c4fa2cea02b6e3628bfe0ef34f7129a3acb1d2ff2ce507abf1deaafe0fc",
+  "original_skeleton_sha256": "29a7a5a5142ea5adf711e8973af57daf1c7994d0f7efc44446fe1c8a65487680",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "texiao/gdfj_zhang_00",
+      "size": [
+        128,
+        100
+      ],
+      "rotation": 90,
+      "offset": [
+        37,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gdfj_zhang_01",
+      "size": [
+        128,
+        100
+      ],
+      "rotation": 90,
+      "offset": [
+        24,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gdfj_zhang_02",
+      "size": [
+        128,
+        100
+      ],
+      "rotation": 90,
+      "offset": [
+        14,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gdfj_zhang_03",
+      "size": [
+        128,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gdfj_zhang_04",
+      "size": [
+        128,
+        100
+      ],
+      "rotation": 90,
+      "offset": [
+        11,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/manroudao/agq_00096",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 90,
+      "offset": [
+        7,
+        63
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/manroudao/agq_00097",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        7,
+        20
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/manroudao/agq_00098",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 90,
+      "offset": [
+        18,
+        20
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/manroudao/agq_00099",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        41,
+        20
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/manroudao/agq_00100",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        64,
+        20
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/manroudao/agq_00101",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        69,
+        20
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/manroudao/agq_00102",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        73,
+        20
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,611 @@
+{
+  "id": "7afe3066-d007-4543-908b-4b6592190964",
+  "bundle": "common",
+  "source": "assets/assets/common/import/7a/7afe3066-d007-4543-908b-4b6592190964.json",
+  "original_resource_path": "ui/uiSpine/shabao/shabao",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_shabao_shabao__common__7afe3066",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_shabao_shabao__common__7afe3066/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_shabao_shabao__common__7afe3066/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_shabao_shabao__common__7afe3066/images",
+  "spine_version": "3.8.79",
+  "bones": 26,
+  "slots": 25,
+  "animations": [
+    "Animation"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 23,
+  "images_created": 23,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "XZ_qiang",
+      "attachment_size": [
+        72,
+        48
+      ],
+      "atlas_original": [
+        36,
+        24
+      ]
+    },
+    {
+      "attachment": "dsb_beijing",
+      "attachment_size": [
+        720,
+        440
+      ],
+      "atlas_original": [
+        360,
+        220
+      ]
+    },
+    {
+      "attachment": "dsb_dabi",
+      "attachment_size": [
+        79,
+        146
+      ],
+      "atlas_original": [
+        40,
+        73
+      ]
+    },
+    {
+      "attachment": "dsb_dabiL",
+      "attachment_size": [
+        55,
+        30
+      ],
+      "atlas_original": [
+        28,
+        15
+      ]
+    },
+    {
+      "attachment": "dsb_dabiZ",
+      "attachment_size": [
+        39,
+        33
+      ],
+      "atlas_original": [
+        20,
+        17
+      ]
+    },
+    {
+      "attachment": "dsb_datui",
+      "attachment_size": [
+        45,
+        47
+      ],
+      "atlas_original": [
+        23,
+        24
+      ]
+    },
+    {
+      "attachment": "dsb_datui",
+      "attachment_size": [
+        45,
+        47
+      ],
+      "atlas_original": [
+        23,
+        24
+      ]
+    },
+    {
+      "attachment": "dsb_f2",
+      "attachment_size": [
+        130,
+        90
+      ],
+      "atlas_original": [
+        65,
+        45
+      ]
+    },
+    {
+      "attachment": "dsb_f1",
+      "attachment_size": [
+        130,
+        90
+      ],
+      "atlas_original": [
+        65,
+        45
+      ]
+    },
+    {
+      "attachment": "dsb_jiao",
+      "attachment_size": [
+        39,
+        21
+      ],
+      "atlas_original": [
+        20,
+        11
+      ]
+    },
+    {
+      "attachment": "dsb_jiao",
+      "attachment_size": [
+        39,
+        21
+      ],
+      "atlas_original": [
+        20,
+        11
+      ]
+    },
+    {
+      "attachment": "dsb_shabao",
+      "attachment_size": [
+        64,
+        64
+      ],
+      "atlas_original": [
+        32,
+        32
+      ]
+    },
+    {
+      "attachment": "dsb_shangshen",
+      "attachment_size": [
+        96,
+        89
+      ],
+      "atlas_original": [
+        48,
+        45
+      ]
+    },
+    {
+      "attachment": "dsb_shou",
+      "attachment_size": [
+        63,
+        107
+      ],
+      "atlas_original": [
+        32,
+        54
+      ]
+    },
+    {
+      "attachment": "dsb_shouL",
+      "attachment_size": [
+        26,
+        28
+      ],
+      "atlas_original": [
+        13,
+        14
+      ]
+    },
+    {
+      "attachment": "dsb_shouZ",
+      "attachment_size": [
+        25,
+        31
+      ],
+      "atlas_original": [
+        13,
+        16
+      ]
+    },
+    {
+      "attachment": "dsb_tou",
+      "attachment_size": [
+        217,
+        185
+      ],
+      "atlas_original": [
+        109,
+        93
+      ]
+    },
+    {
+      "attachment": "dsb_xiaobi",
+      "attachment_size": [
+        60,
+        118
+      ],
+      "atlas_original": [
+        30,
+        59
+      ]
+    },
+    {
+      "attachment": "dsb_xiaobiL",
+      "attachment_size": [
+        33,
+        25
+      ],
+      "atlas_original": [
+        17,
+        13
+      ]
+    },
+    {
+      "attachment": "dsb_xiaobiZ",
+      "attachment_size": [
+        26,
+        25
+      ],
+      "atlas_original": [
+        13,
+        13
+      ]
+    },
+    {
+      "attachment": "dsb_xiaotui",
+      "attachment_size": [
+        33,
+        41
+      ],
+      "atlas_original": [
+        17,
+        21
+      ]
+    },
+    {
+      "attachment": "dsb_xiaotui",
+      "attachment_size": [
+        33,
+        41
+      ],
+      "atlas_original": [
+        17,
+        21
+      ]
+    },
+    {
+      "attachment": "dsb_xiashen",
+      "attachment_size": [
+        103,
+        109
+      ],
+      "atlas_original": [
+        52,
+        55
+      ]
+    },
+    {
+      "attachment": "dsb_zhentou1",
+      "attachment_size": [
+        169,
+        190
+      ],
+      "atlas_original": [
+        85,
+        95
+      ]
+    },
+    {
+      "attachment": "dsb_zhentou2",
+      "attachment_size": [
+        187,
+        163
+      ],
+      "atlas_original": [
+        94,
+        82
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "5d89a07e0da4c7dd8aeb2942309f887c04ada36ebb332809cdb47b0eb734f057",
+  "original_skeleton_sha256": "80f105beab3eab19c67e090f011a856bdcf0eb9463f2aafcf451ec670ac44655",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "XZ_qiang",
+      "size": [
+        36,
+        24
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dsb_beijing",
+      "size": [
+        360,
+        220
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dsb_dabi",
+      "size": [
+        40,
+        73
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dsb_dabiL",
+      "size": [
+        28,
+        15
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dsb_dabiZ",
+      "size": [
+        20,
+        17
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dsb_datui",
+      "size": [
+        23,
+        24
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dsb_f1",
+      "size": [
+        65,
+        45
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dsb_f2",
+      "size": [
+        65,
+        45
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dsb_jiao",
+      "size": [
+        20,
+        11
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dsb_shabao",
+      "size": [
+        32,
+        32
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dsb_shangshen",
+      "size": [
+        48,
+        45
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dsb_shou",
+      "size": [
+        32,
+        54
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dsb_shouL",
+      "size": [
+        13,
+        14
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dsb_shouZ",
+      "size": [
+        13,
+        16
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dsb_tou",
+      "size": [
+        109,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dsb_xiaobi",
+      "size": [
+        30,
+        59
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dsb_xiaobiL",
+      "size": [
+        17,
+        13
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dsb_xiaobiZ",
+      "size": [
+        13,
+        13
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dsb_xiaotui",
+      "size": [
+        17,
+        21
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dsb_xiashen",
+      "size": [
+        52,
+        55
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dsb_zhentou1",
+      "size": [
+        85,
+        95
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "dsb_zhentou2",
+      "size": [
+        94,
+        82
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "{D113BB14-D181-4017-BE27-D87F75B97366}",
+      "size": [
+        361,
+        220
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

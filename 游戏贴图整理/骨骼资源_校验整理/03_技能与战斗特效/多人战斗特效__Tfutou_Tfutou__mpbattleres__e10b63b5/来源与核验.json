@@ -1,0 +1,61 @@
+{
+  "id": "e10b63b5-a8c3-49bc-b34a-c969ebb2ac20",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/e1/e10b63b5-a8c3-49bc-b34a-c969ebb2ac20.json",
+  "original_resource_path": "Tfutou/Tfutou",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Tfutou_Tfutou__mpbattleres__e10b63b5",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Tfutou_Tfutou__mpbattleres__e10b63b5/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Tfutou_Tfutou__mpbattleres__e10b63b5/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Tfutou_Tfutou__mpbattleres__e10b63b5/images",
+  "spine_version": "3.8.75",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "TfutouA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "futoubang",
+      "attachment_size": [
+        300,
+        295
+      ],
+      "atlas_original": [
+        102,
+        100
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "17b7a125518e5361e07e3d9c1db30e0d73a07a0687c4cc50d8efe17ddb78c5ec",
+  "original_skeleton_sha256": "bfeb76e0c542c7dca328cb655a42a5655e254b94a5d9ed4fcdb6f7e3f0088b96",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "futoubang",
+      "size": [
+        102,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        8
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

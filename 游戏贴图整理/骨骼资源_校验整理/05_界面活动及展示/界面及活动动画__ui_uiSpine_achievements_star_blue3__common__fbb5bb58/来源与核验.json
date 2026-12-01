@@ -1,0 +1,49 @@
+{
+  "id": "fbb5bb58-7153-4f50-969d-4d4360f66abc",
+  "bundle": "common",
+  "source": "assets/assets/common/import/fb/fbb5bb58-7153-4f50-969d-4d4360f66abc.json",
+  "original_resource_path": "ui/uiSpine/achievements/star_blue3",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_achievements_star_blue3__common__fbb5bb58",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_achievements_star_blue3__common__fbb5bb58/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_achievements_star_blue3__common__fbb5bb58/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_achievements_star_blue3__common__fbb5bb58/images",
+  "spine_version": "3.8.79",
+  "bones": 3,
+  "slots": 2,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "a59c838b474a1e27013f2fe0f0fc20cecb49ee4b70aca89660141ee2ebe3a4bb",
+  "original_skeleton_sha256": "b5404108fe6144b30ef29cbb4ea132e2aa2de2d24eb4ed9268de51f754b640af",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "pot_c3",
+      "size": [
+        48,
+        48
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        1
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

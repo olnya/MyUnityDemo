@@ -1,0 +1,203 @@
+{
+  "skeleton": {
+    "hash": "krkAGj2ni0nWNNQZKVo2rRt2f2Y",
+    "spine": "3.8.79",
+    "images": "./images/",
+    "audio": "F:/何利萍工作/何利萍工作/暴走/spine/多人战斗/Cboy_男"
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "leiyuS-0001",
+      "parent": "root",
+      "length": 318.94,
+      "rotation": -32.13,
+      "x": -372.24,
+      "y": 642.9,
+      "scaleX": 2,
+      "scaleY": 2
+    }
+  ],
+  "slots": [
+    {
+      "name": "yushanpingS",
+      "bone": "root"
+    },
+    {
+      "name": "leiyuS-0001",
+      "bone": "leiyuS-0001",
+      "blend": "additive"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "leiyuS-0001": {
+          "leiyuS-0001": {
+            "x": 247.26,
+            "y": 5.2,
+            "rotation": 1.8,
+            "width": 550,
+            "height": 400
+          },
+          "leiyuS-0002": {
+            "x": 247.26,
+            "y": 5.2,
+            "rotation": 1.8,
+            "width": 550,
+            "height": 400
+          },
+          "leiyuS-0003": {
+            "x": 247.26,
+            "y": 5.2,
+            "rotation": 1.8,
+            "width": 550,
+            "height": 400
+          }
+        },
+        "yushanpingS": {
+          "yushanpingS": {
+            "scaleX": 5,
+            "scaleY": 5,
+            "width": 164,
+            "height": 270
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "sfx_thunder_wav": {}
+  },
+  "animations": {
+    "atk01": {
+      "slots": {
+        "leiyuS-0001": {
+          "color": [
+            {
+              "time": 5.5,
+              "color": "ffffffff"
+            },
+            {
+              "time": 5.7333,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 5.3333,
+              "name": "leiyuS-0001"
+            },
+            {
+              "time": 5.3667,
+              "name": "leiyuS-0002"
+            },
+            {
+              "time": 5.4,
+              "name": "leiyuS-0003"
+            },
+            {
+              "time": 5.4333,
+              "name": "leiyuS-0001"
+            },
+            {
+              "time": 5.4667,
+              "name": "leiyuS-0002"
+            },
+            {
+              "time": 5.5,
+              "name": "leiyuS-0003"
+            },
+            {
+              "time": 5.5333,
+              "name": null
+            },
+            {
+              "time": 20,
+              "name": "leiyuS-0003"
+            }
+          ]
+        },
+        "yushanpingS": {
+          "color": [
+            {
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.7,
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.7333,
+              "color": "ffffffc7",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.7667,
+              "color": "ffffffc7"
+            },
+            {
+              "time": 0.9333,
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 5.3,
+              "color": "ffffff00"
+            },
+            {
+              "time": 5.3333,
+              "color": "ffffffc7",
+              "curve": "stepped"
+            },
+            {
+              "time": 5.3667,
+              "color": "ffffffc7"
+            },
+            {
+              "time": 5.5333,
+              "color": "ffffff00",
+              "curve": "stepped"
+            },
+            {
+              "time": 11.6667,
+              "color": "ffffff00"
+            },
+            {
+              "time": 11.7,
+              "color": "ffffffc7",
+              "curve": "stepped"
+            },
+            {
+              "time": 11.7333,
+              "color": "ffffffc7"
+            },
+            {
+              "time": 11.9,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 0.7,
+              "name": "yushanpingS"
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "time": 5.3333,
+          "name": "sfx_thunder_wav"
+        },
+        {
+          "time": 11.7333,
+          "name": "sfx_thunder_wav"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "95395378-406f-42a4-a48b-c3e13929c64e",
+  "bundle": "plants",
+  "source": "assets/assets/plants/import/95/95395378-406f-42a4-a48b-c3e13929c64e.json",
+  "original_resource_path": "yezi_ym/yezi_ym",
+  "title": "种植及家园动画",
+  "meaning": "家园、植物、虫害或种植操作的动画，保留原始资源名。",
+  "category": "04_家园种植及宠物",
+  "folder": "04_家园种植及宠物/种植及家园动画__yezi_ym_yezi_ym__plants__95395378",
+  "skeleton_file": "04_家园种植及宠物/种植及家园动画__yezi_ym_yezi_ym__plants__95395378/导入Spine.json",
+  "atlas_file": "04_家园种植及宠物/种植及家园动画__yezi_ym_yezi_ym__plants__95395378/图集.atlas",
+  "images_dir": "04_家园种植及宠物/种植及家园动画__yezi_ym_yezi_ym__plants__95395378/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "atk"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "17a34036a51761539c65107e0eb441caaf678c64cad108971e47be455054d834",
+  "original_skeleton_sha256": "d44ef1a4d5d5fc130a00be2e303a6c1a837eebde49f5485ff45cf8cf1c772f78",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "yeziyoumiao",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        46,
+        3
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

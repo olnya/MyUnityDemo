@@ -1,0 +1,75 @@
+{
+  "id": "5f2c5134-01e9-4ec0-81d6-5c45748b3ccb",
+  "bundle": "common",
+  "source": "assets/assets/common/import/5f/5f2c5134-01e9-4ec0-81d6-5c45748b3ccb.json",
+  "original_resource_path": "ui/uiSpine/sim/bulie",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_sim_bulie__common__5f2c5134",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_sim_bulie__common__5f2c5134/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_sim_bulie__common__5f2c5134/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_sim_bulie__common__5f2c5134/images",
+  "spine_version": "3.8.79",
+  "bones": 5,
+  "slots": 3,
+  "animations": [
+    "bulie"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 3,
+  "images_created": 3,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "1b030354e40767b5c56a084e2e4e23ca8b3bd8f1fa3ffe93f56cd16c66070f28",
+  "original_skeleton_sha256": "8a8858b7f250103c7c3a1e3a427c663fa88e6134f15c9aee8d1ae8db5b90d993",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "gong",
+      "size": [
+        74,
+        84
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "gongjian",
+      "size": [
+        75,
+        68
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "gongxian",
+      "size": [
+        56,
+        70
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

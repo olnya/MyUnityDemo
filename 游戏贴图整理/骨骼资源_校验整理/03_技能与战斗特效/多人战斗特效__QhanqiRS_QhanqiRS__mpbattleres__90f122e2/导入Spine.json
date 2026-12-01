@@ -1,0 +1,227 @@
+{
+  "skeleton": {
+    "hash": "wQIRi26pUyIk1GHgiPamjDFvazA",
+    "spine": "3.8.75",
+    "x": 107.36,
+    "y": -60.45,
+    "width": 250,
+    "height": 250,
+    "images": "./images/",
+    "audio": "E:/暴走/玄冰护体"
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "QhanqiRS1",
+      "parent": "root",
+      "x": 117.57,
+      "y": 3.52
+    },
+    {
+      "name": "QhanqiRS",
+      "parent": "QhanqiRS1",
+      "length": 167.63,
+      "rotation": 90,
+      "x": 114.79,
+      "y": 61.04
+    }
+  ],
+  "slots": [
+    {
+      "name": "xuanbinghuti_00",
+      "bone": "QhanqiRS",
+      "attachment": "xuanbinghuti_11"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "xuanbinghuti_00": {
+          "xuanbinghuti_00": {
+            "rotation": -90,
+            "width": 250,
+            "height": 250
+          },
+          "xuanbinghuti_01": {
+            "rotation": -90,
+            "width": 250,
+            "height": 250
+          },
+          "xuanbinghuti_02": {
+            "rotation": -90,
+            "width": 250,
+            "height": 250
+          },
+          "xuanbinghuti_03": {
+            "rotation": -90,
+            "width": 250,
+            "height": 250
+          },
+          "xuanbinghuti_04": {
+            "rotation": -90,
+            "width": 250,
+            "height": 250
+          },
+          "xuanbinghuti_05": {
+            "rotation": -90,
+            "width": 250,
+            "height": 250
+          },
+          "xuanbinghuti_06": {
+            "rotation": -90,
+            "width": 250,
+            "height": 250
+          },
+          "xuanbinghuti_07": {
+            "rotation": -90,
+            "width": 250,
+            "height": 250
+          },
+          "xuanbinghuti_08": {
+            "rotation": -90,
+            "width": 250,
+            "height": 250
+          },
+          "xuanbinghuti_09": {
+            "rotation": -90,
+            "width": 250,
+            "height": 250
+          },
+          "xuanbinghuti_10": {
+            "rotation": -90,
+            "width": 250,
+            "height": 250
+          },
+          "xuanbinghuti_11": {
+            "rotation": -90,
+            "width": 250,
+            "height": 250
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "sfx_buff_wav": {}
+  },
+  "animations": {
+    "QhanqiRSA": {
+      "slots": {
+        "xuanbinghuti_00": {
+          "color": [
+            {
+              "time": 0.7333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.8,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "xuanbinghuti_00"
+            },
+            {
+              "time": 0.0667,
+              "name": "xuanbinghuti_01"
+            },
+            {
+              "time": 0.1333,
+              "name": "xuanbinghuti_02"
+            },
+            {
+              "time": 0.2,
+              "name": "xuanbinghuti_03"
+            },
+            {
+              "time": 0.2667,
+              "name": "xuanbinghuti_04"
+            },
+            {
+              "time": 0.3333,
+              "name": "xuanbinghuti_05"
+            },
+            {
+              "time": 0.4,
+              "name": "xuanbinghuti_06"
+            },
+            {
+              "time": 0.4667,
+              "name": "xuanbinghuti_07"
+            },
+            {
+              "time": 0.5333,
+              "name": "xuanbinghuti_08"
+            },
+            {
+              "time": 0.6,
+              "name": "xuanbinghuti_09"
+            },
+            {
+              "time": 0.6667,
+              "name": "xuanbinghuti_10"
+            },
+            {
+              "time": 0.7333,
+              "name": null
+            },
+            {
+              "time": 0.8,
+              "name": "xuanbinghuti_09"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "QhanqiRS": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8
+            }
+          ],
+          "translate": [
+            {
+              "x": -238.78,
+              "y": 76.86
+            },
+            {
+              "time": 0.8,
+              "x": -238.78,
+              "y": 79.59
+            }
+          ],
+          "scale": [
+            {
+              "x": 2,
+              "y": 2,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8,
+              "x": 2,
+              "y": 2
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.8
+        }
+      ],
+      "events": [
+        {
+          "name": "sfx_buff_wav"
+        }
+      ]
+    }
+  }
+}

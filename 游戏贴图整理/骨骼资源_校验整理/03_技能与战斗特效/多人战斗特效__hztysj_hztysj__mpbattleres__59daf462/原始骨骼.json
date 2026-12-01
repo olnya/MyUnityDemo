@@ -1,0 +1,177 @@
+{
+  "skeleton": {
+    "hash": "/Aknv5GZo/aH2U0ADXeNXCzMlgg",
+    "spine": "3.8.79",
+    "images": "",
+    "audio": "D:/暴走/2020.7.1/hz_ty_sj"
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "images/hz_sj_00",
+      "bone": "bone"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "images/hz_sj_00": {
+          "images/hz_sj_00": {
+            "width": 190,
+            "height": 160
+          },
+          "images/hz_sj_01": {
+            "width": 190,
+            "height": 160
+          },
+          "images/hz_sj_02": {
+            "width": 190,
+            "height": 160
+          },
+          "images/hz_sj_03": {
+            "width": 190,
+            "height": 160
+          },
+          "images/hz_sj_04": {
+            "width": 190,
+            "height": 160
+          },
+          "images/hz_sj_05": {
+            "width": 190,
+            "height": 160
+          },
+          "images/hz_sj_06": {
+            "width": 190,
+            "height": 160
+          },
+          "images/hz_sj_07": {
+            "width": 190,
+            "height": 160
+          },
+          "images/hz_sj_08": {
+            "width": 190,
+            "height": 160
+          },
+          "images/hz_sj_09": {
+            "width": 190,
+            "height": 160
+          },
+          "images/hz_sj_10": {
+            "width": 190,
+            "height": 160
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "hztysj": {
+      "slots": {
+        "images/hz_sj_00": {
+          "attachment": [
+            {
+              "name": "images/hz_sj_00"
+            },
+            {
+              "time": 0.0333,
+              "name": "images/hz_sj_01"
+            },
+            {
+              "time": 0.1,
+              "name": "images/hz_sj_02"
+            },
+            {
+              "time": 0.1333,
+              "name": "images/hz_sj_03"
+            },
+            {
+              "time": 0.2,
+              "name": "images/hz_sj_04"
+            },
+            {
+              "time": 0.2333,
+              "name": "images/hz_sj_05"
+            },
+            {
+              "time": 0.3,
+              "name": "images/hz_sj_06"
+            },
+            {
+              "time": 0.3333,
+              "name": "images/hz_sj_07"
+            },
+            {
+              "time": 0.4,
+              "name": "images/hz_sj_08"
+            },
+            {
+              "time": 0.4333,
+              "name": "images/hz_sj_09"
+            },
+            {
+              "time": 0.5,
+              "name": "images/hz_sj_10"
+            },
+            {
+              "time": 0.5333,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333
+            }
+          ],
+          "translate": [
+            {
+              "x": -3.21,
+              "y": 50.24,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333,
+              "x": -3.21,
+              "y": 50.24
+            }
+          ],
+          "scale": [
+            {
+              "x": 2,
+              "y": 2,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333,
+              "x": 2,
+              "y": 2
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.5333
+            }
+          ]
+        }
+      }
+    }
+  }
+}

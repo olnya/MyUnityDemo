@@ -1,0 +1,133 @@
+{
+  "id": "dc9c567b-f09d-432a-99c6-ce25e210a719",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/dc/dc9c567b-f09d-432a-99c6-ce25e210a719.json",
+  "original_resource_path": "Qxingyi/Qxingyi",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qxingyi_Qxingyi__mpbattleres__dc9c567b",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qxingyi_Qxingyi__mpbattleres__dc9c567b/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qxingyi_Qxingyi__mpbattleres__dc9c567b/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qxingyi_Qxingyi__mpbattleres__dc9c567b/images",
+  "spine_version": "3.8.79",
+  "bones": 5,
+  "slots": 4,
+  "animations": [
+    "QxingyiA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 4,
+  "images_created": 4,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "he",
+      "attachment_size": [
+        296,
+        299
+      ],
+      "atlas_original": [
+        92,
+        93
+      ]
+    },
+    {
+      "attachment": "hu",
+      "attachment_size": [
+        295,
+        215
+      ],
+      "atlas_original": [
+        91,
+        67
+      ]
+    },
+    {
+      "attachment": "she",
+      "attachment_size": [
+        300,
+        298
+      ],
+      "atlas_original": [
+        93,
+        92
+      ]
+    },
+    {
+      "attachment": "zhenmang",
+      "attachment_size": [
+        200,
+        200
+      ],
+      "atlas_original": [
+        62,
+        62
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "46e0919ff2f7204913f9a02c3ec215c9fdc3d24059c0d9710ce105c319216bad",
+  "original_skeleton_sha256": "3e75e81edaf79f7f313a62100fa5b0752722b20071a1167ae3c7297bdec9f3b7",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "he",
+      "size": [
+        92,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hu",
+      "size": [
+        91,
+        67
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "she",
+      "size": [
+        93,
+        92
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhenmang",
+      "size": [
+        62,
+        62
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        2
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

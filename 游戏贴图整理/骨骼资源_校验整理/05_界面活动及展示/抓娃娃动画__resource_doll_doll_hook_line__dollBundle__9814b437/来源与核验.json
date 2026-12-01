@@ -1,0 +1,426 @@
+{
+  "id": "9814b437-767e-4523-b418-b3464f8cf70d",
+  "bundle": "dollBundle",
+  "source": "assets/assets/dollBundle/import/98/9814b437-767e-4523-b418-b3464f8cf70d.json",
+  "original_resource_path": "resource/doll/doll_hook_line",
+  "title": "抓娃娃动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/抓娃娃动画__resource_doll_doll_hook_line__dollBundle__9814b437",
+  "skeleton_file": "05_界面活动及展示/抓娃娃动画__resource_doll_doll_hook_line__dollBundle__9814b437/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/抓娃娃动画__resource_doll_doll_hook_line__dollBundle__9814b437/图集.atlas",
+  "images_dir": "05_界面活动及展示/抓娃娃动画__resource_doll_doll_hook_line__dollBundle__9814b437/images",
+  "spine_version": "3.8.79",
+  "bones": 5,
+  "slots": 4,
+  "animations": [
+    "doll_hook_line"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 30,
+  "images_created": 30,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "f77cd1ddfef52c6729e7a7ca438353b60b47396cdb6aa73df671594bf20964d0",
+  "original_skeleton_sha256": "ad9e8f03490324c050e75d4756d0fc64aad490d80aae1aff635667c02c2ab87c",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "doll_dianzi2_00",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        32
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_dianzi2_01",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 90,
+      "offset": [
+        9,
+        43
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_dianzi2_02",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 90,
+      "offset": [
+        13,
+        52
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_dianzi2_03",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_dianzi2_04",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_dianzi2_05",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_dianzi2_06",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 90,
+      "offset": [
+        16,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_dianzi2_07",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 90,
+      "offset": [
+        10,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_dianzi2_08",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_dianzi2_09",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        14,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_dianzi2_10",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        11,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_dianzi2_11",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 90,
+      "offset": [
+        19,
+        22
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_dianzi2_12",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 90,
+      "offset": [
+        57,
+        26
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_dianzi2_13",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 90,
+      "offset": [
+        9,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_dianzi2_14",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 90,
+      "offset": [
+        10,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_dianzi2_15",
+      "size": [
+        100,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_dianzi_00",
+      "size": [
+        130,
+        130
+      ],
+      "rotation": 90,
+      "offset": [
+        58,
+        102
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_dianzi_01",
+      "size": [
+        130,
+        130
+      ],
+      "rotation": 90,
+      "offset": [
+        58,
+        109
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_dianzi_02",
+      "size": [
+        130,
+        130
+      ],
+      "rotation": 90,
+      "offset": [
+        45,
+        98
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_dianzi_03",
+      "size": [
+        130,
+        130
+      ],
+      "rotation": 0,
+      "offset": [
+        18,
+        70
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_dianzi_04",
+      "size": [
+        130,
+        130
+      ],
+      "rotation": 0,
+      "offset": [
+        15,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_dianzi_06",
+      "size": [
+        130,
+        130
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_dianzi_07",
+      "size": [
+        130,
+        130
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_dianzi_08",
+      "size": [
+        130,
+        130
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_dianzi_09",
+      "size": [
+        130,
+        130
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        27
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_dianzi_10",
+      "size": [
+        130,
+        130
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_dianzi_11",
+      "size": [
+        130,
+        130
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_dianzi_12",
+      "size": [
+        130,
+        130
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "doll_dianzi_13",
+      "size": [
+        130,
+        130
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shine_zww",
+      "size": [
+        64,
+        64
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        3
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

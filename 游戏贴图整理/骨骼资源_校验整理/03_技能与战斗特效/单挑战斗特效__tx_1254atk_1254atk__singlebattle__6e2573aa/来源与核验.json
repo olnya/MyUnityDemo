@@ -1,0 +1,205 @@
+{
+  "id": "6e2573aa-c828-4dc7-acca-99932ba75421",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/6e/6e2573aa-c828-4dc7-acca-99932ba75421.json",
+  "original_resource_path": "tx/1254atk/1254atk",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_1254atk_1254atk__singlebattle__6e2573aa",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_1254atk_1254atk__singlebattle__6e2573aa/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_1254atk_1254atk__singlebattle__6e2573aa/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_1254atk_1254atk__singlebattle__6e2573aa/images",
+  "spine_version": "3.8.79",
+  "bones": 5,
+  "slots": 3,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 7,
+  "images_created": 7,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "texiao/bian_canyin2g",
+      "attachment_size": [
+        917,
+        468
+      ],
+      "atlas_original": [
+        275,
+        140
+      ]
+    },
+    {
+      "attachment": "texiao/bian_pugong0101_00017",
+      "attachment_size": [
+        270,
+        160
+      ],
+      "atlas_original": [
+        81,
+        48
+      ]
+    },
+    {
+      "attachment": "texiao/bian_pugong0101_00019",
+      "attachment_size": [
+        270,
+        160
+      ],
+      "atlas_original": [
+        81,
+        48
+      ]
+    },
+    {
+      "attachment": "texiao/bian_pugong0101_00021",
+      "attachment_size": [
+        270,
+        160
+      ],
+      "atlas_original": [
+        81,
+        48
+      ]
+    },
+    {
+      "attachment": "texiao/bianzi_beiji0001",
+      "attachment_size": [
+        220,
+        220
+      ],
+      "atlas_original": [
+        66,
+        66
+      ]
+    },
+    {
+      "attachment": "texiao/bianzi_beiji0002",
+      "attachment_size": [
+        220,
+        220
+      ],
+      "atlas_original": [
+        66,
+        66
+      ]
+    },
+    {
+      "attachment": "texiao/bianzi_beiji0003",
+      "attachment_size": [
+        220,
+        220
+      ],
+      "atlas_original": [
+        66,
+        66
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "4182c7a5f8b437c768e669202200f880d0a277aad0a38068ddbad4c35557907f",
+  "original_skeleton_sha256": "8db84b1e5ee93ae98f09cfb279e019db7b7812eb5e27f57bb152b0803eeaa6a7",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "texiao/bian_canyin2g",
+      "size": [
+        275,
+        140
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/bian_pugong0101_00017",
+      "size": [
+        81,
+        48
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/bian_pugong0101_00019",
+      "size": [
+        81,
+        48
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/bian_pugong0101_00021",
+      "size": [
+        81,
+        48
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        15
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/bianzi_beiji0001",
+      "size": [
+        66,
+        66
+      ],
+      "rotation": 0,
+      "offset": [
+        15,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/bianzi_beiji0002",
+      "size": [
+        66,
+        66
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/bianzi_beiji0003",
+      "size": [
+        66,
+        66
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

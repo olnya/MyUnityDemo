@@ -1,0 +1,325 @@
+{
+  "id": "29088598-5adc-4411-b908-046941b2095d",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/29/29088598-5adc-4411-b908-046941b2095d.json",
+  "original_resource_path": "Ssuilie/Ssuilie",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Ssuilie_Ssuilie__mpbattleres__29088598",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Ssuilie_Ssuilie__mpbattleres__29088598/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Ssuilie_Ssuilie__mpbattleres__29088598/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Ssuilie_Ssuilie__mpbattleres__29088598/images",
+  "spine_version": "3.8.75",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "SsuilieA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 12,
+  "images_created": 12,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "suilie0001",
+      "attachment_size": [
+        134,
+        122
+      ],
+      "atlas_original": [
+        42,
+        38
+      ]
+    },
+    {
+      "attachment": "suilie0002",
+      "attachment_size": [
+        134,
+        122
+      ],
+      "atlas_original": [
+        42,
+        38
+      ]
+    },
+    {
+      "attachment": "suilie0003",
+      "attachment_size": [
+        134,
+        122
+      ],
+      "atlas_original": [
+        42,
+        38
+      ]
+    },
+    {
+      "attachment": "suilie0004",
+      "attachment_size": [
+        134,
+        122
+      ],
+      "atlas_original": [
+        42,
+        38
+      ]
+    },
+    {
+      "attachment": "suilie0005",
+      "attachment_size": [
+        134,
+        122
+      ],
+      "atlas_original": [
+        42,
+        38
+      ]
+    },
+    {
+      "attachment": "suilie0006",
+      "attachment_size": [
+        134,
+        122
+      ],
+      "atlas_original": [
+        42,
+        38
+      ]
+    },
+    {
+      "attachment": "suilie0007",
+      "attachment_size": [
+        134,
+        122
+      ],
+      "atlas_original": [
+        42,
+        38
+      ]
+    },
+    {
+      "attachment": "suilie0008",
+      "attachment_size": [
+        134,
+        122
+      ],
+      "atlas_original": [
+        42,
+        38
+      ]
+    },
+    {
+      "attachment": "suilie0009",
+      "attachment_size": [
+        134,
+        122
+      ],
+      "atlas_original": [
+        42,
+        38
+      ]
+    },
+    {
+      "attachment": "suilie0010",
+      "attachment_size": [
+        134,
+        122
+      ],
+      "atlas_original": [
+        42,
+        38
+      ]
+    },
+    {
+      "attachment": "suilie0011",
+      "attachment_size": [
+        134,
+        122
+      ],
+      "atlas_original": [
+        42,
+        38
+      ]
+    },
+    {
+      "attachment": "suilie0012",
+      "attachment_size": [
+        134,
+        122
+      ],
+      "atlas_original": [
+        42,
+        38
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "f7042a9762b8c1d41ccfd0ad27c3244d1959f36eed18347fc85df5a6767925b1",
+  "original_skeleton_sha256": "17bdc5cedaa48ea9aac65c1a61ce0c9f32752ea8593245b32b56e5802afd965f",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "suilie0001",
+      "size": [
+        42,
+        38
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "suilie0002",
+      "size": [
+        42,
+        38
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "suilie0003",
+      "size": [
+        42,
+        38
+      ],
+      "rotation": 90,
+      "offset": [
+        5,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "suilie0004",
+      "size": [
+        42,
+        38
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "suilie0005",
+      "size": [
+        42,
+        38
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "suilie0006",
+      "size": [
+        42,
+        38
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "suilie0007",
+      "size": [
+        42,
+        38
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "suilie0008",
+      "size": [
+        42,
+        38
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "suilie0009",
+      "size": [
+        42,
+        38
+      ],
+      "rotation": 90,
+      "offset": [
+        20,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "suilie0010",
+      "size": [
+        42,
+        38
+      ],
+      "rotation": 0,
+      "offset": [
+        19,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "suilie0011",
+      "size": [
+        42,
+        38
+      ],
+      "rotation": 90,
+      "offset": [
+        18,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "suilie0012",
+      "size": [
+        42,
+        38
+      ],
+      "rotation": 90,
+      "offset": [
+        19,
+        13
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

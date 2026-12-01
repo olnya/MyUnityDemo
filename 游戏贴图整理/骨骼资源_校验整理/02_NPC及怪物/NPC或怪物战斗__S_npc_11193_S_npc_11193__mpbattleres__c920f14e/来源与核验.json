@@ -1,0 +1,402 @@
+{
+  "id": "c920f14e-c4a3-4edd-8760-3252d8efaa2e",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/c9/c920f14e-c4a3-4edd-8760-3252d8efaa2e.json",
+  "original_resource_path": "S_npc_11193/S_npc_11193",
+  "title": "NPC或怪物战斗",
+  "meaning": "具有角色战斗动作的 NPC/怪物骨骼；不是玩家通用换装骨架。",
+  "category": "02_NPC及怪物",
+  "folder": "02_NPC及怪物/NPC或怪物战斗__S_npc_11193_S_npc_11193__mpbattleres__c920f14e",
+  "skeleton_file": "02_NPC及怪物/NPC或怪物战斗__S_npc_11193_S_npc_11193__mpbattleres__c920f14e/导入Spine.json",
+  "atlas_file": "02_NPC及怪物/NPC或怪物战斗__S_npc_11193_S_npc_11193__mpbattleres__c920f14e/图集.atlas",
+  "images_dir": "02_NPC及怪物/NPC或怪物战斗__S_npc_11193_S_npc_11193__mpbattleres__c920f14e/images",
+  "spine_version": "3.8.79",
+  "bones": 8,
+  "slots": 4,
+  "animations": [
+    "atk1A",
+    "atkA",
+    "gedangA",
+    "hitA",
+    "qinggongjibenA",
+    "standA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 15,
+  "images_created": 15,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "S_huihuiA",
+      "attachment_size": [
+        216,
+        184
+      ],
+      "atlas_original": [
+        108,
+        92
+      ]
+    },
+    {
+      "attachment": "S_quxianA",
+      "attachment_size": [
+        577,
+        285
+      ],
+      "atlas_original": [
+        289,
+        143
+      ]
+    },
+    {
+      "attachment": "S_gouyao_01",
+      "attachment_size": [
+        118,
+        102
+      ],
+      "atlas_original": [
+        59,
+        51
+      ]
+    },
+    {
+      "attachment": "S_xiaogouA_01",
+      "attachment_size": [
+        113,
+        101
+      ],
+      "atlas_original": [
+        57,
+        51
+      ]
+    },
+    {
+      "attachment": "gedang_00",
+      "attachment_size": [
+        497,
+        513
+      ],
+      "atlas_original": [
+        249,
+        257
+      ]
+    },
+    {
+      "attachment": "gedang_01",
+      "attachment_size": [
+        497,
+        513
+      ],
+      "atlas_original": [
+        249,
+        257
+      ]
+    },
+    {
+      "attachment": "gedang_02",
+      "attachment_size": [
+        497,
+        513
+      ],
+      "atlas_original": [
+        249,
+        257
+      ]
+    },
+    {
+      "attachment": "gedang_03",
+      "attachment_size": [
+        497,
+        513
+      ],
+      "atlas_original": [
+        249,
+        257
+      ]
+    },
+    {
+      "attachment": "gedang_04",
+      "attachment_size": [
+        497,
+        513
+      ],
+      "atlas_original": [
+        249,
+        257
+      ]
+    },
+    {
+      "attachment": "gedang_05",
+      "attachment_size": [
+        497,
+        513
+      ],
+      "atlas_original": [
+        249,
+        257
+      ]
+    },
+    {
+      "attachment": "gedang_06",
+      "attachment_size": [
+        497,
+        513
+      ],
+      "atlas_original": [
+        249,
+        257
+      ]
+    },
+    {
+      "attachment": "gedang_07",
+      "attachment_size": [
+        497,
+        513
+      ],
+      "atlas_original": [
+        249,
+        257
+      ]
+    },
+    {
+      "attachment": "gedang_08",
+      "attachment_size": [
+        497,
+        513
+      ],
+      "atlas_original": [
+        249,
+        257
+      ]
+    },
+    {
+      "attachment": "gedang_09",
+      "attachment_size": [
+        497,
+        513
+      ],
+      "atlas_original": [
+        249,
+        257
+      ]
+    },
+    {
+      "attachment": "gedang_10",
+      "attachment_size": [
+        497,
+        513
+      ],
+      "atlas_original": [
+        249,
+        257
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "18abebc61af7c5ee5c3d92eb6d6126056d4340a6d0f7387503610a6a5e8d3f28",
+  "original_skeleton_sha256": "313f723abdc5314edcc4c5030b38618b189a8f4238c9bb0323d4cd319f80d874",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "S_gouyao_01",
+      "size": [
+        59,
+        51
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "S_huihuiA",
+      "size": [
+        108,
+        92
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "S_quxianA",
+      "size": [
+        289,
+        143
+      ],
+      "rotation": 90,
+      "offset": [
+        29,
+        30
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "S_xiaogouA_01",
+      "size": [
+        57,
+        51
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "gedang_00",
+      "size": [
+        249,
+        257
+      ],
+      "rotation": 0,
+      "offset": [
+        35,
+        20
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "gedang_01",
+      "size": [
+        249,
+        257
+      ],
+      "rotation": 0,
+      "offset": [
+        29,
+        21
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "gedang_02",
+      "size": [
+        249,
+        257
+      ],
+      "rotation": 90,
+      "offset": [
+        11,
+        23
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "gedang_03",
+      "size": [
+        249,
+        257
+      ],
+      "rotation": 90,
+      "offset": [
+        9,
+        23
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "gedang_04",
+      "size": [
+        249,
+        257
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        23
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "gedang_05",
+      "size": [
+        249,
+        257
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        24
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "gedang_06",
+      "size": [
+        249,
+        257
+      ],
+      "rotation": 0,
+      "offset": [
+        39,
+        25
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "gedang_07",
+      "size": [
+        249,
+        257
+      ],
+      "rotation": 90,
+      "offset": [
+        39,
+        26
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "gedang_08",
+      "size": [
+        249,
+        257
+      ],
+      "rotation": 0,
+      "offset": [
+        39,
+        28
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "gedang_09",
+      "size": [
+        249,
+        257
+      ],
+      "rotation": 90,
+      "offset": [
+        39,
+        29
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "gedang_10",
+      "size": [
+        249,
+        257
+      ],
+      "rotation": 0,
+      "offset": [
+        40,
+        31
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "id": "4e08a141-5f22-4f00-a71c-4b08d7780954",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/4e/4e08a141-5f22-4f00-a71c-4b08d7780954.json",
+  "original_resource_path": "tx/JianSudutx2/JianSudutx2",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_JianSudutx2_JianSudutx2__singlebattle__4e08a141",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_JianSudutx2_JianSudutx2__singlebattle__4e08a141/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_JianSudutx2_JianSudutx2__singlebattle__4e08a141/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_JianSudutx2_JianSudutx2__singlebattle__4e08a141/images",
+  "spine_version": "3.8.79",
+  "bones": 4,
+  "slots": 2,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 9,
+  "images_created": 9,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "sudujg2_01",
+      "attachment_size": [
+        330,
+        300
+      ],
+      "atlas_original": [
+        99,
+        90
+      ]
+    },
+    {
+      "attachment": "sudujg2_02",
+      "attachment_size": [
+        330,
+        300
+      ],
+      "atlas_original": [
+        99,
+        90
+      ]
+    },
+    {
+      "attachment": "sudujg2_03",
+      "attachment_size": [
+        330,
+        300
+      ],
+      "atlas_original": [
+        99,
+        90
+      ]
+    },
+    {
+      "attachment": "sudujg2_04",
+      "attachment_size": [
+        330,
+        300
+      ],
+      "atlas_original": [
+        99,
+        90
+      ]
+    },
+    {
+      "attachment": "sudujg2_05",
+      "attachment_size": [
+        330,
+        300
+      ],
+      "atlas_original": [
+        99,
+        90
+      ]
+    },
+    {
+      "attachment": "sudujsj1_00",
+      "attachment_size": [
+        450,
+        128
+      ],
+      "atlas_original": [
+        135,
+        38
+      ]
+    },
+    {
+      "attachment": "sudujsj1_01",
+      "attachment_size": [
+        450,
+        128
+      ],
+      "atlas_original": [
+        135,
+        38
+      ]
+    },
+    {
+      "attachment": "sudujsj1_02",
+      "attachment_size": [
+        450,
+        128
+      ],
+      "atlas_original": [
+        135,
+        38
+      ]
+    },
+    {
+      "attachment": "sudujsj1_03",
+      "attachment_size": [
+        450,
+        128
+      ],
+      "atlas_original": [
+        135,
+        38
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "925566c7126bbba9e514b725b2a876e61a53301b260dbe349b0e709d75831e5c",
+  "original_skeleton_sha256": "805713077cdc2bf4ef360a235adecb2b54616d722f136e32b247a7efc7d31703",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "sudujg2_01",
+      "size": [
+        99,
+        90
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sudujg2_02",
+      "size": [
+        99,
+        90
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sudujg2_03",
+      "size": [
+        99,
+        90
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sudujg2_04",
+      "size": [
+        99,
+        90
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sudujg2_05",
+      "size": [
+        99,
+        90
+      ],
+      "rotation": 90,
+      "offset": [
+        9,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sudujsj1_00",
+      "size": [
+        135,
+        38
+      ],
+      "rotation": 90,
+      "offset": [
+        23,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sudujsj1_01",
+      "size": [
+        135,
+        38
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sudujsj1_02",
+      "size": [
+        135,
+        38
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "sudujsj1_03",
+      "size": [
+        135,
+        38
+      ],
+      "rotation": 90,
+      "offset": [
+        21,
+        18
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

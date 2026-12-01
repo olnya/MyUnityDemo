@@ -1,0 +1,85 @@
+{
+  "id": "4667c6b8-9bc9-4d4a-a0b9-c876767c536a",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/46/4667c6b8-9bc9-4d4a-a0b9-c876767c536a.json",
+  "original_resource_path": "Tlianhuazhi/Tlianhuazhi",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Tlianhuazhi_Tlianhuazhi__mpbattleres__4667c6b8",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Tlianhuazhi_Tlianhuazhi__mpbattleres__4667c6b8/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Tlianhuazhi_Tlianhuazhi__mpbattleres__4667c6b8/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Tlianhuazhi_Tlianhuazhi__mpbattleres__4667c6b8/images",
+  "spine_version": "3.8.75",
+  "bones": 4,
+  "slots": 2,
+  "animations": [
+    "Tlianhuazhi"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 2,
+  "images_created": 2,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "lianhua2",
+      "attachment_size": [
+        448,
+        813
+      ],
+      "atlas_original": [
+        139,
+        252
+      ]
+    },
+    {
+      "attachment": "64-10",
+      "attachment_size": [
+        150,
+        150
+      ],
+      "atlas_original": [
+        47,
+        47
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "a7ff68f9f6b8537e389868dc71f03f5ec2875c736ea93fdcf3d2d0fb3997466f",
+  "original_skeleton_sha256": "3df11d13e527628a02f46285e523b0f6a78e8ef8f2795dae6e3498f8ae0c4d3f",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "64-10",
+      "size": [
+        47,
+        47
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "lianhua2",
+      "size": [
+        139,
+        252
+      ],
+      "rotation": 90,
+      "offset": [
+        10,
+        17
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

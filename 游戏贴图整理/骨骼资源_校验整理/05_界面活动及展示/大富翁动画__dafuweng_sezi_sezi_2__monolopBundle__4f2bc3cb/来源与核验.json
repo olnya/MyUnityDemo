@@ -1,0 +1,198 @@
+{
+  "id": "4f2bc3cb-9170-418e-9ff8-3366d92ff614",
+  "bundle": "monolopBundle",
+  "source": "assets/assets/monolopBundle/import/4f/4f2bc3cb-9170-418e-9ff8-3366d92ff614.json",
+  "original_resource_path": "dafuweng/sezi/sezi_2",
+  "title": "大富翁动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/大富翁动画__dafuweng_sezi_sezi_2__monolopBundle__4f2bc3cb",
+  "skeleton_file": "05_界面活动及展示/大富翁动画__dafuweng_sezi_sezi_2__monolopBundle__4f2bc3cb/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/大富翁动画__dafuweng_sezi_sezi_2__monolopBundle__4f2bc3cb/图集.atlas",
+  "images_dir": "05_界面活动及展示/大富翁动画__dafuweng_sezi_sezi_2__monolopBundle__4f2bc3cb/images",
+  "spine_version": "3.8.79",
+  "bones": 8,
+  "slots": 7,
+  "animations": [
+    "atk00",
+    "atk01",
+    "atk02",
+    "atk03",
+    "atk04",
+    "atk05",
+    "atk06"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 12,
+  "images_created": 12,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "a4827b32cb0133a1adfe5993dc1638da6346666dafbb73e8a122cde5d34692cd",
+  "original_skeleton_sha256": "a71f53c8393e7b269cbae99415d210c8adb50171969abd4ad56c6ca83356df8e",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "SZD01",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "SZD02",
+      "size": [
+        124,
+        119
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "SZD03",
+      "size": [
+        126,
+        134
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "SZD04",
+      "size": [
+        128,
+        126
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "SZD05",
+      "size": [
+        124,
+        127
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shaizi",
+      "size": [
+        119,
+        127
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shaizi01",
+      "size": [
+        92,
+        91
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shaizi02",
+      "size": [
+        87,
+        94
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shaizi03",
+      "size": [
+        91,
+        103
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shaizi04",
+      "size": [
+        92,
+        105
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shaizi05",
+      "size": [
+        92,
+        105
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shaizi06",
+      "size": [
+        93,
+        113
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

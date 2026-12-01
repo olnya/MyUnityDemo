@@ -1,0 +1,162 @@
+{
+  "id": "9880ca72-0a34-408f-a84b-ff79e488875a",
+  "bundle": "common",
+  "source": "assets/assets/common/import/98/9880ca72-0a34-408f-a84b-ff79e488875a.json",
+  "original_resource_path": "ui/uiSpine/shaizi/shaizi_3",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_shaizi_shaizi_3__common__9880ca72",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_shaizi_shaizi_3__common__9880ca72/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_shaizi_shaizi_3__common__9880ca72/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_shaizi_shaizi_3__common__9880ca72/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 2,
+  "animations": [
+    "Animation1",
+    "group6",
+    "group8",
+    "group_1",
+    "group_2",
+    "group_3",
+    "group_4",
+    "group_5",
+    "group_6",
+    "initial"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 9,
+  "images_created": 9,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "8529c4dc665faa29749143dcc586814583059f98b83a277d571de347817d6a9b",
+  "original_skeleton_sha256": "23844dfb6f63b73aaca845ccc98b20129558727d50206493d7bf9a01a24e3db5",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "K1",
+      "size": [
+        49,
+        58
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "K2",
+      "size": [
+        49,
+        58
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "K3",
+      "size": [
+        49,
+        58
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "N1",
+      "size": [
+        56,
+        66
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "N2",
+      "size": [
+        56,
+        64
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "N3",
+      "size": [
+        56,
+        66
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "N4",
+      "size": [
+        56,
+        66
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "N5",
+      "size": [
+        56,
+        64
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "N6",
+      "size": [
+        56,
+        65
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

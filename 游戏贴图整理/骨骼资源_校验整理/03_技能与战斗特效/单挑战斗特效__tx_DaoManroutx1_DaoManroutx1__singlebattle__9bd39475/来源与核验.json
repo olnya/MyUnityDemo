@@ -1,0 +1,325 @@
+{
+  "id": "9bd39475-d818-4072-89a6-fde50e6c151d",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/9b/9bd39475-d818-4072-89a6-fde50e6c151d.json",
+  "original_resource_path": "tx/DaoManroutx1/DaoManroutx1",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_DaoManroutx1_DaoManroutx1__singlebattle__9bd39475",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_DaoManroutx1_DaoManroutx1__singlebattle__9bd39475/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_DaoManroutx1_DaoManroutx1__singlebattle__9bd39475/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_DaoManroutx1_DaoManroutx1__singlebattle__9bd39475/images",
+  "spine_version": "3.8.79",
+  "bones": 4,
+  "slots": 2,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 12,
+  "images_created": 12,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "texiao/gangmeng/laolq_00046",
+      "attachment_size": [
+        318,
+        256
+      ],
+      "atlas_original": [
+        159,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/gangmeng/laolq_00047",
+      "attachment_size": [
+        318,
+        256
+      ],
+      "atlas_original": [
+        159,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/gangmeng/laolq_00048",
+      "attachment_size": [
+        318,
+        256
+      ],
+      "atlas_original": [
+        159,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/gangmeng/laolq_00050",
+      "attachment_size": [
+        318,
+        256
+      ],
+      "atlas_original": [
+        159,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/gangmeng/laolq_00051",
+      "attachment_size": [
+        318,
+        256
+      ],
+      "atlas_original": [
+        159,
+        128
+      ]
+    },
+    {
+      "attachment": "manroushanq_00",
+      "attachment_size": [
+        350,
+        350
+      ],
+      "atlas_original": [
+        175,
+        175
+      ]
+    },
+    {
+      "attachment": "manroushanq_01",
+      "attachment_size": [
+        350,
+        350
+      ],
+      "atlas_original": [
+        175,
+        175
+      ]
+    },
+    {
+      "attachment": "manroushanq_02",
+      "attachment_size": [
+        350,
+        350
+      ],
+      "atlas_original": [
+        175,
+        175
+      ]
+    },
+    {
+      "attachment": "manroushanq_03",
+      "attachment_size": [
+        350,
+        350
+      ],
+      "atlas_original": [
+        175,
+        175
+      ]
+    },
+    {
+      "attachment": "manroushanq_04",
+      "attachment_size": [
+        350,
+        350
+      ],
+      "atlas_original": [
+        175,
+        175
+      ]
+    },
+    {
+      "attachment": "manroushanq_05",
+      "attachment_size": [
+        350,
+        350
+      ],
+      "atlas_original": [
+        175,
+        175
+      ]
+    },
+    {
+      "attachment": "manroushanq_06",
+      "attachment_size": [
+        350,
+        350
+      ],
+      "atlas_original": [
+        175,
+        175
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "f60ddd6448f5a0313faf93034387d4799af0face5f3143b949ea1dc79ec3c96d",
+  "original_skeleton_sha256": "10e050ae97acf9b994e9e18774328644b0ba98bfe40ec13b249ad82a0e6a7226",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "manroushanq_00",
+      "size": [
+        175,
+        175
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "manroushanq_01",
+      "size": [
+        175,
+        175
+      ],
+      "rotation": 0,
+      "offset": [
+        16,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "manroushanq_02",
+      "size": [
+        175,
+        175
+      ],
+      "rotation": 0,
+      "offset": [
+        23,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "manroushanq_03",
+      "size": [
+        175,
+        175
+      ],
+      "rotation": 0,
+      "offset": [
+        22,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "manroushanq_04",
+      "size": [
+        175,
+        175
+      ],
+      "rotation": 0,
+      "offset": [
+        23,
+        29
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "manroushanq_05",
+      "size": [
+        175,
+        175
+      ],
+      "rotation": 0,
+      "offset": [
+        28,
+        30
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "manroushanq_06",
+      "size": [
+        175,
+        175
+      ],
+      "rotation": 90,
+      "offset": [
+        62,
+        32
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmeng/laolq_00046",
+      "size": [
+        159,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        32,
+        53
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmeng/laolq_00047",
+      "size": [
+        159,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        32,
+        53
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmeng/laolq_00048",
+      "size": [
+        159,
+        128
+      ],
+      "rotation": 90,
+      "offset": [
+        33,
+        54
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmeng/laolq_00050",
+      "size": [
+        159,
+        128
+      ],
+      "rotation": 90,
+      "offset": [
+        57,
+        55
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmeng/laolq_00051",
+      "size": [
+        159,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        72,
+        55
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

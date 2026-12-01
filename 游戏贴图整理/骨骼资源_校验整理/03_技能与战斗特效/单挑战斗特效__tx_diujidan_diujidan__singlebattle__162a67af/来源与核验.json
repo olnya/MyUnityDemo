@@ -1,0 +1,133 @@
+{
+  "id": "162a67af-2abd-41d4-b154-8f6d7b3a0a94",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/16/162a67af-2abd-41d4-b154-8f6d7b3a0a94.json",
+  "original_resource_path": "tx/diujidan/diujidan",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_diujidan_diujidan__singlebattle__162a67af",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_diujidan_diujidan__singlebattle__162a67af/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_diujidan_diujidan__singlebattle__162a67af/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_diujidan_diujidan__singlebattle__162a67af/images",
+  "spine_version": "3.8.79",
+  "bones": 27,
+  "slots": 4,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 4,
+  "images_created": 4,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "dan",
+      "attachment_size": [
+        499,
+        398
+      ],
+      "atlas_original": [
+        90,
+        72
+      ]
+    },
+    {
+      "attachment": "danke1",
+      "attachment_size": [
+        383,
+        376
+      ],
+      "atlas_original": [
+        69,
+        68
+      ]
+    },
+    {
+      "attachment": "danke2",
+      "attachment_size": [
+        299,
+        374
+      ],
+      "atlas_original": [
+        54,
+        67
+      ]
+    },
+    {
+      "attachment": "danye",
+      "attachment_size": [
+        1323,
+        1282
+      ],
+      "atlas_original": [
+        238,
+        231
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "c4b49d9d77ed9498cc3c71b3116335f3035e30a08caf5df8bcfc0f1f4296d8e4",
+  "original_skeleton_sha256": "6c5efee6f7f86756bd0b3b07c163ac769638e98866cfe2c98c04605425521856",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "dan",
+      "size": [
+        90,
+        72
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "danke1",
+      "size": [
+        69,
+        68
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "danke2",
+      "size": [
+        54,
+        67
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "danye",
+      "size": [
+        238,
+        231
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

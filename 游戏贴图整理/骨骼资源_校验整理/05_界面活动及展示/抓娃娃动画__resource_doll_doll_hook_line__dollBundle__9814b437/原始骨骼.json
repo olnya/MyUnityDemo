@@ -1,0 +1,729 @@
+{
+  "skeleton": {
+    "hash": "4B+vHcuLk4Xf1+ztjAduB3Jtiag",
+    "spine": "3.8.79",
+    "x": -47,
+    "y": -47,
+    "width": 95,
+    "height": 95,
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root"
+    },
+    {
+      "name": "bone2",
+      "parent": "root"
+    },
+    {
+      "name": "bone3",
+      "parent": "root"
+    },
+    {
+      "name": "bone4",
+      "parent": "root",
+      "x": 1.29,
+      "y": -28.31
+    }
+  ],
+  "slots": [
+    {
+      "name": "doll_dianzi2_00",
+      "bone": "bone2"
+    },
+    {
+      "name": "doll_dianzi2_0",
+      "bone": "bone3",
+      "blend": "additive"
+    },
+    {
+      "name": "doll_dianzi_00",
+      "bone": "bone",
+      "blend": "additive"
+    },
+    {
+      "name": "shine_zww",
+      "bone": "bone4"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "doll_dianzi2_0": {
+          "doll_dianzi2_00": {
+            "width": 100,
+            "height": 100
+          },
+          "doll_dianzi2_01": {
+            "width": 100,
+            "height": 100
+          },
+          "doll_dianzi2_02": {
+            "width": 100,
+            "height": 100
+          },
+          "doll_dianzi2_03": {
+            "width": 100,
+            "height": 100
+          },
+          "doll_dianzi2_04": {
+            "width": 100,
+            "height": 100
+          },
+          "doll_dianzi2_05": {
+            "width": 100,
+            "height": 100
+          },
+          "doll_dianzi2_06": {
+            "width": 100,
+            "height": 100
+          },
+          "doll_dianzi2_07": {
+            "width": 100,
+            "height": 100
+          },
+          "doll_dianzi2_08": {
+            "width": 100,
+            "height": 100
+          },
+          "doll_dianzi2_09": {
+            "width": 100,
+            "height": 100
+          },
+          "doll_dianzi2_10": {
+            "width": 100,
+            "height": 100
+          },
+          "doll_dianzi2_11": {
+            "width": 100,
+            "height": 100
+          },
+          "doll_dianzi2_12": {
+            "width": 100,
+            "height": 100
+          },
+          "doll_dianzi2_13": {
+            "width": 100,
+            "height": 100
+          },
+          "doll_dianzi2_14": {
+            "width": 100,
+            "height": 100
+          },
+          "doll_dianzi2_15": {
+            "width": 100,
+            "height": 100
+          }
+        },
+        "doll_dianzi2_00": {
+          "doll_dianzi2_00": {
+            "width": 100,
+            "height": 100
+          },
+          "doll_dianzi2_01": {
+            "width": 100,
+            "height": 100
+          },
+          "doll_dianzi2_02": {
+            "width": 100,
+            "height": 100
+          },
+          "doll_dianzi2_03": {
+            "width": 100,
+            "height": 100
+          },
+          "doll_dianzi2_04": {
+            "width": 100,
+            "height": 100
+          },
+          "doll_dianzi2_05": {
+            "width": 100,
+            "height": 100
+          },
+          "doll_dianzi2_06": {
+            "width": 100,
+            "height": 100
+          },
+          "doll_dianzi2_07": {
+            "width": 100,
+            "height": 100
+          },
+          "doll_dianzi2_08": {
+            "width": 100,
+            "height": 100
+          },
+          "doll_dianzi2_09": {
+            "width": 100,
+            "height": 100
+          },
+          "doll_dianzi2_10": {
+            "width": 100,
+            "height": 100
+          },
+          "doll_dianzi2_11": {
+            "width": 100,
+            "height": 100
+          },
+          "doll_dianzi2_12": {
+            "width": 100,
+            "height": 100
+          },
+          "doll_dianzi2_13": {
+            "width": 100,
+            "height": 100
+          },
+          "doll_dianzi2_14": {
+            "width": 100,
+            "height": 100
+          },
+          "doll_dianzi2_15": {
+            "width": 100,
+            "height": 100
+          }
+        },
+        "doll_dianzi_00": {
+          "doll_dianzi_00": {
+            "width": 130,
+            "height": 130
+          },
+          "doll_dianzi_01": {
+            "width": 130,
+            "height": 130
+          },
+          "doll_dianzi_02": {
+            "width": 130,
+            "height": 130
+          },
+          "doll_dianzi_03": {
+            "width": 130,
+            "height": 130
+          },
+          "doll_dianzi_04": {
+            "width": 130,
+            "height": 130
+          },
+          "doll_dianzi_06": {
+            "width": 130,
+            "height": 130
+          },
+          "doll_dianzi_07": {
+            "width": 130,
+            "height": 130
+          },
+          "doll_dianzi_08": {
+            "width": 130,
+            "height": 130
+          },
+          "doll_dianzi_09": {
+            "width": 130,
+            "height": 130
+          },
+          "doll_dianzi_10": {
+            "width": 130,
+            "height": 130
+          },
+          "doll_dianzi_11": {
+            "width": 130,
+            "height": 130
+          },
+          "doll_dianzi_12": {
+            "width": 130,
+            "height": 130
+          },
+          "doll_dianzi_13": {
+            "width": 130,
+            "height": 130
+          }
+        },
+        "shine_zww": {
+          "shine_zww": {
+            "width": 64,
+            "height": 64
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "doll_hook_line": {
+      "slots": {
+        "doll_dianzi2_0": {
+          "attachment": [
+            {
+              "name": "doll_dianzi2_08"
+            },
+            {
+              "time": 0.0333,
+              "name": "doll_dianzi2_09"
+            },
+            {
+              "time": 0.0667,
+              "name": "doll_dianzi2_10"
+            },
+            {
+              "time": 0.1,
+              "name": "doll_dianzi2_11"
+            },
+            {
+              "time": 0.1333,
+              "name": "doll_dianzi2_12"
+            },
+            {
+              "time": 0.1667,
+              "name": "doll_dianzi2_13"
+            },
+            {
+              "time": 0.2,
+              "name": "doll_dianzi2_14"
+            },
+            {
+              "time": 0.2333,
+              "name": "doll_dianzi2_15"
+            },
+            {
+              "time": 0.2667,
+              "name": "doll_dianzi2_00"
+            },
+            {
+              "time": 0.3,
+              "name": "doll_dianzi2_01"
+            },
+            {
+              "time": 0.3333,
+              "name": "doll_dianzi2_02"
+            },
+            {
+              "time": 0.3667,
+              "name": "doll_dianzi2_03"
+            },
+            {
+              "time": 0.4,
+              "name": "doll_dianzi2_04"
+            },
+            {
+              "time": 0.4333,
+              "name": "doll_dianzi2_05"
+            },
+            {
+              "time": 0.5,
+              "name": "doll_dianzi2_06"
+            },
+            {
+              "time": 0.5333,
+              "name": "doll_dianzi2_07"
+            },
+            {
+              "time": 0.5667,
+              "name": "doll_dianzi2_08"
+            },
+            {
+              "time": 0.6,
+              "name": "doll_dianzi2_09"
+            },
+            {
+              "time": 0.6333,
+              "name": "doll_dianzi2_10"
+            },
+            {
+              "time": 0.6667,
+              "name": "doll_dianzi2_11"
+            },
+            {
+              "time": 0.7,
+              "name": "doll_dianzi2_12"
+            },
+            {
+              "time": 0.7333,
+              "name": "doll_dianzi2_13"
+            },
+            {
+              "time": 0.7667,
+              "name": "doll_dianzi2_14"
+            },
+            {
+              "time": 0.8,
+              "name": "doll_dianzi2_15"
+            },
+            {
+              "time": 0.8333,
+              "name": "doll_dianzi2_00"
+            },
+            {
+              "time": 0.8667,
+              "name": "doll_dianzi2_01"
+            },
+            {
+              "time": 0.9,
+              "name": "doll_dianzi2_02"
+            },
+            {
+              "time": 0.9333,
+              "name": "doll_dianzi2_03"
+            },
+            {
+              "time": 0.9667,
+              "name": "doll_dianzi2_04"
+            },
+            {
+              "time": 1,
+              "name": "doll_dianzi2_05"
+            },
+            {
+              "time": 1.0333,
+              "name": "doll_dianzi2_06"
+            },
+            {
+              "time": 1.0667,
+              "name": "doll_dianzi2_07"
+            },
+            {
+              "time": 1.1,
+              "name": "doll_dianzi2_08"
+            },
+            {
+              "time": 1.1333,
+              "name": "doll_dianzi2_09"
+            },
+            {
+              "time": 1.1667,
+              "name": "doll_dianzi2_10"
+            },
+            {
+              "time": 1.2,
+              "name": "doll_dianzi2_11"
+            },
+            {
+              "time": 1.2333,
+              "name": "doll_dianzi2_12"
+            },
+            {
+              "time": 1.2667,
+              "name": "doll_dianzi2_13"
+            },
+            {
+              "time": 1.3,
+              "name": "doll_dianzi2_14"
+            },
+            {
+              "time": 1.3333,
+              "name": "doll_dianzi2_15"
+            },
+            {
+              "time": 1.4,
+              "name": "doll_dianzi2_00"
+            },
+            {
+              "time": 1.4333,
+              "name": "doll_dianzi2_01"
+            },
+            {
+              "time": 1.4667,
+              "name": "doll_dianzi2_02"
+            },
+            {
+              "time": 1.5,
+              "name": "doll_dianzi2_03"
+            },
+            {
+              "time": 1.5333,
+              "name": "doll_dianzi2_04"
+            },
+            {
+              "time": 1.5667,
+              "name": "doll_dianzi2_05"
+            },
+            {
+              "time": 1.6,
+              "name": "doll_dianzi2_06"
+            },
+            {
+              "time": 1.6333,
+              "name": "doll_dianzi2_07"
+            }
+          ]
+        },
+        "doll_dianzi2_00": {
+          "attachment": [
+            {
+              "name": "doll_dianzi2_00"
+            },
+            {
+              "time": 0.0667,
+              "name": "doll_dianzi2_01"
+            },
+            {
+              "time": 0.1333,
+              "name": "doll_dianzi2_02"
+            },
+            {
+              "time": 0.2,
+              "name": "doll_dianzi2_03"
+            },
+            {
+              "time": 0.2667,
+              "name": "doll_dianzi2_04"
+            },
+            {
+              "time": 0.3333,
+              "name": "doll_dianzi2_05"
+            },
+            {
+              "time": 0.4,
+              "name": "doll_dianzi2_06"
+            },
+            {
+              "time": 0.4667,
+              "name": "doll_dianzi2_07"
+            },
+            {
+              "time": 0.5333,
+              "name": "doll_dianzi2_08"
+            },
+            {
+              "time": 0.6,
+              "name": "doll_dianzi2_09"
+            },
+            {
+              "time": 0.6667,
+              "name": "doll_dianzi2_10"
+            },
+            {
+              "time": 0.7333,
+              "name": "doll_dianzi2_11"
+            },
+            {
+              "time": 0.8,
+              "name": "doll_dianzi2_12"
+            },
+            {
+              "time": 0.8667,
+              "name": "doll_dianzi2_13"
+            },
+            {
+              "time": 0.9333,
+              "name": "doll_dianzi2_14"
+            },
+            {
+              "time": 1,
+              "name": "doll_dianzi2_15"
+            },
+            {
+              "time": 1.0667,
+              "name": "doll_dianzi2_00"
+            },
+            {
+              "time": 1.1333,
+              "name": "doll_dianzi2_01"
+            },
+            {
+              "time": 1.2,
+              "name": "doll_dianzi2_02"
+            },
+            {
+              "time": 1.2667,
+              "name": "doll_dianzi2_03"
+            },
+            {
+              "time": 1.3333,
+              "name": "doll_dianzi2_04"
+            },
+            {
+              "time": 1.4,
+              "name": "doll_dianzi2_05"
+            },
+            {
+              "time": 1.4667,
+              "name": "doll_dianzi2_06"
+            },
+            {
+              "time": 1.5333,
+              "name": "doll_dianzi2_07"
+            },
+            {
+              "time": 1.6,
+              "name": "doll_dianzi2_08"
+            }
+          ]
+        },
+        "doll_dianzi_00": {
+          "attachment": [
+            {
+              "name": "doll_dianzi_00"
+            },
+            {
+              "time": 0.1,
+              "name": "doll_dianzi_01"
+            },
+            {
+              "time": 0.2,
+              "name": "doll_dianzi_02"
+            },
+            {
+              "time": 0.3,
+              "name": "doll_dianzi_03"
+            },
+            {
+              "time": 0.4,
+              "name": "doll_dianzi_04"
+            },
+            {
+              "time": 0.5,
+              "name": null
+            },
+            {
+              "time": 0.6,
+              "name": "doll_dianzi_06"
+            },
+            {
+              "time": 0.7,
+              "name": "doll_dianzi_07"
+            },
+            {
+              "time": 0.8,
+              "name": "doll_dianzi_08"
+            },
+            {
+              "time": 0.9,
+              "name": "doll_dianzi_09"
+            },
+            {
+              "time": 1,
+              "name": "doll_dianzi_10"
+            },
+            {
+              "time": 1.1,
+              "name": "doll_dianzi_11"
+            },
+            {
+              "time": 1.2,
+              "name": "doll_dianzi_12"
+            },
+            {
+              "time": 1.3,
+              "name": "doll_dianzi_13"
+            },
+            {
+              "time": 1.4,
+              "name": null
+            }
+          ]
+        },
+        "shine_zww": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.2333,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.0333,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "shine_zww"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone": {
+          "translate": [
+            {
+              "y": -7.2
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.8
+            }
+          ]
+        },
+        "bone2": {
+          "translate": [
+            {
+              "x": 1,
+              "y": -0.74
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.8,
+              "y": 0.8
+            }
+          ]
+        },
+        "bone3": {
+          "rotate": [
+            {
+              "angle": 46.78
+            }
+          ],
+          "translate": [
+            {
+              "x": 1,
+              "y": -14.01
+            }
+          ],
+          "scale": [
+            {
+              "x": -1.03,
+              "y": 0.709
+            }
+          ],
+          "shear": [
+            {
+              "x": -35.24,
+              "y": -50.54
+            }
+          ]
+        },
+        "bone4": {
+          "rotate": [
+            {
+              "curve": 0.25,
+              "c4": 0.8
+            },
+            {
+              "time": 0.8333,
+              "angle": 180,
+              "curve": 0,
+              "c2": 0.2,
+              "c3": 0.75
+            },
+            {
+              "time": 1.6667,
+              "angle": 93.81
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.1,
+              "y": 0.1
+            },
+            {
+              "time": 0.2333,
+              "x": 0.8,
+              "y": 0.8
+            }
+          ]
+        }
+      }
+    }
+  }
+}

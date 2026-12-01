@@ -1,0 +1,63 @@
+{
+  "skeleton": {
+    "hash": "tN/U6bGsf+WmS2gr5S2xWxeeLYA",
+    "spine": "3.8.79",
+    "x": -64,
+    "y": -64,
+    "width": 128,
+    "height": 128,
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "apple",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "apple",
+      "bone": "apple",
+      "attachment": "apple_00"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "apple": {
+          "apple_00": {
+            "width": 128,
+            "height": 128
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "TruodianbiaojiA": {
+      "bones": {
+        "apple": {
+          "rotate": [
+            {},
+            {
+              "time": 0.1667,
+              "angle": -120
+            },
+            {
+              "time": 0.3333,
+              "angle": 120
+            },
+            {
+              "time": 0.5
+            }
+          ]
+        }
+      }
+    }
+  }
+}

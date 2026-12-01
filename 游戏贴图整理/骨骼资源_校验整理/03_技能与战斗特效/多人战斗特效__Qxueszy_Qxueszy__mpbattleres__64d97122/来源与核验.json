@@ -1,0 +1,62 @@
+{
+  "id": "64d97122-f32b-4c05-8dc1-4b92e27dc9bd",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/64/64d97122-f32b-4c05-8dc1-4b92e27dc9bd.json",
+  "original_resource_path": "Qxueszy/Qxueszy",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qxueszy_Qxueszy__mpbattleres__64d97122",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qxueszy_Qxueszy__mpbattleres__64d97122/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qxueszy_Qxueszy__mpbattleres__64d97122/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qxueszy_Qxueszy__mpbattleres__64d97122/images",
+  "spine_version": "3.8.75",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "QxueszyA",
+    "QxueszyB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "heiszf",
+      "attachment_size": [
+        200,
+        600
+      ],
+      "atlas_original": [
+        62,
+        186
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "a46ca9b80f3d623a4d47b56650f1ab7362bef84372e4ab0ce046c00c26d7e888",
+  "original_skeleton_sha256": "9c40ac55441e8a54edf1abe76005a25a5628a5a2191b24ca3cfda3eff1a759ab",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "heiszf",
+      "size": [
+        62,
+        186
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        3
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

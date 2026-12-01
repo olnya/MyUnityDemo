@@ -1,0 +1,95 @@
+{
+  "skeleton": {
+    "hash": "jEzWJ7n8F0pbBksoQr/mBp5c64I",
+    "spine": "3.8.79",
+    "x": -56.95,
+    "y": -28.11,
+    "width": 150.22,
+    "height": 150.22,
+    "images": "./images/",
+    "audio": "F:/何利萍工作/何利萍工作/暴走/spine/多人战斗/Cboy_男"
+  },
+  "bones": [
+    {
+      "name": "root",
+      "rotation": 0.05
+    },
+    {
+      "name": "zhixuecao_02",
+      "parent": "root",
+      "length": 77.52,
+      "rotation": 91.87,
+      "x": 1.67,
+      "y": -0.5
+    }
+  ],
+  "slots": [
+    {
+      "name": "kw002_1",
+      "bone": "zhixuecao_02",
+      "attachment": "kw002_1"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "kw002_1": {
+          "kw002_1": {
+            "x": 46.92,
+            "y": -18.07,
+            "rotation": -91.83,
+            "width": 150,
+            "height": 150
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "atk": {
+      "slots": {
+        "kw002_1": {
+          "attachment": [
+            {
+              "name": "kw002_1"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "root": {
+          "rotate": [
+            {}
+          ],
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {}
+          ],
+          "shear": [
+            {}
+          ]
+        },
+        "zhixuecao_02": {
+          "rotate": [
+            {}
+          ],
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {}
+          ],
+          "shear": [
+            {}
+          ]
+        }
+      },
+      "drawOrder": [
+        {}
+      ]
+    }
+  }
+}

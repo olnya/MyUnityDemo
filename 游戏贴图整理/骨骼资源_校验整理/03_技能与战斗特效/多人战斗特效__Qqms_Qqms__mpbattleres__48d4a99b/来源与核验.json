@@ -1,0 +1,466 @@
+{
+  "id": "48d4a99b-6079-4204-a892-f9460e9965e9",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/48/48d4a99b-6079-4204-a892-f9460e9965e9.json",
+  "original_resource_path": "Qqms/Qqms",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qqms_Qqms__mpbattleres__48d4a99b",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qqms_Qqms__mpbattleres__48d4a99b/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qqms_Qqms__mpbattleres__48d4a99b/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qqms_Qqms__mpbattleres__48d4a99b/images",
+  "spine_version": "3.8.79",
+  "bones": 10,
+  "slots": 8,
+  "animations": [
+    "QqmsA",
+    "QqmsB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 33,
+  "images_created": 33,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "c0419f708166d2887757066a84036d5545bda40daab1e99cb5455d9ed7cf155f",
+  "original_skeleton_sha256": "e3edda2e9bde49e8192788a80cb63a249b6c57af0aa3b8700244c49f6d12748e",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "2040_gsj_00",
+      "size": [
+        200,
+        200
+      ],
+      "rotation": 90,
+      "offset": [
+        4,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2040_gsj_01",
+      "size": [
+        200,
+        200
+      ],
+      "rotation": 0,
+      "offset": [
+        7,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2040_gsj_02",
+      "size": [
+        200,
+        200
+      ],
+      "rotation": 90,
+      "offset": [
+        16,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2040_gsj_03",
+      "size": [
+        200,
+        200
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2040_gsj_04",
+      "size": [
+        200,
+        200
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2040_gsj_05",
+      "size": [
+        200,
+        200
+      ],
+      "rotation": 90,
+      "offset": [
+        47,
+        25
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2041_dg2_00",
+      "size": [
+        219,
+        123
+      ],
+      "rotation": 0,
+      "offset": [
+        16,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2041_dg2_01",
+      "size": [
+        219,
+        123
+      ],
+      "rotation": 0,
+      "offset": [
+        18,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2041_dg2_02",
+      "size": [
+        219,
+        123
+      ],
+      "rotation": 90,
+      "offset": [
+        21,
+        19
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2041_dg2_03",
+      "size": [
+        219,
+        123
+      ],
+      "rotation": 0,
+      "offset": [
+        20,
+        21
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2041_dg2_04",
+      "size": [
+        219,
+        123
+      ],
+      "rotation": 0,
+      "offset": [
+        21,
+        23
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2041_dg2_05",
+      "size": [
+        219,
+        123
+      ],
+      "rotation": 0,
+      "offset": [
+        22,
+        31
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2041_dg2_06",
+      "size": [
+        219,
+        123
+      ],
+      "rotation": 90,
+      "offset": [
+        25,
+        33
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2041_dg2_07",
+      "size": [
+        219,
+        123
+      ],
+      "rotation": 0,
+      "offset": [
+        28,
+        33
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2041_dg2_08",
+      "size": [
+        219,
+        123
+      ],
+      "rotation": 0,
+      "offset": [
+        32,
+        33
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2041_dg2_09",
+      "size": [
+        219,
+        123
+      ],
+      "rotation": 90,
+      "offset": [
+        32,
+        39
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2041atk_hit_00",
+      "size": [
+        276,
+        191
+      ],
+      "rotation": 0,
+      "offset": [
+        83,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2041atk_hit_01",
+      "size": [
+        276,
+        191
+      ],
+      "rotation": 0,
+      "offset": [
+        65,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2041atk_hit_02",
+      "size": [
+        276,
+        191
+      ],
+      "rotation": 0,
+      "offset": [
+        62,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2041atk_hit_03",
+      "size": [
+        276,
+        191
+      ],
+      "rotation": 90,
+      "offset": [
+        59,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2041atk_hit_04",
+      "size": [
+        276,
+        191
+      ],
+      "rotation": 0,
+      "offset": [
+        55,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2041atk_hit_05",
+      "size": [
+        276,
+        191
+      ],
+      "rotation": 90,
+      "offset": [
+        51,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2041atk_hit_06",
+      "size": [
+        276,
+        191
+      ],
+      "rotation": 0,
+      "offset": [
+        48,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2041atk_hit_07",
+      "size": [
+        276,
+        191
+      ],
+      "rotation": 0,
+      "offset": [
+        47,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "2041atk_hit_08",
+      "size": [
+        276,
+        191
+      ],
+      "rotation": 0,
+      "offset": [
+        58,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "miejuepg_hitl1_00",
+      "size": [
+        256,
+        16
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "qixuedao_00026",
+      "size": [
+        150,
+        180
+      ],
+      "rotation": 90,
+      "offset": [
+        30,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "qixuedao_00028",
+      "size": [
+        150,
+        180
+      ],
+      "rotation": 90,
+      "offset": [
+        24,
+        18
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "qixuedao_00030",
+      "size": [
+        150,
+        180
+      ],
+      "rotation": 90,
+      "offset": [
+        16,
+        20
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "qixuedao_00032",
+      "size": [
+        150,
+        180
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "qixuedao_00034",
+      "size": [
+        150,
+        180
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "qixuedao_00036",
+      "size": [
+        150,
+        180
+      ],
+      "rotation": 90,
+      "offset": [
+        4,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "qixuedao_00038",
+      "size": [
+        150,
+        180
+      ],
+      "rotation": 90,
+      "offset": [
+        8,
+        16
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

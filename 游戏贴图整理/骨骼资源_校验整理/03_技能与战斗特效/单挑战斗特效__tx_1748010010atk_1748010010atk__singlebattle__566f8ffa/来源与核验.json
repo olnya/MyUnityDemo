@@ -1,0 +1,61 @@
+{
+  "id": "566f8ffa-cfbb-47f5-bd8a-424d066b5b12",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/56/566f8ffa-cfbb-47f5-bd8a-424d066b5b12.json",
+  "original_resource_path": "tx/1748010010atk/1748010010atk",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_1748010010atk_1748010010atk__singlebattle__566f8ffa",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_1748010010atk_1748010010atk__singlebattle__566f8ffa/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_1748010010atk_1748010010atk__singlebattle__566f8ffa/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_1748010010atk_1748010010atk__singlebattle__566f8ffa/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "2085dimian_00",
+      "attachment_size": [
+        512,
+        117
+      ],
+      "atlas_original": [
+        461,
+        105
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "f12671cf562151e37ed9f713d641cd6fc79660b75bf2fb6f86dda05c80b466d8",
+  "original_skeleton_sha256": "58a5ac4df6ed8d6110dd6de5eb43695d3853e0f313522bfdcb6c09496a8b048c",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "2085dimian_00",
+      "size": [
+        461,
+        105
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

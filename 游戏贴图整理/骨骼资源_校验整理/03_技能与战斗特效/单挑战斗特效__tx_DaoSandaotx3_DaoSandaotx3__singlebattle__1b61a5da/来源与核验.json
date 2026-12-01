@@ -1,0 +1,157 @@
+{
+  "id": "1b61a5da-3337-4f2e-bf26-c7cee683ee8f",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/1b/1b61a5da-3337-4f2e-bf26-c7cee683ee8f.json",
+  "original_resource_path": "tx/DaoSandaotx3/DaoSandaotx3",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_DaoSandaotx3_DaoSandaotx3__singlebattle__1b61a5da",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_DaoSandaotx3_DaoSandaotx3__singlebattle__1b61a5da/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_DaoSandaotx3_DaoSandaotx3__singlebattle__1b61a5da/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_DaoSandaotx3_DaoSandaotx3__singlebattle__1b61a5da/images",
+  "spine_version": "3.8.79",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 5,
+  "images_created": 5,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "texiao/sandao/dwq_00084",
+      "attachment_size": [
+        360,
+        220
+      ],
+      "atlas_original": [
+        288,
+        176
+      ]
+    },
+    {
+      "attachment": "texiao/sandao/dwq_00086",
+      "attachment_size": [
+        360,
+        220
+      ],
+      "atlas_original": [
+        288,
+        176
+      ]
+    },
+    {
+      "attachment": "texiao/sandao/dwq_00087",
+      "attachment_size": [
+        360,
+        220
+      ],
+      "atlas_original": [
+        288,
+        176
+      ]
+    },
+    {
+      "attachment": "texiao/sandao/dwq_00088",
+      "attachment_size": [
+        360,
+        220
+      ],
+      "atlas_original": [
+        288,
+        176
+      ]
+    },
+    {
+      "attachment": "texiao/sandao/dwq_00089",
+      "attachment_size": [
+        360,
+        220
+      ],
+      "atlas_original": [
+        288,
+        176
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "2bd93ca15ef70dba7b6cda3aac77e3018e5fefc983e2e51dae6ca37ad864f03a",
+  "original_skeleton_sha256": "bc43d117475fcd57a56f3bb40c91285b463aee45b0453ade1d924ff0a35e6f0a",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "texiao/sandao/dwq_00084",
+      "size": [
+        288,
+        176
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/sandao/dwq_00086",
+      "size": [
+        288,
+        176
+      ],
+      "rotation": 0,
+      "offset": [
+        20,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/sandao/dwq_00087",
+      "size": [
+        288,
+        176
+      ],
+      "rotation": 0,
+      "offset": [
+        32,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/sandao/dwq_00088",
+      "size": [
+        288,
+        176
+      ],
+      "rotation": 0,
+      "offset": [
+        60,
+        23
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/sandao/dwq_00089",
+      "size": [
+        288,
+        176
+      ],
+      "rotation": 90,
+      "offset": [
+        109,
+        23
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

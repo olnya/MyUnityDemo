@@ -1,0 +1,122 @@
+{
+  "skeleton": {
+    "hash": "3ygmAQ0gTYhKxuu/oKFjtYORcU8",
+    "spine": "3.8.75",
+    "x": -192.15,
+    "y": -3.77,
+    "width": 400,
+    "height": 120,
+    "images": "./images/",
+    "audio": "E:/暴走/亢龙有悔"
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "Tlong",
+      "parent": "root",
+      "x": 7.85,
+      "y": 56.23
+    }
+  ],
+  "slots": [
+    {
+      "name": "kanglongyouhui",
+      "bone": "Tlong",
+      "attachment": "long_04"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "kanglongyouhui": {
+          "long_00": {
+            "width": 400,
+            "height": 120
+          },
+          "long_01": {
+            "width": 400,
+            "height": 120
+          },
+          "long_02": {
+            "width": 400,
+            "height": 120
+          },
+          "long_03": {
+            "width": 400,
+            "height": 120
+          },
+          "long_04": {
+            "width": 400,
+            "height": 120
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "TlongA": {
+      "slots": {
+        "kanglongyouhui": {
+          "color": [
+            {
+              "time": 0.1333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "long_00"
+            },
+            {
+              "time": 0.0333,
+              "name": "long_01"
+            },
+            {
+              "time": 0.0667,
+              "name": "long_02"
+            },
+            {
+              "time": 0.1,
+              "name": "long_03"
+            },
+            {
+              "time": 0.1333,
+              "name": "long_04"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "Tlong": {
+          "rotate": [
+            {
+              "angle": 0.72
+            }
+          ],
+          "translate": [
+            {
+              "x": -7.85,
+              "y": -56.23
+            }
+          ],
+          "scale": [
+            {
+              "x": -1,
+              "y": 1.5
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {}
+      ]
+    }
+  }
+}

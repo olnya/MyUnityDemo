@@ -1,0 +1,131 @@
+{
+  "skeleton": {
+    "hash": "OdIm2gFATeoFTnRu2RYKqSwm03U",
+    "spine": "3.8.75",
+    "x": -55,
+    "y": -36.5,
+    "width": 110,
+    "height": 73,
+    "images": "",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root",
+      "x": -0.19,
+      "y": -0.55
+    },
+    {
+      "name": "bone2",
+      "parent": "bone",
+      "length": 111,
+      "rotation": 90
+    }
+  ],
+  "slots": [
+    {
+      "name": "shikuai_xunhuan0001",
+      "bone": "bone2",
+      "attachment": "shikuai_xunhuan0006"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "shikuai_xunhuan0001": {
+          "shikuai_xunhuan0001": {
+            "rotation": -90,
+            "width": 110,
+            "height": 73
+          },
+          "shikuai_xunhuan0002": {
+            "rotation": -90,
+            "width": 110,
+            "height": 73
+          },
+          "shikuai_xunhuan0003": {
+            "rotation": -90,
+            "width": 110,
+            "height": 73
+          },
+          "shikuai_xunhuan0004": {
+            "rotation": -90,
+            "width": 110,
+            "height": 73
+          },
+          "shikuai_xunhuan0005": {
+            "rotation": -90,
+            "width": 110,
+            "height": 73
+          },
+          "shikuai_xunhuan0006": {
+            "x": 0.55,
+            "y": -0.19,
+            "rotation": -90,
+            "width": 110,
+            "height": 73
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "TshiztzA": {
+      "slots": {
+        "shikuai_xunhuan0001": {
+          "attachment": [
+            {
+              "name": "shikuai_xunhuan0001"
+            },
+            {
+              "time": 0.0667,
+              "name": "shikuai_xunhuan0002"
+            },
+            {
+              "time": 0.1333,
+              "name": "shikuai_xunhuan0003"
+            },
+            {
+              "time": 0.2,
+              "name": "shikuai_xunhuan0004"
+            },
+            {
+              "time": 0.2667,
+              "name": "shikuai_xunhuan0005"
+            },
+            {
+              "time": 0.3333,
+              "name": "shikuai_xunhuan0006"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone2": {
+          "rotate": [
+            {}
+          ],
+          "translate": [
+            {
+              "x": 23.13
+            }
+          ],
+          "scale": [
+            {}
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.3333
+        }
+      ]
+    }
+  }
+}

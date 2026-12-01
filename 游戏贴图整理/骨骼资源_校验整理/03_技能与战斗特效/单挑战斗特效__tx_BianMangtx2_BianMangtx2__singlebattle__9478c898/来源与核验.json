@@ -1,0 +1,109 @@
+{
+  "id": "9478c898-3089-4f80-b09e-83f8cc159aac",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/94/9478c898-3089-4f80-b09e-83f8cc159aac.json",
+  "original_resource_path": "tx/BianMangtx2/BianMangtx2",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_BianMangtx2_BianMangtx2__singlebattle__9478c898",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_BianMangtx2_BianMangtx2__singlebattle__9478c898/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_BianMangtx2_BianMangtx2__singlebattle__9478c898/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_BianMangtx2_BianMangtx2__singlebattle__9478c898/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 3,
+  "images_created": 3,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "images/bian_feng0002",
+      "attachment_size": [
+        350,
+        180
+      ],
+      "atlas_original": [
+        175,
+        90
+      ]
+    },
+    {
+      "attachment": "images/bian_feng0003",
+      "attachment_size": [
+        350,
+        180
+      ],
+      "atlas_original": [
+        175,
+        90
+      ]
+    },
+    {
+      "attachment": "images/bian_feng0004",
+      "attachment_size": [
+        350,
+        180
+      ],
+      "atlas_original": [
+        175,
+        90
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "4dad16b18760f56f2b62f854db83a164294fcd083a2bbf979e4d0b4831ea844c",
+  "original_skeleton_sha256": "52612e1b012d9bb2b95ac73247fc067373da9d34bdd815b5ef87797aef71f81d",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "images/bian_feng0002",
+      "size": [
+        175,
+        90
+      ],
+      "rotation": 90,
+      "offset": [
+        18,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/bian_feng0003",
+      "size": [
+        175,
+        90
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "images/bian_feng0004",
+      "size": [
+        175,
+        90
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        5
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

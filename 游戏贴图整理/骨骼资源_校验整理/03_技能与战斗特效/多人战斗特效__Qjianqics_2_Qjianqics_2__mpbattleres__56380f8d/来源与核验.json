@@ -1,0 +1,83 @@
+{
+  "id": "56380f8d-037c-4781-9855-2729b203be2c",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/56/56380f8d-037c-4781-9855-2729b203be2c.json",
+  "original_resource_path": "Qjianqics_2/Qjianqics_2",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qjianqics_2_Qjianqics_2__mpbattleres__56380f8d",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qjianqics_2_Qjianqics_2__mpbattleres__56380f8d/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qjianqics_2_Qjianqics_2__mpbattleres__56380f8d/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qjianqics_2_Qjianqics_2__mpbattleres__56380f8d/images",
+  "spine_version": "3.8.75",
+  "bones": 6,
+  "slots": 3,
+  "animations": [
+    "Qjianqics_2A"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "images/jianhuanrao",
+      "attachment_size": [
+        198,
+        42
+      ],
+      "atlas_original": [
+        61,
+        13
+      ]
+    },
+    {
+      "attachment": "images/jianhuanrao",
+      "attachment_size": [
+        198,
+        42
+      ],
+      "atlas_original": [
+        61,
+        13
+      ]
+    },
+    {
+      "attachment": "images/jianhuanrao",
+      "attachment_size": [
+        198,
+        42
+      ],
+      "atlas_original": [
+        61,
+        13
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "bf73492ce8e4ebb0ca740de60504a7b823f837b37fa550356001d03479547c91",
+  "original_skeleton_sha256": "83e9eb439f8acef49207307363c59da9dd7efcec17c2f62e81902fe42e510b0c",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "images/jianhuanrao",
+      "size": [
+        61,
+        13
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "id": "d683d9f9-b2f0-4698-89ea-2c502f72e142",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/d6/d683d9f9-b2f0-4698-89ea-2c502f72e142.json",
+  "original_resource_path": "QtiannvSH/QtiannvSH",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__QtiannvSH_QtiannvSH__mpbattleres__d683d9f9",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__QtiannvSH_QtiannvSH__mpbattleres__d683d9f9/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__QtiannvSH_QtiannvSH__mpbattleres__d683d9f9/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__QtiannvSH_QtiannvSH__mpbattleres__d683d9f9/images",
+  "spine_version": "3.8.75",
+  "bones": 8,
+  "slots": 7,
+  "animations": [
+    "QtiannvSHA",
+    "QtiannvSHB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 10,
+  "images_created": 10,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "KFZ_01",
+      "attachment_size": [
+        122,
+        117
+      ],
+      "atlas_original": [
+        38,
+        36
+      ]
+    },
+    {
+      "attachment": "KFZ_02",
+      "attachment_size": [
+        122,
+        117
+      ],
+      "atlas_original": [
+        38,
+        36
+      ]
+    },
+    {
+      "attachment": "KFZ_03",
+      "attachment_size": [
+        122,
+        117
+      ],
+      "atlas_original": [
+        38,
+        36
+      ]
+    },
+    {
+      "attachment": "hua_00",
+      "attachment_size": [
+        120,
+        120
+      ],
+      "atlas_original": [
+        37,
+        37
+      ]
+    },
+    {
+      "attachment": "hua_00",
+      "attachment_size": [
+        120,
+        120
+      ],
+      "atlas_original": [
+        37,
+        37
+      ]
+    },
+    {
+      "attachment": "hua_00",
+      "attachment_size": [
+        120,
+        120
+      ],
+      "atlas_original": [
+        37,
+        37
+      ]
+    },
+    {
+      "attachment": "Bianxuanfeng_01",
+      "attachment_size": [
+        524,
+        213
+      ],
+      "atlas_original": [
+        162,
+        66
+      ]
+    },
+    {
+      "attachment": "Bianxuanfeng_02",
+      "attachment_size": [
+        524,
+        213
+      ],
+      "atlas_original": [
+        162,
+        66
+      ]
+    },
+    {
+      "attachment": "Bianxuanfeng_03",
+      "attachment_size": [
+        524,
+        213
+      ],
+      "atlas_original": [
+        162,
+        66
+      ]
+    },
+    {
+      "attachment": "hua_00",
+      "attachment_size": [
+        120,
+        120
+      ],
+      "atlas_original": [
+        37,
+        37
+      ]
+    },
+    {
+      "attachment": "zhuanying01",
+      "attachment_size": [
+        118,
+        129
+      ],
+      "atlas_original": [
+        37,
+        40
+      ]
+    },
+    {
+      "attachment": "zhuanying02",
+      "attachment_size": [
+        118,
+        129
+      ],
+      "atlas_original": [
+        37,
+        40
+      ]
+    },
+    {
+      "attachment": "zhuanying03",
+      "attachment_size": [
+        118,
+        129
+      ],
+      "atlas_original": [
+        37,
+        40
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "25479bddec718e088ba62a55de69e97bd9e66c7b7961a10f341d1d2752f6e759",
+  "original_skeleton_sha256": "f1e6584cbfa1d9f79c28496d848ca42b3069b014945313793aa91b2b86279f80",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "Bianxuanfeng_01",
+      "size": [
+        162,
+        66
+      ],
+      "rotation": 90,
+      "offset": [
+        38,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Bianxuanfeng_02",
+      "size": [
+        162,
+        66
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Bianxuanfeng_03",
+      "size": [
+        162,
+        66
+      ],
+      "rotation": 90,
+      "offset": [
+        7,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "KFZ_01",
+      "size": [
+        38,
+        36
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "KFZ_02",
+      "size": [
+        38,
+        36
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "KFZ_03",
+      "size": [
+        38,
+        36
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "hua_00",
+      "size": [
+        37,
+        37
+      ],
+      "rotation": 90,
+      "offset": [
+        4,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhuanying01",
+      "size": [
+        37,
+        40
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhuanying02",
+      "size": [
+        37,
+        40
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhuanying03",
+      "size": [
+        37,
+        40
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

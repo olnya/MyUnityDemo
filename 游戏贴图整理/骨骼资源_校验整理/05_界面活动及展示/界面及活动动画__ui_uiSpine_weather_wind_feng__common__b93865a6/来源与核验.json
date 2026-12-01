@@ -1,0 +1,181 @@
+{
+  "id": "b93865a6-e471-4c12-bca9-81fdcfa30d0f",
+  "bundle": "common",
+  "source": "assets/assets/common/import/b9/b93865a6-e471-4c12-bca9-81fdcfa30d0f.json",
+  "original_resource_path": "ui/uiSpine/weather/wind/feng",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_weather_wind_feng__common__b93865a6",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_weather_wind_feng__common__b93865a6/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_weather_wind_feng__common__b93865a6/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_weather_wind_feng__common__b93865a6/images",
+  "spine_version": "3.8.79",
+  "bones": 11,
+  "slots": 10,
+  "animations": [
+    "atk01",
+    "atk02",
+    "atk03"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 11,
+  "images_created": 11,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "aed2e1656029a2f75373e16bb366b08afb0cade197a4cf7df510e6c15d22034c",
+  "original_skeleton_sha256": "b84635e0c0f63e573cd8e2c83b855229ba6658955d9d7d87e0040c838c26e151",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "HSfeng_01",
+      "size": [
+        720,
+        212
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        94
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "HSfeng_02",
+      "size": [
+        720,
+        212
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        39
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "HSfeng_03",
+      "size": [
+        720,
+        212
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "HSfeng_04",
+      "size": [
+        720,
+        212
+      ],
+      "rotation": 0,
+      "offset": [
+        85,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "HSfeng_05",
+      "size": [
+        720,
+        212
+      ],
+      "rotation": 0,
+      "offset": [
+        247,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "HSfeng_06",
+      "size": [
+        720,
+        212
+      ],
+      "rotation": 0,
+      "offset": [
+        383,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "HSfeng_07",
+      "size": [
+        720,
+        212
+      ],
+      "rotation": 0,
+      "offset": [
+        407,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "HSfeng_08",
+      "size": [
+        720,
+        212
+      ],
+      "rotation": 0,
+      "offset": [
+        406,
+        23
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "HSfeng_09",
+      "size": [
+        720,
+        212
+      ],
+      "rotation": 0,
+      "offset": [
+        404,
+        25
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "HSfeng_10",
+      "size": [
+        720,
+        212
+      ],
+      "rotation": 0,
+      "offset": [
+        562,
+        27
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "HSyezi",
+      "size": [
+        82,
+        47
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        1
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

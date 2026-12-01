@@ -1,0 +1,133 @@
+{
+  "id": "ac507bb2-b636-4cd0-a53a-a874cbc7dfd7",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/ac/ac507bb2-b636-4cd0-a53a-a874cbc7dfd7.json",
+  "original_resource_path": "tx/DaoStrongtx3/DaoStrongtx3",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_DaoStrongtx3_DaoStrongtx3__singlebattle__ac507bb2",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_DaoStrongtx3_DaoStrongtx3__singlebattle__ac507bb2/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_DaoStrongtx3_DaoStrongtx3__singlebattle__ac507bb2/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_DaoStrongtx3_DaoStrongtx3__singlebattle__ac507bb2/images",
+  "spine_version": "3.8.79",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 4,
+  "images_created": 4,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "texiao/gangmeng/agqf_00070",
+      "attachment_size": [
+        265,
+        245
+      ],
+      "atlas_original": [
+        212,
+        196
+      ]
+    },
+    {
+      "attachment": "texiao/gangmeng/agqf_00072",
+      "attachment_size": [
+        265,
+        245
+      ],
+      "atlas_original": [
+        212,
+        196
+      ]
+    },
+    {
+      "attachment": "texiao/gangmeng/agqf_00073",
+      "attachment_size": [
+        265,
+        245
+      ],
+      "atlas_original": [
+        212,
+        196
+      ]
+    },
+    {
+      "attachment": "texiao/gangmeng/agqf_00074",
+      "attachment_size": [
+        265,
+        245
+      ],
+      "atlas_original": [
+        212,
+        196
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "164ab9d938c7f32bf6f3ab839ea27d2cf228c473f325449d4f1e962731971672",
+  "original_skeleton_sha256": "797711e92f0cf33674dfbce29bf6297b84fd75344951266ec7d05c1fd0f95df9",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "texiao/gangmeng/agqf_00070",
+      "size": [
+        212,
+        196
+      ],
+      "rotation": 0,
+      "offset": [
+        109,
+        20
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmeng/agqf_00072",
+      "size": [
+        212,
+        196
+      ],
+      "rotation": 0,
+      "offset": [
+        139,
+        15
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmeng/agqf_00073",
+      "size": [
+        212,
+        196
+      ],
+      "rotation": 0,
+      "offset": [
+        169,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/gangmeng/agqf_00074",
+      "size": [
+        212,
+        196
+      ],
+      "rotation": 0,
+      "offset": [
+        171,
+        13
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

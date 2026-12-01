@@ -1,0 +1,101 @@
+{
+  "id": "a07dfd76-d6cc-45a3-b384-d93439e05598",
+  "bundle": "plants",
+  "source": "assets/assets/plants/import/a0/a07dfd76-d6cc-45a3-b384-d93439e05598.json",
+  "original_resource_path": "chengshu_9543/chengshu_9543",
+  "title": "种植及家园动画",
+  "meaning": "家园、植物、虫害或种植操作的动画，保留原始资源名。",
+  "category": "04_家园种植及宠物",
+  "folder": "04_家园种植及宠物/种植及家园动画__chengshu_9543_chengshu_9543__plants__a07dfd76",
+  "skeleton_file": "04_家园种植及宠物/种植及家园动画__chengshu_9543_chengshu_9543__plants__a07dfd76/导入Spine.json",
+  "atlas_file": "04_家园种植及宠物/种植及家园动画__chengshu_9543_chengshu_9543__plants__a07dfd76/图集.atlas",
+  "images_dir": "04_家园种植及宠物/种植及家园动画__chengshu_9543_chengshu_9543__plants__a07dfd76/images",
+  "spine_version": "3.8.79",
+  "bones": 20,
+  "slots": 18,
+  "animations": [
+    "atk"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 5,
+  "images_created": 5,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "1b2f8cfe1ec3f0d9eb67bef8d1c9938c0f25ad5f183cf4605c7e3f7c05ca39a2",
+  "original_skeleton_sha256": "c397f978850843383ff9ccaf33cfd2115e9970f0ae319f74831f5940165fbb10",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "chengshu_9543",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 90,
+      "offset": [
+        12,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "chengshu_9543_guang",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "chengshu_9543_guangdian",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        24
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "chengshu_dot_00",
+      "size": [
+        20,
+        20
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "chengshu_glow_00",
+      "size": [
+        64,
+        64
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        2
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

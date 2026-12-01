@@ -1,0 +1,384 @@
+{
+  "id": "00798420-6afb-48c9-b807-1240e0a86244",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/00/00798420-6afb-48c9-b807-1240e0a86244.json",
+  "original_resource_path": "tx/1801atk/1801atk",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_1801atk_1801atk__singlebattle__00798420",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_1801atk_1801atk__singlebattle__00798420/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_1801atk_1801atk__singlebattle__00798420/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_1801atk_1801atk__singlebattle__00798420/images",
+  "spine_version": "3.8.79",
+  "bones": 17,
+  "slots": 13,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 14,
+  "images_created": 14,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "ruyi_atktx1_2_04",
+      "attachment_size": [
+        420,
+        370
+      ],
+      "atlas_original": [
+        210,
+        185
+      ]
+    },
+    {
+      "attachment": "ruyi_atktx1_2_05",
+      "attachment_size": [
+        420,
+        370
+      ],
+      "atlas_original": [
+        210,
+        185
+      ]
+    },
+    {
+      "attachment": "ruyi_atktx1_2_06",
+      "attachment_size": [
+        420,
+        370
+      ],
+      "atlas_original": [
+        210,
+        185
+      ]
+    },
+    {
+      "attachment": "ruyi_gunl_01",
+      "attachment_size": [
+        128,
+        128
+      ],
+      "atlas_original": [
+        64,
+        64
+      ]
+    },
+    {
+      "attachment": "ruyidi1",
+      "attachment_size": [
+        273,
+        129
+      ],
+      "atlas_original": [
+        137,
+        65
+      ]
+    },
+    {
+      "attachment": "ruyidi3",
+      "attachment_size": [
+        341,
+        96
+      ],
+      "atlas_original": [
+        171,
+        48
+      ]
+    },
+    {
+      "attachment": "ruyidi4",
+      "attachment_size": [
+        184,
+        67
+      ],
+      "atlas_original": [
+        92,
+        34
+      ]
+    },
+    {
+      "attachment": "ruyijingubang",
+      "attachment_size": [
+        354,
+        131
+      ],
+      "atlas_original": [
+        177,
+        66
+      ]
+    },
+    {
+      "attachment": "ruyijingubang2",
+      "attachment_size": [
+        352,
+        154
+      ],
+      "atlas_original": [
+        176,
+        77
+      ]
+    },
+    {
+      "attachment": "ruyijingubang2",
+      "attachment_size": [
+        352,
+        154
+      ],
+      "atlas_original": [
+        176,
+        77
+      ]
+    },
+    {
+      "attachment": "ruyilan1",
+      "attachment_size": [
+        235,
+        296
+      ],
+      "atlas_original": [
+        118,
+        148
+      ]
+    },
+    {
+      "attachment": "ruyilan2",
+      "attachment_size": [
+        122,
+        183
+      ],
+      "atlas_original": [
+        61,
+        92
+      ]
+    },
+    {
+      "attachment": "ruyilan3",
+      "attachment_size": [
+        176,
+        199
+      ],
+      "atlas_original": [
+        88,
+        100
+      ]
+    },
+    {
+      "attachment": "ruyilan4",
+      "attachment_size": [
+        111,
+        158
+      ],
+      "atlas_original": [
+        56,
+        79
+      ]
+    },
+    {
+      "attachment": "ruyilan5",
+      "attachment_size": [
+        290,
+        321
+      ],
+      "atlas_original": [
+        145,
+        161
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "3777fd5bde168f3f22f32488a113ef73c55062a10f9ef4c53b4247c51031e94b",
+  "original_skeleton_sha256": "841306e47aeb12f70ccacc1a69c22ee8af0cf9d64470f988241e4ead33562e7f",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "ruyi_atktx1_2_04",
+      "size": [
+        210,
+        185
+      ],
+      "rotation": 0,
+      "offset": [
+        115,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ruyi_atktx1_2_05",
+      "size": [
+        210,
+        185
+      ],
+      "rotation": 0,
+      "offset": [
+        115,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ruyi_atktx1_2_06",
+      "size": [
+        210,
+        185
+      ],
+      "rotation": 90,
+      "offset": [
+        150,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ruyi_gunl_01",
+      "size": [
+        64,
+        64
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ruyidi1",
+      "size": [
+        137,
+        65
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ruyidi3",
+      "size": [
+        171,
+        48
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ruyidi4",
+      "size": [
+        92,
+        34
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ruyijingubang",
+      "size": [
+        177,
+        66
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ruyijingubang2",
+      "size": [
+        176,
+        77
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ruyilan1",
+      "size": [
+        118,
+        148
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ruyilan2",
+      "size": [
+        61,
+        92
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ruyilan3",
+      "size": [
+        88,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ruyilan4",
+      "size": [
+        56,
+        79
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ruyilan5",
+      "size": [
+        145,
+        161
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

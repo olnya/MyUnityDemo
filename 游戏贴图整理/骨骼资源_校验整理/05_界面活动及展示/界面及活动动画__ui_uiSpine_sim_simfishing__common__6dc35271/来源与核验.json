@@ -1,0 +1,88 @@
+{
+  "id": "6dc35271-e4cf-49a5-bed3-6fabc0f0264a",
+  "bundle": "common",
+  "source": "assets/assets/common/import/6d/6dc35271-e4cf-49a5-bed3-6fabc0f0264a.json",
+  "original_resource_path": "ui/uiSpine/sim/simfishing",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_sim_simfishing__common__6dc35271",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_sim_simfishing__common__6dc35271/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_sim_simfishing__common__6dc35271/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_sim_simfishing__common__6dc35271/images",
+  "spine_version": "3.8.79",
+  "bones": 5,
+  "slots": 4,
+  "animations": [
+    "fishing"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 4,
+  "images_created": 4,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "543baaede0df495865d29c2e6f54a78c38cbba6a83d54131dfeda75f35283d6e",
+  "original_skeleton_sha256": "084ca623b14d54589df9959ecc902b164dfa326a244dd532409109db5bdc3e65",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "fuzi",
+      "size": [
+        25,
+        71
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shuibo01",
+      "size": [
+        50,
+        19
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shuibo03",
+      "size": [
+        87,
+        23
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shuobo02",
+      "size": [
+        71,
+        23
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        5
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

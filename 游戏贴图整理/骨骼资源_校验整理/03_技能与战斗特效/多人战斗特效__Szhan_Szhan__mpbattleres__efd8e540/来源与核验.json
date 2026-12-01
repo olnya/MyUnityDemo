@@ -1,0 +1,205 @@
+{
+  "id": "efd8e540-ea26-468a-a599-5b66e183e1b1",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/ef/efd8e540-ea26-468a-a599-5b66e183e1b1.json",
+  "original_resource_path": "Szhan/Szhan",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Szhan_Szhan__mpbattleres__efd8e540",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Szhan_Szhan__mpbattleres__efd8e540/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Szhan_Szhan__mpbattleres__efd8e540/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Szhan_Szhan__mpbattleres__efd8e540/images",
+  "spine_version": "3.8.75",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "SzhanA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 7,
+  "images_created": 7,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "zhan_00",
+      "attachment_size": [
+        250,
+        250
+      ],
+      "atlas_original": [
+        78,
+        78
+      ]
+    },
+    {
+      "attachment": "zhan_01",
+      "attachment_size": [
+        250,
+        250
+      ],
+      "atlas_original": [
+        78,
+        78
+      ]
+    },
+    {
+      "attachment": "zhan_02",
+      "attachment_size": [
+        250,
+        250
+      ],
+      "atlas_original": [
+        78,
+        78
+      ]
+    },
+    {
+      "attachment": "zhan_03",
+      "attachment_size": [
+        250,
+        250
+      ],
+      "atlas_original": [
+        78,
+        78
+      ]
+    },
+    {
+      "attachment": "zhan_04",
+      "attachment_size": [
+        250,
+        250
+      ],
+      "atlas_original": [
+        78,
+        78
+      ]
+    },
+    {
+      "attachment": "zhan_05",
+      "attachment_size": [
+        250,
+        250
+      ],
+      "atlas_original": [
+        78,
+        78
+      ]
+    },
+    {
+      "attachment": "zhan_06",
+      "attachment_size": [
+        167,
+        200
+      ],
+      "atlas_original": [
+        52,
+        62
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "fb3d4cd1d95409761017b12e94d1b09c710aa95c9808926e6bd072af27ae1b6f",
+  "original_skeleton_sha256": "fe91173ea0460fb357d7fa1c0476604524f1770432b176f0116ee6f04a07ff64",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "zhan_00",
+      "size": [
+        78,
+        78
+      ],
+      "rotation": 0,
+      "offset": [
+        17,
+        20
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhan_01",
+      "size": [
+        78,
+        78
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhan_02",
+      "size": [
+        78,
+        78
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhan_03",
+      "size": [
+        78,
+        78
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhan_04",
+      "size": [
+        78,
+        78
+      ],
+      "rotation": 90,
+      "offset": [
+        13,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhan_05",
+      "size": [
+        78,
+        78
+      ],
+      "rotation": 0,
+      "offset": [
+        23,
+        23
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhan_06",
+      "size": [
+        52,
+        62
+      ],
+      "rotation": 0,
+      "offset": [
+        24,
+        25
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "e2c98b34-b075-4ccd-963d-6135148a594f",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/e2/e2c98b34-b075-4ccd-963d-6135148a594f.json",
+  "original_resource_path": "4820_eff/4820_eff",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__4820_eff_4820_eff__mpbattleres__e2c98b34",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__4820_eff_4820_eff__mpbattleres__e2c98b34/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__4820_eff_4820_eff__mpbattleres__e2c98b34/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__4820_eff_4820_eff__mpbattleres__e2c98b34/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "3d098b4e888fb739bca57ada4e7e7eefaaf3e4fdf79df75c98be8c45ba9f7b70",
+  "original_skeleton_sha256": "87927f16a12bbbecde31e5d0c5904bffec42b696d22d2e86272ed272a30f4dd7",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "dayanbuff1_00",
+      "size": [
+        150,
+        256
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        1
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

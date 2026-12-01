@@ -1,0 +1,131 @@
+{
+  "id": "d3d22471-bcc4-45d9-9347-13e02f61bde4",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/d3/d3d22471-bcc4-45d9-9347-13e02f61bde4.json",
+  "original_resource_path": "releasebuff_1/releasebuff_1",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__releasebuff_1_releasebuff_1__mpbattleres__d3d22471",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__releasebuff_1_releasebuff_1__mpbattleres__d3d22471/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__releasebuff_1_releasebuff_1__mpbattleres__d3d22471/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__releasebuff_1_releasebuff_1__mpbattleres__d3d22471/images",
+  "spine_version": "3.8.79",
+  "bones": 6,
+  "slots": 5,
+  "animations": [
+    "releasebuff_1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 3,
+  "images_created": 3,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "buff_guangcired_1_0",
+      "attachment_size": [
+        300,
+        300
+      ],
+      "atlas_original": [
+        93,
+        93
+      ]
+    },
+    {
+      "attachment": "buff_gx_10_7",
+      "attachment_size": [
+        100,
+        300
+      ],
+      "atlas_original": [
+        31,
+        93
+      ]
+    },
+    {
+      "attachment": "buff_quan_10_8",
+      "attachment_size": [
+        250,
+        100
+      ],
+      "atlas_original": [
+        78,
+        31
+      ]
+    },
+    {
+      "attachment": "buff_quan_10_8",
+      "attachment_size": [
+        250,
+        100
+      ],
+      "atlas_original": [
+        78,
+        31
+      ]
+    },
+    {
+      "attachment": "buff_quan_10_8",
+      "attachment_size": [
+        250,
+        100
+      ],
+      "atlas_original": [
+        78,
+        31
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "02a39d2c167fcda338222e7dc7fed42568d1b885fd9f8c2a388a344b89a6e80d",
+  "original_skeleton_sha256": "2ddd957ec215065e49cbc673f564239c8df6dc40d1a547a4c6ce1feaa4eae458",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "buff_guangcired_1_0",
+      "size": [
+        93,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "buff_gx_10_7",
+      "size": [
+        31,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        1,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "buff_quan_10_8",
+      "size": [
+        78,
+        31
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        1
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,349 @@
+{
+  "id": "77e310e8-406d-4674-9cf5-b84d02664408",
+  "bundle": "common",
+  "source": "assets/assets/common/import/77/77e310e8-406d-4674-9cf5-b84d02664408.json",
+  "original_resource_path": "ui/degree/nl_haohan/nl_haohan",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_degree_nl_haohan_nl_haohan__common__77e310e8",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_degree_nl_haohan_nl_haohan__common__77e310e8/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_degree_nl_haohan_nl_haohan__common__77e310e8/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_degree_nl_haohan_nl_haohan__common__77e310e8/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 13,
+  "images_created": 13,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "ng_gold_00",
+      "attachment_size": [
+        256,
+        400
+      ],
+      "atlas_original": [
+        128,
+        200
+      ]
+    },
+    {
+      "attachment": "ng_gold_02",
+      "attachment_size": [
+        256,
+        400
+      ],
+      "atlas_original": [
+        128,
+        200
+      ]
+    },
+    {
+      "attachment": "ng_gold_04",
+      "attachment_size": [
+        256,
+        400
+      ],
+      "atlas_original": [
+        128,
+        200
+      ]
+    },
+    {
+      "attachment": "ng_gold_06",
+      "attachment_size": [
+        256,
+        400
+      ],
+      "atlas_original": [
+        128,
+        200
+      ]
+    },
+    {
+      "attachment": "ng_gold_08",
+      "attachment_size": [
+        256,
+        400
+      ],
+      "atlas_original": [
+        128,
+        200
+      ]
+    },
+    {
+      "attachment": "ng_gold_10",
+      "attachment_size": [
+        256,
+        400
+      ],
+      "atlas_original": [
+        128,
+        200
+      ]
+    },
+    {
+      "attachment": "ng_gold_12",
+      "attachment_size": [
+        256,
+        400
+      ],
+      "atlas_original": [
+        128,
+        200
+      ]
+    },
+    {
+      "attachment": "ng_gold_14",
+      "attachment_size": [
+        256,
+        400
+      ],
+      "atlas_original": [
+        128,
+        200
+      ]
+    },
+    {
+      "attachment": "ng_gold_16",
+      "attachment_size": [
+        256,
+        400
+      ],
+      "atlas_original": [
+        128,
+        200
+      ]
+    },
+    {
+      "attachment": "ng_gold_18",
+      "attachment_size": [
+        256,
+        400
+      ],
+      "atlas_original": [
+        128,
+        200
+      ]
+    },
+    {
+      "attachment": "ng_gold_20",
+      "attachment_size": [
+        256,
+        400
+      ],
+      "atlas_original": [
+        128,
+        200
+      ]
+    },
+    {
+      "attachment": "ng_gold_22",
+      "attachment_size": [
+        256,
+        400
+      ],
+      "atlas_original": [
+        128,
+        200
+      ]
+    },
+    {
+      "attachment": "ng_gold_24",
+      "attachment_size": [
+        256,
+        400
+      ],
+      "atlas_original": [
+        128,
+        200
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "1be49ee3c9453c6dc14bc32aa31c3973e604ccd5e72f81fa6c019f4f19a109e2",
+  "original_skeleton_sha256": "dff2afeb87b77054a79e7f0fd89eac8ef4e990c954883f99bcc9825b6c53ea91",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "ng_gold_00",
+      "size": [
+        128,
+        200
+      ],
+      "rotation": 90,
+      "offset": [
+        28,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ng_gold_02",
+      "size": [
+        128,
+        200
+      ],
+      "rotation": 0,
+      "offset": [
+        29,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ng_gold_04",
+      "size": [
+        128,
+        200
+      ],
+      "rotation": 90,
+      "offset": [
+        25,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ng_gold_06",
+      "size": [
+        128,
+        200
+      ],
+      "rotation": 0,
+      "offset": [
+        24,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ng_gold_08",
+      "size": [
+        128,
+        200
+      ],
+      "rotation": 0,
+      "offset": [
+        24,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ng_gold_10",
+      "size": [
+        128,
+        200
+      ],
+      "rotation": 0,
+      "offset": [
+        25,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ng_gold_12",
+      "size": [
+        128,
+        200
+      ],
+      "rotation": 90,
+      "offset": [
+        23,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ng_gold_14",
+      "size": [
+        128,
+        200
+      ],
+      "rotation": 90,
+      "offset": [
+        26,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ng_gold_16",
+      "size": [
+        128,
+        200
+      ],
+      "rotation": 90,
+      "offset": [
+        27,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ng_gold_18",
+      "size": [
+        128,
+        200
+      ],
+      "rotation": 0,
+      "offset": [
+        26,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ng_gold_20",
+      "size": [
+        128,
+        200
+      ],
+      "rotation": 0,
+      "offset": [
+        27,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ng_gold_22",
+      "size": [
+        128,
+        200
+      ],
+      "rotation": 0,
+      "offset": [
+        27,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "ng_gold_24",
+      "size": [
+        128,
+        200
+      ],
+      "rotation": 90,
+      "offset": [
+        27,
+        10
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

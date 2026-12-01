@@ -1,0 +1,652 @@
+{
+  "skeleton": {
+    "hash": "LtSUIbyvKrR2bs+jxVcWW0w0eGE",
+    "spine": "3.8.79",
+    "images": "./images/",
+    "audio": "D:/暴走/暴走新单人/拳/3.19/拳脚(绝招）"
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.5,
+      "scaleY": 0.5
+    },
+    {
+      "name": "TX_5",
+      "parent": "root",
+      "x": 1282.45,
+      "y": 1426.08,
+      "scaleX": 1.2264,
+      "scaleY": 1.2264
+    },
+    {
+      "name": "TX_6",
+      "parent": "root",
+      "x": 1758.15,
+      "y": 1122.87
+    },
+    {
+      "name": "TX_34",
+      "parent": "root",
+      "x": 1154.66,
+      "y": 1634.61,
+      "scaleX": 0.8146,
+      "scaleY": 0.8146
+    },
+    {
+      "name": "TX_69",
+      "parent": "root",
+      "x": -108.68,
+      "y": 441.15,
+      "scaleX": 2.1927,
+      "scaleY": 2.1927
+    }
+  ],
+  "slots": [
+    {
+      "name": "TX_5",
+      "bone": "TX_5"
+    },
+    {
+      "name": "TX_6",
+      "bone": "TX_6"
+    },
+    {
+      "name": "TX_34",
+      "bone": "TX_34",
+      "blend": "additive"
+    },
+    {
+      "name": "TX_69",
+      "bone": "TX_69"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "TX_34": {
+          "quanTX/qt_00": {
+            "x": 22.9,
+            "y": 258.24,
+            "scaleX": 3.9618,
+            "scaleY": 3.9618,
+            "width": 205,
+            "height": 341
+          },
+          "quanTX/qt_01": {
+            "x": 22.9,
+            "y": 258.24,
+            "scaleX": 3.9618,
+            "scaleY": 3.9618,
+            "width": 205,
+            "height": 341
+          },
+          "quanTX/qt_02": {
+            "x": 22.9,
+            "y": 258.24,
+            "scaleX": 3.9618,
+            "scaleY": 3.9618,
+            "width": 205,
+            "height": 341
+          },
+          "quanTX/qt_03": {
+            "x": 22.9,
+            "y": 258.24,
+            "scaleX": 3.9618,
+            "scaleY": 3.9618,
+            "width": 205,
+            "height": 341
+          },
+          "quanTX/qt_04": {
+            "x": 22.9,
+            "y": 258.24,
+            "scaleX": 3.9618,
+            "scaleY": 3.9618,
+            "width": 205,
+            "height": 341
+          },
+          "quanTX/qt_05": {
+            "x": 22.9,
+            "y": 258.24,
+            "scaleX": 3.9618,
+            "scaleY": 3.9618,
+            "width": 205,
+            "height": 341
+          },
+          "quanTX/qt_06": {
+            "x": 22.9,
+            "y": 258.24,
+            "scaleX": 3.9618,
+            "scaleY": 3.9618,
+            "width": 205,
+            "height": 341
+          },
+          "quanTX/qt_07": {
+            "x": 22.9,
+            "y": 258.24,
+            "scaleX": 3.9618,
+            "scaleY": 3.9618,
+            "width": 205,
+            "height": 341
+          },
+          "quanTX/qt_08": {
+            "x": 22.9,
+            "y": 258.24,
+            "scaleX": 3.9618,
+            "scaleY": 3.9618,
+            "width": 205,
+            "height": 341
+          },
+          "quanTX/qt_09": {
+            "x": 22.9,
+            "y": 258.24,
+            "scaleX": 3.9618,
+            "scaleY": 3.9618,
+            "width": 205,
+            "height": 341
+          },
+          "quanTX/qt_10": {
+            "x": 22.9,
+            "y": 258.24,
+            "scaleX": 3.9618,
+            "scaleY": 3.9618,
+            "width": 205,
+            "height": 341
+          },
+          "quanTX/qt_11": {
+            "x": 22.9,
+            "y": 258.24,
+            "scaleX": 3.9618,
+            "scaleY": 3.9618,
+            "width": 205,
+            "height": 341
+          },
+          "quanTX/qt_12": {
+            "x": 22.9,
+            "y": 258.24,
+            "scaleX": 3.9618,
+            "scaleY": 3.9618,
+            "width": 205,
+            "height": 341
+          },
+          "quanTX/qt_13": {
+            "x": 22.9,
+            "y": 258.24,
+            "scaleX": 3.9618,
+            "scaleY": 3.9618,
+            "width": 205,
+            "height": 341
+          },
+          "quanTX/qt_14": {
+            "x": 22.9,
+            "y": 258.24,
+            "scaleX": 3.9618,
+            "scaleY": 3.9618,
+            "width": 205,
+            "height": 341
+          }
+        },
+        "TX_5": {
+          "quanTX/shou": {
+            "x": -23.08,
+            "y": 25.26,
+            "width": 345,
+            "height": 198
+          }
+        },
+        "TX_6": {
+          "quanTX/e644e01c-101b-4802-aec5-2543dcccb9bb": {
+            "x": 0.5,
+            "y": 0.5,
+            "rotation": 93.43,
+            "width": 139,
+            "height": 469
+          }
+        },
+        "TX_69": {
+          "quanTX/d9270454-b4a6-4e9d-adba-2f48b8d73fe1_003": {
+            "x": -39.34,
+            "y": 71.91,
+            "width": 171,
+            "height": 170
+          },
+          "quanTX/d9270454-b4a6-4e9d-adba-2f48b8d73fe1_004": {
+            "x": -39.57,
+            "y": 72.14,
+            "width": 170,
+            "height": 171
+          },
+          "quanTX/d9270454-b4a6-4e9d-adba-2f48b8d73fe1_005": {
+            "x": -39.34,
+            "y": 72.14,
+            "width": 171,
+            "height": 171
+          },
+          "quanTX/d9270454-b4a6-4e9d-adba-2f48b8d73fe1_006": {
+            "x": -39.34,
+            "y": 72.14,
+            "width": 171,
+            "height": 171
+          },
+          "quanTX/d9270454-b4a6-4e9d-adba-2f48b8d73fe1_007": {
+            "x": -39.57,
+            "y": 72.14,
+            "width": 170,
+            "height": 171
+          },
+          "quanTX/d9270454-b4a6-4e9d-adba-2f48b8d73fe1_008": {
+            "x": -39.34,
+            "y": 72.14,
+            "width": 171,
+            "height": 171
+          },
+          "quanTX/d9270454-b4a6-4e9d-adba-2f48b8d73fe1_009": {
+            "x": -39.34,
+            "y": 72.14,
+            "width": 171,
+            "height": 171
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "1": {
+      "slots": {
+        "TX_5": {
+          "color": [
+            {
+              "time": 1.8667,
+              "color": "ffffffff",
+              "curve": 0,
+              "c2": 0.41,
+              "c3": 0.332,
+              "c4": 0.74
+            },
+            {
+              "time": 2.2333,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": null
+            },
+            {
+              "time": 1.7333,
+              "name": "quanTX/shou"
+            }
+          ]
+        },
+        "TX_6": {
+          "color": [
+            {
+              "time": 1.8667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 2.2667,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 1.7333,
+              "name": "quanTX/e644e01c-101b-4802-aec5-2543dcccb9bb"
+            }
+          ]
+        },
+        "TX_34": {
+          "color": [
+            {
+              "color": "b145ffff"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 1.7667,
+              "name": "quanTX/qt_00"
+            },
+            {
+              "time": 1.8,
+              "name": "quanTX/qt_01"
+            },
+            {
+              "time": 1.8333,
+              "name": "quanTX/qt_02"
+            },
+            {
+              "time": 1.8667,
+              "name": "quanTX/qt_03"
+            },
+            {
+              "time": 1.9,
+              "name": "quanTX/qt_04"
+            },
+            {
+              "time": 1.9333,
+              "name": "quanTX/qt_05"
+            },
+            {
+              "time": 1.9667,
+              "name": "quanTX/qt_06"
+            },
+            {
+              "time": 2,
+              "name": "quanTX/qt_07"
+            },
+            {
+              "time": 2.0333,
+              "name": "quanTX/qt_08"
+            },
+            {
+              "time": 2.0667,
+              "name": "quanTX/qt_09"
+            },
+            {
+              "time": 2.1,
+              "name": "quanTX/qt_10"
+            },
+            {
+              "time": 2.1333,
+              "name": "quanTX/qt_11"
+            },
+            {
+              "time": 2.1667,
+              "name": "quanTX/qt_12"
+            },
+            {
+              "time": 2.2,
+              "name": "quanTX/qt_13"
+            },
+            {
+              "time": 2.2333,
+              "name": "quanTX/qt_14"
+            },
+            {
+              "time": 2.2667,
+              "name": null
+            }
+          ]
+        },
+        "TX_69": {
+          "color": [
+            {
+              "color": "ba63ffff"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 1.8,
+              "name": "quanTX/d9270454-b4a6-4e9d-adba-2f48b8d73fe1_003"
+            },
+            {
+              "time": 1.8333,
+              "name": "quanTX/d9270454-b4a6-4e9d-adba-2f48b8d73fe1_004"
+            },
+            {
+              "time": 1.8667,
+              "name": "quanTX/d9270454-b4a6-4e9d-adba-2f48b8d73fe1_005"
+            },
+            {
+              "time": 1.9,
+              "name": "quanTX/d9270454-b4a6-4e9d-adba-2f48b8d73fe1_006"
+            },
+            {
+              "time": 1.9333,
+              "name": "quanTX/d9270454-b4a6-4e9d-adba-2f48b8d73fe1_007"
+            },
+            {
+              "time": 1.9667,
+              "name": "quanTX/d9270454-b4a6-4e9d-adba-2f48b8d73fe1_008"
+            },
+            {
+              "time": 2,
+              "name": "quanTX/d9270454-b4a6-4e9d-adba-2f48b8d73fe1_009"
+            },
+            {
+              "time": 2.0333,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "root": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.6667,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.7333,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.2667
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.6667,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.7333,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.2667
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.6667,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.7333,
+              "curve": "stepped"
+            },
+            {
+              "time": 2.2667
+            }
+          ]
+        },
+        "TX_5": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.7333
+            }
+          ],
+          "translate": [
+            {},
+            {
+              "time": 1.7333,
+              "x": -648.16,
+              "y": -995.54
+            },
+            {
+              "time": 1.8667,
+              "x": 646.68,
+              "y": -995.54,
+              "curve": 0,
+              "c2": 0.41,
+              "c3": 0.332,
+              "c4": 0.74
+            },
+            {
+              "time": 2.2333,
+              "x": 723.28,
+              "y": -995.54
+            }
+          ],
+          "scale": [
+            {},
+            {
+              "time": 1.7333,
+              "x": 2.432,
+              "y": 2.432
+            }
+          ]
+        },
+        "TX_6": {
+          "rotate": [
+            {},
+            {
+              "time": 1.7333,
+              "angle": -2.11
+            }
+          ],
+          "translate": [
+            {},
+            {
+              "time": 1.7333,
+              "x": -1789.64,
+              "y": -712.68
+            },
+            {
+              "time": 1.8667,
+              "x": -438.62,
+              "y": -722.47,
+              "curve": 0,
+              "c2": 0.42,
+              "c3": 0.277,
+              "c4": 0.7
+            },
+            {
+              "time": 2.2667,
+              "x": -206.24,
+              "y": -722.47
+            }
+          ],
+          "scale": [
+            {},
+            {
+              "time": 1.7333,
+              "x": 5.01,
+              "y": 3.475
+            },
+            {
+              "time": 1.8667,
+              "x": 4.434,
+              "y": 3.475
+            },
+            {
+              "time": 2.2667,
+              "x": 3.653,
+              "y": 3.475
+            }
+          ]
+        },
+        "TX_34": {
+          "rotate": [
+            {
+              "angle": 88.25
+            }
+          ],
+          "translate": [
+            {
+              "x": -540.01,
+              "y": -1202.75,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.7667,
+              "x": -540.01,
+              "y": -1202.75
+            },
+            {
+              "time": 1.8667,
+              "x": 188.19,
+              "y": -1202.75
+            },
+            {
+              "time": 2.3,
+              "x": 343.64,
+              "y": -1202.75
+            }
+          ],
+          "scale": [
+            {
+              "x": 1.948,
+              "y": 2.858
+            }
+          ]
+        },
+        "TX_69": {
+          "translate": [
+            {
+              "x": 2701.3,
+              "y": -401.68,
+              "curve": "stepped"
+            },
+            {
+              "time": 1.8,
+              "x": 2701.3,
+              "y": -401.68
+            },
+            {
+              "time": 2.0333,
+              "x": 2629.89,
+              "y": -401.68
+            }
+          ],
+          "scale": [
+            {
+              "x": 13.512,
+              "y": 2.312
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.0333
+        },
+        {
+          "time": 0.5333
+        },
+        {
+          "time": 1.7333,
+          "offsets": [
+            {
+              "slot": "TX_5",
+              "offset": 1
+            }
+          ]
+        },
+        {
+          "time": 1.8667,
+          "offsets": [
+            {
+              "slot": "TX_5",
+              "offset": 1
+            },
+            {
+              "slot": "TX_34",
+              "offset": 1
+            }
+          ]
+        },
+        {
+          "time": 2.2667
+        }
+      ]
+    }
+  }
+}

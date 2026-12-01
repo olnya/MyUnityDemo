@@ -1,0 +1,118 @@
+{
+  "id": "0c6c285e-4b02-476a-a628-42747a7077a0",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/0c/0c6c285e-4b02-476a-a628-42747a7077a0.json",
+  "original_resource_path": "Qfuti/Qfuti",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qfuti_Qfuti__mpbattleres__0c6c285e",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qfuti_Qfuti__mpbattleres__0c6c285e/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qfuti_Qfuti__mpbattleres__0c6c285e/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qfuti_Qfuti__mpbattleres__0c6c285e/images",
+  "spine_version": "3.8.75",
+  "bones": 6,
+  "slots": 5,
+  "animations": [
+    "QfutiA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 2,
+  "images_created": 2,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "yinghuaX_00",
+      "attachment_size": [
+        67,
+        64
+      ],
+      "atlas_original": [
+        21,
+        20
+      ]
+    },
+    {
+      "attachment": "yinghuaX_00",
+      "attachment_size": [
+        67,
+        64
+      ],
+      "atlas_original": [
+        21,
+        20
+      ]
+    },
+    {
+      "attachment": "yinghuaX_00",
+      "attachment_size": [
+        67,
+        64
+      ],
+      "atlas_original": [
+        21,
+        20
+      ]
+    },
+    {
+      "attachment": "yinghuaX_00",
+      "attachment_size": [
+        67,
+        64
+      ],
+      "atlas_original": [
+        21,
+        20
+      ]
+    },
+    {
+      "attachment": "xiannv",
+      "attachment_size": [
+        363,
+        321
+      ],
+      "atlas_original": [
+        113,
+        100
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "e1e781f65528338a8d42deaa170f9a8ce3dfcfe18b4c43845a4ae0cc9e0bfad8",
+  "original_skeleton_sha256": "78b5b225b12fac64bc15fca8752ba6df1f9671240a2dc15b289f76804c5576a8",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "xiannv",
+      "size": [
+        113,
+        100
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yinghuaX_00",
+      "size": [
+        21,
+        20
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

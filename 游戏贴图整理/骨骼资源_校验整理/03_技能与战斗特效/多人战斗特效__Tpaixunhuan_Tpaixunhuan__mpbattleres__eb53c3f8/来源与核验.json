@@ -1,0 +1,61 @@
+{
+  "id": "eb53c3f8-62d4-4b79-ae7e-a598b8ca36a1",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/eb/eb53c3f8-62d4-4b79-ae7e-a598b8ca36a1.json",
+  "original_resource_path": "Tpaixunhuan/Tpaixunhuan",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Tpaixunhuan_Tpaixunhuan__mpbattleres__eb53c3f8",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Tpaixunhuan_Tpaixunhuan__mpbattleres__eb53c3f8/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Tpaixunhuan_Tpaixunhuan__mpbattleres__eb53c3f8/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Tpaixunhuan_Tpaixunhuan__mpbattleres__eb53c3f8/images",
+  "spine_version": "3.8.75",
+  "bones": 3,
+  "slots": 2,
+  "animations": [
+    "TpaixunhuanA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "pai",
+      "attachment_size": [
+        60,
+        65
+      ],
+      "atlas_original": [
+        20,
+        22
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "1ab7c1b68647768691495488f30de9de418a7c495d2c41a387f8b2873f52877a",
+  "original_skeleton_sha256": "313276face7cdc3a96ddcdc949628eb34f9a38e5d43cdace367c84fb29c53027",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "pai",
+      "size": [
+        20,
+        22
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

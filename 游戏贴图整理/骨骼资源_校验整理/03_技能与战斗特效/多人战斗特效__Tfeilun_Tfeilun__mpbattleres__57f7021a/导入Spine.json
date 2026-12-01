@@ -1,0 +1,126 @@
+{
+  "skeleton": {
+    "hash": "ClpPwwk7jlVlSvFfPyT++o4tlj8",
+    "spine": "3.8.75",
+    "x": -131.5,
+    "y": -59.5,
+    "width": 263,
+    "height": 119,
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root"
+    },
+    {
+      "name": "bone2",
+      "parent": "bone",
+      "length": 79.02,
+      "rotation": 90,
+      "scaleX": 1.8133,
+      "scaleY": 1.8133
+    }
+  ],
+  "slots": [
+    {
+      "name": "flun0001",
+      "bone": "bone2",
+      "attachment": "flun00010006"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "flun0001": {
+          "flun00010001": {
+            "scaleX": 0.5515,
+            "scaleY": 0.5515,
+            "rotation": -90,
+            "width": 263,
+            "height": 119
+          },
+          "flun00010002": {
+            "scaleX": 0.5515,
+            "scaleY": 0.5515,
+            "rotation": -90,
+            "width": 263,
+            "height": 119
+          },
+          "flun00010003": {
+            "scaleX": 0.5515,
+            "scaleY": 0.5515,
+            "rotation": -90,
+            "width": 263,
+            "height": 119
+          },
+          "flun00010004": {
+            "scaleX": 0.5515,
+            "scaleY": 0.5515,
+            "rotation": -90,
+            "width": 263,
+            "height": 119
+          },
+          "flun00010005": {
+            "scaleX": 0.5515,
+            "scaleY": 0.5515,
+            "rotation": -90,
+            "width": 263,
+            "height": 119
+          },
+          "flun00010006": {
+            "scaleX": 0.5515,
+            "scaleY": 0.5515,
+            "rotation": -90,
+            "width": 263,
+            "height": 119
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "TfeilunA": {
+      "slots": {
+        "flun0001": {
+          "attachment": [
+            {
+              "name": "flun00010001"
+            },
+            {
+              "time": 0.0667,
+              "name": "flun00010002"
+            },
+            {
+              "time": 0.1333,
+              "name": "flun00010003"
+            },
+            {
+              "time": 0.2,
+              "name": "flun00010004"
+            },
+            {
+              "time": 0.2667,
+              "name": "flun00010005"
+            },
+            {
+              "time": 0.3333,
+              "name": "flun00010006"
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.3333
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "skeleton": {
+    "hash": "fdEkOYqiKcPgMfZFf4mx3b/MP0I=",
+    "spine": "3.8.75",
+    "x": -91.52,
+    "y": -110.37,
+    "width": 182.44,
+    "height": 219.02,
+    "images": "",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root",
+      "rotation": 1.54
+    },
+    {
+      "name": "bone",
+      "parent": "root"
+    },
+    {
+      "name": "tx",
+      "parent": "bone",
+      "length": 123.91,
+      "rotation": 89.11,
+      "x": -0.33,
+      "y": -0.85
+    }
+  ],
+  "slots": [
+    {
+      "name": "c",
+      "bone": "tx",
+      "attachment": "baoxue0011"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "c": {
+          "baoxue0001": {
+            "width": 217,
+            "height": 180
+          },
+          "baoxue0002": {
+            "x": 0.85,
+            "y": 0.04,
+            "rotation": -89.11,
+            "width": 217,
+            "height": 180
+          },
+          "baoxue0003": {
+            "x": 0.85,
+            "y": 0.04,
+            "rotation": -89.11,
+            "width": 217,
+            "height": 180
+          },
+          "baoxue0004": {
+            "width": 217,
+            "height": 180
+          },
+          "baoxue0005": {
+            "width": 217,
+            "height": 180
+          },
+          "baoxue0006": {
+            "width": 217,
+            "height": 180
+          },
+          "baoxue0007": {
+            "width": 217,
+            "height": 180
+          },
+          "baoxue0008": {
+            "width": 217,
+            "height": 180
+          },
+          "baoxue0009": {
+            "width": 217,
+            "height": 180
+          },
+          "baoxue0010": {
+            "width": 217,
+            "height": 180
+          },
+          "baoxue0011": {
+            "width": 217,
+            "height": 180
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "sfx_hit_wav": {}
+  },
+  "animations": {
+    "SbaoxueA": {
+      "slots": {
+        "c": {
+          "attachment": [
+            {
+              "name": "baoxue0001"
+            },
+            {
+              "time": 0.0333,
+              "name": "baoxue0002"
+            },
+            {
+              "time": 0.0667,
+              "name": "baoxue0003"
+            },
+            {
+              "time": 0.1,
+              "name": "baoxue0004"
+            },
+            {
+              "time": 0.1333,
+              "name": "baoxue0005"
+            },
+            {
+              "time": 0.1667,
+              "name": "baoxue0006"
+            },
+            {
+              "time": 0.2,
+              "name": "baoxue0007"
+            },
+            {
+              "time": 0.2333,
+              "name": "baoxue0008"
+            },
+            {
+              "time": 0.2667,
+              "name": "baoxue0009"
+            },
+            {
+              "time": 0.3,
+              "name": "baoxue0010"
+            },
+            {
+              "time": 0.3333,
+              "name": "baoxue0011"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "tx": {
+          "translate": [
+            {
+              "x": 7.83,
+              "y": 14.13
+            }
+          ],
+          "scale": [
+            {
+              "x": 3,
+              "y": 3
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.3333
+        }
+      ],
+      "events": [
+        {
+          "name": "sfx_hit_wav"
+        }
+      ]
+    }
+  }
+}

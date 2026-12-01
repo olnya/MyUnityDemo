@@ -1,0 +1,108 @@
+{
+  "id": "bf08e73f-b90e-43a9-974c-617a16e8f04e",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/bf/bf08e73f-b90e-43a9-974c-617a16e8f04e.json",
+  "original_resource_path": "QchanziJ/QchanziJ",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__QchanziJ_QchanziJ__mpbattleres__bf08e73f",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__QchanziJ_QchanziJ__mpbattleres__bf08e73f/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__QchanziJ_QchanziJ__mpbattleres__bf08e73f/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__QchanziJ_QchanziJ__mpbattleres__bf08e73f/images",
+  "spine_version": "3.8.75",
+  "bones": 7,
+  "slots": 4,
+  "animations": [
+    "QchanziJA",
+    "QchanziJB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 2,
+  "images_created": 2,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "sanbo1_00",
+      "attachment_size": [
+        256,
+        256
+      ],
+      "atlas_original": [
+        79,
+        79
+      ]
+    },
+    {
+      "attachment": "sanbo1_00",
+      "attachment_size": [
+        256,
+        256
+      ],
+      "atlas_original": [
+        79,
+        79
+      ]
+    },
+    {
+      "attachment": "sanbo1_00",
+      "attachment_size": [
+        256,
+        256
+      ],
+      "atlas_original": [
+        79,
+        79
+      ]
+    },
+    {
+      "attachment": "shuiwen2",
+      "attachment_size": [
+        128,
+        128
+      ],
+      "atlas_original": [
+        40,
+        40
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "047d571d63cce7a0c1a2fd1ea8d28f9fc72ce529f994344116278b5d970fd123",
+  "original_skeleton_sha256": "66f15d53c7e7d81b33af7a2c879d4926a13f344ef07e92d82cdd066d3ce7c0b0",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "sanbo1_00",
+      "size": [
+        79,
+        79
+      ],
+      "rotation": 90,
+      "offset": [
+        21,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "shuiwen2",
+      "size": [
+        40,
+        40
+      ],
+      "rotation": 0,
+      "offset": [
+        2,
+        1
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

@@ -1,0 +1,494 @@
+{
+  "id": "c8161623-942c-4bb6-9fe7-198b3aabdd36",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/c8/c8161623-942c-4bb6-9fe7-198b3aabdd36.json",
+  "original_resource_path": "QdaliJGZ+/QdaliJGZ+",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__QdaliJGZ+_QdaliJGZ+__mpbattleres__c8161623",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__QdaliJGZ+_QdaliJGZ+__mpbattleres__c8161623/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__QdaliJGZ+_QdaliJGZ+__mpbattleres__c8161623/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__QdaliJGZ+_QdaliJGZ+__mpbattleres__c8161623/images",
+  "spine_version": "3.8.75",
+  "bones": 6,
+  "slots": 5,
+  "animations": [
+    "QdaliJGZ+A",
+    "QdaliJGZ+B"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 19,
+  "images_created": 19,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "qiazhi_00",
+      "attachment_size": [
+        80,
+        100
+      ],
+      "atlas_original": [
+        25,
+        31
+      ]
+    },
+    {
+      "attachment": "fenghen",
+      "attachment_size": [
+        287,
+        446
+      ],
+      "atlas_original": [
+        89,
+        138
+      ]
+    },
+    {
+      "attachment": "skill_hit_00",
+      "attachment_size": [
+        180,
+        180
+      ],
+      "atlas_original": [
+        56,
+        56
+      ]
+    },
+    {
+      "attachment": "skill_hit_01",
+      "attachment_size": [
+        180,
+        180
+      ],
+      "atlas_original": [
+        56,
+        56
+      ]
+    },
+    {
+      "attachment": "skill_hit_02",
+      "attachment_size": [
+        180,
+        180
+      ],
+      "atlas_original": [
+        56,
+        56
+      ]
+    },
+    {
+      "attachment": "skill_hit_03",
+      "attachment_size": [
+        180,
+        180
+      ],
+      "atlas_original": [
+        56,
+        56
+      ]
+    },
+    {
+      "attachment": "skill_hit_04",
+      "attachment_size": [
+        180,
+        180
+      ],
+      "atlas_original": [
+        56,
+        56
+      ]
+    },
+    {
+      "attachment": "skill_hit_05",
+      "attachment_size": [
+        180,
+        180
+      ],
+      "atlas_original": [
+        56,
+        56
+      ]
+    },
+    {
+      "attachment": "zhangA_00",
+      "attachment_size": [
+        80,
+        150
+      ],
+      "atlas_original": [
+        25,
+        47
+      ]
+    },
+    {
+      "attachment": "zhangdali_00",
+      "attachment_size": [
+        220,
+        400
+      ],
+      "atlas_original": [
+        68,
+        124
+      ]
+    },
+    {
+      "attachment": "zhangdali_01",
+      "attachment_size": [
+        220,
+        400
+      ],
+      "atlas_original": [
+        68,
+        124
+      ]
+    },
+    {
+      "attachment": "zhangdali_02",
+      "attachment_size": [
+        220,
+        400
+      ],
+      "atlas_original": [
+        68,
+        124
+      ]
+    },
+    {
+      "attachment": "zhangdali_03",
+      "attachment_size": [
+        220,
+        400
+      ],
+      "atlas_original": [
+        68,
+        124
+      ]
+    },
+    {
+      "attachment": "zhangdali_04",
+      "attachment_size": [
+        220,
+        400
+      ],
+      "atlas_original": [
+        68,
+        124
+      ]
+    },
+    {
+      "attachment": "zhangdali_05",
+      "attachment_size": [
+        220,
+        400
+      ],
+      "atlas_original": [
+        68,
+        124
+      ]
+    },
+    {
+      "attachment": "zhangdali_06",
+      "attachment_size": [
+        220,
+        400
+      ],
+      "atlas_original": [
+        68,
+        124
+      ]
+    },
+    {
+      "attachment": "zhangdali_07",
+      "attachment_size": [
+        220,
+        400
+      ],
+      "atlas_original": [
+        68,
+        124
+      ]
+    },
+    {
+      "attachment": "zhangdali_08",
+      "attachment_size": [
+        220,
+        400
+      ],
+      "atlas_original": [
+        68,
+        124
+      ]
+    },
+    {
+      "attachment": "zhangdali_09",
+      "attachment_size": [
+        220,
+        400
+      ],
+      "atlas_original": [
+        68,
+        124
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "14d3bb28bad75b1d64ac91c08814df847d2df0212dc81f03307d8d6b757c321f",
+  "original_skeleton_sha256": "1a749f6b04a3cc5b62fbcf107bed5f473c620252d16fbdc9fc983f850765c3d2",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "fenghen",
+      "size": [
+        89,
+        138
+      ],
+      "rotation": 90,
+      "offset": [
+        14,
+        15
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "qiazhi_00",
+      "size": [
+        25,
+        31
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "skill_hit_00",
+      "size": [
+        56,
+        56
+      ],
+      "rotation": 90,
+      "offset": [
+        10,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "skill_hit_01",
+      "size": [
+        56,
+        56
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "skill_hit_02",
+      "size": [
+        56,
+        56
+      ],
+      "rotation": 0,
+      "offset": [
+        3,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "skill_hit_03",
+      "size": [
+        56,
+        56
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "skill_hit_04",
+      "size": [
+        56,
+        56
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "skill_hit_05",
+      "size": [
+        56,
+        56
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhangA_00",
+      "size": [
+        25,
+        47
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhangdali_00",
+      "size": [
+        68,
+        124
+      ],
+      "rotation": 90,
+      "offset": [
+        4,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhangdali_01",
+      "size": [
+        68,
+        124
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhangdali_02",
+      "size": [
+        68,
+        124
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhangdali_03",
+      "size": [
+        68,
+        124
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhangdali_04",
+      "size": [
+        68,
+        124
+      ],
+      "rotation": 90,
+      "offset": [
+        4,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhangdali_05",
+      "size": [
+        68,
+        124
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhangdali_06",
+      "size": [
+        68,
+        124
+      ],
+      "rotation": 90,
+      "offset": [
+        4,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhangdali_07",
+      "size": [
+        68,
+        124
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhangdali_08",
+      "size": [
+        68,
+        124
+      ],
+      "rotation": 90,
+      "offset": [
+        2,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "zhangdali_09",
+      "size": [
+        68,
+        124
+      ],
+      "rotation": 90,
+      "offset": [
+        3,
+        2
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

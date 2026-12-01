@@ -1,0 +1,49 @@
+{
+  "id": "8156cb07-1392-4203-b683-d12b287855a6",
+  "bundle": "plants",
+  "source": "assets/assets/plants/import/81/8156cb07-1392-4203-b683-d12b287855a6.json",
+  "original_resource_path": "shengzhang_3915/shengzhang_3915",
+  "title": "种植及家园动画",
+  "meaning": "家园、植物、虫害或种植操作的动画，保留原始资源名。",
+  "category": "04_家园种植及宠物",
+  "folder": "04_家园种植及宠物/种植及家园动画__shengzhang_3915_shengzhang_3915__plants__8156cb07",
+  "skeleton_file": "04_家园种植及宠物/种植及家园动画__shengzhang_3915_shengzhang_3915__plants__8156cb07/导入Spine.json",
+  "atlas_file": "04_家园种植及宠物/种植及家园动画__shengzhang_3915_shengzhang_3915__plants__8156cb07/图集.atlas",
+  "images_dir": "04_家园种植及宠物/种植及家园动画__shengzhang_3915_shengzhang_3915__plants__8156cb07/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "atk"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "e8f7e22da03aaad38b8943db7e8006687b58d70c410cb060bde2b0226af82433",
+  "original_skeleton_sha256": "85af554a5e355a1716c5c6c04c053afef0eef59473fc9b6566302973dd73a6ae",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "baidugu_01",
+      "size": [
+        150,
+        150
+      ],
+      "rotation": 0,
+      "offset": [
+        46,
+        4
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

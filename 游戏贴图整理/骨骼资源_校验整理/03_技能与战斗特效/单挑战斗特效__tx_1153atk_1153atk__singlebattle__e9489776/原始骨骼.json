@@ -1,0 +1,279 @@
+{
+  "skeleton": {
+    "hash": "m+mmj8wWwTwXtnMK4ROmzI/yJEI",
+    "spine": "3.8.79",
+    "images": "./images/",
+    "audio": "D:/暴走/动画/暴走新动画源文件/普攻加绝招受击/../刀"
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root"
+    },
+    {
+      "name": "bone2",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "1153_gd_00",
+      "bone": "bone"
+    },
+    {
+      "name": "1153_gd2_18",
+      "bone": "bone2"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "1153_gd2_18": {
+          "1153_gd2_18": {
+            "width": 570,
+            "height": 380
+          },
+          "1153_gd2_19": {
+            "width": 570,
+            "height": 380
+          },
+          "1153_gd2_20": {
+            "width": 570,
+            "height": 380
+          },
+          "1153_gd2_21": {
+            "width": 570,
+            "height": 380
+          },
+          "1153_gd2_22": {
+            "width": 570,
+            "height": 380
+          },
+          "1153_gd2_23": {
+            "width": 570,
+            "height": 380
+          },
+          "1153_gd2_24": {
+            "width": 570,
+            "height": 380
+          }
+        },
+        "1153_gd_00": {
+          "1153_gd_01": {
+            "y": 0.5,
+            "width": 450,
+            "height": 413
+          },
+          "1153_gd_02": {
+            "y": 0.5,
+            "width": 450,
+            "height": 413
+          },
+          "1153_gd_04": {
+            "y": 0.5,
+            "width": 450,
+            "height": 413
+          },
+          "1153_gd_05": {
+            "y": 0.5,
+            "width": 450,
+            "height": 413
+          },
+          "1153_gd_07": {
+            "y": 0.5,
+            "width": 450,
+            "height": 413
+          },
+          "1153_gd_08": {
+            "y": 0.5,
+            "width": 450,
+            "height": 413
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "1": {
+      "slots": {
+        "1153_gd2_18": {
+          "attachment": [
+            {
+              "time": 0.6,
+              "name": "1153_gd2_18"
+            },
+            {
+              "time": 0.6333,
+              "name": "1153_gd2_19"
+            },
+            {
+              "time": 0.6667,
+              "name": "1153_gd2_20"
+            },
+            {
+              "time": 0.7,
+              "name": "1153_gd2_21"
+            },
+            {
+              "time": 0.7333,
+              "name": "1153_gd2_22"
+            },
+            {
+              "time": 0.7667,
+              "name": "1153_gd2_23"
+            },
+            {
+              "time": 0.8,
+              "name": "1153_gd2_24"
+            },
+            {
+              "time": 0.8333,
+              "name": null
+            }
+          ]
+        },
+        "1153_gd_00": {
+          "attachment": [
+            {
+              "time": 0.2667,
+              "name": "1153_gd_01"
+            },
+            {
+              "time": 0.3,
+              "name": "1153_gd_02"
+            },
+            {
+              "time": 0.3667,
+              "name": "1153_gd_04"
+            },
+            {
+              "time": 0.4,
+              "name": "1153_gd_05"
+            },
+            {
+              "time": 0.4667,
+              "name": "1153_gd_07"
+            },
+            {
+              "time": 0.5,
+              "name": "1153_gd_08"
+            },
+            {
+              "time": 0.6,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "root": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.5333
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.5333
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.5333
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 1.5333
+            }
+          ]
+        },
+        "bone": {
+          "rotate": [
+            {
+              "time": 0.2333
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.2333,
+              "x": 608.7,
+              "y": 476.82
+            },
+            {
+              "time": 0.5667,
+              "x": 864.92,
+              "y": 582.32
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.2333,
+              "x": 3,
+              "y": 3
+            }
+          ],
+          "shear": [
+            {
+              "time": 0.2333
+            }
+          ]
+        },
+        "bone2": {
+          "rotate": [
+            {
+              "time": 0.6
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.6,
+              "x": 1258.87,
+              "y": 419.62
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.6,
+              "x": 3,
+              "y": 3
+            }
+          ],
+          "shear": [
+            {
+              "time": 0.6
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.4333
+        },
+        {
+          "time": 0.4667
+        },
+        {
+          "time": 1.3333
+        }
+      ]
+    }
+  }
+}

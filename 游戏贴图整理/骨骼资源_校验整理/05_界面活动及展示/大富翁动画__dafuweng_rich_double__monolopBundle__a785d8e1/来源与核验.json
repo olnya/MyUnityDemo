@@ -1,0 +1,49 @@
+{
+  "id": "a785d8e1-74bc-49ad-9890-ef7e5c3119ff",
+  "bundle": "monolopBundle",
+  "source": "assets/assets/monolopBundle/import/a7/a785d8e1-74bc-49ad-9890-ef7e5c3119ff.json",
+  "original_resource_path": "dafuweng/rich_double",
+  "title": "大富翁动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/大富翁动画__dafuweng_rich_double__monolopBundle__a785d8e1",
+  "skeleton_file": "05_界面活动及展示/大富翁动画__dafuweng_rich_double__monolopBundle__a785d8e1/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/大富翁动画__dafuweng_rich_double__monolopBundle__a785d8e1/图集.atlas",
+  "images_dir": "05_界面活动及展示/大富翁动画__dafuweng_rich_double__monolopBundle__a785d8e1/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "rich_double"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "56dfcbb6461ddd04f3995e9bc2da62063cf554f40f48fa19a4c0b8353ec2c349",
+  "original_skeleton_sha256": "35e3a8f672488f602034806ad2a75d8fe281a8623fed079aa4897c0dbe2f6c12",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "rich_double_glow2_01",
+      "size": [
+        256,
+        256
+      ],
+      "rotation": 0,
+      "offset": [
+        10,
+        9
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

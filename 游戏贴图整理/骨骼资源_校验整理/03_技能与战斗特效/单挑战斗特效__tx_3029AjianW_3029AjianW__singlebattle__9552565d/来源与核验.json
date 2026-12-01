@@ -1,0 +1,101 @@
+{
+  "id": "9552565d-3a5e-4aba-bb44-663cc000b3cb",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/95/9552565d-3a5e-4aba-bb44-663cc000b3cb.json",
+  "original_resource_path": "tx/3029AjianW/3029AjianW",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_3029AjianW_3029AjianW__singlebattle__9552565d",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_3029AjianW_3029AjianW__singlebattle__9552565d/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_3029AjianW_3029AjianW__singlebattle__9552565d/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_3029AjianW_3029AjianW__singlebattle__9552565d/images",
+  "spine_version": "3.8.79",
+  "bones": 23,
+  "slots": 2,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 5,
+  "images_created": 5,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "cfaa1a66d14e823668891279757a2fbe25a1c8f77ebc86062a8646309856517c",
+  "original_skeleton_sha256": "91e6a44f9993033b599c9404f543883e7425741e717b6c9e0ff05cce61cff05d",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "3029jianling01",
+      "size": [
+        558,
+        526
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jianbasejg2_00",
+      "size": [
+        386,
+        386
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jianbasejg2_01",
+      "size": [
+        386,
+        386
+      ],
+      "rotation": 0,
+      "offset": [
+        7,
+        55
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jianbasejg2_02",
+      "size": [
+        386,
+        386
+      ],
+      "rotation": 0,
+      "offset": [
+        31,
+        101
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "jianbasejg2_03",
+      "size": [
+        386,
+        386
+      ],
+      "rotation": 90,
+      "offset": [
+        35,
+        252
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

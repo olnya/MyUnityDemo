@@ -1,0 +1,140 @@
+{
+  "skeleton": {
+    "hash": "Yxy7DXRSzZhIJX2I8bqHhkbTGAU",
+    "spine": "3.8.79",
+    "x": -81.07,
+    "y": -11.07,
+    "width": 166.22,
+    "height": 150.24,
+    "images": "./images/",
+    "audio": "F:/何利萍工作/何利萍工作/暴走/spine/多人战斗/Cboy_男"
+  },
+  "bones": [
+    {
+      "name": "root",
+      "rotation": 0.05,
+      "x": -0.36
+    },
+    {
+      "name": "zhixuecao_02",
+      "parent": "root",
+      "length": 77.52,
+      "rotation": 91.87,
+      "x": 0.21,
+      "y": 1.99
+    }
+  ],
+  "slots": [
+    {
+      "name": "CSxiaochong",
+      "bone": "zhixuecao_02",
+      "attachment": "CSxiaochong"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "CSxiaochong": {
+          "CSxiaochong": {
+            "x": 61.95,
+            "y": -4.27,
+            "rotation": -91.83,
+            "width": 166,
+            "height": 150
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "atk": {
+      "slots": {
+        "CSxiaochong": {
+          "attachment": [
+            {
+              "name": "CSxiaochong"
+            },
+            {
+              "time": 2.6667,
+              "name": "CSxiaochong"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "root": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 2.6667
+            }
+          ],
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 2.6667
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 2.6667
+            }
+          ]
+        },
+        "zhixuecao_02": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 2.6667
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 2.6667
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 2.6667
+            }
+          ],
+          "shear": [
+            {},
+            {
+              "time": 1.3333,
+              "x": 6
+            },
+            {
+              "time": 2.6667
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 2.6667
+        }
+      ]
+    }
+  }
+}

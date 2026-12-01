@@ -1,0 +1,422 @@
+{
+  "id": "ccabc69e-4d09-40b3-b852-4fffb2b9feb9",
+  "bundle": "common",
+  "source": "assets/assets/common/import/cc/ccabc69e-4d09-40b3-b852-4fffb2b9feb9.json",
+  "original_resource_path": "ui/uiSpine/piantou/piantou5",
+  "title": "界面及活动动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/界面及活动动画__ui_uiSpine_piantou_piantou5__common__ccabc69e",
+  "skeleton_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_piantou_piantou5__common__ccabc69e/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/界面及活动动画__ui_uiSpine_piantou_piantou5__common__ccabc69e/图集.atlas",
+  "images_dir": "05_界面活动及展示/界面及活动动画__ui_uiSpine_piantou_piantou5__common__ccabc69e/images",
+  "spine_version": "3.8.79",
+  "bones": 8,
+  "slots": 16,
+  "animations": [
+    "piantou5",
+    "piantou5_end"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 16,
+  "images_created": 16,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "01",
+      "attachment_size": [
+        72,
+        128
+      ],
+      "atlas_original": [
+        36,
+        64
+      ]
+    },
+    {
+      "attachment": "P5_01_01",
+      "attachment_size": [
+        1440,
+        777
+      ],
+      "atlas_original": [
+        720,
+        389
+      ]
+    },
+    {
+      "attachment": "P5_01_02",
+      "attachment_size": [
+        1440,
+        768
+      ],
+      "atlas_original": [
+        720,
+        384
+      ]
+    },
+    {
+      "attachment": "P5_01_03",
+      "attachment_size": [
+        470,
+        300
+      ],
+      "atlas_original": [
+        235,
+        150
+      ]
+    },
+    {
+      "attachment": "P5_01_04",
+      "attachment_size": [
+        354,
+        217
+      ],
+      "atlas_original": [
+        177,
+        109
+      ]
+    },
+    {
+      "attachment": "P5_02_01",
+      "attachment_size": [
+        1440,
+        742
+      ],
+      "atlas_original": [
+        720,
+        371
+      ]
+    },
+    {
+      "attachment": "P5_02_02",
+      "attachment_size": [
+        351,
+        92
+      ],
+      "atlas_original": [
+        176,
+        46
+      ]
+    },
+    {
+      "attachment": "P5_02_03",
+      "attachment_size": [
+        1440,
+        734
+      ],
+      "atlas_original": [
+        720,
+        367
+      ]
+    },
+    {
+      "attachment": "P5_02_03_3",
+      "attachment_size": [
+        1163,
+        706
+      ],
+      "atlas_original": [
+        582,
+        353
+      ]
+    },
+    {
+      "attachment": "P5_02_04",
+      "attachment_size": [
+        406,
+        282
+      ],
+      "atlas_original": [
+        203,
+        141
+      ]
+    },
+    {
+      "attachment": "P5_03_01",
+      "attachment_size": [
+        1440,
+        996
+      ],
+      "atlas_original": [
+        720,
+        498
+      ]
+    },
+    {
+      "attachment": "P5_03_02",
+      "attachment_size": [
+        1440,
+        981
+      ],
+      "atlas_original": [
+        720,
+        491
+      ]
+    },
+    {
+      "attachment": "P5_03_03",
+      "attachment_size": [
+        1440,
+        985
+      ],
+      "atlas_original": [
+        720,
+        493
+      ]
+    },
+    {
+      "attachment": "P5_03_04",
+      "attachment_size": [
+        632,
+        406
+      ],
+      "atlas_original": [
+        316,
+        203
+      ]
+    },
+    {
+      "attachment": "P5_03_05",
+      "attachment_size": [
+        469,
+        326
+      ],
+      "atlas_original": [
+        235,
+        163
+      ]
+    },
+    {
+      "attachment": "Pheidi",
+      "attachment_size": [
+        144,
+        100
+      ],
+      "atlas_original": [
+        72,
+        50
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "4072243f1e69a5e731c3b5381b8283d6b01bd1ccccdf6b124075e0a1c00229b5",
+  "original_skeleton_sha256": "4c1f144914ad26b4c83ef8e41f75c5a2a1321bbe13408c0a0d3d0fc137791866",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "01",
+      "size": [
+        36,
+        64
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P5_01_01",
+      "size": [
+        720,
+        389
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P5_01_02",
+      "size": [
+        720,
+        384
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P5_01_03",
+      "size": [
+        235,
+        150
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P5_01_04",
+      "size": [
+        177,
+        109
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        3
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P5_02_01",
+      "size": [
+        720,
+        371
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P5_02_02",
+      "size": [
+        176,
+        46
+      ],
+      "rotation": 90,
+      "offset": [
+        1,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P5_02_03",
+      "size": [
+        720,
+        367
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P5_02_03_3",
+      "size": [
+        582,
+        353
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P5_02_04",
+      "size": [
+        203,
+        141
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P5_03_01",
+      "size": [
+        720,
+        498
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P5_03_02",
+      "size": [
+        720,
+        491
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P5_03_03",
+      "size": [
+        720,
+        493
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P5_03_04",
+      "size": [
+        316,
+        203
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "P5_03_05",
+      "size": [
+        235,
+        163
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "Pheidi",
+      "size": [
+        72,
+        50
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

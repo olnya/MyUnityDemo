@@ -1,0 +1,129 @@
+{
+  "id": "b620c2f4-d61e-4484-8614-73aa60370782",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/b6/b620c2f4-d61e-4484-8614-73aa60370782.json",
+  "original_resource_path": "tx/1109qg/1109qg",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_1109qg_1109qg__singlebattle__b620c2f4",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_1109qg_1109qg__singlebattle__b620c2f4/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_1109qg_1109qg__singlebattle__b620c2f4/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_1109qg_1109qg__singlebattle__b620c2f4/images",
+  "spine_version": "3.8.79",
+  "bones": 5,
+  "slots": 3,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 2,
+  "images_created": 2,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "texiao/1109/caofei_00",
+      "attachment_size": [
+        200,
+        160
+      ],
+      "atlas_original": [
+        160,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/1109/caofei_01",
+      "attachment_size": [
+        200,
+        160
+      ],
+      "atlas_original": [
+        160,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/1109/caofei_00",
+      "attachment_size": [
+        200,
+        160
+      ],
+      "atlas_original": [
+        160,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/1109/caofei_01",
+      "attachment_size": [
+        200,
+        160
+      ],
+      "atlas_original": [
+        160,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/1109/caofei_00",
+      "attachment_size": [
+        200,
+        160
+      ],
+      "atlas_original": [
+        160,
+        128
+      ]
+    },
+    {
+      "attachment": "texiao/1109/caofei_01",
+      "attachment_size": [
+        200,
+        160
+      ],
+      "atlas_original": [
+        160,
+        128
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "04ab503e7986acea1d4c0650c8c3156216e0216129e1ac175dfdaecabaf2afa0",
+  "original_skeleton_sha256": "2639250008a7318520fb0dbba8f0d135a6fbdc5e75686664a840ff4b8cb5d188",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "texiao/1109/caofei_00",
+      "size": [
+        160,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1109/caofei_01",
+      "size": [
+        160,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        6
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

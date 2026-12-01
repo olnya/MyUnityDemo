@@ -1,0 +1,449 @@
+{
+  "skeleton": {
+    "hash": "TkopGEUdWk9SpOLl8D56OFU/RLo",
+    "spine": "3.8.75",
+    "x": -635.76,
+    "y": -162.24,
+    "width": 891,
+    "height": 364.8,
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root",
+      "x": 51.07,
+      "y": -0.75,
+      "scaleX": -1
+    },
+    {
+      "name": "817-2",
+      "parent": "bone",
+      "length": 58.78,
+      "rotation": -3.4,
+      "x": 47.8,
+      "y": 13.99,
+      "scaleX": 3,
+      "scaleY": 3
+    },
+    {
+      "name": "Sanzhang_02",
+      "parent": "bone",
+      "x": -54.61,
+      "y": 7.45,
+      "scaleX": 4,
+      "scaleY": 4
+    },
+    {
+      "name": "Sanzhang_03",
+      "parent": "Sanzhang_02",
+      "x": 1.64,
+      "y": 2.61,
+      "scaleX": 0.8,
+      "scaleY": 0.8
+    }
+  ],
+  "slots": [
+    {
+      "name": "817-2",
+      "bone": "817-2",
+      "attachment": "817-3"
+    },
+    {
+      "name": "Sanzhang_03",
+      "bone": "Sanzhang_03",
+      "attachment": "Sanzhang_03"
+    },
+    {
+      "name": "Sanzhang_02",
+      "bone": "Sanzhang_02",
+      "attachment": "Sanzhang_02"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "817-2": {
+          "817-2": {
+            "x": 64.06,
+            "y": -1.16,
+            "scaleX": -1,
+            "rotation": 0.31,
+            "width": 168,
+            "height": 68
+          },
+          "817-3": {
+            "x": 78.46,
+            "y": 1.6,
+            "rotation": -178.86,
+            "width": 266,
+            "height": 86
+          },
+          "817-4": {
+            "x": 78.46,
+            "y": 1.6,
+            "rotation": -178.86,
+            "width": 273,
+            "height": 86
+          },
+          "817-5": {
+            "x": 78.46,
+            "y": 1.6,
+            "rotation": -178.86,
+            "width": 274,
+            "height": 85
+          },
+          "817-6": {
+            "x": 78.46,
+            "y": 1.6,
+            "rotation": -178.86,
+            "width": 297,
+            "height": 81
+          },
+          "817-7": {
+            "x": 78.46,
+            "y": 1.6,
+            "rotation": -178.86,
+            "width": 323,
+            "height": 84
+          },
+          "817-8": {
+            "x": 78.46,
+            "y": 1.6,
+            "rotation": -178.86,
+            "width": 331,
+            "height": 86
+          },
+          "817-9": {
+            "x": 78.46,
+            "y": 1.6,
+            "rotation": -178.86,
+            "width": 328,
+            "height": 75
+          },
+          "817-10": {
+            "x": 78.46,
+            "y": 1.6,
+            "rotation": -178.86,
+            "width": 303,
+            "height": 72
+          }
+        },
+        "Sanzhang_02": {
+          "Sanzhang_02": {
+            "x": 0.36,
+            "y": 3.78,
+            "width": 46,
+            "height": 52
+          }
+        },
+        "Sanzhang_03": {
+          "Sanzhang_03": {
+            "x": 2.21,
+            "y": 0.95,
+            "width": 102,
+            "height": 114
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "TZhuaguzhangA": {
+      "slots": {
+        "Sanzhang_03": {
+          "attachment": [
+            {
+              "name": "Sanzhang_03"
+            },
+            {
+              "time": 0.6667,
+              "name": "Sanzhang_03"
+            }
+          ]
+        },
+        "817-2": {
+          "attachment": [
+            {
+              "name": "817-3"
+            },
+            {
+              "time": 0.6667,
+              "name": "817-3"
+            }
+          ]
+        },
+        "Sanzhang_02": {
+          "attachment": [
+            {
+              "name": "Sanzhang_02"
+            },
+            {
+              "time": 0.6667,
+              "name": "Sanzhang_02"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "root": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667
+            }
+          ]
+        },
+        "bone": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667
+            }
+          ]
+        },
+        "Sanzhang_02": {
+          "rotate": [
+            {
+              "angle": 29.05,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333,
+              "angle": 29.05,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667,
+              "angle": 29.05
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667
+            }
+          ]
+        },
+        "Sanzhang_03": {
+          "rotate": [
+            {},
+            {
+              "time": 0.1667,
+              "angle": 62.43
+            },
+            {
+              "time": 0.3333,
+              "angle": 123.09
+            },
+            {
+              "time": 0.5,
+              "angle": 164.22
+            },
+            {
+              "time": 0.6667,
+              "angle": -123.91
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667
+            }
+          ],
+          "scale": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.1667,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667
+            }
+          ]
+        },
+        "817-2": {
+          "rotate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667
+            }
+          ],
+          "translate": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333,
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667
+            }
+          ],
+          "scale": [
+            {},
+            {
+              "time": 0.3333,
+              "y": 0.927
+            },
+            {
+              "time": 0.6667
+            }
+          ],
+          "shear": [
+            {
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6667
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.6667
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "id": "9b2f181b-7480-4c81-aecb-f7fa3615d692",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/9b/9b2f181b-7480-4c81-aecb-f7fa3615d692.json",
+  "original_resource_path": "5152_eff/5152_eff",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__5152_eff_5152_eff__mpbattleres__9b2f181b",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__5152_eff_5152_eff__mpbattleres__9b2f181b/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__5152_eff_5152_eff__mpbattleres__9b2f181b/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__5152_eff_5152_eff__mpbattleres__9b2f181b/images",
+  "spine_version": "3.8.79",
+  "bones": 2,
+  "slots": 1,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 9,
+  "images_created": 9,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "0b7e295f3bff2b438f3a399ccd9d2704c672fcf576ac55fb47495607c5cd81bf",
+  "original_skeleton_sha256": "71cb415e6ba6cd3e49af67fc3281b2f5b15dd29cc112b7aec79c7bece44eafde",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "5152_syren_01",
+      "size": [
+        256,
+        450
+      ],
+      "rotation": 0,
+      "offset": [
+        5,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "5152_syren_02",
+      "size": [
+        256,
+        450
+      ],
+      "rotation": 90,
+      "offset": [
+        6,
+        15
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "5152_syren_03",
+      "size": [
+        256,
+        450
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        17
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "5152_syren_04",
+      "size": [
+        256,
+        450
+      ],
+      "rotation": 90,
+      "offset": [
+        12,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "5152_syren_05",
+      "size": [
+        256,
+        450
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "5152_syren_06",
+      "size": [
+        256,
+        450
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        10
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "5152_syren_07",
+      "size": [
+        256,
+        450
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "5152_syren_08",
+      "size": [
+        256,
+        450
+      ],
+      "rotation": 90,
+      "offset": [
+        10,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "5152_syren_09",
+      "size": [
+        256,
+        450
+      ],
+      "rotation": 90,
+      "offset": [
+        10,
+        16
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

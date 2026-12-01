@@ -1,0 +1,77 @@
+{
+  "skeleton": {
+    "hash": "Qhm0KzLzzZPKKK1LKELhkqO4iQY=",
+    "spine": "3.8.75",
+    "x": -125.59,
+    "y": -66.15,
+    "width": 251.19,
+    "height": 132.3,
+    "images": "",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root"
+    },
+    {
+      "name": "bone2",
+      "parent": "bone",
+      "length": 203,
+      "rotation": 90
+    }
+  ],
+  "slots": [
+    {
+      "name": "jus0001",
+      "bone": "bone2",
+      "attachment": "shit"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "jus0001": {
+          "shit": {
+            "rotation": -89.47,
+            "width": 250,
+            "height": 130
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "TjusA": {
+      "slots": {
+        "jus0001": {
+          "attachment": [
+            {
+              "name": "shit"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone2": {
+          "translate": [
+            {}
+          ],
+          "scale": [
+            {
+              "x": 2,
+              "y": 2
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {}
+      ]
+    }
+  }
+}

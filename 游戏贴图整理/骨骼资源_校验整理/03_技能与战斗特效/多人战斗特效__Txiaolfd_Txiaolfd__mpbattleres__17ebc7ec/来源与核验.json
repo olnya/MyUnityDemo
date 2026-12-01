@@ -1,0 +1,61 @@
+{
+  "id": "17ebc7ec-1c21-42a8-b605-e9ba86efa18f",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/17/17ebc7ec-1c21-42a8-b605-e9ba86efa18f.json",
+  "original_resource_path": "Txiaolfd/Txiaolfd",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Txiaolfd_Txiaolfd__mpbattleres__17ebc7ec",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Txiaolfd_Txiaolfd__mpbattleres__17ebc7ec/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Txiaolfd_Txiaolfd__mpbattleres__17ebc7ec/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Txiaolfd_Txiaolfd__mpbattleres__17ebc7ec/images",
+  "spine_version": "3.8.75",
+  "bones": 3,
+  "slots": 1,
+  "animations": [
+    "TxiaolfdA"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 1,
+  "images_created": 1,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "feid",
+      "attachment_size": [
+        218,
+        60
+      ],
+      "atlas_original": [
+        74,
+        20
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "84aacc4f87ad76bbbeda51ee0ee3414b324d39aa8aa90028d316a2e6fe6bdc5e",
+  "original_skeleton_sha256": "77c2999b8d3c6f5dbe02c654a6ca5be533f88646a58b853114417b9dddef0350",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "feid",
+      "size": [
+        74,
+        20
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        6
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

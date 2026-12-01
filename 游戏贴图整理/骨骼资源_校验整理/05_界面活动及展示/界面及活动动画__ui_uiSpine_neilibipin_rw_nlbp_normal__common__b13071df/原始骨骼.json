@@ -1,0 +1,251 @@
+{
+  "skeleton": {
+    "hash": "TwxrkGpqvyTfd+EZ9F4FpL+6XXA",
+    "spine": "3.8.79",
+    "x": -110,
+    "y": -150,
+    "width": 220,
+    "height": 300,
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone2",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "dazuo_y_00",
+      "bone": "bone2",
+      "attachment": "dazuo_y_22"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "dazuo_y_00": {
+          "dazuo_y_00": {
+            "width": 220,
+            "height": 300
+          },
+          "dazuo_y_01": {
+            "width": 220,
+            "height": 300
+          },
+          "dazuo_y_02": {
+            "width": 220,
+            "height": 300
+          },
+          "dazuo_y_03": {
+            "width": 220,
+            "height": 300
+          },
+          "dazuo_y_04": {
+            "width": 220,
+            "height": 300
+          },
+          "dazuo_y_05": {
+            "width": 220,
+            "height": 300
+          },
+          "dazuo_y_06": {
+            "width": 220,
+            "height": 300
+          },
+          "dazuo_y_07": {
+            "width": 220,
+            "height": 300
+          },
+          "dazuo_y_08": {
+            "width": 220,
+            "height": 300
+          },
+          "dazuo_y_09": {
+            "width": 220,
+            "height": 300
+          },
+          "dazuo_y_10": {
+            "width": 220,
+            "height": 300
+          },
+          "dazuo_y_11": {
+            "width": 220,
+            "height": 300
+          },
+          "dazuo_y_12": {
+            "width": 220,
+            "height": 300
+          },
+          "dazuo_y_13": {
+            "width": 220,
+            "height": 300
+          },
+          "dazuo_y_14": {
+            "width": 220,
+            "height": 300
+          },
+          "dazuo_y_15": {
+            "width": 220,
+            "height": 300
+          },
+          "dazuo_y_16": {
+            "width": 220,
+            "height": 300
+          },
+          "dazuo_y_17": {
+            "width": 220,
+            "height": 300
+          },
+          "dazuo_y_18": {
+            "width": 220,
+            "height": 300
+          },
+          "dazuo_y_19": {
+            "width": 220,
+            "height": 300
+          },
+          "dazuo_y_20": {
+            "width": 220,
+            "height": 300
+          },
+          "dazuo_y_21": {
+            "width": 220,
+            "height": 300
+          },
+          "dazuo_y_22": {
+            "width": 220,
+            "height": 300
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "rw_nlbp_normal": {
+      "slots": {
+        "dazuo_y_00": {
+          "attachment": [
+            {
+              "name": "dazuo_y_00"
+            },
+            {
+              "time": 0.0667,
+              "name": "dazuo_y_01"
+            },
+            {
+              "time": 0.1333,
+              "name": "dazuo_y_02"
+            },
+            {
+              "time": 0.2,
+              "name": "dazuo_y_03"
+            },
+            {
+              "time": 0.2667,
+              "name": "dazuo_y_04"
+            },
+            {
+              "time": 0.3333,
+              "name": "dazuo_y_05"
+            },
+            {
+              "time": 0.4,
+              "name": "dazuo_y_06"
+            },
+            {
+              "time": 0.4667,
+              "name": "dazuo_y_07"
+            },
+            {
+              "time": 0.5333,
+              "name": "dazuo_y_08"
+            },
+            {
+              "time": 0.6,
+              "name": "dazuo_y_09"
+            },
+            {
+              "time": 0.6667,
+              "name": "dazuo_y_10"
+            },
+            {
+              "time": 0.7333,
+              "name": "dazuo_y_11"
+            },
+            {
+              "time": 0.8,
+              "name": "dazuo_y_12"
+            },
+            {
+              "time": 0.8667,
+              "name": "dazuo_y_13"
+            },
+            {
+              "time": 0.9333,
+              "name": "dazuo_y_14"
+            },
+            {
+              "time": 1,
+              "name": "dazuo_y_15"
+            },
+            {
+              "time": 1.0667,
+              "name": "dazuo_y_16"
+            },
+            {
+              "time": 1.1333,
+              "name": "dazuo_y_17"
+            },
+            {
+              "time": 1.2,
+              "name": "dazuo_y_18"
+            },
+            {
+              "time": 1.2667,
+              "name": "dazuo_y_19"
+            },
+            {
+              "time": 1.3333,
+              "name": "dazuo_y_20"
+            },
+            {
+              "time": 1.4,
+              "name": "dazuo_y_21"
+            },
+            {
+              "time": 1.4667,
+              "name": "dazuo_y_22"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone2": {
+          "rotate": [
+            {}
+          ],
+          "translate": [
+            {
+              "y": 230.85
+            }
+          ],
+          "scale": [
+            {
+              "x": 2,
+              "y": 2
+            }
+          ],
+          "shear": [
+            {}
+          ]
+        }
+      }
+    }
+  }
+}

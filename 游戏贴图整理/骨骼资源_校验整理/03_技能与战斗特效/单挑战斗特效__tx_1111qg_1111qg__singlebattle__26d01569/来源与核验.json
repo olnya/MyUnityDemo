@@ -1,0 +1,157 @@
+{
+  "id": "26d01569-c8ae-43c1-8af3-f10c6f8de5d7",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/26/26d01569-c8ae-43c1-8af3-f10c6f8de5d7.json",
+  "original_resource_path": "tx/1111qg/1111qg",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_1111qg_1111qg__singlebattle__26d01569",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_1111qg_1111qg__singlebattle__26d01569/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_1111qg_1111qg__singlebattle__26d01569/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_1111qg_1111qg__singlebattle__26d01569/images",
+  "spine_version": "3.8.79",
+  "bones": 6,
+  "slots": 2,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 5,
+  "images_created": 5,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "texiao/1111/fengbu_00",
+      "attachment_size": [
+        512,
+        256
+      ],
+      "atlas_original": [
+        307,
+        154
+      ]
+    },
+    {
+      "attachment": "texiao/1111/fengbu_05",
+      "attachment_size": [
+        600,
+        300
+      ],
+      "atlas_original": [
+        360,
+        180
+      ]
+    },
+    {
+      "attachment": "texiao/1111/fengbu_07",
+      "attachment_size": [
+        600,
+        300
+      ],
+      "atlas_original": [
+        360,
+        180
+      ]
+    },
+    {
+      "attachment": "texiao/1111/fengbu_09",
+      "attachment_size": [
+        600,
+        300
+      ],
+      "atlas_original": [
+        360,
+        180
+      ]
+    },
+    {
+      "attachment": "texiao/1111/fengbu_11",
+      "attachment_size": [
+        600,
+        300
+      ],
+      "atlas_original": [
+        360,
+        180
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "65312b44c3b9bb5c3a6e1ad0fc1caf3a791ea49324d14f1c3276179dd7fe0358",
+  "original_skeleton_sha256": "62a5505a0f662163bba364a4f1b03d0f50998e7fc8f48557f9a6d603b6fa890f",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "texiao/1111/fengbu_00",
+      "size": [
+        307,
+        154
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1111/fengbu_05",
+      "size": [
+        360,
+        180
+      ],
+      "rotation": 0,
+      "offset": [
+        21,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1111/fengbu_07",
+      "size": [
+        360,
+        180
+      ],
+      "rotation": 0,
+      "offset": [
+        21,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1111/fengbu_09",
+      "size": [
+        360,
+        180
+      ],
+      "rotation": 90,
+      "offset": [
+        21,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "texiao/1111/fengbu_11",
+      "size": [
+        360,
+        180
+      ],
+      "rotation": 0,
+      "offset": [
+        22,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

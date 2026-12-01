@@ -1,0 +1,743 @@
+{
+  "id": "1e075fe9-4921-4314-baa5-4a9e116213ea",
+  "bundle": "common",
+  "source": "assets/assets/common/import/1e/1e075fe9-4921-4314-baa5-4a9e116213ea.json",
+  "original_resource_path": "ui/uiSpine/mount_1001S/mount_1001S",
+  "title": "坐骑展示",
+  "meaning": "含 mount 的展示资源，未把它当玩家战斗骨骼。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/坐骑展示__ui_uiSpine_mount_1001S_mount_1001S__common__1e075fe9",
+  "skeleton_file": "05_界面活动及展示/坐骑展示__ui_uiSpine_mount_1001S_mount_1001S__common__1e075fe9/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/坐骑展示__ui_uiSpine_mount_1001S_mount_1001S__common__1e075fe9/图集.atlas",
+  "images_dir": "05_界面活动及展示/坐骑展示__ui_uiSpine_mount_1001S_mount_1001S__common__1e075fe9/images",
+  "spine_version": "3.8.79",
+  "bones": 27,
+  "slots": 15,
+  "animations": [
+    "qi_run_B",
+    "qi_run_F1",
+    "qi_run_F2",
+    "qi_stand_B",
+    "qi_stand_B2",
+    "qi_stand_F",
+    "qi_stand_F2",
+    "qi_walk_B",
+    "qi_walk_F1",
+    "qi_walk_F2",
+    "qi_zhong"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 29,
+  "images_created": 29,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "LVbozis",
+      "attachment_size": [
+        198,
+        260
+      ],
+      "atlas_original": [
+        139,
+        182
+      ]
+    },
+    {
+      "attachment": "MLbozis",
+      "attachment_size": [
+        254,
+        285
+      ],
+      "atlas_original": [
+        178,
+        200
+      ]
+    },
+    {
+      "attachment": "LVerduo_01s",
+      "attachment_size": [
+        123,
+        137
+      ],
+      "atlas_original": [
+        86,
+        96
+      ]
+    },
+    {
+      "attachment": "MLerduo_02s",
+      "attachment_size": [
+        56,
+        182
+      ],
+      "atlas_original": [
+        39,
+        127
+      ]
+    },
+    {
+      "attachment": "LVerduo_02s",
+      "attachment_size": [
+        111,
+        189
+      ],
+      "atlas_original": [
+        78,
+        132
+      ]
+    },
+    {
+      "attachment": "MLerduo_01s",
+      "attachment_size": [
+        117,
+        179
+      ],
+      "atlas_original": [
+        82,
+        125
+      ]
+    },
+    {
+      "attachment": "LVshentis",
+      "attachment_size": [
+        419,
+        271
+      ],
+      "atlas_original": [
+        293,
+        190
+      ]
+    },
+    {
+      "attachment": "MLshentis",
+      "attachment_size": [
+        420,
+        273
+      ],
+      "atlas_original": [
+        294,
+        191
+      ]
+    },
+    {
+      "attachment": "LVtou2s",
+      "attachment_size": [
+        262,
+        404
+      ],
+      "atlas_original": [
+        183,
+        283
+      ]
+    },
+    {
+      "attachment": "LVtous",
+      "attachment_size": [
+        262,
+        404
+      ],
+      "atlas_original": [
+        183,
+        283
+      ]
+    },
+    {
+      "attachment": "MLtous",
+      "attachment_size": [
+        258,
+        378
+      ],
+      "atlas_original": [
+        181,
+        265
+      ]
+    },
+    {
+      "attachment": "LVtui_01s",
+      "attachment_size": [
+        93,
+        153
+      ],
+      "atlas_original": [
+        65,
+        107
+      ]
+    },
+    {
+      "attachment": "MLtui_03s",
+      "attachment_size": [
+        79,
+        177
+      ],
+      "atlas_original": [
+        55,
+        124
+      ]
+    },
+    {
+      "attachment": "LVtui_02s",
+      "attachment_size": [
+        45,
+        115
+      ],
+      "atlas_original": [
+        32,
+        81
+      ]
+    },
+    {
+      "attachment": "MLtui_04s",
+      "attachment_size": [
+        42,
+        115
+      ],
+      "atlas_original": [
+        29,
+        81
+      ]
+    },
+    {
+      "attachment": "LVtui_03s",
+      "attachment_size": [
+        94,
+        162
+      ],
+      "atlas_original": [
+        66,
+        113
+      ]
+    },
+    {
+      "attachment": "MLtui_01s",
+      "attachment_size": [
+        148,
+        176
+      ],
+      "atlas_original": [
+        104,
+        123
+      ]
+    },
+    {
+      "attachment": "LVtui_04s",
+      "attachment_size": [
+        52,
+        113
+      ],
+      "atlas_original": [
+        36,
+        79
+      ]
+    },
+    {
+      "attachment": "MLtui_02s",
+      "attachment_size": [
+        56,
+        133
+      ],
+      "atlas_original": [
+        39,
+        93
+      ]
+    },
+    {
+      "attachment": "LVtui_05s",
+      "attachment_size": [
+        60,
+        122
+      ],
+      "atlas_original": [
+        42,
+        85
+      ]
+    },
+    {
+      "attachment": "MLtui_07s",
+      "attachment_size": [
+        79,
+        171
+      ],
+      "atlas_original": [
+        55,
+        120
+      ]
+    },
+    {
+      "attachment": "LVtui_06s",
+      "attachment_size": [
+        40,
+        101
+      ],
+      "atlas_original": [
+        28,
+        71
+      ]
+    },
+    {
+      "attachment": "MLtui_08s",
+      "attachment_size": [
+        38,
+        100
+      ],
+      "atlas_original": [
+        27,
+        70
+      ]
+    },
+    {
+      "attachment": "LVtui_07s",
+      "attachment_size": [
+        54,
+        96
+      ],
+      "atlas_original": [
+        38,
+        67
+      ]
+    },
+    {
+      "attachment": "MLtui_05s",
+      "attachment_size": [
+        123,
+        211
+      ],
+      "atlas_original": [
+        86,
+        148
+      ]
+    },
+    {
+      "attachment": "LVtui_08s",
+      "attachment_size": [
+        45,
+        103
+      ],
+      "atlas_original": [
+        32,
+        72
+      ]
+    },
+    {
+      "attachment": "MLtui_06s",
+      "attachment_size": [
+        45,
+        106
+      ],
+      "atlas_original": [
+        32,
+        74
+      ]
+    },
+    {
+      "attachment": "LVweibas",
+      "attachment_size": [
+        123,
+        88
+      ],
+      "atlas_original": [
+        86,
+        62
+      ]
+    },
+    {
+      "attachment": "yingzis",
+      "attachment_size": [
+        309,
+        92
+      ],
+      "atlas_original": [
+        216,
+        64
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "e2d770c84904be46a894b0012b3b51b78f8e10fcc81b9c877b057c3520be73e1",
+  "original_skeleton_sha256": "7e9b4138773b41bbac37681797665c12ebccc2838a5f730efbe723b0618c73e1",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "LVbozis",
+      "size": [
+        139,
+        182
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "LVerduo_01s",
+      "size": [
+        86,
+        96
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "LVerduo_02s",
+      "size": [
+        78,
+        132
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "LVshentis",
+      "size": [
+        293,
+        190
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "LVtou2s",
+      "size": [
+        183,
+        283
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        17
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "LVtous",
+      "size": [
+        183,
+        283
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "LVtui_01s",
+      "size": [
+        65,
+        107
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "LVtui_02s",
+      "size": [
+        32,
+        81
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "LVtui_03s",
+      "size": [
+        66,
+        113
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "LVtui_04s",
+      "size": [
+        36,
+        79
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "LVtui_05s",
+      "size": [
+        42,
+        85
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "LVtui_06s",
+      "size": [
+        28,
+        71
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "LVtui_07s",
+      "size": [
+        38,
+        67
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "LVtui_08s",
+      "size": [
+        32,
+        72
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "LVweibas",
+      "size": [
+        86,
+        62
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "MLbozis",
+      "size": [
+        178,
+        200
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        5
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "MLerduo_01s",
+      "size": [
+        82,
+        125
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "MLerduo_02s",
+      "size": [
+        39,
+        127
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "MLshentis",
+      "size": [
+        294,
+        191
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "MLtous",
+      "size": [
+        181,
+        265
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "MLtui_01s",
+      "size": [
+        104,
+        123
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "MLtui_02s",
+      "size": [
+        39,
+        93
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "MLtui_03s",
+      "size": [
+        55,
+        124
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "MLtui_04s",
+      "size": [
+        29,
+        81
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "MLtui_05s",
+      "size": [
+        86,
+        148
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "MLtui_06s",
+      "size": [
+        32,
+        74
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "MLtui_07s",
+      "size": [
+        55,
+        120
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "MLtui_08s",
+      "size": [
+        27,
+        70
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yingzis",
+      "size": [
+        216,
+        64
+      ],
+      "rotation": 90,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

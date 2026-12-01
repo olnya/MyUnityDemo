@@ -1,0 +1,119 @@
+{
+  "skeleton": {
+    "hash": "pdSDtzUjtANhwGOuZFigPoG+L44=",
+    "spine": "3.8.75",
+    "x": -75.31,
+    "y": -49.66,
+    "width": 159.18,
+    "height": 110.47,
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root",
+      "x": 1.35,
+      "y": 1,
+      "scaleX": 1.5,
+      "scaleY": 1.5
+    },
+    {
+      "name": "bone2",
+      "parent": "bone",
+      "length": 98.01,
+      "rotation": 90.45,
+      "x": -1,
+      "scaleY": -1
+    }
+  ],
+  "slots": [
+    {
+      "name": "sheying_xunhuan0001",
+      "bone": "bone2",
+      "attachment": "sheying_xunhuan0009"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "sheying_xunhuan0001": {
+          "sheying_xunhuan0001": {
+            "x": 3.02,
+            "y": 2.98,
+            "rotation": -90.45,
+            "width": 105,
+            "height": 72
+          },
+          "sheying_xunhuan0003": {
+            "x": 3.02,
+            "y": 2.98,
+            "rotation": -90.45,
+            "width": 105,
+            "height": 72
+          },
+          "sheying_xunhuan0005": {
+            "x": 3.02,
+            "y": 2.98,
+            "rotation": -90.45,
+            "width": 105,
+            "height": 72
+          },
+          "sheying_xunhuan0007": {
+            "x": 3.02,
+            "y": 2.98,
+            "rotation": -90.45,
+            "width": 105,
+            "height": 72
+          },
+          "sheying_xunhuan0009": {
+            "x": 3.02,
+            "y": 2.98,
+            "rotation": -90.45,
+            "width": 105,
+            "height": 72
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "TsheyingA": {
+      "slots": {
+        "sheying_xunhuan0001": {
+          "attachment": [
+            {
+              "name": "sheying_xunhuan0001"
+            },
+            {
+              "time": 0.0667,
+              "name": "sheying_xunhuan0003"
+            },
+            {
+              "time": 0.1333,
+              "name": "sheying_xunhuan0005"
+            },
+            {
+              "time": 0.2,
+              "name": "sheying_xunhuan0007"
+            },
+            {
+              "time": 0.2667,
+              "name": "sheying_xunhuan0009"
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.2667
+        }
+      ]
+    }
+  }
+}

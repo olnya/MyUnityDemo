@@ -1,0 +1,243 @@
+{
+  "skeleton": {
+    "hash": "48w9fr6+YpFt/mDmGP7+4GWR4O4",
+    "spine": "3.8.75",
+    "x": -100,
+    "y": -110,
+    "width": 200,
+    "height": 220,
+    "images": "",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "tx",
+      "parent": "root"
+    },
+    {
+      "name": "bone2",
+      "parent": "tx",
+      "length": 255.44,
+      "rotation": 0.33
+    }
+  ],
+  "slots": [
+    {
+      "name": "huawhd0001",
+      "bone": "bone2",
+      "attachment": "huawhd0018"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "huawhd0001": {
+          "huawhd0001": {
+            "width": 200,
+            "height": 220
+          },
+          "huawhd0002": {
+            "rotation": -0.33,
+            "width": 200,
+            "height": 220
+          },
+          "huawhd0003": {
+            "rotation": -0.33,
+            "width": 200,
+            "height": 220
+          },
+          "huawhd0004": {
+            "rotation": -0.33,
+            "width": 200,
+            "height": 220
+          },
+          "huawhd0005": {
+            "rotation": -0.33,
+            "width": 200,
+            "height": 220
+          },
+          "huawhd0006": {
+            "rotation": -0.33,
+            "width": 200,
+            "height": 220
+          },
+          "huawhd0007": {
+            "rotation": -0.33,
+            "width": 200,
+            "height": 220
+          },
+          "huawhd0008": {
+            "rotation": -0.33,
+            "width": 200,
+            "height": 220
+          },
+          "huawhd0009": {
+            "rotation": -0.33,
+            "width": 200,
+            "height": 220
+          },
+          "huawhd0010": {
+            "rotation": -0.33,
+            "width": 200,
+            "height": 220
+          },
+          "huawhd0011": {
+            "rotation": -0.33,
+            "width": 200,
+            "height": 220
+          },
+          "huawhd0012": {
+            "rotation": -0.33,
+            "width": 200,
+            "height": 220
+          },
+          "huawhd0013": {
+            "rotation": -0.33,
+            "width": 200,
+            "height": 220
+          },
+          "huawhd0014": {
+            "rotation": -0.33,
+            "width": 200,
+            "height": 220
+          },
+          "huawhd0015": {
+            "rotation": -0.33,
+            "width": 200,
+            "height": 220
+          },
+          "huawhd0016": {
+            "rotation": -0.33,
+            "width": 200,
+            "height": 220
+          },
+          "huawhd0017": {
+            "rotation": -0.33,
+            "width": 200,
+            "height": 220
+          },
+          "huawhd0018": {
+            "rotation": -0.33,
+            "width": 200,
+            "height": 220
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "sfx_buff_wav": {}
+  },
+  "animations": {
+    "QfdwbA": {
+      "slots": {
+        "huawhd0001": {
+          "attachment": [
+            {
+              "name": "huawhd0001"
+            },
+            {
+              "time": 0.0333,
+              "name": "huawhd0002"
+            },
+            {
+              "time": 0.0667,
+              "name": "huawhd0003"
+            },
+            {
+              "time": 0.1,
+              "name": "huawhd0004"
+            },
+            {
+              "time": 0.1333,
+              "name": "huawhd0005"
+            },
+            {
+              "time": 0.1667,
+              "name": "huawhd0006"
+            },
+            {
+              "time": 0.2,
+              "name": "huawhd0007"
+            },
+            {
+              "time": 0.2333,
+              "name": "huawhd0008"
+            },
+            {
+              "time": 0.2667,
+              "name": "huawhd0009"
+            },
+            {
+              "time": 0.3,
+              "name": "huawhd0010"
+            },
+            {
+              "time": 0.3333,
+              "name": "huawhd0011"
+            },
+            {
+              "time": 0.3667,
+              "name": "huawhd0012"
+            },
+            {
+              "time": 0.4,
+              "name": "huawhd0013"
+            },
+            {
+              "time": 0.4333,
+              "name": "huawhd0014"
+            },
+            {
+              "time": 0.4667,
+              "name": "huawhd0015"
+            },
+            {
+              "time": 0.5,
+              "name": "huawhd0016"
+            },
+            {
+              "time": 0.5333,
+              "name": "huawhd0017"
+            },
+            {
+              "time": 0.5667,
+              "name": "huawhd0018"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone2": {
+          "translate": [
+            {
+              "x": 4.06,
+              "y": 129.92
+            }
+          ],
+          "scale": [
+            {
+              "x": 2.5,
+              "y": 2.5
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {},
+        {
+          "time": 0.5667
+        }
+      ],
+      "events": [
+        {
+          "name": "sfx_buff_wav"
+        }
+      ]
+    }
+  }
+}

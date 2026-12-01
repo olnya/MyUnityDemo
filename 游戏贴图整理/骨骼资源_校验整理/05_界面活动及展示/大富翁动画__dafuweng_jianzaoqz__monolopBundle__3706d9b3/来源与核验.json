@@ -1,0 +1,504 @@
+{
+  "id": "3706d9b3-2c17-4475-a4ce-2e5c906314e9",
+  "bundle": "monolopBundle",
+  "source": "assets/assets/monolopBundle/import/37/3706d9b3-2c17-4475-a4ce-2e5c906314e9.json",
+  "original_resource_path": "dafuweng/jianzaoqz",
+  "title": "大富翁动画",
+  "meaning": "按资源包及原路径识别用途；不把文件名推断当作具体角色身份。",
+  "category": "05_界面活动及展示",
+  "folder": "05_界面活动及展示/大富翁动画__dafuweng_jianzaoqz__monolopBundle__3706d9b3",
+  "skeleton_file": "05_界面活动及展示/大富翁动画__dafuweng_jianzaoqz__monolopBundle__3706d9b3/导入Spine.json",
+  "atlas_file": "05_界面活动及展示/大富翁动画__dafuweng_jianzaoqz__monolopBundle__3706d9b3/图集.atlas",
+  "images_dir": "05_界面活动及展示/大富翁动画__dafuweng_jianzaoqz__monolopBundle__3706d9b3/images",
+  "spine_version": "3.8.79",
+  "bones": 16,
+  "slots": 14,
+  "animations": [
+    "jianzaoqz"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 36,
+  "images_created": 36,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "37473d1b1f11bb30519a34f79ec89cb03950f08c3d43a6b8d877166845b6ce45",
+  "original_skeleton_sha256": "67a1a54ee461b5a3396f340b3301408de73c582327f7cc65bc845398196cfc10",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "caidai0001",
+      "size": [
+        150,
+        120
+      ],
+      "rotation": 0,
+      "offset": [
+        47,
+        35
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "caidai0002",
+      "size": [
+        150,
+        120
+      ],
+      "rotation": 90,
+      "offset": [
+        37,
+        25
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "caidai0003",
+      "size": [
+        150,
+        120
+      ],
+      "rotation": 0,
+      "offset": [
+        17,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "caidai0005",
+      "size": [
+        150,
+        120
+      ],
+      "rotation": 0,
+      "offset": [
+        17,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "caidai0007",
+      "size": [
+        150,
+        120
+      ],
+      "rotation": 0,
+      "offset": [
+        17,
+        7
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "caidai0009",
+      "size": [
+        150,
+        120
+      ],
+      "rotation": 0,
+      "offset": [
+        20,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "caidai0011",
+      "size": [
+        150,
+        120
+      ],
+      "rotation": 0,
+      "offset": [
+        19,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "caidai0013",
+      "size": [
+        150,
+        120
+      ],
+      "rotation": 0,
+      "offset": [
+        19,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "caidai0015",
+      "size": [
+        150,
+        120
+      ],
+      "rotation": 0,
+      "offset": [
+        20,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "caidai0017",
+      "size": [
+        150,
+        120
+      ],
+      "rotation": 0,
+      "offset": [
+        17,
+        4
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "caidai0019",
+      "size": [
+        150,
+        120
+      ],
+      "rotation": 0,
+      "offset": [
+        17,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "caidai0021",
+      "size": [
+        150,
+        120
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "caidai0023",
+      "size": [
+        150,
+        120
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "caidai0025",
+      "size": [
+        150,
+        120
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "caidai0027",
+      "size": [
+        150,
+        120
+      ],
+      "rotation": 0,
+      "offset": [
+        13,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "caidai0029",
+      "size": [
+        150,
+        120
+      ],
+      "rotation": 0,
+      "offset": [
+        43,
+        18
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xg_00",
+      "size": [
+        20,
+        52
+      ],
+      "rotation": 0,
+      "offset": [
+        4,
+        2
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xg_01",
+      "size": [
+        20,
+        52
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xg_02",
+      "size": [
+        20,
+        52
+      ],
+      "rotation": 0,
+      "offset": [
+        6,
+        8
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "xing_00",
+      "size": [
+        64,
+        64
+      ],
+      "rotation": 90,
+      "offset": [
+        7,
+        1
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yan_00",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 90,
+      "offset": [
+        50,
+        55
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yan_02",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 90,
+      "offset": [
+        36,
+        42
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yan_04",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        23,
+        29
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yan_06",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        18,
+        20
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yan_08",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 90,
+      "offset": [
+        16,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yan_10",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 90,
+      "offset": [
+        14,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yan_12",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        12,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yan_14",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        11,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yan_16",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        15
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yan_18",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        8,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yan_20",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 90,
+      "offset": [
+        10,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yan_22",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 90,
+      "offset": [
+        11,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yan_24",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        18,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yan_26",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        29,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yan_28",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        29,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yan_30",
+      "size": [
+        128,
+        128
+      ],
+      "rotation": 0,
+      "offset": [
+        48,
+        17
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

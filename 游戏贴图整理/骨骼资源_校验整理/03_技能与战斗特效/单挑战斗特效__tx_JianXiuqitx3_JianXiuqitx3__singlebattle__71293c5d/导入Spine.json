@@ -1,0 +1,255 @@
+{
+  "skeleton": {
+    "hash": "JLuUFB8baSpCTXaudEGfZFC6Dos",
+    "spine": "3.8.79",
+    "images": "./images/",
+    "audio": "E:/暴走spine/动画/暴走新动画源文件/剑/特效/剑普攻/JianManrou2tx1"
+  },
+  "bones": [
+    {
+      "name": "root",
+      "rotation": -0.16
+    },
+    {
+      "name": "bone7",
+      "parent": "root"
+    },
+    {
+      "name": "bone8",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "xiuqijg2_00",
+      "bone": "bone7"
+    },
+    {
+      "name": "xiuqijh_01",
+      "bone": "bone8"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "xiuqijg2_00": {
+          "xiuqijg2_00": {
+            "width": 330,
+            "height": 300
+          },
+          "xiuqijg2_01": {
+            "width": 330,
+            "height": 300
+          },
+          "xiuqijg2_02": {
+            "width": 330,
+            "height": 300
+          },
+          "xiuqijg2_03": {
+            "width": 330,
+            "height": 300
+          },
+          "xiuqijg2_04": {
+            "width": 330,
+            "height": 300
+          }
+        },
+        "xiuqijh_01": {
+          "xiuqijh_01": {
+            "width": 350,
+            "height": 200
+          },
+          "xiuqijh_02": {
+            "width": 350,
+            "height": 200
+          },
+          "xiuqijh_03": {
+            "width": 350,
+            "height": 200
+          },
+          "xiuqijh_04": {
+            "width": 350,
+            "height": 200
+          },
+          "xiuqijh_05": {
+            "width": 350,
+            "height": 200
+          },
+          "xiuqijh_06": {
+            "width": 350,
+            "height": 200
+          },
+          "xiuqijh_07": {
+            "width": 350,
+            "height": 200
+          },
+          "xiuqijh_08": {
+            "width": 350,
+            "height": 200
+          },
+          "xiuqijh_09": {
+            "width": 350,
+            "height": 200
+          },
+          "xiuqijh_10": {
+            "width": 350,
+            "height": 200
+          },
+          "xiuqijh_11": {
+            "width": 350,
+            "height": 200
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "1": {
+      "slots": {
+        "xiuqijg2_00": {
+          "attachment": [
+            {
+              "time": 0.2,
+              "name": "xiuqijg2_00"
+            },
+            {
+              "time": 0.2333,
+              "name": "xiuqijg2_01"
+            },
+            {
+              "time": 0.2667,
+              "name": "xiuqijg2_02"
+            },
+            {
+              "time": 0.3,
+              "name": "xiuqijg2_03"
+            },
+            {
+              "time": 0.3333,
+              "name": "xiuqijg2_04"
+            },
+            {
+              "time": 0.3667,
+              "name": null
+            }
+          ]
+        },
+        "xiuqijh_01": {
+          "attachment": [
+            {
+              "time": 0.2,
+              "name": "xiuqijh_01"
+            },
+            {
+              "time": 0.2333,
+              "name": "xiuqijh_02"
+            },
+            {
+              "time": 0.2667,
+              "name": "xiuqijh_03"
+            },
+            {
+              "time": 0.3,
+              "name": "xiuqijh_04"
+            },
+            {
+              "time": 0.3333,
+              "name": "xiuqijh_05"
+            },
+            {
+              "time": 0.3667,
+              "name": "xiuqijh_06"
+            },
+            {
+              "time": 0.4,
+              "name": "xiuqijh_07"
+            },
+            {
+              "time": 0.4333,
+              "name": "xiuqijh_08"
+            },
+            {
+              "time": 0.4667,
+              "name": "xiuqijh_09"
+            },
+            {
+              "time": 0.5,
+              "name": "xiuqijh_10"
+            },
+            {
+              "time": 0.5333,
+              "name": "xiuqijh_11"
+            },
+            {
+              "time": 0.5667,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone7": {
+          "rotate": [
+            {
+              "time": 0.2,
+              "angle": 163.27
+            },
+            {
+              "time": 0.3333,
+              "angle": 149.56
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.2,
+              "x": 551.36,
+              "y": 291.19
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.2,
+              "x": -4,
+              "y": 4
+            }
+          ],
+          "shear": [
+            {
+              "time": 0.2,
+              "x": 9.07,
+              "y": -28.09
+            }
+          ]
+        },
+        "bone8": {
+          "rotate": [
+            {
+              "time": 0.2,
+              "angle": -20.11
+            }
+          ],
+          "translate": [
+            {
+              "time": 0.2,
+              "x": 578.56,
+              "y": 68.96
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.2,
+              "x": 2.5,
+              "y": 2.5
+            }
+          ],
+          "shear": [
+            {
+              "time": 0.2
+            }
+          ]
+        }
+      }
+    }
+  }
+}

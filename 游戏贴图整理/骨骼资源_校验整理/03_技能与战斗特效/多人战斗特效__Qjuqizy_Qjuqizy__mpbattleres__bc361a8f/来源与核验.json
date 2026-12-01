@@ -1,0 +1,470 @@
+{
+  "id": "bc361a8f-5b1a-4b8f-be59-d9dae4758915",
+  "bundle": "mpbattleres",
+  "source": "assets/assets/mpbattleres/import/bc/bc361a8f-5b1a-4b8f-be59-d9dae4758915.json",
+  "original_resource_path": "Qjuqizy/Qjuqizy",
+  "title": "多人战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/多人战斗特效__Qjuqizy_Qjuqizy__mpbattleres__bc361a8f",
+  "skeleton_file": "03_技能与战斗特效/多人战斗特效__Qjuqizy_Qjuqizy__mpbattleres__bc361a8f/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/多人战斗特效__Qjuqizy_Qjuqizy__mpbattleres__bc361a8f/图集.atlas",
+  "images_dir": "03_技能与战斗特效/多人战斗特效__Qjuqizy_Qjuqizy__mpbattleres__bc361a8f/images",
+  "spine_version": "3.8.75",
+  "bones": 3,
+  "slots": 2,
+  "animations": [
+    "QjuqizyA",
+    "QjuqizyB"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 18,
+  "images_created": 18,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [
+    {
+      "attachment": "baiju0001",
+      "attachment_size": [
+        241,
+        212
+      ],
+      "atlas_original": [
+        75,
+        66
+      ]
+    },
+    {
+      "attachment": "baiju0002",
+      "attachment_size": [
+        241,
+        212
+      ],
+      "atlas_original": [
+        75,
+        66
+      ]
+    },
+    {
+      "attachment": "baiju0003",
+      "attachment_size": [
+        241,
+        212
+      ],
+      "atlas_original": [
+        75,
+        66
+      ]
+    },
+    {
+      "attachment": "baiju0004",
+      "attachment_size": [
+        241,
+        212
+      ],
+      "atlas_original": [
+        75,
+        66
+      ]
+    },
+    {
+      "attachment": "baiju0005",
+      "attachment_size": [
+        241,
+        212
+      ],
+      "atlas_original": [
+        75,
+        66
+      ]
+    },
+    {
+      "attachment": "baiju0006",
+      "attachment_size": [
+        241,
+        212
+      ],
+      "atlas_original": [
+        75,
+        66
+      ]
+    },
+    {
+      "attachment": "baiju0007",
+      "attachment_size": [
+        241,
+        212
+      ],
+      "atlas_original": [
+        75,
+        66
+      ]
+    },
+    {
+      "attachment": "baiju0008",
+      "attachment_size": [
+        241,
+        212
+      ],
+      "atlas_original": [
+        75,
+        66
+      ]
+    },
+    {
+      "attachment": "baiju0009",
+      "attachment_size": [
+        241,
+        212
+      ],
+      "atlas_original": [
+        75,
+        66
+      ]
+    },
+    {
+      "attachment": "baiju0010",
+      "attachment_size": [
+        241,
+        212
+      ],
+      "atlas_original": [
+        75,
+        66
+      ]
+    },
+    {
+      "attachment": "baiju0011",
+      "attachment_size": [
+        241,
+        212
+      ],
+      "atlas_original": [
+        75,
+        66
+      ]
+    },
+    {
+      "attachment": "baiju0012",
+      "attachment_size": [
+        241,
+        212
+      ],
+      "atlas_original": [
+        75,
+        66
+      ]
+    },
+    {
+      "attachment": "baiju0013",
+      "attachment_size": [
+        241,
+        212
+      ],
+      "atlas_original": [
+        75,
+        66
+      ]
+    },
+    {
+      "attachment": "baiju0014",
+      "attachment_size": [
+        241,
+        212
+      ],
+      "atlas_original": [
+        75,
+        66
+      ]
+    },
+    {
+      "attachment": "baiju0015",
+      "attachment_size": [
+        241,
+        212
+      ],
+      "atlas_original": [
+        75,
+        66
+      ]
+    },
+    {
+      "attachment": "yingzhuagong_00",
+      "attachment_size": [
+        512,
+        512
+      ],
+      "atlas_original": [
+        159,
+        159
+      ]
+    },
+    {
+      "attachment": "yingzhuagong_01",
+      "attachment_size": [
+        512,
+        512
+      ],
+      "atlas_original": [
+        159,
+        159
+      ]
+    },
+    {
+      "attachment": "yingzhuagong_02",
+      "attachment_size": [
+        512,
+        512
+      ],
+      "atlas_original": [
+        159,
+        159
+      ]
+    }
+  ],
+  "cocos_scale": 1,
+  "source_import_sha256": "110f5e5a727385ec3dcc9e4197c8b3b6da6aa2ff2f1047ef2297106453c7e93e",
+  "original_skeleton_sha256": "0210f1b33e2b2140b3e26a7e1d88126b86bcfb8e62ee4c509b6087a06cec9fac",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "baiju0001",
+      "size": [
+        75,
+        66
+      ],
+      "rotation": 0,
+      "offset": [
+        27,
+        6
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baiju0002",
+      "size": [
+        75,
+        66
+      ],
+      "rotation": 0,
+      "offset": [
+        19,
+        9
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baiju0003",
+      "size": [
+        75,
+        66
+      ],
+      "rotation": 0,
+      "offset": [
+        20,
+        11
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baiju0004",
+      "size": [
+        75,
+        66
+      ],
+      "rotation": 0,
+      "offset": [
+        14,
+        13
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baiju0005",
+      "size": [
+        75,
+        66
+      ],
+      "rotation": 90,
+      "offset": [
+        15,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baiju0006",
+      "size": [
+        75,
+        66
+      ],
+      "rotation": 90,
+      "offset": [
+        17,
+        15
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baiju0007",
+      "size": [
+        75,
+        66
+      ],
+      "rotation": 0,
+      "offset": [
+        19,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baiju0008",
+      "size": [
+        75,
+        66
+      ],
+      "rotation": 0,
+      "offset": [
+        15,
+        18
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baiju0009",
+      "size": [
+        75,
+        66
+      ],
+      "rotation": 0,
+      "offset": [
+        15,
+        16
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baiju0010",
+      "size": [
+        75,
+        66
+      ],
+      "rotation": 90,
+      "offset": [
+        19,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baiju0011",
+      "size": [
+        75,
+        66
+      ],
+      "rotation": 0,
+      "offset": [
+        15,
+        12
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baiju0012",
+      "size": [
+        75,
+        66
+      ],
+      "rotation": 0,
+      "offset": [
+        15,
+        14
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baiju0013",
+      "size": [
+        75,
+        66
+      ],
+      "rotation": 90,
+      "offset": [
+        17,
+        21
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baiju0014",
+      "size": [
+        75,
+        66
+      ],
+      "rotation": 90,
+      "offset": [
+        23,
+        25
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "baiju0015",
+      "size": [
+        75,
+        66
+      ],
+      "rotation": 90,
+      "offset": [
+        27,
+        25
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yingzhuagong_00",
+      "size": [
+        159,
+        159
+      ],
+      "rotation": 90,
+      "offset": [
+        35,
+        39
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yingzhuagong_01",
+      "size": [
+        159,
+        159
+      ],
+      "rotation": 90,
+      "offset": [
+        35,
+        42
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "yingzhuagong_02",
+      "size": [
+        159,
+        159
+      ],
+      "rotation": 0,
+      "offset": [
+        35,
+        49
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}

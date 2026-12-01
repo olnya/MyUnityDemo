@@ -1,0 +1,101 @@
+{
+  "id": "3a83b195-de49-4d2b-8779-b98f6d9131d9",
+  "bundle": "singlebattle",
+  "source": "assets/assets/singlebattle/import/3a/3a83b195-de49-4d2b-8779-b98f6d9131d9.json",
+  "original_resource_path": "tx/3029tx2/3029tx2",
+  "title": "单挑战斗特效",
+  "meaning": "战斗资源包中的独立特效骨骼；具体技能对应请结合原始 ID 和客户端配置。",
+  "category": "03_技能与战斗特效",
+  "folder": "03_技能与战斗特效/单挑战斗特效__tx_3029tx2_3029tx2__singlebattle__3a83b195",
+  "skeleton_file": "03_技能与战斗特效/单挑战斗特效__tx_3029tx2_3029tx2__singlebattle__3a83b195/导入Spine.json",
+  "atlas_file": "03_技能与战斗特效/单挑战斗特效__tx_3029tx2_3029tx2__singlebattle__3a83b195/图集.atlas",
+  "images_dir": "03_技能与战斗特效/单挑战斗特效__tx_3029tx2_3029tx2__singlebattle__3a83b195/images",
+  "spine_version": "3.8.79",
+  "bones": 12,
+  "slots": 4,
+  "animations": [
+    "1"
+  ],
+  "skins": [
+    "default"
+  ],
+  "pages": 1,
+  "regions": 5,
+  "images_created": 5,
+  "status": "通过静态与图像核验",
+  "warnings": [],
+  "attachment_dimension_variations": [],
+  "cocos_scale": 1,
+  "source_import_sha256": "941ab3c2025ea736564d21192118fd55ac82b027a5b52d3679fc67e7eae360ce",
+  "original_skeleton_sha256": "c6b9d63cb11a7921a5bde2a9e235b6e4e3ead5977238cdbde9b02663d1ba0ae2",
+  "editor_changes": [
+    "skeleton.images = ./images/"
+  ],
+  "region_checks": [
+    {
+      "name": "3029jianling04",
+      "size": [
+        664,
+        230
+      ],
+      "rotation": 0,
+      "offset": [
+        0,
+        0
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "manrou1_03",
+      "size": [
+        500,
+        160
+      ],
+      "rotation": 0,
+      "offset": [
+        11,
+        19
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "manrou1_04",
+      "size": [
+        500,
+        160
+      ],
+      "rotation": 0,
+      "offset": [
+        9,
+        35
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "manrou1_05",
+      "size": [
+        500,
+        160
+      ],
+      "rotation": 0,
+      "offset": [
+        43,
+        66
+      ],
+      "pixel_roundtrip": true
+    },
+    {
+      "name": "manrou1_06",
+      "size": [
+        500,
+        160
+      ],
+      "rotation": 0,
+      "offset": [
+        39,
+        72
+      ],
+      "pixel_roundtrip": true
+    }
+  ]
+}
